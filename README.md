@@ -26,9 +26,20 @@ the hand-maintained landing page and other documentation are left untouched.
 
 ## Automatic sync
 
-The GitHub Actions workflow synchronizes the space daily at 03:00 UTC, on pushes
-to `main`, and when manually dispatched. Add these repository secrets under
-**Settings → Secrets and variables → Actions**:
+The GitHub Actions workflow synchronizes the space every 15 minutes, on pushes
+to `main`, and when manually dispatched. To trigger an immediate sync from
+Confluence, configure an Atlassian Automation rule for page/attachment changes
+to `POST` to
+`https://api.github.com/repos/darul-061290/confluence-testing/dispatches` with
+the JSON body `{"event_type":"confluence_content_changed"}`. Include
+`Accept: application/vnd.github+json`, `X-GitHub-Api-Version: 2022-11-28`, and
+an `Authorization: Bearer ...` header. The GitHub credential needs access to
+dispatch events for this repository (for a fine-grained token, grant
+**Contents: Read and write**). Keep it in an approved Atlassian secret store;
+never put it in the URL or repository files. The 15-minute poll remains as a
+fallback if an event is missed or the rule is not configured.
+
+Add these repository secrets under **Settings → Secrets and variables → Actions**:
 
 - `CONFLUENCE_BASE_URL` — `https://analog.atlassian.net/wiki`
 - `CONFLUENCE_EMAIL` — Atlassian account email
