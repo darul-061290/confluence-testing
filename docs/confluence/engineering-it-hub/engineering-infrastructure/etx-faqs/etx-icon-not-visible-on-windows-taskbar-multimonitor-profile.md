@@ -1,0 +1,93 @@
+# ETX Icon Not Visible on Windows Taskbar - Multimonitor Profile
+
+**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/387940388/ETX+Icon+Not+Visible+on+Windows+Taskbar+-+Multimonitor+Profile>
+
+|  |  |
+| --- | --- |
+| Source system | Confluence |
+| Source page ID | 387940388 |
+| Space | EEKMS |
+| Created | 2026-08-19T17:02:49.543Z |
+| Created by | Nandha Kannan |
+| Last updated | 2026-08-19T17:14:29.990Z |
+| Last updated by | Nandha Kannan |
+| Version | 2 |
+| Placed under | Engineering |
+| Copied at | 2026-10-07T11:43:02 |
+
+*This page is a read-only copy. Edits belong on the original.*
+
+This article explains why the ETX icon may not appear on the Windows Taskbar when a session is launched with the Multimonitor profile, and how to restore it.
+
+!!! note
+    **Issue summary:** In the ETX Multimonitor profile, ETX may launch successfully but show its icon only in the Windows System Tray / Notification Area instead of on the Taskbar.
+
+# Symptoms
+
+- ETX session launches successfully.
+- The ETX icon is not displayed on the Windows Taskbar.
+- The ETX icon is visible in the System Tray / Notification Area.
+- The ETX session continues to function normally.
+- The issue occurs when launching a new ETX session with the Multimonitor profile.
+
+# Cause
+
+ETX is configured to display its icon in the Windows Notification Area/System Tray. When **Show Icon in the Notification Area** is enabled, Windows may show the ETX icon in the System Tray rather than on the Taskbar.
+
+!!! info
+    **Important:** This behavior is specific to the **ETX Multimonitor profile**. The session itself is not failing; only the icon location is affected.
+
+# Resolution
+
+Follow these steps to make the ETX icon appear on the Windows Taskbar.
+
+1. Start the ETX session using the **Multimonitor profile**.
+2. Check the **System Tray / Notification Area** on the Windows Taskbar and locate the **ETX icon**.
+3. If the icon is not immediately visible, select the **^** arrow to open the hidden icons area.
+4. Right-click the **ETX icon**.
+5. Select **View** from the context menu.
+6. Locate **Show Icon in the Notification Area**.
+7. Disable or uncheck this option.
+
+!!! tip
+    **Expected result:** After disabling **Show Icon in the Notification Area**, the ETX icon should no longer appear in the System Tray and should instead appear on the Windows Taskbar.
+
+# Expected Result
+
+| Before Resolution | After Resolution |
+| --- | --- |
+| ETX icon visible in System Tray | ETX icon visible on Taskbar |
+| ETX icon missing from Taskbar | ETX icon available on Taskbar |
+| **Show Icon in the Notification Area** enabled | **Show Icon in the Notification Area** disabled |
+
+# Troubleshooting
+
+If the ETX icon still does not appear on the Taskbar after disabling **Show Icon in the Notification Area**, try the following:
+
+1. Confirm that the ETX session is still running.
+2. Check the System Tray and hidden icons area again.
+3. Close and relaunch the ETX session.
+4. Verify that the **Multimonitor profile** is being used.
+5. If the issue persists, collect ETX client/session details and escalate for further investigation.
+
+# Scope
+
+- **Applicable to:** ETX sessions launched using the **Multimonitor profile**.
+- **Issue type:** ETX UI / Windows Taskbar icon visibility.
+- **Impact:** The ETX session remains operational, but the ETX application icon may not be readily accessible from the Windows Taskbar.
+
+note540d2d7271cb
+
+**Quick resolution:** System Tray → Right-click ETX icon → View → Disable **Show Icon in the Notification Area** → Verify ETX icon on Taskbar.
+
+wide760
+
+**Quick resolution:** System Tray → Right-click ETX icon → View → Disable **Show Icon in the Notification Area** → Verify ETX icon on Taskbar.
+
+# Image Reference
+
+*[attachment not copied: Screenshot 2026-08-19 214218.png]* [open the file](https://confluence.analog.com/download/attachments/387940388/Screenshot%202026-08-19%20214218.png)
+
+# Ticket Reference
+
+[INC1270932 | Incident | ServiceNow](https://analogdevicesprod.service-now.com/incident.do?sys_id=23a4a3adcf7e0f50792eb2e34d851c7b&sysparm_view=&sysparm_record_target=task&sysparm_record_row=15&sysparm_record_list=assignment_groupDYNAMICd6435e965f510100a9ad2572f2b47744%5Eactive%3Dtrue%5Esys_class_name%21%3Dsc_req_item%5Estate%3D2%5Eassigned_toDYNAMIC90d1921e5f510100a9ad2572f2b477fe%5Eopened_atDATEPARTAugust%40javascript%3Ags.datePart%28%27month%27%2C%27aug%27%2C%27EE%27%29%5Eopened_atDATEPART2026%40javascript%3Ags.datePart%28%27year%27%2C%272026%27%2C%27EE%27%29%5EORDERBYopened_at&sysparm_record_rows=16)

@@ -1,0 +1,242 @@
+# SCCS
+
+**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109847602/SCCS>
+
+|  |  |
+| --- | --- |
+| Source system | Confluence |
+| Source page ID | 109847602 |
+| Space | EEKMS |
+| Created | 2024-05-08T12:25:22.372Z |
+| Created by | Poornauday Gurijala |
+| Last updated | 2026-05-30T13:10:26.839Z |
+| Last updated by | Nivaldo Junior |
+| Version | 4 |
+| Placed under | Engineering |
+| Copied at | 2026-10-07T11:43:02 |
+| Labels | user, informational-article, infrastructure, engineering-infrastructure, eekms-kb-article |
+
+*This page is a read-only copy. Edits belong on the original.*
+
+# Introduction
+
+SCCS is a UNIX utility which allows you to control source code files, for complete information on SCCS see the UNIX man page or a good UNIX book. This FAQ contains a few of the basic commands that you will need to use SCCS. At the end of the FAQ are some extra hints to make using SCCS easier.   
+**WARNING**: SCCS uses a system of check-ins and check-outs to control who can edit a file, along with the normal UNIX permissions system. This is important to remember. You can always circumvent SCCS by manually changing permissions of files, RESIST THE TEMPTATION.   
+**TUTORIAL**: The following sections describe the basic commands you will need to use SCCS and can be used as a tutorial. Go through the sections in order.   
+So, to start, create your tutorial directory:   
+$> cd /tmp   
+$> mkdir sccs\_tut   
+$> cd sccs\_tut   
+$> echo This is test file1 > file1 (Give the file read/write/execute permission for owner and group)   
+$> chmod 770 file1
+
+# "create" To put a file under SCCS control
+
+$> ls -l   
+-rwxrwx--- 1 anorkett cadsupp 30 Apr 11 13:11 file1\*
+
+$> sccs create file1   
+file1:   
+No id keywords (cm7)   
+1.1   
+1   
+No id keywords (cm7)   
+$> ls -l   
+-rwxrwx--- 1 anorkett cadsupp 30 Apr 11 13:11 ,file1\*   
+drwxr-x--- 2 anorkett cadsupp 512 Apr 11 13:13 SCCS/   
+-r--r----- 1 anorkett cadsupp 30 Apr 11 13:13 file1   
+\* file1 is now under SCCS control.   
+\* file1 has been made read only. This indicates that it is not checked out from SCCS and should not be edited yet.   
+\* The create command makes a backup of your file in case anything goes wrong. The file will be called, filename. I have never needed to revert to this file, I usually delete it as soon as create has finished.   
+\* If an SCCS directory does not already exist, then the create command will make one for you.
+
+# "edit" To Check out a file so that you can edit it
+
+$> sccs edit file1
+
+1.1   
+new delta 1.2   
+1
+
+$> ls -l   
+-rwxrwx--- 1 anorkett cadsupp 30 Apr 11 13:11 ,file1\*   
+drwxr-x--- 2 anorkett cadsupp 512 Apr 11 13:13 SCCS/   
+-rw-r----- 1 anorkett cadsupp 30 Apr 11 13:13 file1
+
+\* The permissions of file1 have changed so that the owner now has write permission. This is because the file was checked out for edit, however this is not a safe way to see whether a file is checked out or not, instead you should use the info command.
+
+\* You can now edit the file.
+
+$> echo This is a line I have changed since I checked the file out >> file1
+
+# "info" To see which files are checked out
+
+$> sccs info   
+file1: being edited: 1.1 1.2 anorkett 98/04/11 11:33:45
+
+\* The info command gives you a list of all the files that are checked out at the current time.
+
+# "delget" To check a file in
+
+$> sccs delget file1
+
+comments? This was the first change I made to file1 under SCCScontrol   
+No id keywords (cm7)   
+2 inserted   
+0 deleted   
+1 unchanged   
+1.2   
+3   
+No id keywords (cm7)
+
+\* The delget command does two things: it puts the file into the SCCS directory, then it gets a readable copy of the file and puts it in the working directory.
+
+\* There are two sccs commands called "delta" and "get" which check in a file and then get a readable copy respectively. The delget command is the same as doing a "delta" followed by a "get"
+
+$> sccs info   
+Nothing being edited
+
+$> ls -l   
+-rwxrwx--- 1 anorkett cadsupp 30 Apr 11 13:11 ,file1   
+\*drwxr-x--- 2 anorkett cadsupp 512 Apr 11 13:15 SCCS/   
+-r--r----- 1 anorkett cadsupp 90 Apr 11 13:15 file1
+
+Try to edit the file:
+
+$> echo bad >> file1   
+file1: Permission denied
+
+\* The file is read only, it is not checked out and should not be edited, it is important to note that it is NOT SCCS that is preventing you from editing the file, it is the UNIX permissions, this is why you shouldn't mess with the write permission on a file once it is under SCCS.
+
+# "prs" To look at the history of the file
+
+$> sccs prs file1
+
+SCCS/s.file1:   
+D 1.2 98/04/11 12:00:25 anorkett 2 1 00000/00000/00001   
+MRs:   
+**Comments**: This was the first change I made to file1 under SCCScontrol  
+D 1.1 98/04/11 11:30:23 anorkett 1 0 00001/00000/00000   
+MRs:   
+**Comments**: Date and time created 98/04/11 11:30:23 by anorkett
+
+\* This shows that version 1.1 of file1 was the initial file that I put under SCCScontrol. Version 1.2 is the version of the file that I edited and then checked back in to SCCS.
+
+# "unedit" To discard the last changes and cancel a checkout
+
+$> sccs edit file1
+
+1.2   
+new delta 1.3   
+2
+
+$> echo This data will be cancelled >> file1
+
+$> cat file1   
+This is test file1   
+This is a line I have changed since I checked the file out   
+This data will be cancelled
+
+$> sccs unedit file1   
+file1: removed   
+1.2   
+3   
+No id keywords (cm7)
+
+$> cat file1   
+This is test file1   
+This is a line I have changed since I checked the file out
+
+\* file1 will be thrown away and replaced with the last file1 checked into SCCS, it will no longer be checked out for edit.
+
+# "diffs" To see what has changed since the last checkin
+
+$> sccs edit file1   
+1.2   
+new delta 1.3   
+2
+
+$> echo Changed since checkout >> file1
+
+$> sccs diffs file1   
+------- file1 -------   
+2a3   
+> Changed since checkout
+
+\* This shows the differences between the last checked in version of the file and the version that you currently have checked out for edit.
+
+# Tips for making SCCS easier to use
+
+**Tip**: You can see the history/comments of a single version:
+
+$> sccs prs -r1.2 file1
+
+TIP: Make some aliases using the alias command, put them in your ~/.cshrc file
+
+alias Create "sccs create"   
+You can now put a file under SCCS control with the command:   
+$> touch file2   
+$> Create file2
+
+alias Edit "sccs edit"   
+You can now check a file out of SCCS with the command:   
+$> Edit file2
+
+alias Info "sccs info | grep \!\*"   
+You can now check an individual file with:   
+$> Info file1   
+Or all files with:   
+$> Info
+
+alias Prs "sccs prs"   
+You can now see the entire history for a file with:   
+$> Prs file1   
+Or for a version of a file with:   
+$> Prs -r1.2 file1
+
+alias Unedit "sccs unedit"   
+You can now cancel a check-out with the command:   
+$> Unedit file2
+
+alias Delget "sccs delget"   
+You can now check in a file with the command:   
+$> Delget file2
+
+# SCCS Keywords
+
+When you check your file in to SCCS it scans the contents of your file for keywords. When it finds a keyword, sccs replaces it with information about the file. See the man page for sccs-get for a complete listing of keywords:   
+$> man sccs-get
+
+**Example**:
+
+$> echo /\* %Z%%Y% %M% %R%.%L% %E% %U% TIPD \*/ >> file1
+
+$> cat file1   
+This is test file1   
+This is a line I have changed since I checked the file out   
+Changed since checkout   
+/\* %Z%%Y% %M% %R%.%L% %E% %U% TIPD \*/
+
+$> sccs delget file1   
+comments? Added keywords   
+1 inserted   
+0 deleted   
+2 unchanged   
+1.3   
+3
+
+$> cat file1   
+This is test file1   
+This is a line I have changed since I checked the file out   
+Changed since checkout   
+/\* @(#) file1 1.3 98/04/11 15:08:28 TIPD \*/
+
+|  |  |
+| --- | --- |
+| Audience | Who is this article intended for? Select from System Admin, User, or Support Agent. |
+| Document Type | What type of document is this?  Select from How-to article, Troubleshooting article, Informational Article, or FAQ. |
+| Related tool or process | Which tool or process is this article related to? Select from the list of options. |
+| UDE Function | Which UDE Functional area does this relate to? |
+| Author |  |
+| Contributors | *[contributors macro removed in this copy — reports on the copy, not the original]* |
+| Date updated | *[lastmodifieddate macro removed in this copy — reports on the copy, not the original]*   On this page  Related articles OPTIONAL: Use this section to list articles that are related to the current article based on the labels you select. Click on the Content by Label macro below to edit it. Update the Label field by typing in the label of your interest. To refine the search results, select Add a filter > Label to add additional labels.    *[contentbylabel macro removed in this copy — resolves against the new space]* |

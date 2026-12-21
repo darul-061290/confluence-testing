@@ -1,0 +1,129 @@
+# FTP
+
+**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109845225/FTP>
+
+|  |  |
+| --- | --- |
+| Source system | Confluence |
+| Source page ID | 109845225 |
+| Space | EEKMS |
+| Created | 2024-05-08T12:23:53.137Z |
+| Created by | Poornauday Gurijala |
+| Last updated | 2026-05-30T13:07:04.495Z |
+| Last updated by | Nivaldo Junior |
+| Version | 5 |
+| Placed under | Engineering |
+| Copied at | 2026-10-07T11:43:02 |
+| Labels | none, user, faq-article, eekms-kb-article |
+
+*This page is a read-only copy. Edits belong on the original.*
+
+FTP
+
+# What are the prerequisites for transferring information outside of ADI.
+
+There are two prerequisites for transferring information outside of ADI.
+
+- You must have an internet access account. The form to request this account is available through the  [ADI employee portal](https://thecircuit.web.analog.com/Pages/CircuitHome.aspx)  in the IS form section. (This process is managed by Corporate IS, it can take upto 2 weeks to get an account activated)
+
+- Proprietary data can only be transferred after it has been encrypted using PGP. The latest documentation on the PGP commands can be found via the [Software Available](https://confluence.analog.com/cad/software/sw_new.html) pages.
+
+# How can I ftp across different machines and to different ADI sites?
+
+To invoke ftp, you execute the command ftp at your user prompt.
+
+During an ftp session the prompt will be as follows.
+
+unix%>ftp
+
+ftp>
+
+To make a connection to a remote host you will enter.
+
+ftp>open <hostname>
+
+If the connection is successful, the remote system prompts for a username and password.
+
+Commands for file transfer are as follows:
+
+ftp>get <remotefilename> <localfilename>
+
+ftp> put <filename>
+
+To exit type quit at the ftp prompt.
+
+ftp>quit
+
+Caution should be taken when [ftp'ing proprietary data.](#propdata)
+
+# How do I exchange data with other ADI employees?
+
+Use the following ADI internal anonymous ftp servers to exchange proprietary data with other Analog employees. You can place data for other employees in the /pub directory on either your site's anonymous ftp server or the anonymous ftp server at the recipient's site. A list of groups/location sand their respective anonymous ftp server names follows:
+
+| Group/Location | Anonymous FTP Server |
+| --- | --- |
+| ADBVDESIGN, Limerick | ftp.adbvdesign.analog.com |
+| ADSC, Santa Clara | ftp.adsc.analog.com |
+| CLD, Greensboro | ftp.cld.analog.com |
+| CPD, Norwood | ftp.spd.analog.com |
+| RSTC, Wilmington | ftp.adsdesign.analog.com |
+| ADSENG, Wilmington | ftp.adsdesign.analog.com |
+| NWLABS, Oregon | ftp.adsdesign.analog.com |
+| NJDESIGN, New Jersey | ftp.adsdesign.analog.com |
+| ADSTEST, Wilmington | Does not have an anonymous FTP server. |
+| ADSCAMB, Cambridgre | ftp.adscamb.analog.com |
+
+The example below is how to log in and transfer data to ADBVDESIGN.
+
+unix%> ftp ftp.adbvdesign.analog.com
+
+Connected to [ftp.adbvdesign.analog.com](http://ftp.adbvdesign.analog.com). 220 dsun1 FTP server (SunOS 4.1) ready. Name ([ftp.adbvdesign.analog.com](http://ftp.adbvdesign.analog.com):): anonymous 331 Guest login ok, send ident as password. Password: <Type your email address inhere> ftp>cd /pub ftp>bin ftp>put <filename> Proprietary data that has not been encrypted should not be placed on [ftp.analog.com](http://ftp.analog.com), because this ftp server is wide-open to the whole world and anyone with internet access would be able to take this data.
+
+# How can I transfer data outside of ADI via FTP?
+
+As of January 2006, the only method to transfer data outside of ADI is via theft p command. This FAQ page should provide you with all the information you require. However, if you require specific information on ftp it can be found using the unix man pages.
+
+```
+man ftp
+```
+
+# How can I transfer proprietary data in accordance with ADI's data security policy?
+
+Proprietary data can only be transferred after it has been encrypted using PGP. The latest documentation on the PGP commands can be found via the software available pages.
+
+To put data on Analog's external ftp server (ftp.analog.com) you must meet the prerequisites outlined at the beginning of this document.
+
+Once you have an internet access account, you should follow these [instructions](http://cad.analog.com/faq/ftp_faq.html#Q4) to access the ftp server.
+
+For extra security the external ftp server has a restricted access that specific customers can have access to. It takes several days to make it available to ADI approved customers. The approval will be made on an individual basis. It is highly recommended for customers/contractorswe deal with regularly.
+
+# How can CUSTOMERS transfer/ftp data to ADI? How can I put data on our FTP server for Customers or Vendors?
+
+To put data on Analog's external ftp, serve (ftp.analog.com) you must meet the prerequisite outlined at the beginning of this document. Then follow the instructions below:
+
+Customers/Vendors or anybody external to the ADI network can put data on the Analog ftp server by using anonymous ftp and following the instructions below.
+
+unix%> ftp ftp.analog.com ftp>user anonymous Password: <Type your email address in here> ftp>cd /pub/adi-input+/Tn-gH74Q ftp>bin ftp>put <filename>
+
+The user will not be able to see the directory Tn-gH74Q, but they will be able to change into it. Tell the recipient where the data is and you're all set.
+
+For extra security of the data there is a restricted access ftp server that specific customers can have access to. This ftp server is NOT known by any name and will only accept connections from internet numbers we know and trust. It takes several days to make it available to ADI approved customers. The approvalwill be made on an individual basis. It is highly recommended for customers/contractors we deal with regularly.
+
+To put data on the restricted ftp server you should. :-
+
+ftp 137.71.23.71   
+ftp>user anonymous   
+Password: <Type your email address in here>   
+ftp>cd /pub   
+ftp>bin   
+ftp>put <filename>
+
+|  |  |
+| --- | --- |
+| Audience | Who is this article intended for? Select from System Admin, User, or Support Agent. |
+| Document Type | What type of document is this?  Select from How-to article, Troubleshooting article, Informational Article, or FAQ. |
+| Related tool or process | Which tool or process is this article related to? Select from the list of options. |
+| UDE Function | Which UDE Functional area does this relate to? |
+| Author |  |
+| Contributors | *[contributors macro removed in this copy — reports on the copy, not the original]* |
+| Date updated | *[lastmodifieddate macro removed in this copy — reports on the copy, not the original]*   On this page  Related articles OPTIONAL: Use this section to list articles that are related to the current article based on the labels you select. Click on the Content by Label macro below to edit it. Update the Label field by typing in the label of your interest. To refine the search results, select Add a filter > Label to add additional labels.    *[contentbylabel macro removed in this copy — resolves against the new space]* |
