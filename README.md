@@ -46,7 +46,11 @@ Add these repository secrets under **Settings → Secrets and variables → Acti
 - `CONFLUENCE_API_TOKEN` — API token for an account that can access the space
 
 The workflow commits generated changes and publishes the MkDocs site through
-GitHub Pages. Configure **Settings → Pages → Source** as **GitHub Actions**.
+GitHub Pages. It preserves the last successful migration if a new Confluence
+sync fails, and it still deploys generated content if a documentation commit is
+rejected because `main` advanced concurrently. The workflow enables GitHub
+Pages when needed; configure **Settings → Pages → Source** as **GitHub Actions**
+if repository policy requires manual setup.
 
 For external images that require authentication, upload the image to the same
 ENGITKB page as an attachment. Use the original URL filename when available.

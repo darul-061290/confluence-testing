@@ -29,12 +29,33 @@ jobs:
           cache: pip
       - run: pip install -r requirements.txt
       - name: Sync Confluence documentation
-        run: python scripts/migrate_confluence.py --config migration.yml --clean
+        id: confluence_sync
+        run: |
+          stage="$(mktemp -d)"
+          trap 'rm -rf "$stage"' EXIT
+          mkdir -p "$stage/docs"
+          cp mkdocs.yml "$stage/mkdocs.yml"
+          python scripts/migrate_confluence.py \
+            --config migration.yml \
+            --clean \
+            --docs-dir "$stage/docs" \
+            --mkdocs "$stage/mkdocs.yml"
+          rm -rf docs/confluence
+          mv "$stage/docs/confluence" docs/confluence
+          cp "$stage/mkdocs.yml" mkdocs.yml
+        continue-on-error: true
         env:
           CONFLUENCE_BASE_URL: ${{ secrets.CONFLUENCE_BASE_URL }}
           CONFLUENCE_EMAIL: ${{ secrets.CONFLUENCE_EMAIL }}
           CONFLUENCE_API_TOKEN: ${{ secrets.CONFLUENCE_API_TOKEN }}
+      - name: Report Confluence sync failure
+        if: steps.confluence_sync.outcome == 'failure'
+        run: |
+          echo "::warning::Confluence synchronization failed. Publishing the existing migrated documentation instead."
       - name: Commit synchronized documentation
+        if: steps.confluence_sync.outcome == 'success'
+        id: commit_sync
+        continue-on-error: true
         run: |
           git add docs/confluence mkdocs.yml
           if git diff --cached --quiet; then
@@ -45,10 +66,16 @@ jobs:
             git commit -m "Sync Confluence documentation"
             git push
           fi
+      - name: Report documentation commit failure
+        if: steps.commit_sync.outcome == 'failure'
+        run: |
+          echo "::warning::Could not commit synchronized documentation to main. Continuing to build and deploy the generated site."
       - run: mkdocs build --strict --site-dir site
         env:
           NO_MKDOCS_2_WARNING: "1"
       - uses: actions/configure-pages@v5
+        with:
+          enablement: true
       - uses: actions/upload-pages-artifact@v3
         with:
           path: site
