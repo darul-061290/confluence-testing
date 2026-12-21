@@ -7,6 +7,7 @@ Confluence pages migrated to a MkDocs Material site, published on GitHub Pages.
 The migration reads every accessible page in the `ENGITKB` space using the
 Confluence REST API, converts page content and attachments, and generates the
 navigation beneath **Confluence Docs**.
+Scoped API tokens are also supported through Atlassian's API gateway.
 
 For local migration:
 

@@ -38,13 +38,44 @@ def slugify(text: str) -> str:
 class Confluence:
     def __init__(self, base: str, email: str, token: str):
         self.base = base.rstrip("/")
+        self.gateway_base: str | None = None
         self.s = requests.Session()
         self.s.auth = (email, token)
         self.s.headers["Accept"] = "application/json"
 
+    def _gateway_base(self) -> str:
+        if self.gateway_base:
+            return self.gateway_base
+
+        site = self.base[:-5] if self.base.endswith("/wiki") else self.base
+        response = requests.get(
+            f"{site}/_edge/tenant_info",
+            headers={"Accept": "application/json"},
+            timeout=30,
+        )
+        response.raise_for_status()
+        cloud_id = response.json().get("cloudId")
+        if not cloud_id:
+            raise RuntimeError("Could not determine the Confluence cloud ID")
+
+        self.gateway_base = f"https://api.atlassian.com/ex/confluence/{cloud_id}"
+        return self.gateway_base
+
     def get(self, path: str, **params):
-        url = path if path.startswith("http") else f"{self.base}{path}"
+        absolute = path.startswith("http")
+        url = path if absolute else f"{self.base}{path}"
         r = self.s.get(url, params=params, timeout=60)
+        if r.status_code == 401 and not absolute:
+            r = self.s.get(
+                f"{self._gateway_base()}{path}", params=params, timeout=60
+            )
+        if r.status_code == 401:
+            raise requests.HTTPError(
+                "Confluence returned 401 Unauthorized. Verify the Atlassian "
+                "account email and active API token. Scoped API tokens require "
+                "the Atlassian API gateway.",
+                response=r,
+            )
         r.raise_for_status()
         return r
 
