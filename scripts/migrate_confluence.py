@@ -15,12 +15,13 @@ Output: docs/confluence/**/*.md, docs/confluence/assets/<pageid>/*, and nav writ
 from __future__ import annotations
 
 import argparse
+import html
 import os
 import re
 import shutil
 import sys
 from pathlib import Path
-from urllib.parse import quote
+from urllib.parse import quote, unquote, urljoin, urlsplit
 
 import requests
 import yaml
@@ -33,6 +34,10 @@ ADMONITIONS = {"info": "info", "note": "note", "warning": "warning", "tip": "tip
 def slugify(text: str) -> str:
     s = re.sub(r"[^a-zA-Z0-9]+", "-", text).strip("-").lower()
     return s or "page"
+
+
+def heading_key(text: str) -> str:
+    return re.sub(r"[-_\s]+", " ", unquote(text)).strip().casefold()
 
 
 class Confluence:
@@ -135,6 +140,19 @@ def preprocess(html: str, pid: str, atts: dict[str, str], page_paths: dict[str, 
     """Rewrite Confluence storage-format XML into plain HTML. Returns (soup, files)."""
     soup = BeautifulSoup(html, "html.parser")
     files: dict[str, str] = {}  # filename -> download link
+    heading_slugs = {
+        heading_key(h.get_text(" ", strip=True)): slugify(h.get_text(" ", strip=True))
+        for h in soup.find_all(re.compile(r"^h[1-6]$"))
+    }
+    service_now_origin = next(
+        (
+            f"{parts.scheme}://{parts.netloc}"
+            for link in soup.find_all("a", href=True)
+            if (parts := urlsplit(link["href"])).hostname
+            and parts.hostname.endswith("service-now.com")
+        ),
+        None,
+    )
 
     # Code blocks
     for m in soup.find_all("ac:structured-macro", attrs={"ac:name": "code"}):
@@ -159,6 +177,16 @@ def preprocess(html: str, pid: str, atts: dict[str, str], page_paths: dict[str, 
             m.replace_with(div)
         elif name in ("toc", "children", "excerpt"):
             m.decompose()
+        elif name == "anchor":
+            params = m.find_all("ac:parameter")
+            anchor = next(
+                (p.get_text(strip=True) for p in params if p.get_text(strip=True)),
+                None,
+            )
+            if anchor:
+                m.replace_with(soup.new_tag("span", id=anchor))
+            else:
+                m.decompose()
         else:
             body = m.find("ac:rich-text-body")
             if body:
@@ -201,10 +229,25 @@ def preprocess(html: str, pid: str, atts: dict[str, str], page_paths: dict[str, 
             continue
         link.replace_with(a)
 
+    for link in soup.find_all("a", href=True):
+        href = link.get("href", "")
+        if href.lstrip("/").startswith("sys_attachment.do?") and service_now_origin:
+            link["href"] = urljoin(f"{service_now_origin}/", href.lstrip("/"))
+        elif href.startswith("#"):
+            target = heading_slugs.get(heading_key(href[1:]))
+            if target:
+                link["href"] = f"#{quote(target, safe='-')}"
+
     return soup, files
 
 
 class MD(MarkdownConverter):
+    def convert_span(self, el, text, **kw):
+        anchor = el.get("id")
+        if anchor:
+            return f'<span id="{html.escape(str(anchor), quote=True)}"></span>{text}'
+        return text
+
     def convert_div(self, el, text, **kw):
         kind = el.get("data-admonition")
         if not kind:
@@ -240,18 +283,37 @@ def assign_paths(nodes: list[dict]) -> None:
     """Folder per page that has children: parent/index.md, leaf: name.md."""
     by_id = {n["id"]: n for n in nodes}
     has_kids = {n["parent"] for n in nodes if n["parent"]}
-    used: set[str] = set()
+    hierarchies = {}
     for n in nodes:
         parts, cur = [], n
         while cur:
-            parts.append(slugify(cur["title"]))
+            parts.append(cur)
             cur = by_id.get(cur["parent"])
-        parts.reverse()
-        rel = "/".join(parts) + ("/index.md" if n["id"] in has_kids else ".md")
-        while rel in used:
-            rel = rel.replace(".md", f"-{n['id']}.md")
-        used.add(rel)
-        n["path"] = rel
+        hierarchies[n["id"]] = list(reversed(parts))
+
+    max_depth = max((len(parts) for parts in hierarchies.values()), default=1)
+    max_segment = min(
+        48,
+        max(1, (180 - len("confluence/") - len("index.html") - max_depth) // max_depth),
+    )
+    segments: dict[str, str] = {}
+    siblings: dict[str | None, set[str]] = {}
+    for n in nodes:
+        parent = n["parent"]
+        used = siblings.setdefault(parent, set())
+        title = slugify(n["title"])
+        segment = title[:max_segment].rstrip("-") or "page"
+        if segment in used:
+            suffix = f"-{n['id']}"
+            segment = f"{title[:max(1, max_segment - len(suffix))].rstrip('-')}{suffix}"
+        used.add(segment)
+        segments[n["id"]] = segment
+
+    for n in nodes:
+        parts = [segments[parent["id"]] for parent in hierarchies[n["id"]]]
+        n["path"] = "/".join(parts) + (
+            "/index.md" if n["id"] in has_kids else ".md"
+        )
 
 
 def build_nav(nodes: list[dict]):
