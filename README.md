@@ -48,4 +48,11 @@ Add these repository secrets under **Settings → Secrets and variables → Acti
 The workflow commits generated changes and publishes the MkDocs site through
 GitHub Pages. Configure **Settings → Pages → Source** as **GitHub Actions**.
 
+For external images that require authentication, upload the image to the same
+ENGITKB page as an attachment. Use the original URL filename when available.
+For ServiceNow `sys_attachment.do?sys_id=...` images, name the uploaded file
+`servicenow-<sys_id>.<extension>` (for example, `servicenow-abc123.png`). The
+next sync will use the Confluence attachment as a local site asset instead of
+linking to the protected source.
+
 Site: https://darul-061290.github.io/confluence-testing/

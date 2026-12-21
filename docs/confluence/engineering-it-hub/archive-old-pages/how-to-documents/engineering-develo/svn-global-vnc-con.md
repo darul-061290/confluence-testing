@@ -40,13 +40,19 @@
 
 # 
 
+<span id="mcetoc_1hfsm1f0d19"></span>
+
 # **Purpose**
 
 This document covers how to install & setup a VNC Session. There are separate procedures for folks with a Linux workstations and those using VDI.
 
+<span id="mcetoc_1hfsm1f0d1a"></span>
+
 # **Process**
 
 Applicable to Linux Workstation Users and VDI Users
+
+<span id="mcetoc_1hfsm1f0d1b"></span>
 
 ## **A. Configuration for LINUX Users:**
 
@@ -58,6 +64,8 @@ Applicable to Linux Workstation Users and VDI Users
 6. The user should now be logged into their Linux box
 7. If this does not work, document error messages encountered and **assign ticket to L1.5 ENG IS Support group in Service Now**
 
+<span id="mcetoc_1hfsm1f0d1c"></span>
+
 ## **B. Configuration for VDI Users:**
 
 1. Make sure the VNC Software is installed, if it is not install, please do so from the software center, it can also be ordered from [GetIT Catalog Form](https://getit.corpnt.analog.com/sc/catalog.product.aspx?product_id=sw_realvnc).
@@ -67,6 +75,8 @@ Applicable to Linux Workstation Users and VDI Users
 5. VNC will now prompt the user for their Linux ID & password, have the user enter their credentials
 6. The user should now be logged into their Linux box
 7. If this does not work, document error messages encountered and **assign ticket to L1.5 ENG IS Support group in Service Now**
+
+<span id="mcetoc_1hfsm1f0d1d"></span>
 
 ## **C. All other issues:**
 

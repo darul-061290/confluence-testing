@@ -22,6 +22,8 @@
 
 *This page is a read-only copy. Edits belong on the original.*
 
+<span id="mcetoc_1hmanjnr8h"></span>
+
 # **Global - Medini Analyze**
 
 | **Escalation** | | **Categorization** | |
@@ -40,9 +42,13 @@
 - [Relevant KBs](#mcetoc_1gim81jvgq)
 - [Version History](#mcetoc_1gltpdfbta)
 
+<span id="mcetoc_1gfbdb11ph"></span>
+
 # **Purpose**
 
 To provide support instructions for Medini Analyze. An Engineering Enablement or CAD Software.
+
+<span id="mcetoc_1gfbdqitrmv"></span>
 
 ## **Background**
 
@@ -52,14 +58,24 @@ As well as information about the software, license information, and software ins
 
 Most tickets should not be raised with IT unless admin requests.
 
+<span id="mcetoc_1gfbdqitrn0"></span>
+
 # **Process**
 
+<span id="mcetoc_1gfbdqitrn1"></span>
+
 ## **L1 Support**
+
+<span id="mcetoc_1gfbdqitrn2"></span>
 
 ### **Escalation**
 
 - - Any issues that cannot be resolved by ITSD should be escalated to **EEHelp** via **Jira ServiceDesk ticket**[: https://jira.analog.com/servicedesk/customer/portal/15](https://jira.analog.com/servicedesk/customer/portal/15)
   - Source: [ADI User Guide for Medini Analyze - Service project](https://jira.analog.com/servicedesk/customer/kb/view/1078544778?applicationId=c5227376-469c-3692-a705-b5a569e0da1b&portalId=15&pageNumber=1&resultNumber=1&q=Medini%2520Analyze&q_time=1776338825498)
+
+<span id="mcetoc_1gim81jvgq"></span>
+
+<span id="mcetoc_1gltpdfbta"></span>
 
 | **Relevant KBs** | **Version History** |
 | --- | --- |

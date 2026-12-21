@@ -22,6 +22,8 @@
 
 *This page is a read-only copy. Edits belong on the original.*
 
+<span id="mcetoc_1jovnj602oa"></span>
+
 # Bondi Install/Upgrade Issues
 
 |  |  |  |  |
@@ -38,9 +40,13 @@
 - [Process](#mcetoc_1jovnj602ob)
 - [Troubleshooting Pathway:](#mcetoc_1jovnj602oc)
 
+<span id="mcetoc_1jovnj602ob"></span>
+
 # Process
 
 This document assist users with Bondi use issues after upgrading or installing. Bondi on the Windows platform is self-updating. When Bondi is launched it will run the existing version installed on the machine (v1.3.26 in this case) and if a newer version is available, it will download and install this in the background. However, if Bondi is closed before the update is complete, the update will be cancelled until the next time Bondi is run.  
+
+<span id="mcetoc_1jovnj602oc"></span>
 
 # **Troubleshooting Pathway:**
 

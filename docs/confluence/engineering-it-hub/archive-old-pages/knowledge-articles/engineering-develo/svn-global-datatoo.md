@@ -35,6 +35,10 @@
 - [Categorization](#mcetoc_1gs1p1g78dj)
 - [Escalation Support](#mcetoc_1gs1p1g78dk)
 
+<span id="mcetoc_1gs1p1g78dj"></span>
+
+<span id="mcetoc_1gs1p1g78dk"></span>
+
 |  |  |  |  |
 | --- | --- | --- | --- |
 | **Escalation** | | **Categorization** | |
@@ -47,6 +51,8 @@
 - Easy to use plot tool which can plot multiple files and/or tests on the same plot.
 - Limit editor to easily modify and save limits.
 - Extensive filtering capability to isolate desired data.
+
+<span id="mcetoc_1gs1p1g78de"></span>
 
 ## **Windows Installation**
 
@@ -64,7 +70,11 @@ The installation instructions and installer can be downloaded from: <http://www.
 
 ***NOTE:** This software is Analog Devices Proprietary and Confidential. Using, copying, or disclosing this software outside of Analog Devices requires a license agreement from Analog Devices, and is subject to the terms of such agreement.  Datatool is accessed on an ADI-owned computer for ADI business. Copying the software outside of ADI requires special permission.*
 
+<span id="mcetoc_1gs1p1g78df"></span>
+
 ## **Troubleshooting Common Issues:**
+
+<span id="mcetoc_1gs1p1g78dg"></span>
 
 ### **A. Installation Problems:**
 
@@ -91,6 +101,8 @@ The installation instructions and installer can be downloaded from: <http://www.
       San Jose:   \\sjutil01.ad.analog.com\FollowYou
 ```
 
+<span id="mcetoc_1gs1p1g78dh"></span>
+
 ### **B. DataTool Not able to Launch with error: "Dt2-win-20080819 Error":**
 
 ![e81875ef-Pasted-image.png](../../../../assets/337281126/e81875ef-Pasted-image.png)
@@ -110,11 +122,19 @@ From the error message, the user's Static Key has expired. The license is valid 
 
 5. Have the user relaunch the software.
 
+<span id="mcetoc_1gs1p1g78di"></span>
+
 ## **Datatool reference sites:**
+
+<span id="mcetoc_1gs1p3u3ldo"></span>
 
 ### [Datatool Home Page (analog.com)](http://www.adsdesign.analog.com/documents/datatool/)
 
+<span id="mcetoc_1gs1p3u3ldp"></span>
+
 ### [Datatool | TE Portal (analog.com)](https://teportal.web.analog.com/datatool)
+
+<span id="mcetoc_1gs1p3u3ldq"></span>
 
 ### [Datatool for Windows Key Request (analog.com)](http://www.wilmeng.analog.com/adice/auto_key/index.html)
 

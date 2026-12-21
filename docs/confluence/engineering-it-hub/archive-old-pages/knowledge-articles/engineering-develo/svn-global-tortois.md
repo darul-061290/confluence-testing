@@ -44,11 +44,15 @@
     - [L1.5](#mcetoc_1jtiai5gi82)
     - [L2](#mcetoc_1jtiai5gi83)
 
+<span id="mcetoc_1jtiai5gh7t"></span>
+
 # **Purpose**
 
 This Knowledge Base Article (KBA) provides Service Desk agents and support teams with guidance for handling **Tortoise SVN** access requests, setup concerns, repository issues, and escalation procedures within ADI and Maxim environments.
 
 ---
+
+<span id="mcetoc_1jtiai5gi7u"></span>
 
 # **Scope**
 
@@ -65,7 +69,11 @@ This guide covers:
 
 ---
 
+<span id="mcetoc_1jtiaol4kaf"></span>
+
 # **Troubleshooting Pathway / Process**
+
+<span id="mcetoc_1i9jskb4n1"></span>
 
 ## **Maxim Specific Access/issue related**
 
@@ -135,15 +143,21 @@ Any request/issue access that starts with [https://svn.maxim-ic.com/ + <server 
 
 ## **ADI Specific Access**
 
+<span id="mcetoc_1ga5jts4q4p"></span>
+
 ## **Obtain server Name and Repo**
 
 1. If the URL has a **DNS domain** that is associated with **Engineering R&D**: adsdesign, spd, adsiv, adbledesign or adbvdesign, create a ticket and assign to **L1.5 > ENG IS Support** group in Service Now
+
+<span id="mcetoc_1ga5jts4q4q"></span>
 
 ## **Set-up Instructions**
 
 1. Follow the instructions in:  
    - <https://www.secad.analog.com/tek/version_control/setup/windows>
    - <https://www.secad.analog.com/tek/search/site/tortoise>
+
+<span id="mcetoc_1ga814fmlh"></span>
 
 ## **Wilmington Tortoise SVN issues**
 
@@ -155,6 +169,8 @@ Any request/issue access that starts with [https://svn.maxim-ic.com/ + <server 
 **Common Error:**
 
 ![eb1b5186-Pasted-image.png](../../../../assets/337281255/eb1b5186-Pasted-image.png)
+
+<span id="mcetoc_1jtianvfm9v"></span>
 
 # **Validation**
 
@@ -174,6 +190,8 @@ Prior to escalation, verify:
 | SSH key configuration reviewed | Yes |
 
 ---
+
+<span id="mcetoc_1jtianvfma0"></span>
 
 # **FAQs**
 
@@ -230,11 +248,17 @@ Example:
 
 https://svn.maxim-ic.com/svn/AFO\_Test\_Auto
 
+<span id="mcetoc_1jtiai5gi7v"></span>
+
 # Escalation
+
+<span id="mcetoc_1jtiai5gi81"></span>
 
 ### L1
 
 IT Service Desk
+
+<span id="mcetoc_1jtiai5gi82"></span>
 
 ### L1.5
 
@@ -245,6 +269,8 @@ Use for:
 - Engineering R&D SVN environments
 - URLs under Engineering R&D domains
 - Non-device-related SVN support issues
+
+<span id="mcetoc_1jtiai5gi83"></span>
 
 ### L2
 

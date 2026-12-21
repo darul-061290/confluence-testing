@@ -41,17 +41,27 @@
 - [Relevant KBs](#mcetoc_1gim81jvgq)
 - [Version History](#mcetoc_1gltpdfbta)
 
+<span id="mcetoc_1gfbdb11ph"></span>
+
 # **Purpose**
 
 The intention of this page is to provide a single point of access for all users downloading 3rd party tools onto their Windows PC. 
+
+<span id="mcetoc_1gfbdqitrmv"></span>
 
 # **Background**
 
 Users are automatically subscribed to the mailing list for tools they download so they can be notified for various reasons. EE/CAD support, of these 3rd party tools, is limited to the installation, setup, and application of bug fixes from the tool vendor.
 
+<span id="mcetoc_1gfbdqitrn0"></span>
+
 # **Process**
 
+<span id="mcetoc_1gfbdqitrn1"></span>
+
 ## **L1 Support**
+
+<span id="mcetoc_1gfbdqitrn2"></span>
 
 ### **Windows EE/CAD Software List**
 
@@ -68,6 +78,12 @@ Users are automatically subscribed to the mailing list for tools they download s
 ### **Escalation**
 
 - - Any issues that cannot be resolved by ITSD should be escalated to EEHelp via Jira ServiceDesk ticket: <https://jira.analog.com/servicedesk/customer/portal/15>
+
+<span id="mcetoc_1glu53f29tl"></span>
+
+<span id="mcetoc_1gim81jvgq"></span>
+
+<span id="mcetoc_1gltpdfbta"></span>
 
 ### **Reminders and Notes**
 

@@ -35,6 +35,8 @@
 - [FAQs](#mcetoc_1jvnp7i7cj7)
 - [Escalation](#mcetoc_1jvnp7i7cj8)
 
+<span id="mcetoc_1jvnp7i7cj6"></span>
+
 # Purpose
 
 Provide troubleshooting steps for systems that cannot access kerberized mount points such as /cad, /home, /proj, /cache, and /nobackup.
@@ -42,6 +44,8 @@ Provide troubleshooting steps for systems that cannot access kerberized mount po
 when you try to SSH to the system and access kerberized mountpoints you would see messages like -*"Could not chdir to home directory /home/prajendr: No such file or directory"**": No such file or directory" -* when cd to /proj/<proj>, /cad/adi**Note** :- Generally this is seen in freshly installed system, you may need to manually install the ETX client and register the machine to ETX using - **/cad/adi/admin/ETX/install\_etxcn.sh -i** script as well
 
 ---
+
+<span id="mcetoc_1hlh076904"></span>
 
 # **Process and Troubleshooting Pathway**
 
@@ -68,6 +72,8 @@ when you try to SSH to the system and access kerberized mountpoints you would se
 
 ---
 
+<span id="mcetoc_1jvnp7i7cj7"></span>
+
 # FAQs
 
 **Q: Why does the ETX session show a grey screen?**  
@@ -80,6 +86,8 @@ A: No output indicates success.
 A: Yes. The ETX client may need to be installed and registered.
 
 ---
+
+<span id="mcetoc_1jvnp7i7cj8"></span>
 
 # Escalation
 

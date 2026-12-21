@@ -42,7 +42,11 @@
 - [Support Escalation Path:](#mcetoc_1gbba5qlp2k1)
   - [How to fill up the form in Jira Service Desk](#mcetoc_1gbba5qlp2k3)
 
+<span id="mcetoc_1gbba7ubn2k6"></span>
+
 ## **Atlassian** **Tool (Bitbucket, Jira, Confluence)**
+
+<span id="mcetoc_1gbba5qlp2jq"></span>
 
 ### **How to login to any Atlassian Tool (Bitbucket OR Confluence OR Jira)**
 
@@ -55,6 +59,8 @@
 Users must use their Windows username NTID (example = wwatkins) and password. 
 
 Email address will NOT to login
+
+<span id="mcetoc_1gbba5qlp2jr"></span>
 
 ### **Browser Related Issue troubleshooting**:
 
@@ -70,11 +76,17 @@ c. If issue persists, the issue is not browser related refer the use
 
  
 
+<span id="mcetoc_1gbba5qlp2js"></span>
+
 ### **If IoT/Engineering JIRA/Confluence Page is down**
 
 a. ITSD must send an email ASAP to: [atlassian-support@adsdesign.analog.com](mailto:atlassian-support@adsdesign.analog.com)
 
+<span id="mcetoc_1gbba88m72k8"></span>
+
 ## **Jama and Bitbucket Access Request**
+
+<span id="mcetoc_1gbba5qlp2jv"></span>
 
 ### **IT Service Desk to grant access to Jama and Bitbucket FLR.**
 
@@ -91,9 +103,13 @@ a. ITSD must send an email ASAP to: [atlassian-support@adsdesign.analog.com](ma
 
 1. **If issue persists after above steps**, update the ticket with error details/ screenshots, and Follow the Support Escalation Path by submitting the issue in Jira Service Desk
 
+<span id="mcetoc_1gbbajtcqb"></span>
+
 ## DevOps Tools
 
 Any issue related to DevOPS Tools (**Artifactory, Jenkins, Gitlab, FishEye**), Follow the support Escalation path below.
+
+<span id="mcetoc_1imhtskl2b"></span>
 
 ## **JIRA Enterprise**
 
@@ -103,9 +119,13 @@ The system has been discontinued since February 2024. All functionality has been
 
 For any issues, please submit a ticket to the **Engineering Enablement Help Desk**.
 
+<span id="mcetoc_1gbba5qlp2k1"></span>
+
 ## **Support Escalation Path:**
 
 For Atlassian & DevOps tool support, please submit a ticket with EE at: eehelp.web.analog.com & enter the tool name in search window.
+
+<span id="mcetoc_1gbba5qlp2k3"></span>
 
 ### **How to fill up the form in Jira Service Desk**
 

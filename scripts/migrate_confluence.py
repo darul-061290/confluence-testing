@@ -21,7 +21,7 @@ import re
 import shutil
 import sys
 from pathlib import Path
-from urllib.parse import quote, unquote, urljoin, urlsplit
+from urllib.parse import parse_qs, quote, unquote, urljoin, urlsplit
 
 import requests
 import yaml
@@ -36,8 +36,12 @@ def slugify(text: str) -> str:
     return s or "page"
 
 
+def heading_slug(text: str) -> str:
+    return slugify(re.sub(r"['\u2019]", "", text))
+
+
 def heading_key(text: str) -> str:
-    return re.sub(r"[-_\s]+", " ", unquote(text)).strip().casefold()
+    return re.sub(r"[^a-z0-9]+", " ", unquote(text).casefold()).strip()
 
 
 class Confluence:
@@ -141,7 +145,9 @@ def preprocess(html: str, pid: str, atts: dict[str, str], page_paths: dict[str, 
     soup = BeautifulSoup(html, "html.parser")
     files: dict[str, str] = {}  # filename -> download link
     heading_slugs = {
-        heading_key(h.get_text(" ", strip=True)): slugify(h.get_text(" ", strip=True))
+        heading_key(h.get_text(" ", strip=True)): heading_slug(
+            h.get_text(" ", strip=True)
+        )
         for h in soup.find_all(re.compile(r"^h[1-6]$"))
     }
     service_now_origin = next(
@@ -153,6 +159,37 @@ def preprocess(html: str, pid: str, atts: dict[str, str], page_paths: dict[str, 
         ),
         None,
     )
+
+    def resolve_service_now_url(url: str) -> str:
+        if (
+            service_now_origin
+            and urlsplit(url).path.lstrip("/").startswith("sys_attachment.do")
+        ):
+            return urljoin(f"{service_now_origin}/", url.lstrip("/"))
+        return url
+
+    def local_attachment_url(url: str) -> str | None:
+        parts = urlsplit(url)
+        filename = unquote(Path(parts.path).name)
+        if filename in atts:
+            files[filename] = atts[filename]
+            return f"../assets/{pid}/{quote(filename, safe='')}"
+
+        sys_id = parse_qs(parts.query).get("sys_id", [None])[0]
+        if sys_id:
+            matches = [
+                title for title in atts
+                if re.search(
+                    rf"(?:^|[-_]){re.escape(sys_id)}(?:[-_.]|$)",
+                    Path(title).stem,
+                    re.IGNORECASE,
+                )
+            ]
+            if len(matches) == 1:
+                filename = matches[0]
+                files[filename] = atts[filename]
+                return f"../assets/{pid}/{quote(filename, safe='')}"
+        return None
 
     # Code blocks
     for m in soup.find_all("ac:structured-macro", attrs={"ac:name": "code"}):
@@ -194,6 +231,15 @@ def preprocess(html: str, pid: str, atts: dict[str, str], page_paths: dict[str, 
             else:
                 m.decompose()
 
+    for heading in soup.find_all(re.compile(r"^h[1-6]$")):
+        heading_id = heading.get("id")
+        if heading_id:
+            heading.insert_before(soup.new_tag("span", id=heading_id))
+    for anchor in soup.find_all("a"):
+        anchor_id = anchor.get("id") or anchor.get("name")
+        if anchor_id:
+            anchor.insert_before(soup.new_tag("span", id=anchor_id))
+
     # Images / attachments
     for im in soup.find_all("ac:image"):
         att = im.find("ri:attachment")
@@ -205,7 +251,11 @@ def preprocess(html: str, pid: str, atts: dict[str, str], page_paths: dict[str, 
             img["src"] = f"../assets/{pid}/{quote(fn, safe='')}"
             img["alt"] = fn
         elif url:
-            img["src"] = url.get("ri:value")
+            image_url = url.get("ri:value", "")
+            img["src"] = (
+                local_attachment_url(image_url)
+                or resolve_service_now_url(image_url)
+            )
         im.replace_with(img)
 
     # Internal page links
@@ -231,10 +281,15 @@ def preprocess(html: str, pid: str, atts: dict[str, str], page_paths: dict[str, 
 
     for link in soup.find_all("a", href=True):
         href = link.get("href", "")
-        if href.lstrip("/").startswith("sys_attachment.do?") and service_now_origin:
-            link["href"] = urljoin(f"{service_now_origin}/", href.lstrip("/"))
+        resolved_url = local_attachment_url(href) or resolve_service_now_url(href)
+        if resolved_url != href:
+            link["href"] = resolved_url
         elif href.startswith("#"):
             target = heading_slugs.get(heading_key(href[1:]))
+            if not target:
+                target = heading_slugs.get(
+                    heading_key(link.get_text(" ", strip=True))
+                )
             if target:
                 link["href"] = f"#{quote(target, safe='-')}"
 
@@ -265,7 +320,125 @@ class MD(MarkdownConverter):
 
 def to_markdown(soup) -> str:
     md = MD(heading_style="ATX", bullets="-").convert_soup(soup)
-    return re.sub(r"\n{3,}", "\n\n", md).strip() + "\n"
+    md = re.sub(r"\n{3,}", "\n\n", md).strip() + "\n"
+    return preserve_toc_anchors(md)
+
+
+def normalize_markdown_heading_links(markdown: str) -> str:
+    lines = markdown.splitlines()
+    headings = {}
+    for line in lines:
+        match = re.match(r"^\s*#{1,6}\s+(.+?)\s*#*\s*$", line)
+        if not match:
+            continue
+        title = re.sub(r"\[([^\]]+)\]\([^)]*\)", r"\1", match.group(1))
+        title = re.sub(r"[*`_~]", "", title).strip()
+        headings.setdefault(heading_key(title), heading_slug(title))
+
+    link_pattern = re.compile(r"\[([^\]]+)\]\(#([^)]+)\)")
+    for index, line in enumerate(lines):
+        def normalize_link(match):
+            label, fragment = match.groups()
+            if fragment.casefold().startswith("mcetoc_"):
+                return match.group(0)
+            target = headings.get(heading_key(fragment)) or headings.get(
+                heading_key(label)
+            )
+            return f"[{label}](#{quote(target, safe='-')})" if target else match.group(0)
+
+        lines[index] = link_pattern.sub(normalize_link, line)
+    return "\n".join(lines).strip() + "\n"
+
+
+def preserve_toc_anchors(markdown: str) -> str:
+    """Keep legacy Confluence TOC fragments attached to their content."""
+    markdown = normalize_markdown_heading_links(markdown)
+    lines = markdown.splitlines()
+    link_pattern = re.compile(r"\[([^\]]+)\]\(#(mcetoc_[^)]+)\)", re.IGNORECASE)
+    references = [
+        (index, label, anchor)
+        for index, line in enumerate(lines)
+        for label, anchor in link_pattern.findall(line)
+    ]
+    if not references:
+        return markdown
+
+    existing_ids = set(
+        re.findall(r'<span\s+id=["\']([^"\']+)["\']', markdown, re.IGNORECASE)
+    )
+
+    def text_key(text: str) -> str:
+        text = re.sub(r"\[([^\]]+)\]\([^)]*\)", r"\1", text)
+        text = re.sub(r"<[^>]*>", "", text)
+        return re.sub(r"[^a-z0-9]+", "", html.unescape(text).casefold())
+
+    content_lines = [
+        index for index, line in enumerate(lines)
+        if not link_pattern.search(line) and line.strip()
+    ]
+    resolved: dict[int, int] = {}
+    for ref_index, (_, label, anchor) in enumerate(references):
+        if anchor in existing_ids:
+            continue
+        key = text_key(label)
+        if not key:
+            continue
+
+        headings = [
+            index for index in content_lines
+            if lines[index].lstrip().startswith("#")
+            and text_key(lines[index]) == key
+        ]
+        matches = headings or [
+            index for index in content_lines
+            if key in text_key(lines[index])
+        ]
+        if matches:
+            resolved[ref_index] = matches[0]
+
+    anchors_before: dict[int, list[str]] = {}
+    scheduled_ids = set(existing_ids)
+    for ref_index, (_, _, anchor) in enumerate(references):
+        if anchor in scheduled_ids:
+            continue
+        target_index = resolved.get(ref_index)
+        if target_index is None:
+            target_index = next(
+                (resolved[i] for i in range(ref_index + 1, len(references))
+                 if i in resolved),
+                None,
+            )
+        if target_index is None:
+            target_index = next(
+                (resolved[i] for i in range(ref_index - 1, -1, -1)
+                 if i in resolved),
+                len(lines),
+            )
+
+        if target_index < len(lines) and lines[target_index].lstrip().startswith("|"):
+            while (
+                target_index > 0
+                and lines[target_index - 1].lstrip().startswith("|")
+            ):
+                target_index -= 1
+        anchors_before.setdefault(target_index, []).append(anchor)
+        scheduled_ids.add(anchor)
+
+    output = []
+    for index, line in enumerate(lines):
+        for anchor in anchors_before.get(index, []):
+            output.append(
+                f'<span id="{html.escape(anchor, quote=True)}"></span>'
+            )
+            output.append("")
+        output.append(line)
+    if len(lines) in anchors_before:
+        for anchor in anchors_before[len(lines)]:
+            output.extend((
+                f'<span id="{html.escape(anchor, quote=True)}"></span>',
+                "",
+            ))
+    return "\n".join(output).strip() + "\n"
 
 
 def collect(cf: Confluence, pid: str, depth=0, parent=None, out=None) -> list[dict]:

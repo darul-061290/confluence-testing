@@ -43,6 +43,8 @@
 
 # 
 
+<span id="mcetoc_1jqlfkeg339v"></span>
+
 # Purpose
 
 - Provide guidance on using the Engineering Assistant to support Engineering and EE tasks, improve efficiency, and resolve common issues.
@@ -52,11 +54,15 @@
 
 ---
 
+<span id="mcetoc_1jqlfkeg33a0"></span>
+
 # Scope
 
 Covers basic usage, troubleshooting, validation, and escalation steps for the Engineering Assistant tool.
 
 ---
+
+<span id="mcetoc_1jqlfkeg33a1"></span>
 
 # Audience
 
@@ -67,12 +73,16 @@ Covers basic usage, troubleshooting, validation, and escalation steps for the En
 
 ---
 
+<span id="mcetoc_1jqlfkeg33a2"></span>
+
 # Applies To
 
 - Engineering Assistant (AI-powered tool)
 - Related engineering workflows and support scenarios
 
 ---
+
+<span id="mcetoc_1jqlfkeg33a3"></span>
 
 # Troubleshooting Pathway
 
@@ -100,6 +110,8 @@ The Engineering Assistant is an AI LLM–based system designed to support Engine
 
 ---
 
+<span id="mcetoc_1jqlfkeg33a4"></span>
+
 # Validation
 
 - Confirm successful access to Engineering Assistant
@@ -107,6 +119,8 @@ The Engineering Assistant is an AI LLM–based system designed to support Engine
 - Ensure queries return relevant and accurate outputs
 
 ---
+
+<span id="mcetoc_1jqlfkeg33a5"></span>
 
 # FAQs
 
@@ -127,6 +141,8 @@ Q: Would it be appropriate for ITSD to share this link with users?
 A: Yes, we can share/advertise the link to End-Users
 
 ---
+
+<span id="mcetoc_1jqlfkeg33a6"></span>
 
 # Escalation
 

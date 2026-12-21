@@ -42,23 +42,33 @@
 - [FAQs:](#mcetoc_1jp0nmvl7583)
 - [Escalation:](#mcetoc_1jp0nmvl7584)
 
+<span id="mcetoc_1jp0nmvl757s"></span>
+
 # **Purpose:**
 
 To provide guidance on making CIFS shares available on Windows 10
+
+<span id="mcetoc_1jp0nmvl757t"></span>
 
 # **Scope:**
 
 Covers basic access to shared network folders using Windows File Explorer. Does not include advanced network or server configurations.
 
+<span id="mcetoc_1jp0nmvl757u"></span>
+
 # **Audience:**
 
 End users and IT staff who need to access shared network drives
+
+<span id="mcetoc_1jp0nmvl757v"></span>
 
 # **Applies To:**
 
 - Windows 10 / 11
 - CIFS/SMB network shares
 - Domain or workgroup environments
+
+<span id="mcetoc_1jp0nmvl7580"></span>
 
 # **Troubleshooting Pathway:**
 
@@ -99,6 +109,8 @@ If they aren’t matching, then you can double click to change them to the prope
 
 **![a9a4e600-image8.png](../../../../assets/337281149/a9a4e600-image8.png)**
 
+<span id="mcetoc_1jp0nmvl7581"></span>
+
 ## **Resource Links:**
 
 [Access Linux Shares via CIFS - EE Learning and Support - ADI Confluence](https://analog.atlassian.net/wiki/display/EEKMS/Access+Linux+Shares+via+CIFS)  
@@ -107,6 +119,8 @@ If they aren’t matching, then you can double click to change them to the prope
 
 - Confirm the shared folder opens successfully.
 - Verify files can be accessed or modified (based on permissions).
+
+<span id="mcetoc_1jp0nmvl7583"></span>
 
 # **FAQs:**
 
@@ -121,6 +135,8 @@ Yes, use “Map Network Drive” in File Explorer.
 
 4. Do I need VPN access?  
 Yes, if accessing from outside the network.
+
+<span id="mcetoc_1jp0nmvl7584"></span>
 
 # **Escalation:**
 

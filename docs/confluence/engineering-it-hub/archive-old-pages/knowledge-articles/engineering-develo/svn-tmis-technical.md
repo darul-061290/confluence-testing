@@ -37,7 +37,13 @@
 | **L1** | IT Service Desk | **Service** | Device Apps Store |
 | **L2** | Any issues in TMIS or ARL, Open a ticket to Jira Service Desk [ARL Help Desk - Service project (analog.com)](https://jira.analog.com/servicedesk/customer/portal/91)  contact point is <https://arl.web.analog.com/help>  TMIS Help Desk login - the user's NT username is used to login | **Service Offering** | Other - Engineering Development Environment |
 
+<span id="mcetoc_1hmm0uvqs29"></span>
+
+<span id="mcetoc_1hmm0uvqs2a"></span>
+
 # To provide guidance/contact information for TMIS.
+
+<span id="mcetoc_1hmm0uvqs2b"></span>
 
 # **Troubleshooting Pathway and Process:**
 
@@ -52,6 +58,8 @@ Note: VDI/Citrix access, **Managers or Supervisors only** can request via GetIt
 ![15219e0d-Pasted-image.png](../../../../assets/337281366/15219e0d-Pasted-image.png)
 
 TMIS Standards Provider.
+
+<span id="mcetoc_1hmm0uvqs2c"></span>
 
 # **TMIS has been rebranded to the ADI Research Library (ARL)**
 

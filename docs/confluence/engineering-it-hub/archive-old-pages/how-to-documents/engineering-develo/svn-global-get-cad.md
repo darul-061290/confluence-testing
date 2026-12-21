@@ -35,25 +35,29 @@
 - [Purpose:](#mcetoc_1ia4ncg2h6)
   - [QuotaManager](#mcetoc_1idpero6t3)
   - [How it works](#how-it-works)
-    - [Don't yet have a /nobackup area at a site?](#Don-t_yet_have_a_nobackup_area_at_a_site)
-    - [What happens if my Quota expires before I'm done with it?](#What_happens_if_my_Quota_expires_before_I-m_done_with_it)
-    - [Need an extension longer than the site allows?](#Need_an_extension_longer_than_the_site_allows)
+    - [Don't yet have a /nobackup area at a site?](#dont-yet-have-a-nobackup-area-at-a-site)
+    - [What happens if my Quota expires before I'm done with it?](#what-happens-if-my-quota-expires-before-im-done-with-it)
+    - [Need an extension longer than the site allows?](#need-an-extension-longer-than-the-site-allows)
   - [AutoVM](#mcetoc_1idpero6t4)
   - [Frequently Asked Questions](#frequently-asked-questions)
-    - [What does VDI stand for?](#What_does_VDI_stand_for)
-    - [What are the benefits of moving to VDI?](#What_are_the_benefits_of_moving_to_VDI)
-    - [What is the maximum amount of resources I can configure my VDI for? How much does it cost?](#What_is_the_maximum_amount_of_resources_I_can_configure_my_VDI_for_How_much_does_it_cost)
-    - [Can I get more than 64GB of RAM?](#Can_I_get_more_than_64GB_of_RAM)
-    - [How do I see what to connect to with VNC?](#How_do_I_see_what_to_connect_to_with_VNC)
+    - [What does VDI stand for?](#what-does-vdi-stand-for)
+    - [What are the benefits of moving to VDI?](#what-are-the-benefits-of-moving-to-vdi)
+    - [What is the maximum amount of resources I can configure my VDI for? How much does it cost?](#what-is-the-maximum-amount-of-resources-i-can-configure-my-vdi-for-how-much-does-it-cost)
+    - [Can I get more than 64GB of RAM?](#can-i-get-more-than-64gb-of-ram)
+    - [How do I see what to connect to with VNC?](#how-do-i-see-what-to-connect-to-with-vnc)
 - [Helpful Guideline](#mcetoc_1ia4ncrto8)
 - [Related KBs](#mcetoc_1i9ti827bq)
 - [Version History](#mcetoc_1i9ti827br)
+
+<span id="mcetoc_1ia4ncg2h6"></span>
 
 # **Purpose:**
 
 Get CAD Portal is a self-service portal for the engineering community. ([https://getcad.eng.analog.com/index)](https://getcad.eng.analog.com/index%29)  
   
-![](/sys_attachment.do?sys_id=f421d8a88371525402cb9ff16daad38b)
+![](https://analogdevicesprod.service-now.com/sys_attachment.do?sys_id=f421d8a88371525402cb9ff16daad38b)
+
+<span id="mcetoc_1idpero6t3"></span>
 
 ## **QuotaManager**
 
@@ -83,6 +87,8 @@ Submit a [cadbug](http://cadbug.adsdesign.analog.com/ "CADBUG") to that site's
   - That you have exhausted what QM will let you do for now
   - Why you need the extension past what is allowed
   - How long you need the extension
+
+<span id="mcetoc_1idpero6t4"></span>
 
 ## **AutoVM**
 
@@ -146,6 +152,12 @@ Here it is in action (Just plug the value returned into VNC viewer like shown):
 7. If the health check shows issues, advise the user to reboot their VDI.
 
 8. If rebooting doesn’t work, ask them to submit a EEhelp ticket here: <https://jira.analog.com/servicedesk/customer/portal/15/create/108>.
+
+<span id="mcetoc_1ia4ncrto8"></span>
+
+<span id="mcetoc_1i9ti827bq"></span>
+
+<span id="mcetoc_1i9ti827br"></span>
 
 |  |  |
 | --- | --- |

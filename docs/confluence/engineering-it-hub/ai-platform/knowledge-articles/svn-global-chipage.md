@@ -42,13 +42,19 @@
 - [Support and Escalation](#mcetoc_1jnoq8t0m57k)
 - [FAQ](#mcetoc_1jnoq8t0m57l)
 
+<span id="mcetoc_1jnoq8t0m57d"></span>
+
 # Purpose
 
 This Knowledge Base Article explains what ChipAgents are, their intended use cases, how users interact with them, and where to get help or request enhancements.
 
+<span id="mcetoc_1jnoq8t0m57e"></span>
+
 # What Are ChipAgents?
 
 ChipAgents are AI-powered agents designed to assist with semiconductor- and engineering-related workflows. They provide domain-specific assistance such as answering technical questions, assisting with data interpretation, supporting engineering analysis and design decisions, and accelerating workflow automation. ChipAgents leverage curated internal knowledge and approved AI models.
+
+<span id="mcetoc_1josnf7pls"></span>
 
 # **Related Links:**
 
@@ -66,6 +72,8 @@ ChipAgents are AI-powered agents designed to assist with semiconductor- and engi
 | **ChipAgents Help** | **[#help-chipagents](https://analog.enterprise.slack.com/archives/C090VVBBAV8)**  **logo  go/chipagents-help** |
 | **ChipAgents Tutorial** | **[ChipAgents Tutorial](https://analog.atlassian.net/wiki/x/twNACw)**  **logo  go/chipagents-tutorial** |
 
+<span id="mcetoc_1jnoq8t0m57f"></span>
+
 # Intended Audience
 
 - Hardware and semiconductor engineers
@@ -75,7 +83,11 @@ ChipAgents are AI-powered agents designed to assist with semiconductor- and engi
 
 # 
 
+<span id="mcetoc_1jnoq8t0m57g"></span>
+
 # How ChipAgents Are Used
+
+<span id="mcetoc_1jnoq8t0m57h"></span>
 
 ## General Usage
 
@@ -85,6 +97,8 @@ ChipAgents are AI-powered agents designed to assist with semiconductor- and engi
 
 ## 
 
+<span id="mcetoc_1jnoq8t0m57i"></span>
+
 ## Best Practices
 
 - Ask clear and specific questions
@@ -93,6 +107,8 @@ ChipAgents are AI-powered agents designed to assist with semiconductor- and engi
 
 # 
 
+<span id="mcetoc_1jnoq8t0m57j"></span>
+
 # Limitations and Considerations
 
 - May not have access to real-time data
@@ -100,6 +116,8 @@ ChipAgents are AI-powered agents designed to assist with semiconductor- and engi
 - Do not input sensitive or restricted data unless explicitly allowed
 
 # 
+
+<span id="mcetoc_1jnoq8t0m57k"></span>
 
 # Support and Escalation
 
@@ -110,6 +128,8 @@ Document the issue and example prompts
 Capture screenshots if applicable
 
 **Contact thru Slack support channel: #help-chipagents**
+
+<span id="mcetoc_1jnoq8t0m57l"></span>
 
 # FAQ
 

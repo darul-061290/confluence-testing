@@ -54,7 +54,7 @@ To exit type quit at the ftp prompt.
 
 ftp>quit
 
-Caution should be taken when [ftp'ing proprietary data.](#propdata)
+Caution should be taken when [ftp'ing proprietary data.](#how-can-i-transfer-proprietary-data-in-accordance-with-adis-data-security-policy)
 
 # How do I exchange data with other ADI employees?
 

@@ -23,6 +23,10 @@ class ConfluenceMigrationTests(unittest.TestCase):
         <h2>Screen Resolutions</h2>
         <p><a href="#Screen_Resolutions">Jump to resolutions</a></p>
         <p><a href="#mcetoc_123abc">Jump to anchor</a></p>
+        <h2>Don't yet have a /nobackup area at a site?</h2>
+        <p><a href="#Don-t_yet_have_a_nobackup_area_at_a_site">Jump to area</a></p>
+        <h2>What happens if my Quota expires before I'm done with it?</h2>
+        <p><a href="#What_happens_if_my_Quota_expires_before_I-m_done_with_it">Jump to quota</a></p>
         """
 
         soup, _ = preprocess(storage, "1", {}, {})
@@ -31,6 +35,45 @@ class ConfluenceMigrationTests(unittest.TestCase):
         self.assertIn('<span id="mcetoc_123abc"></span>', markdown)
         self.assertIn("[Jump to resolutions](#screen-resolutions)", markdown)
         self.assertIn("[Jump to anchor](#mcetoc_123abc)", markdown)
+        self.assertIn(
+            "[Jump to area](#dont-yet-have-a-nobackup-area-at-a-site)",
+            markdown,
+        )
+        self.assertIn(
+            "[Jump to quota](#what-happens-if-my-quota-expires-before-im-done-with-it)",
+            markdown,
+        )
+
+    def test_named_html_anchors_survive_conversion(self):
+        storage = """
+        <a name="propdata"></a>
+        <p><a href="#propdata">Proprietary data</a></p>
+        """
+
+        soup, _ = preprocess(storage, "1", {}, {})
+
+        self.assertIn('<span id="propdata"></span>', to_markdown(soup))
+
+    def test_toc_fragments_are_attached_to_headings_and_tables(self):
+        storage = """
+        <p><a href="#mcetoc_missing">Missing section</a></p>
+        <p><a href="#mcetoc_purpose">Purpose</a></p>
+        <p><a href="#mcetoc_related">Related KBs</a></p>
+        <h2>Purpose</h2>
+        <table>
+          <tr><th>Related KBs</th><th>Version History</th></tr>
+          <tr><td>None</td><td>Updated</td></tr>
+        </table>
+        """
+
+        soup, _ = preprocess(storage, "1", {}, {})
+        markdown = to_markdown(soup)
+
+        self.assertIn("[Purpose](#purpose)", markdown)
+        self.assertIn('<span id="mcetoc_missing"></span>', markdown)
+        related_anchor = markdown.index('<span id="mcetoc_related"></span>')
+        related_table = markdown.index("| Related KBs |")
+        self.assertLess(related_anchor, related_table)
 
     def test_long_titles_keep_generated_paths_within_safe_length(self):
         nodes = []
@@ -68,6 +111,58 @@ class ConfluenceMigrationTests(unittest.TestCase):
             soup.find("a", string="Download another attachment")["href"],
             "https://analogdevicesprod.service-now.com/sys_attachment.do?sys_id=def456",
         )
+
+    def test_service_now_attachment_images_become_absolute(self):
+        storage = """
+        <p><a href="https://analogdevicesprod.service-now.com/kb_view.do?id=1">Original</a></p>
+        <ac:image>
+          <ri:url ri:value="/sys_attachment.do?sys_id=abc123" />
+        </ac:image>
+        """
+
+        soup, _ = preprocess(storage, "1", {}, {})
+
+        self.assertEqual(
+            soup.find("img")["src"],
+            "https://analogdevicesprod.service-now.com/sys_attachment.do?sys_id=abc123",
+        )
+
+    def test_external_image_urls_use_matching_page_attachments(self):
+        storage = """
+        <p><a href="https://analog.atlassian.net/wiki/download/attachments/2/capture.png">Image</a></p>
+        <ac:image>
+          <ri:url ri:value="https://analog.atlassian.net/wiki/download/attachments/2/capture.png" />
+        </ac:image>
+        """
+
+        soup, files = preprocess(
+            storage,
+            "1",
+            {"capture.png": "/rest/api/content/1/child/attachment/2/download"},
+            {},
+        )
+
+        self.assertEqual(soup.find("img")["src"], "../assets/1/capture.png")
+        self.assertEqual(soup.find("a", string="Image")["href"], "../assets/1/capture.png")
+        self.assertIn("capture.png", files)
+
+    def test_service_now_images_match_uploaded_attachment_by_sys_id(self):
+        storage = """
+        <p><a href="https://analogdevicesprod.service-now.com/kb_view.do?id=1">Original</a></p>
+        <ac:image>
+          <ri:url ri:value="/sys_attachment.do?sys_id=abc123" />
+        </ac:image>
+        """
+
+        soup, files = preprocess(
+            storage,
+            "1",
+            {"servicenow-abc123.png": "/rest/api/content/1/child/attachment/2/download"},
+            {},
+        )
+
+        self.assertEqual(soup.find("img")["src"], "../assets/1/servicenow-abc123.png")
+        self.assertIn("servicenow-abc123.png", files)
 
     def test_scoped_token_retries_attachment_download_through_gateway(self):
         cf = Confluence("https://example.atlassian.net/wiki", "user", "token")
