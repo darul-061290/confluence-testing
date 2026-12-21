@@ -48,9 +48,10 @@ Add these repository secrets under **Settings → Secrets and variables → Acti
 The workflow commits generated changes and publishes the MkDocs site through
 GitHub Pages. It preserves the last successful migration if a new Confluence
 sync fails, and it still deploys generated content if a documentation commit is
-rejected because `main` advanced concurrently. The workflow enables GitHub
-Pages when needed; configure **Settings → Pages → Source** as **GitHub Actions**
-if repository policy requires manual setup.
+rejected because `main` advanced concurrently. Before the first deployment, a
+repository administrator must enable Pages at **Settings → Pages → Build and
+deployment → Source → GitHub Actions**. The workflow token cannot create the
+Pages site itself.
 
 For external images that require authentication, upload the image to the same
 ENGITKB page as an attachment. Use the original URL filename when available.
