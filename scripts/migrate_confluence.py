@@ -61,14 +61,12 @@ class Confluence:
         self.gateway_base = f"https://api.atlassian.com/ex/confluence/{cloud_id}"
         return self.gateway_base
 
-    def get(self, path: str, **params):
+    def _request(self, path: str, **kwargs):
         absolute = path.startswith("http")
         url = path if absolute else f"{self.base}{path}"
-        r = self.s.get(url, params=params, timeout=60)
+        r = self.s.get(url, **kwargs)
         if r.status_code == 401 and not absolute:
-            r = self.s.get(
-                f"{self._gateway_base()}{path}", params=params, timeout=60
-            )
+            r = self.s.get(f"{self._gateway_base()}{path}", **kwargs)
         if r.status_code == 401:
             raise requests.HTTPError(
                 "Confluence returned 401 Unauthorized. Verify the Atlassian "
@@ -78,6 +76,9 @@ class Confluence:
             )
         r.raise_for_status()
         return r
+
+    def get(self, path: str, **params):
+        return self._request(path, params=params, timeout=60)
 
     def page(self, pid: str) -> dict:
         return self.get(
@@ -124,9 +125,7 @@ class Confluence:
             start += 100
 
     def download(self, rel: str, dest: Path):
-        url = rel if rel.startswith("http") else f"{self.base}{rel}"
-        r = self.s.get(url, timeout=120, stream=True)
-        r.raise_for_status()
+        r = self._request(rel, timeout=120, stream=True)
         dest.parent.mkdir(parents=True, exist_ok=True)
         with open(dest, "wb") as f:
             shutil.copyfileobj(r.raw, f)
