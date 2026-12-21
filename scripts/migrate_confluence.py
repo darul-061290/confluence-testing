@@ -10,7 +10,7 @@ Usage:
     python scripts/migrate_confluence.py --config migration.yml
     python scripts/migrate_confluence.py --root-page 123456 --space DOCS
 
-Output: docs/**/*.md, docs/assets/<pageid>/*, and nav written into mkdocs.yml.
+Output: docs/confluence/**/*.md, docs/confluence/assets/<pageid>/*, and nav written into mkdocs.yml.
 """
 from __future__ import annotations
 
@@ -20,7 +20,7 @@ import re
 import shutil
 import sys
 from pathlib import Path
-from urllib.parse import unquote
+from urllib.parse import quote
 
 import requests
 import yaml
@@ -64,11 +64,21 @@ class Confluence:
                 return out
             start += 100
 
-    def space_roots(self, space: str) -> list[dict]:
-        d = self.get(
-            "/rest/api/content", spaceKey=space, type="page", depth="root", limit=100
-        ).json()
-        return d["results"]
+    def space_pages(self, space: str) -> list[dict]:
+        out, start = [], 0
+        while True:
+            results = self.get(
+                "/rest/api/content",
+                spaceKey=space,
+                type="page",
+                expand="body.storage,ancestors",
+                limit=100,
+                start=start,
+            ).json()["results"]
+            out.extend(results)
+            if len(results) < 100:
+                return out
+            start += len(results)
 
     def attachments(self, pid: str) -> dict[str, str]:
         out, start = {}, 0
@@ -134,7 +144,7 @@ def preprocess(html: str, pid: str, atts: dict[str, str], page_paths: dict[str, 
         if att:
             fn = att.get("ri:filename")
             files[fn] = atts.get(fn, "")
-            img["src"] = f"../assets/{pid}/{fn}"
+            img["src"] = f"../assets/{pid}/{quote(fn, safe='')}"
             img["alt"] = fn
         elif url:
             img["src"] = url.get("ri:value")
@@ -154,7 +164,7 @@ def preprocess(html: str, pid: str, atts: dict[str, str], page_paths: dict[str, 
         elif att:
             fn = att.get("ri:filename")
             files[fn] = atts.get(fn, "")
-            a["href"] = f"../assets/{pid}/{fn}"
+            a["href"] = f"../assets/{pid}/{quote(fn, safe='')}"
             a.string = label or fn
         else:
             link.decompose()
@@ -243,7 +253,11 @@ def main():
     ap.add_argument("--clean", action="store_true", help="remove previously migrated pages first")
     a = ap.parse_args()
 
-    cfg = yaml.safe_load(open(a.config)) if a.config else {}
+    if a.config:
+        with open(a.config, encoding="utf-8") as f:
+            cfg = yaml.safe_load(f) or {}
+    else:
+        cfg = {}
     roots = [str(x) for x in cfg.get("root_pages", [])] + a.root_page
     space = a.space or cfg.get("space")
     base, email, token = (os.environ.get(k) for k in
@@ -252,12 +266,21 @@ def main():
         sys.exit("Set CONFLUENCE_BASE_URL, CONFLUENCE_EMAIL and CONFLUENCE_API_TOKEN")
     cf = Confluence(base, email, token)
 
-    if space:
-        roots += [r["id"] for r in cf.space_roots(space)]
-    if not roots:
-        sys.exit("No pages selected: use --root-page, --space or --config")
-
     nodes: list[dict] = []
+    if space:
+        for p in cf.space_pages(space):
+            ancestors = p.get("ancestors", [])
+            nodes.append({
+                "id": p["id"],
+                "title": p["title"],
+                "parent": ancestors[-1]["id"] if ancestors else None,
+                "depth": len(ancestors),
+                "html": p["body"]["storage"]["value"],
+            })
+    if not roots:
+        if not space:
+            sys.exit("No pages selected: use --root-page, --space or --config")
+
     for r in roots:
         collect(cf, r, out=nodes)
     seen, uniq = set(), []
@@ -266,15 +289,12 @@ def main():
             seen.add(n["id"]); uniq.append(n)
     nodes = uniq
     assign_paths(nodes)
+    for n in nodes:
+        n["path"] = f"confluence/{n['path']}"
 
     docs = Path(a.docs_dir)
     if a.clean:
-        for sub in ("assets",):
-            shutil.rmtree(docs / sub, ignore_errors=True)
-        for n in nodes:
-            top = docs / n["path"].split("/")[0]
-            if top.is_dir():
-                shutil.rmtree(top, ignore_errors=True)
+        shutil.rmtree(docs / "confluence", ignore_errors=True)
 
     title_to_path = {n["title"]: n["path"] for n in nodes}
     for n in nodes:
@@ -283,10 +303,10 @@ def main():
         soup, files = preprocess(n["html"], n["id"], atts, links)
         for fn, dl in files.items():
             if dl:
-                cf.download(dl, docs / "assets" / n["id"] / fn)
+                cf.download(dl, docs / "confluence" / "assets" / n["id"] / fn)
         # assets are referenced as ../assets from page dir; fix depth
         md = to_markdown(soup)
-        depth = n["path"].count("/")
+        depth = n["path"].count("/") - 1
         md = md.replace("../assets/", "../" * depth + "assets/") if depth else md.replace("../assets/", "assets/")
         out = docs / n["path"]
         out.parent.mkdir(parents=True, exist_ok=True)
@@ -295,7 +315,7 @@ def main():
 
     mk = Path(a.mkdocs)
     conf = yaml.safe_load(mk.read_text(encoding="utf-8")) if mk.exists() else {}
-    nav = [{"Home": "index.md"}] + build_nav(nodes)
+    nav = [{"Home": "index.md"}, {"Confluence Docs": build_nav(nodes)}]
     conf["nav"] = nav
     mk.write_text(yaml.dump(conf, sort_keys=False, allow_unicode=True), encoding="utf-8")
     print(f"Done: {len(nodes)} pages. nav updated in {mk}")

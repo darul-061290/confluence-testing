@@ -1,3 +1,4 @@
 # Welcome
 
-Documentation migrated from Confluence. Use the navigation to browse pages.
+Use **Confluence Docs** in the navigation to browse the documentation migrated
+from the ENGITKB Confluence space.
