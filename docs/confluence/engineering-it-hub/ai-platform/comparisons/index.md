@@ -6,5 +6,5 @@
 
 ## Contents
 
-- [Comparison for Code Assist tools](comparison-for-code-assist-tools.md)
-- [comparison of ML Training options](comparison-of-ml-training-options.md)
+- [Comparison for Code Assist tools](comparison-for-cod.md)
+- [comparison of ML Training options](comparison-of-ml-t.md)

@@ -6,5 +6,5 @@
 
 ## Contents
 
-- [Portkey's Troubleshooting – Common Errors, Meanings, and Resolutions:](portkey-s-troubleshooting-common-errors-meanings-and-resolutions.md)
-- [Portkey Workspace Guide](portkey-workspace-guide.md)
+- [Portkey's Troubleshooting – Common Errors, Meanings, and Resolutions:](portkey-s-troubles.md)
+- [Portkey Workspace Guide](portkey-workspace.md)

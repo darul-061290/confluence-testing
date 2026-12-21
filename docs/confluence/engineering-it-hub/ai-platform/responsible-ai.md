@@ -6,4 +6,4 @@
 
 ## Contents
 
-- [Guardrails in Portkey](portkey/guardrails-in-portkey/index.md)
+- [Guardrails in Portkey](portkey/guardrails-in-port/index.md)

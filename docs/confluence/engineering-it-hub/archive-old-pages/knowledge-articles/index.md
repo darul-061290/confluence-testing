@@ -6,10 +6,10 @@
 
 ## Contents
 
-- [Engineering Infrastructure\*](engineering-infrastructure/index.md)
+- [Engineering Infrastructure\*](engineering-infras/index.md)
 - [ENGIS](engis/index.md)
-- [Compute Servers (CLLs)](compute-servers-clls/index.md)
-- [EE Collaboration Tools](ee-collaboration-tools/index.md)
-- [Engineering Development Environment](engineering-development-environment/index.md)
+- [Compute Servers (CLLs)](compute-servers-cl/index.md)
+- [EE Collaboration Tools](ee-collaboration-t/index.md)
+- [Engineering Development Environment](engineering-develo/index.md)
 - [Engineering IS](engineering-is/index.md)
 - [Quota Manager](quota-manager/index.md)

@@ -4,4 +4,4 @@
 
 ## Contents
 
-- [[svn] Nobackup management at ADBL](svn-nobackup-management-at-adbl.md)
+- [[svn] Nobackup management at ADBL](svn-nobackup-manag.md)

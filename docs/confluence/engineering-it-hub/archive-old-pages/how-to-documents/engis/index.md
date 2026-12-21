@@ -4,7 +4,7 @@
 
 ## Contents
 
-- [Copy of RHEL7 iscsi Multipath Setup](copy-of-rhel7-iscsi-multipath-setup.md)
-- [Automated VM Deployment at Milan](automated-vm-deployment-at-milan.md)
-- [VS Code Development Environment Setup Guide](vs-code-development-environment-setup-guide.md)
-- [Working with Jira Guide](working-with-jira-guide.md)
+- [Copy of RHEL7 iscsi Multipath Setup](copy-of-rhel7-iscs.md)
+- [Automated VM Deployment at Milan](automated-vm-deplo.md)
+- [VS Code Development Environment Setup Guide](vs-code-developmen.md)
+- [Working with Jira Guide](working-with-jira.md)

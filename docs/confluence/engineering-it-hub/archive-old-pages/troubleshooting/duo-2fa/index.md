@@ -4,4 +4,4 @@
 
 ## Contents
 
-- [[svn] getting "400 Duplicate resource" error in YubiKey](svn-getting-400-duplicate-resource-error-in-yubikey.md)
+- [[svn] getting "400 Duplicate resource" error in YubiKey](svn-getting-400-du.md)

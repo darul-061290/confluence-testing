@@ -18,16 +18,16 @@ Everyday engineering IT help.
 - [Troubleshooting](archive-old-pages/troubleshooting/index.md)
 - [Knowledge Articles](archive-old-pages/knowledge-articles/index.md)
 
-[All Engineering content →](engineering-infrastructure/index.md)
+[All Engineering content →](engineering-infras/index.md)
 
 ### Cloud
 
 Cloud platform guides and releases.
 
-- [User Guides](cloud-infrastructure/user-guides/index.md)
-- [Release Documents](cloud-infrastructure/release-documents/index.md)
+- [User Guides](cloud-infrastructu/user-guides/index.md)
+- [Release Documents](cloud-infrastructu/release-documents/index.md)
 
-[All Cloud content →](cloud-infrastructure/index.md)
+[All Cloud content →](cloud-infrastructu/index.md)
 
 ### AI
 

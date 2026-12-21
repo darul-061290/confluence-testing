@@ -6,12 +6,12 @@
 
 ## Contents
 
-- [Engineering Infrastructure •](engineering-infrastructure/index.md)
+- [Engineering Infrastructure •](engineering-infras/index.md)
 - [ENGIS •](engis/index.md)
 - [CICPI](cicpi/index.md)
-- [ENG IS End User Self-Help](eng-is-end-user-self-help/index.md)
-- [ENG IS Technical KBs](eng-is-technical-kbs/index.md)
-- [Engineering Development Environment •](engineering-development-environment/index.md)
+- [ENG IS End User Self-Help](eng-is-end-user-se/index.md)
+- [ENG IS Technical KBs](eng-is-technical-k/index.md)
+- [Engineering Development Environment •](engineering-develo/index.md)
 - [Engineering IS •](engineering-is/index.md)
-- [Linux Terminals and command prompts](linux-terminals-and-command-prompts/index.md)
+- [Linux Terminals and command prompts](linux-terminals-an/index.md)
 - [VDI/Linux](vdi-linux/index.md)

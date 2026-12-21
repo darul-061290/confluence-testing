@@ -4,4 +4,4 @@
 
 ## Contents
 
-- [[svn] User Management Guidelines for CICPI Project(s)](svn-user-management-guidelines-for-cicpi-project-s.md)
+- [[svn] User Management Guidelines for CICPI Project(s)](svn-user-managemen.md)
