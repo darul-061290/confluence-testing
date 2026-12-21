@@ -32,25 +32,19 @@
 
 ## Table of Contents
 
-- [PURPOSE:](#mcetoc_1icfduio145)
-- [Troubleshooting Guide](#mcetoc_1icfduio147)
-  - [ISSUE:](#mcetoc_1icfqn9vks)
-  - [CAUSE:](#mcetoc_1icfqn9vkt)
-  - [SOLUTION:](#mcetoc_1icfqn9vku)
-- [Related KBs](#mcetoc_1icfqm5k8k)
-- [Version History](#mcetoc_1icfqm5k8l)
-
-<span id="mcetoc_1icfduio145"></span>
+- [PURPOSE:](#purpose)
+- [Troubleshooting Guide](#troubleshooting-guide)
+  - [ISSUE:](#issue)
+  - [CAUSE:](#cause)
+  - [SOLUTION:](#solution)
+- [Related KBs](#related-kbs)
+- [Version History](#version-history)
 
 # **PURPOSE:**
 
 Fix SVN authentication issues when run as cron
 
-<span id="mcetoc_1icfduio147"></span>
-
 # Troubleshooting Guide
-
-<span id="mcetoc_1icfqn9vks"></span>
 
 ## **ISSUE:**
 
@@ -60,13 +54,9 @@ Username: svn: E170001: Unable to connect to a repository at URL ...
 
 svn: E170001: OPTIONS of .... authorization failed: Could not authenticate to server: rejected Basic challenge
 
-<span id="mcetoc_1icfqn9vkt"></span>
-
 ## **CAUSE:**
 
 Kerberos principal is not updated on the system running cron
-
-<span id="mcetoc_1icfqn9vku"></span>
 
 ## **SOLUTION:**
 
@@ -75,10 +65,6 @@ On the system that is running cron job – login and run below and enter passwor
 svn info <svn url>  ( eg. svn info [https://adisvn.adsdesign.analog.com/svn/plutus/trunk)](https://adisvn.adsdesign.analog.com/svn/plutus/trunk)  
   
 then test the crontab
-
-<span id="mcetoc_1icfqm5k8k"></span>
-
-<span id="mcetoc_1icfqm5k8l"></span>
 
 |  |  |
 | --- | --- |

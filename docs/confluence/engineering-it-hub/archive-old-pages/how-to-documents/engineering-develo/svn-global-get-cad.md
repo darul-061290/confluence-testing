@@ -32,13 +32,13 @@
 
 ## Table of Contents
 
-- [Purpose:](#mcetoc_1ia4ncg2h6)
-  - [QuotaManager](#mcetoc_1idpero6t3)
+- [Purpose:](#purpose)
+  - [QuotaManager](#quotamanager)
   - [How it works](#how-it-works)
     - [Don't yet have a /nobackup area at a site?](#dont-yet-have-a-nobackup-area-at-a-site)
     - [What happens if my Quota expires before I'm done with it?](#what-happens-if-my-quota-expires-before-im-done-with-it)
     - [Need an extension longer than the site allows?](#need-an-extension-longer-than-the-site-allows)
-  - [AutoVM](#mcetoc_1idpero6t4)
+  - [AutoVM](#autovm)
   - [Frequently Asked Questions](#frequently-asked-questions)
     - [What does VDI stand for?](#what-does-vdi-stand-for)
     - [What are the benefits of moving to VDI?](#what-are-the-benefits-of-moving-to-vdi)
@@ -49,15 +49,11 @@
 - [Related KBs](#mcetoc_1i9ti827bq)
 - [Version History](#mcetoc_1i9ti827br)
 
-<span id="mcetoc_1ia4ncg2h6"></span>
-
 # **Purpose:**
 
 Get CAD Portal is a self-service portal for the engineering community. ([https://getcad.eng.analog.com/index)](https://getcad.eng.analog.com/index%29)  
   
-![](https://analogdevicesprod.service-now.com/sys_attachment.do?sys_id=f421d8a88371525402cb9ff16daad38b)
-
-<span id="mcetoc_1idpero6t3"></span>
+![](/sys_attachment.do?sys_id=f421d8a88371525402cb9ff16daad38b)
 
 ## **QuotaManager**
 
@@ -87,8 +83,6 @@ Submit a [cadbug](http://cadbug.adsdesign.analog.com/ "CADBUG") to that site's
   - That you have exhausted what QM will let you do for now
   - Why you need the extension past what is allowed
   - How long you need the extension
-
-<span id="mcetoc_1idpero6t4"></span>
 
 ## **AutoVM**
 

@@ -32,18 +32,16 @@
 
 ## Table of Contents
 
-- [Purpose](#mcetoc_1jqlfkeg339v)
-- [Scope](#mcetoc_1jqlfkeg33a0)
-- [Audience](#mcetoc_1jqlfkeg33a1)
-- [Applies To](#mcetoc_1jqlfkeg33a2)
-- [Troubleshooting Pathway](#mcetoc_1jqlfkeg33a3)
-- [Validation](#mcetoc_1jqlfkeg33a4)
-- [FAQs](#mcetoc_1jqlfkeg33a5)
-- [Escalation](#mcetoc_1jqlfkeg33a6)
+- [Purpose](#purpose)
+- [Scope](#scope)
+- [Audience](#audience)
+- [Applies To](#applies-to)
+- [Troubleshooting Pathway](#troubleshooting-pathway)
+- [Validation](#validation)
+- [FAQs](#faqs)
+- [Escalation](#escalation)
 
 # 
-
-<span id="mcetoc_1jqlfkeg339v"></span>
 
 # Purpose
 
@@ -54,15 +52,11 @@
 
 ---
 
-<span id="mcetoc_1jqlfkeg33a0"></span>
-
 # Scope
 
 Covers basic usage, troubleshooting, validation, and escalation steps for the Engineering Assistant tool.
 
 ---
-
-<span id="mcetoc_1jqlfkeg33a1"></span>
 
 # Audience
 
@@ -73,16 +67,12 @@ Covers basic usage, troubleshooting, validation, and escalation steps for the En
 
 ---
 
-<span id="mcetoc_1jqlfkeg33a2"></span>
-
 # Applies To
 
 - Engineering Assistant (AI-powered tool)
 - Related engineering workflows and support scenarios
 
 ---
-
-<span id="mcetoc_1jqlfkeg33a3"></span>
 
 # Troubleshooting Pathway
 
@@ -110,8 +100,6 @@ The Engineering Assistant is an AI LLM–based system designed to support Engine
 
 ---
 
-<span id="mcetoc_1jqlfkeg33a4"></span>
-
 # Validation
 
 - Confirm successful access to Engineering Assistant
@@ -119,8 +107,6 @@ The Engineering Assistant is an AI LLM–based system designed to support Engine
 - Ensure queries return relevant and accurate outputs
 
 ---
-
-<span id="mcetoc_1jqlfkeg33a5"></span>
 
 # FAQs
 
@@ -141,8 +127,6 @@ Q: Would it be appropriate for ITSD to share this link with users?
 A: Yes, we can share/advertise the link to End-Users
 
 ---
-
-<span id="mcetoc_1jqlfkeg33a6"></span>
 
 # Escalation
 

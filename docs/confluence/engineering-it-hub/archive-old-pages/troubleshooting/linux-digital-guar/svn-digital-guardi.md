@@ -32,24 +32,20 @@
 
 ## Table of Contents
 
-- [Purpose](#mcetoc_1k0rnpl8mso)
-- [Scope](#mcetoc_1k0rnpl8msp)
-- [Troubleshooting Pathway & Process](#mcetoc_1k0rnpl8msq)
-- [Validation](#mcetoc_1k0rnpl8msr)
-- [FAQs](#mcetoc_1k0rnpl8mss)
-- [Escalation](#mcetoc_1k0rnpl8mst)
+- [Purpose](#purpose)
+- [Scope](#scope)
+- [Troubleshooting Pathway & Process](#troubleshooting-pathway-process)
+- [Validation](#validation)
+- [FAQs](#faqs)
+- [Escalation](#escalation)
 
 ---
-
-<span id="mcetoc_1k0rnpl8mso"></span>
 
 # **Purpose**
 
 Provide guidance for identifying, validating, and resolving Digital Guardian (DG) access blocks in Linux environments.
 
 ---
-
-<span id="mcetoc_1k0rnpl8msp"></span>
 
 # **Scope**
 
@@ -76,8 +72,6 @@ Covers DG-related access restrictions on Linux systems, including Export Control
 - DG Access Denial Incidents
 
 ---
-
-<span id="mcetoc_1k0rnpl8msq"></span>
 
 # **Troubleshooting Pathway & Process**
 
@@ -261,8 +255,6 @@ Suggested Reading -
 
 ---
 
-<span id="mcetoc_1k0rnpl8msr"></span>
-
 # **Validation**
 
 Validate the following before escalating:
@@ -275,8 +267,6 @@ Validate the following before escalating:
 - Ticket contains relevant LDAP output and error details.
 
 ---
-
-<span id="mcetoc_1k0rnpl8mss"></span>
 
 # **FAQs**
 
@@ -296,8 +286,6 @@ A: The contractor may not be assigned to the required project or CAM profile.
 A: Users and managers must coordinate with the Export Compliance Team.
 
 ---
-
-<span id="mcetoc_1k0rnpl8mst"></span>
 
 # **Escalation**
 

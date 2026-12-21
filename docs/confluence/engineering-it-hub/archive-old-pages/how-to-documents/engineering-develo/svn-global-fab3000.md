@@ -24,21 +24,17 @@
 
 ## Table of Contents
 
-- [L1 Support](#mcetoc_1i5klja09aq)
-  - [Installation Instructions](#mcetoc_1i5kljohiav)
-- [FAB3000 software Licensing:](#mcetoc_1i5klja09as)
-  - [All Other Issues](#mcetoc_1i5klja09at)
+- [L1 Support](#l1-support)
+  - [Installation Instructions](#installation-instructions)
+- [FAB3000 software Licensing:](#fab3000-software-licensing)
+  - [All Other Issues](#all-other-issues)
 
 | **Escalation** | | **Categorization** | |
 | --- | --- | --- | --- |
 | **L1** | **IT Service Desk** | **Service** | **Endpoint Engineering Dev Env** |
 | **L2** | **Regional Computing Devices for PC installation issues / Jira Ticket** | **Service Offering** | **Other Endpoint Engineering Dev Env** |
 
-<span id="mcetoc_1i5klja09aq"></span>
-
 # L1 Support
-
-<span id="mcetoc_1i5kljohiav"></span>
 
 ## Installation Instructions
 
@@ -60,8 +56,6 @@
 
 9. Extract the downloaded zip file and run the executable file.
 
-<span id="mcetoc_1i5klja09as"></span>
-
 # **FAB3000 software Licensing:**
 
 The license is re-hosted from Wilmington to Ashburn. Please edit the license variable in your system properties as shown below in the screen shot.Please login the jira ticket if there are any questions on this link.[PCB Tool Issues - Engineering Enablement Helpdesk - Service project (analog.com)](https://jira.analog.com/servicedesk/customer/portal/15/create/149)
@@ -69,8 +63,6 @@ The license is re-hosted from Wilmington to Ashburn. Please edit the license var
 ![65e285c1-a83e1829-a1cc-4668-80d7-c79ecc8d4123.jpg](../../../../assets/337281130/65e285c1-a83e1829-a1cc-4668-80d7-c79ecc8d4123.jpg)
 
 **License** = `6767@ashsvcrh6licsrv.engsvc.analog.com`
-
-<span id="mcetoc_1i5klja09at"></span>
 
 ## All Other Issues
 

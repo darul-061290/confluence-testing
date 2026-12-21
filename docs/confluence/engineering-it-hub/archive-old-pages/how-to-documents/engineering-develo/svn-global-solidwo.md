@@ -22,8 +22,6 @@
 
 *This page is a read-only copy. Edits belong on the original.*
 
-<span id="mcetoc_1hm531gqh6v"></span>
-
 # **Global - Solidworks Installation**
 
 | **Escalation** | | **Categorization** | |
@@ -33,11 +31,9 @@
 
 ## Table of Contents
 
-- [Global - Solidworks Installation](#mcetoc_1hm531gqh6v)
-- [Purpose:](#mcetoc_1hm531gqh70)
-- [Process:](#mcetoc_1hm531gqh71)
-
-<span id="mcetoc_1hm531gqh70"></span>
+- [Global - Solidworks Installation](#global-solidworks-installation)
+- [Purpose:](#purpose)
+- [Process:](#process)
 
 # **Purpose:**
 
@@ -46,8 +42,6 @@ Solidworks is a mechanical CAD solid modeler from Dassault Systemes SolidWorks C
 **Information:**Solidworks tool suites provide a rapid prototying system for the creation of 3D mechanical models and assemblies.  
 **Startup:**Currently, only the Windows version is available.  
 **Documentation:**There is extensive help from the tool.
-
-<span id="mcetoc_1hm531gqh71"></span>
 
 # **Process:**
 

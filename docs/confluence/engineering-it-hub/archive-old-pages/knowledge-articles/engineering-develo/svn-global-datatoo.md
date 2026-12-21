@@ -24,14 +24,14 @@
 
 ## Table of Contents
 
-- [Windows Installation](#mcetoc_1gs1p1g78de)
-- [Troubleshooting Common Issues:](#mcetoc_1gs1p1g78df)
-  - [A. Installation Problems:](#mcetoc_1gs1p1g78dg)
-  - [B. DataTool Not able to Launch with error: "Dt2-win-20080819 Error":](#mcetoc_1gs1p1g78dh)
-- [Datatool reference sites:](#mcetoc_1gs1p1g78di)
-  - [Datatool Home Page (analog.com)](#mcetoc_1gs1p3u3ldo)
-  - [Datatool | TE Portal (analog.com)](#mcetoc_1gs1p3u3ldp)
-  - [Datatool for Windows Key Request (analog.com)](#mcetoc_1gs1p3u3ldq)
+- [Windows Installation](#windows-installation)
+- [Troubleshooting Common Issues:](#troubleshooting-common-issues)
+  - [A. Installation Problems:](#a-installation-problems)
+  - [B. DataTool Not able to Launch with error: "Dt2-win-20080819 Error":](#b-datatool-not-able-to-launch-with-error-dt2-win-20080819-error)
+- [Datatool reference sites:](#datatool-reference-sites)
+  - [Datatool Home Page (analog.com)](#datatool-home-page-analog-com)
+  - [Datatool | TE Portal (analog.com)](#datatool-te-portal-analog-com)
+  - [Datatool for Windows Key Request (analog.com)](#datatool-for-windows-key-request-analog-com)
 - [Categorization](#mcetoc_1gs1p1g78dj)
 - [Escalation Support](#mcetoc_1gs1p1g78dk)
 
@@ -52,8 +52,6 @@
 - Limit editor to easily modify and save limits.
 - Extensive filtering capability to isolate desired data.
 
-<span id="mcetoc_1gs1p1g78de"></span>
-
 ## **Windows Installation**
 
 Datatool can be installed on Windows and Unix (as requested from admin) systems. Normally, Linux systems should already have Datatool installed. 
@@ -70,11 +68,7 @@ The installation instructions and installer can be downloaded from: <http://www.
 
 ***NOTE:** This software is Analog Devices Proprietary and Confidential. Using, copying, or disclosing this software outside of Analog Devices requires a license agreement from Analog Devices, and is subject to the terms of such agreement.  Datatool is accessed on an ADI-owned computer for ADI business. Copying the software outside of ADI requires special permission.*
 
-<span id="mcetoc_1gs1p1g78df"></span>
-
 ## **Troubleshooting Common Issues:**
-
-<span id="mcetoc_1gs1p1g78dg"></span>
 
 ### **A. Installation Problems:**
 
@@ -101,8 +95,6 @@ The installation instructions and installer can be downloaded from: <http://www.
       San Jose:   \\sjutil01.ad.analog.com\FollowYou
 ```
 
-<span id="mcetoc_1gs1p1g78dh"></span>
-
 ### **B. DataTool Not able to Launch with error: "Dt2-win-20080819 Error":**
 
 ![e81875ef-Pasted-image.png](../../../../assets/337281126/e81875ef-Pasted-image.png)
@@ -122,19 +114,11 @@ From the error message, the user's Static Key has expired. The license is valid 
 
 5. Have the user relaunch the software.
 
-<span id="mcetoc_1gs1p1g78di"></span>
-
 ## **Datatool reference sites:**
-
-<span id="mcetoc_1gs1p3u3ldo"></span>
 
 ### [Datatool Home Page (analog.com)](http://www.adsdesign.analog.com/documents/datatool/)
 
-<span id="mcetoc_1gs1p3u3ldp"></span>
-
 ### [Datatool | TE Portal (analog.com)](https://teportal.web.analog.com/datatool)
-
-<span id="mcetoc_1gs1p3u3ldq"></span>
 
 ### [Datatool for Windows Key Request (analog.com)](http://www.wilmeng.analog.com/adice/auto_key/index.html)
 

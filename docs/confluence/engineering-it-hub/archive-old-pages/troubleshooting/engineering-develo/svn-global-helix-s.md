@@ -32,22 +32,18 @@
 
 ## Table of Contents
 
-- [Purpose](#mcetoc_1gfbdb11ph)
-- [Background](#mcetoc_1gfbdqitrmv)
-- [Process](#mcetoc_1gfbdqitrn0)
-- [L1 Support](#mcetoc_1gfbdqitrn1)
-- [Login Issues](#mcetoc_1gfbdqitrn2)
-- [All other Swarm issues](#mcetoc_1gk5aqdqq79)
-- [Relevant KBs](#mcetoc_1gim81jvgq)
-- [Version History](#mcetoc_1gk5avh6r81)
-
-<span id="mcetoc_1gfbdb11ph"></span>
+- [Purpose](#purpose)
+- [Background](#background)
+- [Process](#process)
+- [L1 Support](#l1-support)
+- [Login Issues](#login-issues)
+- [All other Swarm issues](#all-other-swarm-issues)
+- [Relevant KBs](#relevant-kbs)
+- [Version History](#version-history)
 
 # **Purpose**
 
 This article talks about support guidelines for Helix Swarm.
-
-<span id="mcetoc_1gfbdqitrmv"></span>
 
 # **Background**
 
@@ -61,15 +57,9 @@ Username and Password is the **Linux Account**
 
 ![a92e0682-Pasted-image.png](../../../../assets/337281691/a92e0682-Pasted-image.png)
 
-<span id="mcetoc_1gfbdqitrn0"></span>
-
 # **Process**
 
-<span id="mcetoc_1gfbdqitrn1"></span>
-
 # **L1 Support**
-
-<span id="mcetoc_1gfbdqitrn2"></span>
 
 # **Login Issues**
 
@@ -83,18 +73,12 @@ Username and Password is the **Linux Account**
       - The user's Linux username and password are used to log into Swarm
    3. If the user still cannot log in or are having access issues, assign to L1.5 ENG IS Support
 
-<span id="mcetoc_1gk5aqdqq79"></span>
-
 # **All other Swarm issues**
 
 - **NOTE:** *Ensure that the user's issue is not web browser related or connectivity related before proceeding with the instructions below.*
 
 1. 1. Document the error message in the ticket
    2. Assign to **L2 > ENG IS Support**
-
-<span id="mcetoc_1gim81jvgq"></span>
-
-<span id="mcetoc_1gk5avh6r81"></span>
 
 | **Relevant KBs** | **Version History** |
 | --- | --- |

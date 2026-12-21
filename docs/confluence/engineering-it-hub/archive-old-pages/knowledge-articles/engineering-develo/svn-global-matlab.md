@@ -24,6 +24,8 @@
 
 **GLOBAL - MATLAB Software Support Process**
 
+<span id="mcetoc_1gsh36ar04h"></span>
+
 <span id="mcetoc_1gsh36ar04i"></span>
 
 | **Escalation** | | **Categorization** | |
@@ -35,19 +37,15 @@ MATLAB (matrix laboratory) is a multi-paradigm numerical computing environment a
 
 ## Table of Contents
 
-- [How to install Matlab in Windows Machine?](#mcetoc_1gsh37mbu4k)
-- [How to access Matlab in Linux?](#mcetoc_1gsh3cmid55)
-- [Matlab Licensing Issues](#mcetoc_1gshiqr121n)
-- [Matlab Installation Issues](#mcetoc_1gshd4ehc1)
-- [Reference:](#mcetoc_1gsh4ht705b)
-  - [MathWorks Enterprise Level Agreement Introduction | ADI CAD Portal (analog.com)](#mcetoc_1gsh4ht705c)
-  - [Enterprise Matlab Online Training Suite | ADI CAD Portal (analog.com)](#mcetoc_1gsh4jcqh5f)
+- [How to install Matlab in Windows Machine?](#how-to-install-matlab-in-windows-machine)
+- [How to access Matlab in Linux?](#how-to-access-matlab-in-linux)
+- [Matlab Licensing Issues](#matlab-licensing-issues)
+- [Matlab Installation Issues](#matlab-installation-issues)
+- [Reference:](#reference)
+  - [MathWorks Enterprise Level Agreement Introduction | ADI CAD Portal (analog.com)](#mathworks-enterprise-level-agreement-introduction-adi-cad-portal-analog-com)
+  - [Enterprise Matlab Online Training Suite | ADI CAD Portal (analog.com)](#enterprise-matlab-online-training-suite-adi-cad-portal-analog-com)
 - [Categorization](#mcetoc_1gsh36ar04i)
-- [Escalation Support](#mcetoc_1gsh36ar04h)
-
-<span id="mcetoc_1gsh36ar04h"></span>
-
-<span id="mcetoc_1gsh37mbu4k"></span>
+- [Escalation Support](#escalation-support)
 
 ## **How to install Matlab in Windows Machine?**
 
@@ -56,13 +54,9 @@ MATLAB (matrix laboratory) is a multi-paradigm numerical computing environment a
 1. ITSD to advise the user to request the software via GetIT <https://getit.corpnt.analog.com/sc/catalog.product.aspx?product_id=sw_matlab>
 2. User must have a valid account in MathWorks to associate the account with license number. Follow the instructions from the CAD site [Windows Installation (analog.com)](https://analog.atlassian.net/wiki/display/EEKMS/Installing+MATLAB+on+Linux+and+Microsoft+Windows#InstallingMATLABonLinuxandMicrosoftWindows-InstallingMATLABonWindows)
 
-<span id="mcetoc_1gsh3cmid55"></span>
-
 ## **How to access Matlab in Linux?**
 
 1. ITSD must refer the user to the CAD site [Linux (analog.com)](https://analog.atlassian.net/wiki/display/EEKMS/Installing+MATLAB+on+Linux+and+Microsoft+Windows#InstallingMATLABonLinuxandMicrosoftWindows-InstallingMATLABonLinux)
-
-<span id="mcetoc_1gshiqr121n"></span>
 
 ## **Matlab Licensing Issues**
 
@@ -89,8 +83,6 @@ MATLAB (matrix laboratory) is a multi-paradigm numerical computing environment a
 8. Note that during installation it will have asked you to point to a license file, in which case you pointed to the license.dat file you created. If you ever need to change the contents of this file after installing the tool you can manually replace the "network.lic" file located in a location along the lines of C://Program Files/MATLAB//licenses. You cannot edit the installed version of this license file directly, but you can delete it and place your own version of this file from step #2 into that location.
 9. Once installed, test it. Assuming MATLAB opens, run the 'ver' command to see the installed products, and confirm that you are connected to license number 41048628
 
-<span id="mcetoc_1gshd4ehc1"></span>
-
 ## **Matlab Installation Issues**
 
 1. Check the machine free disk space. It should be at least 35GB+
@@ -104,15 +96,9 @@ MATLAB (matrix laboratory) is a multi-paradigm numerical computing environment a
       1. Control Panel > System > Advanced System Settings > Advanced > Environment Variables > System Variables. If you see a path pointing to Matlab, delete it.
       2. Reboot and start the install again.  Inform the user that the machine must stay on the network or they will need to re-start the process again.
 
-<span id="mcetoc_1gsh4ht705b"></span>
-
 ## **Reference:**
 
-<span id="mcetoc_1gsh4ht705c"></span>
-
 ### [MathWorks Enterprise Level Agreement Introduction | ADI CAD Portal (analog.com)](https://analog.atlassian.net/wiki/display/EEKMS/MATLAB)
-
-<span id="mcetoc_1gsh4jcqh5f"></span>
 
 ### [Enterprise Matlab Online Training Suite | ADI CAD Portal (analog.com)](https://analog.atlassian.net/wiki/display/EEKMS/Training+information+for+MATLAB)
 

@@ -20,8 +20,6 @@
 
 *This page is a read-only copy. Edits belong on the original.*
 
-<span id="mcetoc_1hmm4efg4p"></span>
-
 # ADSIM Support Request
 
 |  |  |  |  |
@@ -32,22 +30,16 @@
 
 ## Table of Contents
 
-- [ADSIM Support Request](#mcetoc_1hmm4efg4p)
-  - [Purpose](#mcetoc_1hmm4efg4r)
-  - [Process](#mcetoc_1hmm4efg4s)
+- [ADSIM Support Request](#adsim-support-request)
+  - [Purpose](#purpose)
+  - [Process](#process)
 - [Support Escalation Path:](#mcetoc_1hmm4efg4t)
-
-<span id="mcetoc_1hmm4efg4r"></span>
 
 ## Purpose
 
 The purpose of this article is to provide information of what changes are happening with the CADBUG system and how to file an ADSIM Support Request. 
 
 ##### 
-
-<span id="mcetoc_1hmm4efg4s"></span>
-
-<span id="mcetoc_1hmm4efg4t"></span>
 
 ## Process
 
@@ -61,3 +53,4 @@ Refer all ADSIM issues to Jira Service desk EEHelp via the  Open "Adsim Support
 | --- | --- |
 | **Related KBs** | **Version History** |
 | **N/A** | - 4.01 - Updated on 2025-04-16 by Aprill DelosSantos - revised format - [4.0](https://analogdevicesprod.service-now.com/kb_view.do?sys_kb_id=8ed999b287580ed06cae8b9acebb35ff&sysparm_class_name=kb_knowledge) - Updated on 2024-02-15 by Mark Eusebio - [3.0](https://analogdevicesprod.service-now.com/kb_view.do?sys_kb_id=f138686587895590aef9db573cbb354e&sysparm_class_name=kb_knowledge) - Updated on 2022-09-09 by Marilyn Moor - [2.0](https://analogdevicesprod.service-now.com/kb_view.do?sys_kb_id=29938c661b6df450701c8734604bcb1f&sysparm_class_name=kb_knowledge) - Updated on 2021-07-31 by Reneil Tan - [1.0](https://analogdevicesprod.service-now.com/kb_view.do?sys_kb_id=97dd99a9dbb9145013465278dc961981&sysparm_class_name=kb_knowledge) - Authored on 2020-07-11 by Michael Supersticioso |
+<span id="mcetoc_1hmm4efg4t"></span>

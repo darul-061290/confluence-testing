@@ -36,7 +36,7 @@ Note: An ARB is required to be completed and approved as part of the form. Pleas
 
 Once you have a workspace created and are added to it you can login to [Portkey using the SSO option](https://app.portkey.ai/) and select your new workspace from the dropdown in the top left corner of the screen:
 
-*[attachment not copied: image-2026-3-11\_9-30-36.png]* [open the file](https://analog.atlassian.net/wiki/download/attachments/163152175/image-2026-3-11_9-30-36.png)
+*[attachment not copied: image-2026-3-11\_9-30-36.png]* [open the file](../../../assets/337281083/image-2026-3-11_9-30-36.png)
 
 ![image-2026-3-11_9-30-36.png](../../../assets/337281083/image-2026-3-11_9-30-36.png)
 
@@ -44,7 +44,7 @@ Once you have a workspace created and are added to it you can login to [Portkey 
 
 To add a new user to Portkey you can select the "Members" tab and "Add Member":
 
-*[attachment not copied: image-2026-3-11\_9-34-7.png]* [open the file](https://analog.atlassian.net/wiki/download/attachments/163152175/image-2026-3-11_9-34-7.png)
+*[attachment not copied: image-2026-3-11\_9-34-7.png]* [open the file](../../../assets/337281083/image-2026-3-11_9-34-7.png)
 
 ![image-2026-3-11_9-34-7.png](../../../assets/337281083/image-2026-3-11_9-34-7.png)
 
@@ -59,7 +59,7 @@ All API keys created should have appropriate metadata added to them, eg:
 
 ![image-2026-3-11_9-37-11.png](../../../assets/337281083/image-2026-3-11_9-37-11.png)
 
-*[attachment not copied: image-2026-3-11\_9-37-11.png]* [open the file](https://analog.atlassian.net/wiki/download/attachments/163152175/image-2026-3-11_9-37-11.png)
+*[attachment not copied: image-2026-3-11\_9-37-11.png]* [open the file](../../../assets/337281083/image-2026-3-11_9-37-11.png)
 
 For a list of required metadata please see [Organization Guardrails](portkey-workspace.md).
 
@@ -69,7 +69,7 @@ If more than one key is required in a workspace it is recommended that all keys 
 
 The list of available models for your workspace can be viewed from the "Model Catalog" tab:
 
-*[attachment not copied: image-2026-3-11\_9-40-41.png]* [open the file](https://analog.atlassian.net/wiki/download/attachments/163152175/image-2026-3-11_9-40-41.png)
+*[attachment not copied: image-2026-3-11\_9-40-41.png]* [open the file](../../../assets/337281083/image-2026-3-11_9-40-41.png)
 
 ![image-2026-3-11_9-40-41.png](../../../assets/337281083/image-2026-3-11_9-40-41.png)
 
@@ -103,7 +103,7 @@ All requests must contain a "\_user" and a "project" metadata key-value pair.
 
 This metadata can be attached to the API keys by updating the API keys metadata, eg:
 
-*[attachment not copied: image-2026-3-11\_9-50-51.png]* [open the file](https://analog.atlassian.net/wiki/download/attachments/163152175/image-2026-3-11_9-50-51.png)
+*[attachment not copied: image-2026-3-11\_9-50-51.png]* [open the file](../../../assets/337281083/image-2026-3-11_9-50-51.png)
 
 ![image-2026-3-11_9-50-51.png](../../../assets/337281083/image-2026-3-11_9-50-51.png)
 

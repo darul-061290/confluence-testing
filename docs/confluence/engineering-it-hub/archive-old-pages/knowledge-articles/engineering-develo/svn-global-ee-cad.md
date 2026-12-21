@@ -31,37 +31,27 @@
 
 ## Table of Contents
 
-- [Purpose](#mcetoc_1gfbdb11ph)
-- [Background](#mcetoc_1gfbdqitrmv)
-- [Process](#mcetoc_1gfbdqitrn0)
-  - [L1 Support](#mcetoc_1gfbdqitrn1)
-    - [Windows EE/CAD Software List](#mcetoc_1gfbdqitrn2)
-    - [Escalation](#mcetoc_1gfbdqitrn2)
-    - [Reminders and Notes](#mcetoc_1glu53f29tl)
+- [Purpose](#purpose)
+- [Background](#background)
+- [Process](#process)
+  - [L1 Support](#l1-support)
+    - [Windows EE/CAD Software List](#windows-ee-cad-software-list)
+    - [Escalation](#escalation)
+    - [Reminders and Notes](#reminders-and-notes)
 - [Relevant KBs](#mcetoc_1gim81jvgq)
 - [Version History](#mcetoc_1gltpdfbta)
-
-<span id="mcetoc_1gfbdb11ph"></span>
 
 # **Purpose**
 
 The intention of this page is to provide a single point of access for all users downloading 3rd party tools onto their Windows PC. 
 
-<span id="mcetoc_1gfbdqitrmv"></span>
-
 # **Background**
 
 Users are automatically subscribed to the mailing list for tools they download so they can be notified for various reasons. EE/CAD support, of these 3rd party tools, is limited to the installation, setup, and application of bug fixes from the tool vendor.
 
-<span id="mcetoc_1gfbdqitrn0"></span>
-
 # **Process**
 
-<span id="mcetoc_1gfbdqitrn1"></span>
-
 ## **L1 Support**
-
-<span id="mcetoc_1gfbdqitrn2"></span>
 
 ### **Windows EE/CAD Software List**
 
@@ -79,13 +69,10 @@ Users are automatically subscribed to the mailing list for tools they download s
 
 - - Any issues that cannot be resolved by ITSD should be escalated to EEHelp via Jira ServiceDesk ticket: <https://jira.analog.com/servicedesk/customer/portal/15>
 
-<span id="mcetoc_1glu53f29tl"></span>
-
-<span id="mcetoc_1gim81jvgq"></span>
-
-<span id="mcetoc_1gltpdfbta"></span>
-
 ### **Reminders and Notes**
 
 - - These applications are modified and supported by the **Engineering Enablement Help Desk**. Most tickets should not be raised with IT unless admin requests. Tickets should be raised with the **Engineering Enablement Help Desk** not local IS if the issue is the software itself.
   - If the user is at **Chelmsford** and needs EE/CAD software, some software is provided by **Endpoint Productivity Devices Support NA**
+<span id="mcetoc_1gim81jvgq"></span>
+
+<span id="mcetoc_1gltpdfbta"></span>

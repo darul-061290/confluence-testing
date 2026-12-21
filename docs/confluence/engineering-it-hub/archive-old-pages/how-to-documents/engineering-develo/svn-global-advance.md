@@ -32,12 +32,10 @@
 
 ## Table of Contents
 
-- [Purpose:](#mcetoc_1ii3sg2k43k)
-- [Process:](#mcetoc_1ii3se3i33d)
-- [Related KBs](#mcetoc_1ii3sm97l3o)
-- [Version History](#mcetoc_1ii3sm97l3p)
-
-<span id="mcetoc_1ii3sg2k43k"></span>
+- [Purpose:](#purpose)
+- [Process:](#process)
+- [Related KBs](#related-kbs)
+- [Version History](#version-history)
 
 # **Purpose:**
 
@@ -52,8 +50,6 @@ Advanced Design System (ADS) from Agilent Technologies is a design environment f
 ADS is used by RF system design groups in Wilmington, Kent and Greensboro. The system design teams use Agilent supplied design libraries for EDGE, WCDMA, GSM etc. for system design and specifications. They also make use of Agilent's Ptolemy simulator to deal with the signal processing components in the communication system design.  
 
 Also, the Power Amplifier (PA) group in Wilmington uses ADS as it has rich user-interface and templates geared for PA design, apart from the harmonic balance simulation engine that deals with two tone intermodulation simulations more effectively than a time domain simulator. The PA group is currently using foundry supplied Process Design Kits (PDK) from external foundries.  
-
-<span id="mcetoc_1ii3se3i33d"></span>
 
 # **Process:**
 
@@ -100,10 +96,6 @@ Also, the Power Amplifier (PA) group in Wilmington uses ADS as it has rich user-
 21. Uncheck “Run Advanced Design System 2016.01” and click “Finish”. 
 
 Guide - <https://analog.atlassian.net/wiki/pages/releaseview.action?pageId=138579524>
-
-<span id="mcetoc_1ii3sm97l3o"></span>
-
-<span id="mcetoc_1ii3sm97l3p"></span>
 
 |  |  |
 | --- | --- |

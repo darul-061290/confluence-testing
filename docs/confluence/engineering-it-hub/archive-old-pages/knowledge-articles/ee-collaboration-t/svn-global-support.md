@@ -32,24 +32,20 @@
 
 ## Table of Contents
 
-- [Overview](#mcetoc_1jlgnr4ni2a7)
-- [Purpose](#mcetoc_1jlgnr4ni2a8)
-- [Process](#mcetoc_1jlgnr4ni2a9)
-  - [Ticketing Procedure](#mcetoc_1jlgnr4ni2aa)
-  - [When to Escalate to L2 Support](#mcetoc_1jlgnr4ni2ac)
-  - [What Information to Include in the Jira Ticket](#mcetoc_1jlgnr4ni2ad)
-- [Relevant KBs](#mcetoc_1hm829d39a)
-- [KB History](#mcetoc_1hm829d39b)
-
-<span id="mcetoc_1jlgnr4ni2a7"></span>
+- [Overview](#overview)
+- [Purpose](#purpose)
+- [Process](#process)
+  - [Ticketing Procedure](#ticketing-procedure)
+  - [When to Escalate to L2 Support](#when-to-escalate-to-l2-support)
+  - [What Information to Include in the Jira Ticket](#what-information-to-include-in-the-jira-ticket)
+- [Relevant KBs](#relevant-kbs)
+- [KB History](#kb-history)
 
 # **Overview**
 
 GitHub Copilot is a Generative AI-powered development assistant that helps engineers write code faster by providing real-time code suggestions directly within supported development environments. This article defines the support categorization and escalation process for GitHub Copilot-related issues to ensure timely and effective resolution.
 
  
-
-<span id="mcetoc_1jlgnr4ni2a8"></span>
 
 # **Purpose**
 
@@ -62,13 +58,9 @@ The purpose of this KBA is to:
 
  
 
-<span id="mcetoc_1jlgnr4ni2a9"></span>
-
 # **Process**
 
 **All incidents**, **service requests (Copilot GitHub Copilot License)**, or issues related to GitHub Copilot must be logged and escalated using the following classification.
-
-<span id="mcetoc_1jlgnr4ni2aa"></span>
 
 ## **Ticketing Procedure**
 
@@ -77,8 +69,6 @@ The purpose of this KBA is to:
 - Incident/Support GitHub Copilot Jira Portal: [https://jira.analog.com/servicedesk/customer/portal/15/create/1257](https://jira.analog.com/servicedesk/customer/portal/15/create/1257 "https://jira.analog.com/servicedesk/customer/portal/15/create/1257")  - (For GitHub Issues and Support Only)
 
  
-
-<span id="mcetoc_1jlgnr4ni2ac"></span>
 
 ## When to Escalate to L2 Support
 
@@ -93,8 +83,6 @@ Escalate GitHub Copilot issues to L2 when any of the following apply:
 
  
 
-<span id="mcetoc_1jlgnr4ni2ad"></span>
-
 ## **What Information to Include in the Jira Ticket**
 
 To ensure faster resolution, include the following details when submitting a ticket:
@@ -105,10 +93,6 @@ To ensure faster resolution, include the following details when submitting a tic
 - Error messages or screenshots (if available)
 - Date/time the issue started
 - Repository type (public/private/enterprise)
-
-<span id="mcetoc_1hm829d39a"></span>
-
-<span id="mcetoc_1hm829d39b"></span>
 
 | Relevant KBs | KB History |
 | --- | --- |
