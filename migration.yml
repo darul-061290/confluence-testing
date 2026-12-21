@@ -1,0 +1,4 @@
+# Which Confluence content to migrate. Use any combination.
+# root_pages: each page id is migrated together with all its descendants.
+root_pages: []        # e.g. [123456789]
+# space: DOCS         # or migrate every page in a space
