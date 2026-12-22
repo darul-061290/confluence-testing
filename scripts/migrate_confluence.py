@@ -105,6 +105,8 @@ class Confluence:
                 gateway_path = parts.path
                 if gateway_path.startswith("/wiki/"):
                     gateway_path = gateway_path[5:]
+                if parts.query:
+                    gateway_path = f"{gateway_path}?{parts.query}"
             else:
                 site_base = self.base
                 gateway_path = path

@@ -415,7 +415,7 @@ class ConfluenceMigrationTests(unittest.TestCase):
 
         with patch("scripts.migrate_confluence.requests.get", return_value=tenant_info):
             response = cf._request(
-                "https://analog-ee.atlassian.net/wiki/download/attachments/2/diagram.png",
+                "https://analog-ee.atlassian.net/wiki/download/attachments/2/diagram.png?token=abc",
                 stream=True,
             )
 
@@ -423,7 +423,7 @@ class ConfluenceMigrationTests(unittest.TestCase):
         self.assertEqual(
             cf.s.get.call_args_list[1].args[0],
             "https://api.atlassian.com/ex/confluence/external-cloud-id/"
-            "download/attachments/2/diagram.png",
+            "download/attachments/2/diagram.png?token=abc",
         )
 
     def test_space_pages_fetches_every_page_across_batches(self):
