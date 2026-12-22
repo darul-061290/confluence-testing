@@ -367,7 +367,7 @@ def preprocess(
             )
             source_url = url
             if (
-                (parts.hostname or "").casefold() == "confluence.analog.com"
+                is_trusted_confluence_host(parts.hostname)
                 and source_site_is_explicit
                 and (urlsplit(source_site_base).hostname or "").casefold()
                 != (parts.hostname or "").casefold()
@@ -377,6 +377,8 @@ def preprocess(
                     f"{site_base.rstrip('/')}/download/attachments/"
                     f"{attachment_page_id}/{quote(attachment_filename, safe='')}"
                 )
+                if parts.query:
+                    source_url = f"{source_url}?{parts.query}"
             safe_name = safe_attachment_filename(attachment_filename)
             attachment_refs[(site_base, attachment_page_id, safe_name)] = source_url
             return (

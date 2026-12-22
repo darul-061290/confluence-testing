@@ -499,6 +499,44 @@ class ConfluenceMigrationTests(unittest.TestCase):
             "https://analog-ee.atlassian.net/wiki/download/attachments/99/diagram.png",
         )
 
+    def test_attachment_links_follow_the_explicit_original_tenant(self):
+        storage = """
+        <p><strong>Original:</strong>
+          <a href="https://analog-ee.atlassian.net/spaces/EEKMS/pages/99/Guide">Guide</a>
+        </p>
+        <img src="https://analog.atlassian.net/wiki/download/attachments/222134496/cicpi-cheat-sheet_0.pdf?version=1&api=v2" />
+        """
+        references = {}
+
+        soup, _ = preprocess(
+            storage,
+            "99",
+            {},
+            {},
+            attachment_refs=references,
+            confluence_base="https://analog.atlassian.net/wiki",
+        )
+
+        self.assertIn(
+            (
+                "https://analog-ee.atlassian.net/wiki",
+                "222134496",
+                "cicpi-cheat-sheet_0.pdf",
+            ),
+            references,
+        )
+        self.assertEqual(
+            references[
+                (
+                    "https://analog-ee.atlassian.net/wiki",
+                    "222134496",
+                    "cicpi-cheat-sheet_0.pdf",
+                )
+            ],
+            "https://analog-ee.atlassian.net/wiki/download/attachments/"
+            "222134496/cicpi-cheat-sheet_0.pdf?version=1&api=v2",
+        )
+
     def test_legacy_confluence_page_links_become_plain_text(self):
         storage = """
         <p><a href="https://confluence.analog.com/display/OTHER/Old+Topic">Old Topic</a></p>
