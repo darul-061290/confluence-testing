@@ -73,8 +73,9 @@ class ConfluenceMigrationTests(unittest.TestCase):
         self.assertIn("[Purpose](#purpose)", markdown)
         self.assertIn('<span id="mcetoc_missing"></span>', markdown)
         related_anchor = markdown.index('<span id="mcetoc_related"></span>')
-        related_table = markdown.index("| Related KBs |")
+        related_table = markdown.index("<table")
         self.assertLess(related_anchor, related_table)
+        self.assertIn("<th>Related KBs</th>", markdown)
 
     def test_table_links_resolve_to_table_header_anchors(self):
         storage = """
@@ -499,7 +500,7 @@ class ConfluenceMigrationTests(unittest.TestCase):
             "https://analog-ee.atlassian.net/wiki/download/attachments/99/diagram.png",
         )
 
-    def test_attachment_links_follow_the_explicit_original_tenant(self):
+    def test_attachment_links_preserve_url_tenant_and_fallback_to_original(self):
         storage = """
         <p><strong>Original:</strong>
           <a href="https://analog-ee.atlassian.net/spaces/EEKMS/pages/99/Guide">Guide</a>
@@ -507,6 +508,7 @@ class ConfluenceMigrationTests(unittest.TestCase):
         <img src="https://analog.atlassian.net/wiki/download/attachments/222134496/cicpi-cheat-sheet_0.pdf?version=1&api=v2" />
         """
         references = {}
+        fallbacks = {}
 
         soup, _ = preprocess(
             storage,
@@ -515,11 +517,12 @@ class ConfluenceMigrationTests(unittest.TestCase):
             {},
             attachment_refs=references,
             confluence_base="https://analog.atlassian.net/wiki",
+            attachment_fallbacks=fallbacks,
         )
 
         self.assertIn(
             (
-                "https://analog-ee.atlassian.net/wiki",
+                "https://analog.atlassian.net/wiki",
                 "222134496",
                 "cicpi-cheat-sheet_0.pdf",
             ),
@@ -528,7 +531,18 @@ class ConfluenceMigrationTests(unittest.TestCase):
         self.assertEqual(
             references[
                 (
-                    "https://analog-ee.atlassian.net/wiki",
+                    "https://analog.atlassian.net/wiki",
+                    "222134496",
+                    "cicpi-cheat-sheet_0.pdf",
+                )
+            ],
+            "https://analog.atlassian.net/wiki/download/attachments/"
+            "222134496/cicpi-cheat-sheet_0.pdf?version=1&api=v2",
+        )
+        self.assertEqual(
+            fallbacks[
+                (
+                    "https://analog.atlassian.net/wiki",
                     "222134496",
                     "cicpi-cheat-sheet_0.pdf",
                 )
