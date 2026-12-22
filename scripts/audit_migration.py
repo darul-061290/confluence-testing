@@ -18,6 +18,17 @@ def main() -> int:
     missing: list[str] = []
     for source in sorted(DOCS.rglob("*.md")):
         text = source.read_text(encoding="utf-8")
+        confluence_links = re.findall(
+            r"https?://[^)\s]*atlassian\.net/wiki/"
+            r"(?:spaces/|pages/|display/|pages/viewpage\.action)",
+            text,
+            re.I,
+        )
+        if confluence_links:
+            missing.append(
+                f"{source.as_posix()}: contains "
+                f"{len(confluence_links)} Confluence-hosted cross-reference link(s)"
+            )
         targets = LINK_PATTERN.findall(text) + HTML_LINK_PATTERN.findall(text)
         for raw_target in targets:
             target = raw_target.strip("<>")

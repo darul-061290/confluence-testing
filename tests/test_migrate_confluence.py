@@ -212,6 +212,40 @@ class ConfluenceMigrationTests(unittest.TestCase):
 
         self.assertEqual(soup.find("a")["href"], "../page-2.md")
 
+    def test_legacy_display_title_urls_resolve_locally(self):
+        storage = """
+        <p><a href="https://analog.atlassian.net/wiki/display/ENGITKB/How+To+Deploy">How To Deploy</a></p>
+        """
+
+        soup, _ = preprocess(
+            storage,
+            "1",
+            {},
+            {"How To Deploy": "../how-to-deploy.md"},
+        )
+
+        self.assertEqual(soup.find("a")["href"], "../how-to-deploy.md")
+
+    def test_cross_page_attachment_urls_resolve_to_target_asset(self):
+        storage = """
+        <p><a href="https://analog.atlassian.net/wiki/download/attachments/2/diagram.png">Diagram</a></p>
+        """
+
+        soup, files = preprocess(storage, "1", {}, {})
+
+        self.assertEqual(soup.find("a")["href"], "../assets/2/diagram.png")
+        self.assertIn("diagram.png", files)
+
+    def test_unresolved_confluence_page_links_become_plain_text(self):
+        storage = """
+        <p><a href="https://analog.atlassian.net/wiki/spaces/OTHER/pages/999/External+Topic">External Topic</a></p>
+        """
+
+        soup, _ = preprocess(storage, "1", {}, {})
+
+        self.assertIsNone(soup.find("a"))
+        self.assertIn("External Topic", soup.get_text())
+
     def test_service_now_images_match_uploaded_attachment_by_sys_id(self):
         storage = """
         <p><a href="https://analogdevicesprod.service-now.com/kb_view.do?id=1">Original</a></p>

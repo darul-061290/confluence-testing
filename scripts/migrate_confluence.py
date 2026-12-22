@@ -202,6 +202,19 @@ def preprocess(
         if filename in atts:
             files[filename] = atts[filename]
             return f"../assets/{pid}/{quote(filename, safe='')}"
+        attachment_match = re.search(
+            r"/download/attachments/(\d+)/([^/?#]+)",
+            parts.path,
+            re.I,
+        )
+        if attachment_match:
+            attachment_page_id = attachment_match.group(1)
+            attachment_filename = unquote(attachment_match.group(2))
+            files[attachment_filename] = atts.get(attachment_filename, "")
+            return (
+                f"../assets/{attachment_page_id}/"
+                f"{quote(attachment_filename, safe='')}"
+            )
 
         sys_id = parse_qs(parts.query).get("sys_id", [None])[0]
         if sys_id:
@@ -217,6 +230,30 @@ def preprocess(
                 filename = matches[0]
                 files[filename] = atts[filename]
                 return f"../assets/{pid}/{quote(filename, safe='')}"
+        return None
+
+    def page_url_title(parts):
+        path_parts = [p for p in parts.path.split("/") if p]
+        if not path_parts:
+            return None
+        title = unquote(path_parts[-1]).replace("+", " ").strip()
+        title = re.sub(r"\.(md|html)$", "", title, flags=re.I)
+        return title or None
+
+    def resolve_page_title(title: str) -> str | None:
+        if not title:
+            return None
+        normalized_title = heading_key(title.replace("+", " "))
+        exact = [
+            path for label, path in page_paths.items()
+            if heading_key(label) == normalized_title
+        ]
+        if exact:
+            return exact[0]
+        title_slug = slugify(title)
+        for label, path in page_paths.items():
+            if slugify(label) == title_slug:
+                return path
         return None
 
     # Code blocks
@@ -332,7 +369,19 @@ def preprocess(
                     page_id = match.group(1)
             if page_id:
                 resolved_url = page_ids.get(page_id)
+                if resolved_url and parts.fragment:
+                    resolved_url = f"{resolved_url}#{parts.fragment}"
+            if resolved_url is None:
+                resolved_url = resolve_page_title(page_url_title(parts))
 
+        if (
+            resolved_url is None
+            and urlsplit(href).hostname
+            and urlsplit(href).hostname.endswith("atlassian.net")
+            and "/wiki/" in urlsplit(href).path
+        ):
+            link.replace_with(link.get_text(" ", strip=True))
+            continue
         if resolved_url is None:
             resolved_url = resolve_service_now_url(href)
         if resolved_url != href:
