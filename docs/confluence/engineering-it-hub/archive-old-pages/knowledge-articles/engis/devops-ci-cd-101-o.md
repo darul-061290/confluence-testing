@@ -55,7 +55,7 @@ Code typically flows through staged environments so problems surface before cust
 - **Staging** — a production-like rehearsal environment for final checks.
 - **Production** — the live environment real users interact with.
 
-![image-2026-8-5_10-8-24.png](../../../../assets/337022983/image-2026-8-5_10-8-24.png)
+![image-2026-8-5_10-8-24.png](https://analog.atlassian.net/wiki/download/attachments/337022983/image-2026-8-5_10-8-24.png)
 
 ## Why this matters
 

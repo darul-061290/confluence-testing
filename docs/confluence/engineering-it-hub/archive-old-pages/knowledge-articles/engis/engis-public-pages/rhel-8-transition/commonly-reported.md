@@ -29,13 +29,13 @@ Removing the `~/.cache` folder forces the applications to rebuild their cached f
 
 For example:
 
-![CIW_missing_menu.png](../../../../../../assets/337022805/CIW_missing_menu.png)
+![CIW_missing_menu.png](https://analog.atlassian.net/wiki/download/attachments/337022805/CIW_missing_menu.png)
 
   
   
 In general, the menu bar options are controlled, and can be customized, through the Window Decorations settings page:  
 
-![image-2025-3-5_13-13-7.png](../../../../../../assets/337022805/image-2025-3-5_13-13-7.png)
+![image-2025-3-5_13-13-7.png](https://analog.atlassian.net/wiki/download/attachments/337022805/image-2025-3-5_13-13-7.png)
 
 ## Cause
 
@@ -49,7 +49,7 @@ The best way to consistently remove conflicts from CentOS7 is to remove the ~/.c
 
 Please note, that there are many causes of sluggish GUI performance. Each case should be logged with IT for investigation.
 
-![image-2025-3-5_16-40-25.png](../../../../../../assets/337022805/image-2025-3-5_16-40-25.png)
+![image-2025-3-5_16-40-25.png](https://analog.atlassian.net/wiki/download/attachments/337022805/image-2025-3-5_16-40-25.png)
 
 ## Cause
 
@@ -65,7 +65,7 @@ Removing the `~/.cache` folder forces the applications to rebuild their cached f
 
 Opening the Dolphin file browser locks up your system and floods your screen with endless "Filesystem is not responding" error messages. For example:
 
-![image-2025-3-5_16-43-45.png](../../../../../../assets/337022805/image-2025-3-5_16-43-45.png)
+![image-2025-3-5_16-43-45.png](https://analog.atlassian.net/wiki/download/attachments/337022805/image-2025-3-5_16-43-45.png)
 
 ## Cause
 

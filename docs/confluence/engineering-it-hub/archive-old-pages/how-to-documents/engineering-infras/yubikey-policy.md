@@ -17,7 +17,7 @@ If you don't already possess a company (or personal) YubiKey, proceed as follows
 - File an expense report.
 - The Yubikey ordered from the company will become the property of Analog Devices, Inc.
 
-Before placing an order, ensure you have gone through the [Duo 2FA video trainings](http://aditube.analog.com/collection/duo), [Duo Push documentation](../../../../assets/109844686/duo_push.pdf).
+Before placing an order, ensure you have gone through the [Duo 2FA video trainings](http://aditube.analog.com/collection/duo), [Duo Push documentation](https://analog-ee.atlassian.net/wiki/download/attachments/109844686/duo_push.pdf).
 
 Should the token be lost or missing, you will need to place a replacement order at your own cost. Contact your local sysadmin to remove the previous token from Duo. In the meantime (before your new order arrives), you may either request a temporary passcode from your local sysadmin or make use of the phone call option (but be aware of the  annual telephony credit limit).
 

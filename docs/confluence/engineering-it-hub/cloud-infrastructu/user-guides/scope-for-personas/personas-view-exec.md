@@ -9,7 +9,7 @@
         - **Cost Utilization for the Current Month (Approx)**
         - **Cloud Cost Distribution (6 Months)** across all cloud providers
 
-          ![image-2025-10-27_12-22-8.png](../../../../assets/163153531/image-2025-10-27_12-22-8.png)
+          ![image-2025-10-27_12-22-8.png](https://analog.atlassian.net/wiki/download/attachments/163153531/image-2025-10-27_12-22-8.png)
    2. Cost Usage by cloud provider
       - Same as Cloud admin
    3. Administration - Not Visible

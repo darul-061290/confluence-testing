@@ -51,7 +51,7 @@ Labels categorize issues by the functional domain or capability area they belong
 
 Due to Jira's ability to easily create new labels, it is recommended to search "ICEng" in the Labels field. This will show a list of all labels the team uses.
 
-![image-2026-7-7_14-42-28.png](../../../../assets/337019336/image-2026-7-7_14-42-28.png)
+![image-2026-7-7_14-42-28.png](https://analog.atlassian.net/wiki/download/attachments/337019336/image-2026-7-7_14-42-28.png)
 
 ### Labeling Rules
 
@@ -70,7 +70,7 @@ For **Epics** and **Bugs**, the Start Date and End Date fields are located in th
 
 Screenshot: Big Picture Tab — Start and End Date Fields (Epic / Bug)
 
-![image-2026-7-7_14-44-19.png](../../../../assets/337019336/image-2026-7-7_14-44-19.png)
+![image-2026-7-7_14-44-19.png](https://analog.atlassian.net/wiki/download/attachments/337019336/image-2026-7-7_14-44-19.png)
 
 ### Stories, Tasks, and Subtasks — Time and Effort Tab
 
@@ -78,7 +78,7 @@ For **Stories**, **Tasks**, and **Subtasks**, the Start Date and End Date fields
 
 Screenshot: Time and Effort Tab — Start and End Date Fields (Story / Task / Subtask)
 
-![image-2026-7-7_14-43-38.png](../../../../assets/337019336/image-2026-7-7_14-43-38.png)
+![image-2026-7-7_14-43-38.png](https://analog.atlassian.net/wiki/download/attachments/337019336/image-2026-7-7_14-43-38.png)
 
 ### Date Guidelines
 

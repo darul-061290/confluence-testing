@@ -2,7 +2,7 @@
 
 <details class="confluence-expand"><summary>Source metadata</summary><p><strong>Original:</strong> <a href="is-there-a-printab.md">https://analog-ee.atlassian.net/spaces/EEKMS/pages/109849388/Is+there+a+printable+quick+find+guide+for+using+the+CICPI+website</a></p><span id="source-system"></span><span id="confluence"></span><table><tbody><tr><th>Source system</th><td>Confluence</td></tr><tr><th>Source page ID</th><td>109849388</td></tr><tr><th>Space</th><td>EEKMS</td></tr><tr><th>Created</th><td>2024-08-01T10:30:49.667Z</td></tr><tr><th>Created by</th><td>Sidhartha Mohanty</td></tr><tr><th>Last updated</th><td>2024-08-07T12:33:21.429Z</td></tr><tr><th>Last updated by</th><td>Sidhartha Mohanty</td></tr><tr><th>Version</th><td>2</td></tr><tr><th>Placed under</th><td>Engineering</td></tr><tr><th>Copied at</th><td>2026-10-07T11:43:02</td></tr><tr><th>Labels</th><td>user, faq-article, cicpi, engineering-infrastructure, cicpi-faq, eekms-kb-article</td></tr></tbody></table><p><em>This page is a read-only copy. Edits belong on the original.</em></p></details>
 
-Yes a *Quick Find Guide (Cheat Sheet)*to using the CICPI website and a *CICPI How To Guide (FAQs)*which can be printed out for convenience is available [Quick Find Guide](../../../assets/222134496/cicpi-cheat-sheet_0.pdf).
+Yes a *Quick Find Guide (Cheat Sheet)*to using the CICPI website and a *CICPI How To Guide (FAQs)*which can be printed out for convenience is available [Quick Find Guide](https://analog.atlassian.net/wiki/download/attachments/222134496/cicpi-cheat-sheet_0.pdf?version=1&modificationDate=1718700572311&api=v2).
 
 <span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1217101"></span>
 
