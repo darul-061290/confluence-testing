@@ -97,7 +97,6 @@ def rewrite_failed_attachment_links(
         markdown = local_path.sub(source_url, markdown)
     return markdown
 
-
 def confluence_page_id(parts) -> str | None:
     page_id = parse_qs(parts.query).get("pageId", [None])[0]
     if page_id:
@@ -174,12 +173,9 @@ class Confluence:
         if r.status_code in (401, 403, 404):
             if absolute:
                 parts = urlsplit(url)
-                if not (
-                    parts.hostname
-                    and parts.hostname.casefold().endswith(".atlassian.net")
-                ):
+                if not parts.hostname:
                     r.raise_for_status()
-                site_base = f"{parts.scheme}://{parts.netloc}/wiki"
+                site_base = confluence_site_base(parts)
                 gateway_path = parts.path
                 if parts.query:
                     gateway_path = f"{gateway_path}?{parts.query}"
@@ -266,11 +262,7 @@ class Confluence:
                 try:
                     data = self.get(path, limit=100, start=start).json()
                 except requests.HTTPError as exc:
-                    status = (
-                        exc.response.status_code
-                        if exc.response is not None
-                        else None
-                    )
+                    status = exc.response.status_code if exc.response is not None else None
                     if status in (403, 404, 410):
                         self.attachment_download_urls[cache_key] = {}
                         return None
@@ -437,35 +429,64 @@ def preprocess(
                 else (confluence_base or "")
             )
             source_url = url
+            original_link_base = next(
+                (
+                    confluence_site_base(urlsplit(link["href"]))
+                    for link in soup.find_all("a", href=True)
+                    if is_trusted_confluence_host(
+                        urlsplit(link["href"]).hostname
+                    )
+                    and (
+                        confluence_page_id(urlsplit(link["href"])) == pid
+                        or re.search(
+                            r"\boriginal\b",
+                            (
+                                link.parent.get_text(" ", strip=True)
+                                if link.parent
+                                else ""
+                            ),
+                            re.I,
+                        )
+                    )
+                ),
+                "",
+            )
             if (
-                (parts.hostname or "").casefold() == "confluence.analog.com"
-                and source_site_is_explicit
-                and (urlsplit(source_site_base).hostname or "").casefold()
-                != (parts.hostname or "").casefold()
+                not is_trusted_confluence_host(parts.hostname)
+                and original_link_base
             ):
-                site_base = source_site_base
+                site_base = original_link_base
                 source_url = (
                     f"{site_base.rstrip('/')}/download/attachments/"
                     f"{attachment_page_id}/{quote(attachment_filename, safe='')}"
                 )
-                if parts.query:
-                    source_url = f"{source_url}?{parts.query}"
-            safe_name = safe_attachment_filename(attachment_filename)
-            ref_key = (site_base, attachment_page_id, safe_name)
-            attachment_refs[ref_key] = source_url
             if (
                 is_trusted_confluence_host(parts.hostname)
                 and source_site_is_explicit
                 and (urlsplit(source_site_base).hostname or "").casefold()
-                != (urlsplit(site_base).hostname or "").casefold()
+                != (parts.hostname or "").casefold()
             ):
-                fallback_url = (
+                if (parts.hostname or "").casefold() in TRUSTED_CONFLUENCE_HOSTS:
+                    site_base = source_site_base
+                    source_url = (
+                        f"{site_base.rstrip('/')}/download/attachments/"
+                        f"{attachment_page_id}/{quote(attachment_filename, safe='')}"
+                    )
+                else:
+                    fallback_url = (
                     f"{source_site_base.rstrip('/')}/download/attachments/"
                     f"{attachment_page_id}/{quote(attachment_filename, safe='')}"
                 )
-                if parts.query:
-                    fallback_url = f"{fallback_url}?{parts.query}"
-                attachment_fallbacks[ref_key] = fallback_url
+                    if parts.query:
+                        fallback_url = f"{fallback_url}?{parts.query}"
+                    ref_key = (
+                        site_base,
+                        attachment_page_id,
+                        safe_attachment_filename(attachment_filename),
+                    )
+                    attachment_fallbacks[ref_key] = fallback_url
+            safe_name = safe_attachment_filename(attachment_filename)
+            attachment_refs[(site_base, attachment_page_id, safe_name)] = source_url
             return (
                 f"../assets/{attachment_page_id}/"
                 f"{quote(safe_name, safe='')}"
@@ -563,12 +584,18 @@ def preprocess(
     for m in soup.find_all("ac:structured-macro"):
         name = m.get("ac:name")
         if name == "expand":
-            title = next((p.get_text(" ", strip=True) for p in m.find_all("ac:parameter")
-                          if p.get("ac:name") in ("title", None)), "Details") or "Details"
+            title_param = next(
+                (
+                    p.get_text(" ", strip=True)
+                    for p in m.find_all("ac:parameter")
+                    if p.get("ac:name") in ("title", None)
+                ),
+                "Details",
+            ) or "Details"
             body = m.find("ac:rich-text-body")
             details = soup.new_tag("details", attrs={"class": "confluence-expand"})
             summary = soup.new_tag("summary")
-            summary.string = title
+            summary.string = title_param
             details.append(summary)
             if body:
                 for child in list(body.contents):
@@ -577,8 +604,14 @@ def preprocess(
         elif name in ADMONITIONS:
             body = m.find("ac:rich-text-body")
             div = soup.new_tag("div", attrs={"data-admonition": ADMONITIONS[name]})
-            title_param = next((p.get_text(" ", strip=True) for p in m.find_all("ac:parameter")
-                                if p.get("ac:name") == "title"), "")
+            title_param = next(
+                (
+                    p.get_text(" ", strip=True)
+                    for p in m.find_all("ac:parameter")
+                    if p.get("ac:name") == "title"
+                ),
+                "",
+            )
             if title_param:
                 div["data-title"] = title_param
             if body:
@@ -716,11 +749,9 @@ def preprocess(
 
 class MD(MarkdownConverter):
     def convert_details(self, el, text, **kw):
-        # Preserve native HTML details/summary so MkDocs can render interactive expands.
         return "\n\n" + str(el) + "\n\n"
 
     def convert_table(self, el, text, **kw):
-        # HTML tables preserve colspan/rowspan and inline formatting.
         return "\n\n" + str(el) + "\n\n"
 
     def convert_span(self, el, text, **kw):
@@ -979,17 +1010,17 @@ def assign_paths(nodes: list[dict]) -> None:
         )
 
 
-
 def order_like_confluence(cf: Confluence, nodes: list[dict]) -> list[dict]:
-    """Use Confluence's sibling order while keeping original parent-child hierarchy."""
     by_id = {str(n["id"]): n for n in nodes}
     children: dict[str, list[dict]] = {}
     for node in nodes:
         parent = str(node["parent"]) if node["parent"] is not None else ""
         children.setdefault(parent, []).append(node)
+
     seen: set[str] = set()
     ordered: list[dict] = []
-    def visit(node: dict):
+
+    def visit(node: dict) -> None:
         pid = str(node["id"])
         if pid in seen:
             return
@@ -999,11 +1030,15 @@ def order_like_confluence(cf: Confluence, nodes: list[dict]) -> list[dict]:
         if siblings:
             try:
                 positions = {str(p["id"]): i for i, p in enumerate(cf.children(pid))}
-                siblings = sorted(siblings, key=lambda p: positions.get(str(p["id"]), len(positions)))
+                siblings = sorted(
+                    siblings,
+                    key=lambda p: positions.get(str(p["id"]), len(positions)),
+                )
             except requests.RequestException as exc:
                 print(f"WARNING: Unable to fetch child order for {pid}: {exc}")
         for child in siblings:
             visit(child)
+
     for node in nodes:
         if not node["parent"] or str(node["parent"]) not in by_id:
             visit(node)
@@ -1135,13 +1170,18 @@ def main():
                     )
                     if status not in (403, 404, 410):
                         raise
-            print(f"WARNING: Skipped unavailable attachment {dest.name} on {page_id}: HTTP {status}")
-            failed_attachments.append({"page_id": page_id, "filename": dest.name,
-                                       "source_url": absolute_attachment_url(
-                                           url, site_base or cf.base
-                                       ),
-                                       "status": str(status)})
+            print(
+                f"WARNING: Skipped unavailable attachment {dest.name} "
+                f"on {page_id}: HTTP {status}"
+            )
+            failed_attachments.append({
+                "page_id": page_id,
+                "filename": dest.name,
+                "source_url": absolute_attachment_url(url, site_base or cf.base),
+                "status": str(status),
+            })
             return False
+
     for n in nodes:
         atts = cf.attachments(n["id"])
         links = {t: relpath(n["path"], p) for t, p in title_to_path.items()}
@@ -1164,12 +1204,20 @@ def main():
         # Download every attachment for the page, not only files explicitly
         # referenced in rendered storage HTML.
         for fn, dl in atts.items():
-            dest = docs / "confluence" / "assets" / n["id"] / safe_attachment_filename(fn)
             if not dl:
-                failed_attachments.append({"page_id": n["id"], "filename": fn,
-                                           "source_url": "", "status": "missing download URL"})
+                failed_attachments.append({
+                    "page_id": n["id"],
+                    "filename": fn,
+                    "source_url": "",
+                    "status": "missing download URL",
+                })
                 continue
-            safe_download(dl, dest, n["id"])
+            safe_download(
+                dl,
+                docs / "confluence" / "assets" / n["id"]
+                / safe_attachment_filename(fn),
+                n["id"],
+            )
         for (site_base, attachment_page_id, filename), url in attachment_refs.items():
             site_base = site_base or cf.base
             source_host = urlsplit(url).hostname
@@ -1200,27 +1248,18 @@ def main():
 
     report = docs / "confluence" / "migration-attachment-report.json"
     report.parent.mkdir(parents=True, exist_ok=True)
-    report.write_text(json.dumps({"failed_attachments": failed_attachments}, indent=2), encoding="utf-8")
-    print(f"Attachment failures: {len(failed_attachments)}; report: {report}")
+    report.write_text(
+        json.dumps({"failed_attachments": failed_attachments}, indent=2),
+        encoding="utf-8",
+    )
+    print(
+        f"Attachment failures: {len(failed_attachments)}; report: {report}"
+    )
 
     mk = Path(a.mkdocs)
     conf = yaml.safe_load(mk.read_text(encoding="utf-8")) if mk.exists() else {}
     nav = [{"Home": "index.md"}, {"Confluence Docs": build_nav(nodes)}]
     conf["nav"] = nav
-    conf.setdefault("theme", {"name": "material"})
-    if isinstance(conf["theme"], dict):
-        conf["theme"].setdefault("name", "material")
-        features = conf["theme"].setdefault("features", [])
-        for feature in ("navigation.expand", "navigation.path", "navigation.indexes", "toc.follow", "content.code.copy"):
-            if feature not in features:
-                features.append(feature)
-    extensions = conf.setdefault("markdown_extensions", [])
-    for extension in ("admonition", "attr_list", "tables", "md_in_html", "pymdownx.details", "pymdownx.superfences"):
-        if extension not in extensions:
-            extensions.append(extension)
-    styles = conf.setdefault("extra_css", [])
-    if "stylesheets/confluence.css" not in styles:
-        styles.append("stylesheets/confluence.css")
     mk.write_text(yaml.dump(conf, sort_keys=False, allow_unicode=True), encoding="utf-8")
     print(f"Done: {len(nodes)} pages. nav updated in {mk}")
 
