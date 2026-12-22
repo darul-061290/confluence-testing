@@ -116,6 +116,7 @@ class Confluence:
     def __init__(self, base: str, email: str, token: str):
         self.base = base.rstrip("/")
         self.gateway_bases: dict[str, str] = {}
+        self.attachment_download_urls: dict[tuple[str, str], dict[str, str]] = {}
         self.s = requests.Session()
         self.s.auth = (email, token)
         self.s.headers["Accept"] = "application/json"
@@ -229,28 +230,35 @@ class Confluence:
     def attachment_api_download_url(
         self, pid: str, filename: str, site_base: str | None = None
     ) -> str | None:
-        start = 0
-        while True:
-            path = f"/rest/api/content/{pid}/child/attachment"
-            if site_base:
-                path = f"{site_base.rstrip('/')}{path}"
-            try:
-                data = self.get(path, limit=100, start=start).json()
-            except requests.HTTPError as exc:
-                status = exc.response.status_code if exc.response is not None else None
-                if status in (403, 404, 410):
-                    return None
-                raise
-            for attachment in data["results"]:
-                if safe_attachment_filename(attachment["title"]) == filename:
-                    return (
-                        f"{site_base.rstrip('/') if site_base else self.base}"
-                        f"/rest/api/content/{pid}/child/attachment/"
+        site = (site_base or self.base).rstrip("/")
+        cache_key = (site, pid)
+        if cache_key not in self.attachment_download_urls:
+            downloads: dict[str, str] = {}
+            start = 0
+            while True:
+                path = f"{site}/rest/api/content/{pid}/child/attachment"
+                try:
+                    data = self.get(path, limit=100, start=start).json()
+                except requests.HTTPError as exc:
+                    status = (
+                        exc.response.status_code
+                        if exc.response is not None
+                        else None
+                    )
+                    if status in (403, 404, 410):
+                        self.attachment_download_urls[cache_key] = {}
+                        return None
+                    raise
+                for attachment in data["results"]:
+                    downloads[safe_attachment_filename(attachment["title"])] = (
+                        f"{site}/rest/api/content/{pid}/child/attachment/"
                         f"{attachment['id']}/download"
                     )
-            if len(data["results"]) < 100:
-                return None
-            start += 100
+                if len(data["results"]) < 100:
+                    self.attachment_download_urls[cache_key] = downloads
+                    break
+                start += 100
+        return self.attachment_download_urls[cache_key].get(filename)
 
     def download(self, rel: str, dest: Path, site_base: str | None = None):
         if site_base and not rel.startswith("http"):

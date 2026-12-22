@@ -745,6 +745,28 @@ class ConfluenceMigrationTests(unittest.TestCase):
             "child/attachment/987/download",
         )
 
+    def test_attachment_api_fallback_caches_page_attachment_listing(self):
+        cf = Confluence("https://analog.atlassian.net/wiki", "user", "token")
+        response = Mock(
+            status_code=200,
+            json=Mock(
+                return_value={
+                    "results": [
+                        {"id": "987", "title": "diagram.png"},
+                        {"id": "988", "title": "chart.png"},
+                    ],
+                }
+            ),
+        )
+        cf.s.get = Mock(return_value=response)
+
+        first = cf.attachment_api_download_url("222", "diagram.png")
+        second = cf.attachment_api_download_url("222", "chart.png")
+
+        self.assertIn("/child/attachment/987/download", first)
+        self.assertIn("/child/attachment/988/download", second)
+        self.assertEqual(cf.s.get.call_count, 1)
+
     def test_space_pages_fetches_every_page_across_batches(self):
         batches = [
             [{"id": str(i)} for i in range(100)],
