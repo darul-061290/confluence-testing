@@ -224,6 +224,48 @@ class ConfluenceMigrationTests(unittest.TestCase):
         self.assertEqual(links["Page by ID"], "../engineering/page-2.md")
         self.assertEqual(links["Page by path"], "../engineering/page-3.md")
 
+    def test_original_source_link_targets_the_github_page(self):
+        storage = """
+        <p><strong>Original:</strong>
+          <a href="https://analog-ee.atlassian.net/spaces/EEKMS/pages/1/Source">Source</a>
+        </p>
+        <p><a href="https://analog-ee.atlassian.net/spaces/EEKMS/pages/2/Related">Related</a></p>
+        """
+
+        soup, _ = preprocess(
+            storage,
+            "1",
+            {},
+            {},
+            {"1": "current-page.md", "2": "related-page.md"},
+        )
+
+        links = {link.get_text(): link["href"] for link in soup.find_all("a")}
+        self.assertEqual(
+            links["Source"],
+            "./",
+        )
+        self.assertEqual(links["Related"], "related-page.md")
+
+    def test_confluence_url_as_link_text_targets_the_local_page(self):
+        source_url = (
+            "https://analog-ee.atlassian.net/wiki/spaces/EEKMS/"
+            "pages/2/Secure+Development+Cloud+VPN"
+        )
+        storage = (
+            f'<p><a href="{source_url}">{source_url}</a></p>'
+        )
+
+        soup, _ = preprocess(
+            storage,
+            "1",
+            {},
+            {},
+            page_ids={"2": "../vpn/secure-development.md"},
+        )
+
+        self.assertEqual(soup.find("a")["href"], "../vpn/secure-development.md")
+
     def test_ac_link_page_id_is_preserved(self):
         storage = """
         <ac:link>

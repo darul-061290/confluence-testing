@@ -12,23 +12,27 @@ from urllib.parse import unquote, urlsplit
 DOCS = Path("docs")
 LINK_PATTERN = re.compile(r"!?\[[^\]]*\]\(([^)\s]+)(?:\s+[^)]*)?\)")
 HTML_LINK_PATTERN = re.compile(r"""(?:href|src)=["']([^"']+)["']""", re.I)
+CONFLUENCE_URL_PATTERN = re.compile(
+    r"^https?://[^)\s\]]*(?:atlassian\.net|confluence\.[^/]+)/"
+    r"(?:wiki/)?"
+    r"(?:spaces/[^/?#]+/pages/\d+|pages/viewpage\.action|display/[^/?#]+(?:/|$))",
+    re.I,
+)
 
 
 def main() -> int:
     missing: list[str] = []
     for source in sorted(DOCS.rglob("*.md")):
         text = source.read_text(encoding="utf-8")
-        confluence_links = re.findall(
-            r"https?://[^)\s]*(?:atlassian\.net|confluence\.[^/]+)/"
-            r"(?:wiki/)?"
-            r"(?:spaces/[^/?#]+/pages/\d+|pages/viewpage\.action|display/[^/?#]+(?:/|$))",
-            text,
-            re.I,
-        )
-        if confluence_links:
+        confluence_targets = [
+            target
+            for target in LINK_PATTERN.findall(text) + HTML_LINK_PATTERN.findall(text)
+            if CONFLUENCE_URL_PATTERN.match(target.strip("<>"))
+        ]
+        if confluence_targets:
             missing.append(
                 f"{source.as_posix()}: contains "
-                f"{len(confluence_links)} Confluence-hosted cross-reference link(s)"
+                f"{len(confluence_targets)} Confluence-hosted page link(s)"
             )
         targets = LINK_PATTERN.findall(text) + HTML_LINK_PATTERN.findall(text)
         for raw_target in targets:

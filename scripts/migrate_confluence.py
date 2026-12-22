@@ -704,6 +704,14 @@ def preprocess(
 
     for link in soup.find_all("a", href=True):
         href = link.get("href", "")
+        source_label = link.find_previous_sibling("strong")
+        if (
+            source_label
+            and source_label.get_text(" ", strip=True).rstrip(":").casefold()
+            == "original"
+        ):
+            link["href"] = "./"
+            continue
         resolved_url = local_attachment_url(href)
         if resolved_url is None:
             parts = urlsplit(href)
