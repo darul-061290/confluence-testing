@@ -240,6 +240,19 @@ class ConfluenceMigrationTests(unittest.TestCase):
 
         self.assertEqual(soup.find("a")["href"], "../page-2.md")
 
+    def test_unresolved_ac_page_link_becomes_plain_text(self):
+        storage = """
+        <ac:link>
+          <ri:page ri:content-id="999" ri:content-title="External Topic" />
+          <ac:plain-text-link-body>External Topic</ac:plain-text-link-body>
+        </ac:link>
+        """
+
+        soup, _ = preprocess(storage, "1", {}, {})
+
+        self.assertIsNone(soup.find("a"))
+        self.assertIn("External Topic", soup.get_text())
+
     def test_legacy_display_title_urls_resolve_locally(self):
         storage = """
         <p><a href="https://analog.atlassian.net/wiki/display/ENGITKB/How+To+Deploy">How To Deploy</a></p>
@@ -424,6 +437,40 @@ class ConfluenceMigrationTests(unittest.TestCase):
             "https://analog-ee.atlassian.net/wiki/download/attachments/"
             "109849119/etx%20screen.png?token=abc",
         )
+
+    def test_legacy_confluence_host_attachments_are_queued_locally(self):
+        storage = """
+        <img src="https://confluence.analog.com/download/attachments/99/diagram.png" />
+        """
+        references = {}
+
+        soup, _ = preprocess(
+            storage,
+            "1",
+            {},
+            {},
+            attachment_refs=references,
+        )
+
+        self.assertEqual(soup.find("img")["src"], "../assets/99/diagram.png")
+        self.assertIn(
+            (
+                "https://confluence.analog.com",
+                "99",
+                "diagram.png",
+            ),
+            references,
+        )
+
+    def test_legacy_confluence_page_links_become_plain_text(self):
+        storage = """
+        <p><a href="https://confluence.analog.com/display/OTHER/Old+Topic">Old Topic</a></p>
+        """
+
+        soup, _ = preprocess(storage, "1", {}, {})
+
+        self.assertIsNone(soup.find("a"))
+        self.assertIn("Old Topic", soup.get_text())
 
     def test_attachment_filenames_are_portable(self):
         filename = safe_attachment_filename("screenshot?token=secret.png")

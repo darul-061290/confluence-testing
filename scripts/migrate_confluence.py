@@ -35,6 +35,7 @@ WINDOWS_RESERVED_NAMES = {
     *(f"COM{i}" for i in range(1, 10)),
     *(f"LPT{i}" for i in range(1, 10)),
 }
+TRUSTED_CONFLUENCE_HOSTS = {"confluence.analog.com"}
 
 
 def slugify(text: str) -> str:
@@ -72,11 +73,28 @@ def confluence_page_id(parts) -> str | None:
     return match.group(1) if match else None
 
 
+def is_trusted_confluence_host(host: str | None) -> bool:
+    return bool(
+        host
+        and (
+            host.casefold().endswith(".atlassian.net")
+            or host.casefold() in TRUSTED_CONFLUENCE_HOSTS
+        )
+    )
+
+
+def confluence_site_base(parts) -> str:
+    origin = f"{parts.scheme}://{parts.netloc}"
+    if (parts.hostname or "").casefold().endswith(".atlassian.net"):
+        return f"{origin}/wiki"
+    for prefix in ("/wiki/", "/confluence/"):
+        if parts.path.startswith(prefix):
+            return f"{origin}{prefix[:-1]}"
+    return origin
+
+
 def is_confluence_page_url(parts) -> bool:
-    host = (parts.hostname or "").casefold()
-    if host and not (
-        host.endswith(".atlassian.net") or host.startswith("confluence.")
-    ):
+    if parts.hostname and not is_trusted_confluence_host(parts.hostname):
         return False
     return bool(
         re.search(
@@ -122,7 +140,10 @@ class Confluence:
         if r.status_code == 401:
             if absolute:
                 parts = urlsplit(url)
-                if not (parts.hostname and parts.hostname.endswith(".atlassian.net")):
+                if not (
+                    parts.hostname
+                    and parts.hostname.casefold().endswith(".atlassian.net")
+                ):
                     r.raise_for_status()
                 site_base = f"{parts.scheme}://{parts.netloc}/wiki"
                 gateway_path = parts.path
@@ -274,14 +295,14 @@ def preprocess(
         for link in soup.find_all("a", href=True):
             parts = urlsplit(link["href"])
             host = parts.hostname or ""
-            if not host.endswith(".atlassian.net"):
+            if not is_trusted_confluence_host(host):
                 continue
             page_id = confluence_page_id(parts)
             parent_text = link.parent.get_text(" ", strip=True) if link.parent else ""
             if page_id == pid or re.search(r"\boriginal\b", parent_text, re.I):
-                return f"{parts.scheme}://{parts.netloc}/wiki"
+                return confluence_site_base(parts)
             if fallback is None and is_confluence_page_url(parts):
-                fallback = f"{parts.scheme}://{parts.netloc}/wiki"
+                fallback = confluence_site_base(parts)
         return fallback or (confluence_base or "")
 
     source_site_base = find_original_site_base()
@@ -340,8 +361,8 @@ def preprocess(
                         f"{quote(safe_attachment_filename(title), safe='')}"
                     )
             site_base = (
-                f"{parts.scheme}://{parts.netloc}/wiki"
-                if parts.hostname and parts.hostname.endswith(".atlassian.net")
+                confluence_site_base(parts)
+                if is_trusted_confluence_host(parts.hostname)
                 else (confluence_base or "")
             )
             safe_name = safe_attachment_filename(attachment_filename)
@@ -393,11 +414,7 @@ def preprocess(
         if title:
             files[title] = atts[title]
         else:
-            site_base = (
-                source_site_base
-                if attachment_page_id == pid
-                else (confluence_base or "")
-            )
+            site_base = source_site_base or (confluence_base or "")
             source_url = (
                 f"{site_base.rstrip('/')}/download/attachments/"
                 f"{attachment_page_id}/{quote(filename, safe='')}"
@@ -508,11 +525,17 @@ def preprocess(
         if ref:
             title = ref.get("ri:content-title", "")
             page_id = ref.get("ri:content-id", "")
-            a["href"] = (
+            target = (
                 page_ids.get(page_id)
                 or page_paths.get(title)
-                or "#"
             )
+            if not target:
+                if label or title:
+                    link.replace_with(label or title)
+                else:
+                    link.decompose()
+                continue
+            a["href"] = target
             a.string = label or title
         elif att:
             fn = att.get("ri:filename")
@@ -925,7 +948,7 @@ def main():
         for (site_base, attachment_page_id, filename), url in attachment_refs.items():
             site_base = site_base or cf.base
             source_host = urlsplit(url).hostname
-            if source_host and not source_host.endswith(".atlassian.net"):
+            if source_host and not is_trusted_confluence_host(source_host):
                 raise RuntimeError(
                     f"Refusing to fetch Confluence attachment from {source_host}"
                 )
