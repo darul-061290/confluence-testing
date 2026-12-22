@@ -144,7 +144,7 @@ class Confluence:
         absolute = path.startswith("http")
         url = path if absolute else f"{self.base}{path}"
         r = self.s.get(url, **kwargs)
-        if r.status_code in (401, 404):
+        if r.status_code in (401, 403, 404):
             if absolute:
                 parts = urlsplit(url)
                 if not (
@@ -238,7 +238,7 @@ class Confluence:
                 data = self.get(path, limit=100, start=start).json()
             except requests.HTTPError as exc:
                 status = exc.response.status_code if exc.response is not None else None
-                if status in (404, 410):
+                if status in (403, 404, 410):
                     return None
                 raise
             for attachment in data["results"]:
@@ -1069,7 +1069,7 @@ def main():
             return True
         except requests.HTTPError as exc:
             status = exc.response.status_code if exc.response is not None else None
-            if status not in (404, 410):
+            if status not in (403, 404, 410):
                 raise
             if fallback_url:
                 try:
@@ -1085,7 +1085,7 @@ def main():
                         if fallback_exc.response is not None
                         else None
                     )
-                    if status not in (404, 410):
+                    if status not in (403, 404, 410):
                         raise
             api_url = cf.attachment_api_download_url(page_id, dest.name, site_base)
             if api_url and api_url not in (url, fallback_url):
@@ -1102,7 +1102,7 @@ def main():
                         if api_exc.response is not None
                         else None
                     )
-                    if status not in (404, 410):
+                    if status not in (403, 404, 410):
                         raise
             print(f"WARNING: Skipped unavailable attachment {dest.name} on {page_id}: HTTP {status}")
             failed_attachments.append({"page_id": page_id, "filename": dest.name,

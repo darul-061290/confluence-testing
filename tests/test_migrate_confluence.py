@@ -700,6 +700,29 @@ class ConfluenceMigrationTests(unittest.TestCase):
             "wiki/download/attachments/222/diagram.png",
         )
 
+    def test_attachment_403_retries_through_tenant_gateway(self):
+        cf = Confluence("https://analog.atlassian.net/wiki", "user", "token")
+        forbidden = Mock(status_code=403)
+        success = Mock(status_code=200)
+        cf.s.get = Mock(side_effect=[forbidden, success])
+        tenant_info = Mock(
+            status_code=200,
+            json=Mock(return_value={"cloudId": "analog-cloud-id"}),
+        )
+
+        with patch("scripts.migrate_confluence.requests.get", return_value=tenant_info):
+            response = cf._request(
+                "https://analog.atlassian.net/wiki/download/attachments/222/diagram.png",
+                stream=True,
+            )
+
+        self.assertIs(response, success)
+        self.assertEqual(
+            cf.s.get.call_args_list[1].args[0],
+            "https://api.atlassian.com/ex/confluence/analog-cloud-id/"
+            "wiki/download/attachments/222/diagram.png",
+        )
+
     def test_attachment_api_fallback_uses_attachment_id(self):
         cf = Confluence("https://analog.atlassian.net/wiki", "user", "token")
         response = Mock(
