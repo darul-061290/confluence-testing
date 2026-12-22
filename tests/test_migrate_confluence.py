@@ -608,7 +608,7 @@ class ConfluenceMigrationTests(unittest.TestCase):
         self.assertEqual(
             cf.s.get.call_args_list[1].args[0],
             "https://api.atlassian.com/ex/confluence/cloud-id/"
-            "rest/api/content/1/child/attachment/2/download",
+            "wiki/rest/api/content/1/child/attachment/2/download",
         )
 
     def test_scoped_token_retries_through_atlassian_api_gateway(self):
@@ -628,7 +628,7 @@ class ConfluenceMigrationTests(unittest.TestCase):
         self.assertEqual(cf.s.get.call_args_list[0].args[0],
                          "https://example.atlassian.net/wiki/rest/api/content")
         self.assertEqual(cf.s.get.call_args_list[1].args[0],
-                         "https://api.atlassian.com/ex/confluence/cloud-id/rest/api/content")
+                         "https://api.atlassian.com/ex/confluence/cloud-id/wiki/rest/api/content")
 
     def test_external_wiki_download_uses_tenant_gateway_path(self):
         cf = Confluence("https://example.atlassian.net/wiki", "user", "token")
@@ -650,7 +650,7 @@ class ConfluenceMigrationTests(unittest.TestCase):
         self.assertEqual(
             cf.s.get.call_args_list[1].args[0],
             "https://api.atlassian.com/ex/confluence/external-cloud-id/"
-            "download/attachments/2/diagram.png?token=abc",
+            "wiki/download/attachments/2/diagram.png?token=abc",
         )
 
     def test_space_pages_fetches_every_page_across_batches(self):
