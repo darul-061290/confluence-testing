@@ -64,6 +64,29 @@ def safe_attachment_filename(filename: str) -> str:
     return filename
 
 
+def confluence_page_id(parts) -> str | None:
+    page_id = parse_qs(parts.query).get("pageId", [None])[0]
+    if page_id:
+        return page_id
+    match = re.search(r"/pages/(?:[^/]+/)?(\d+)(?:[/?]|$)", parts.path)
+    return match.group(1) if match else None
+
+
+def is_confluence_page_url(parts) -> bool:
+    host = (parts.hostname or "").casefold()
+    if host and not (
+        host.endswith(".atlassian.net") or host.startswith("confluence.")
+    ):
+        return False
+    return bool(
+        re.search(
+            r"/(?:wiki/)?(?:spaces/[^/]+/pages/\d+|pages/viewpage\.action|display/[^/]+(?:/|$))",
+            parts.path,
+            re.I,
+        )
+    )
+
+
 class Confluence:
     def __init__(self, base: str, email: str, token: str):
         self.base = base.rstrip("/")
@@ -246,6 +269,23 @@ def preprocess(
         None,
     )
 
+    def find_original_site_base() -> str:
+        fallback = None
+        for link in soup.find_all("a", href=True):
+            parts = urlsplit(link["href"])
+            host = parts.hostname or ""
+            if not host.endswith(".atlassian.net"):
+                continue
+            page_id = confluence_page_id(parts)
+            parent_text = link.parent.get_text(" ", strip=True) if link.parent else ""
+            if page_id == pid or re.search(r"\boriginal\b", parent_text, re.I):
+                return f"{parts.scheme}://{parts.netloc}/wiki"
+            if fallback is None and is_confluence_page_url(parts):
+                fallback = f"{parts.scheme}://{parts.netloc}/wiki"
+        return fallback or (confluence_base or "")
+
+    source_site_base = find_original_site_base()
+
     def resolve_service_now_url(url: str) -> str:
         if (
             service_now_origin
@@ -256,9 +296,31 @@ def preprocess(
 
     def local_attachment_url(url: str) -> str | None:
         parts = urlsplit(url)
-        if parts.path.startswith("../assets/") or parts.path.startswith("assets/"):
-            return None
         filename = unquote(Path(parts.path).name)
+        asset_match = re.search(r"(?:^|/)assets/(\d+)/([^/]+)$", parts.path)
+        if asset_match:
+            attachment_page_id = asset_match.group(1)
+            attachment_filename = unquote(asset_match.group(2))
+            title = (
+                matching_attachment(attachment_filename)
+                if attachment_page_id == pid
+                else None
+            )
+            if title:
+                files[title] = atts[title]
+            else:
+                site_base = source_site_base
+                safe_name = safe_attachment_filename(attachment_filename)
+                source_url = (
+                    f"{site_base.rstrip('/')}/download/attachments/"
+                    f"{attachment_page_id}/{quote(attachment_filename, safe='')}"
+                )
+                attachment_refs[(site_base, attachment_page_id, safe_name)] = source_url
+            return (
+                f"../assets/{attachment_page_id}/"
+                f"{quote(safe_attachment_filename(attachment_filename), safe='')}"
+            )
+
         attachment_match = re.search(
             r"/download/attachments/(\d+)/(.+)$",
             parts.path,
@@ -312,6 +374,38 @@ def preprocess(
                 files[filename] = atts[filename]
                 return f"../assets/{pid}/{quote(filename, safe='')}"
         return None
+
+    def local_ri_attachment(att) -> str:
+        filename = att.get("ri:filename")
+        if not filename:
+            return f"../assets/{pid}/attachment"
+
+        page_ref = att.find("ri:page")
+        attachment_page_id = (
+            page_ref.get("ri:content-id") if page_ref else None
+        ) or pid
+        safe_name = safe_attachment_filename(filename)
+        title = (
+            matching_attachment(filename)
+            if attachment_page_id == pid
+            else None
+        )
+        if title:
+            files[title] = atts[title]
+        else:
+            site_base = (
+                source_site_base
+                if attachment_page_id == pid
+                else (confluence_base or "")
+            )
+            source_url = (
+                f"{site_base.rstrip('/')}/download/attachments/"
+                f"{attachment_page_id}/{quote(filename, safe='')}"
+            )
+            attachment_refs[(site_base, attachment_page_id, safe_name)] = source_url
+        return (
+            f"../assets/{attachment_page_id}/{quote(safe_name, safe='')}"
+        )
 
     def page_url_title(parts):
         path_parts = [p for p in parts.path.split("/") if p]
@@ -394,9 +488,7 @@ def preprocess(
         if att:
             fn = att.get("ri:filename")
             safe_fn = safe_attachment_filename(fn or "attachment")
-            if fn:
-                files[fn] = atts.get(fn, "")
-            img["src"] = f"../assets/{pid}/{quote(safe_fn, safe='')}"
+            img["src"] = local_ri_attachment(att)
             img["alt"] = fn or safe_fn
         elif url:
             image_url = url.get("ri:value", "")
@@ -425,9 +517,7 @@ def preprocess(
         elif att:
             fn = att.get("ri:filename")
             safe_fn = safe_attachment_filename(fn or "attachment")
-            if fn:
-                files[fn] = atts.get(fn, "")
-            a["href"] = f"../assets/{pid}/{quote(safe_fn, safe='')}"
+            a["href"] = local_ri_attachment(att)
             a.string = label or fn or safe_fn
         else:
             link.decompose()
@@ -446,26 +536,17 @@ def preprocess(
         resolved_url = local_attachment_url(href)
         if resolved_url is None:
             parts = urlsplit(href)
-            page_id = parse_qs(parts.query).get("pageId", [None])[0]
-            if not page_id:
-                match = re.search(r"/pages/(?:[^/]+/)?(\d+)(?:[/?]|$)", parts.path)
-                if match:
-                    page_id = match.group(1)
-            if page_id:
-                resolved_url = page_ids.get(page_id)
+            if is_confluence_page_url(parts):
+                page_id = confluence_page_id(parts)
+                if page_id:
+                    resolved_url = page_ids.get(page_id)
                 if resolved_url and parts.fragment:
                     resolved_url = f"{resolved_url}#{parts.fragment}"
-            if resolved_url is None:
-                resolved_url = resolve_page_title(page_url_title(parts))
-
-        if (
-            resolved_url is None
-            and urlsplit(href).hostname
-            and urlsplit(href).hostname.endswith("atlassian.net")
-            and "/wiki/" in urlsplit(href).path
-        ):
-            link.replace_with(link.get_text(" ", strip=True))
-            continue
+                if resolved_url is None:
+                    resolved_url = resolve_page_title(page_url_title(parts))
+                if resolved_url is None:
+                    link.replace_with(link.get_text(" ", strip=True))
+                    continue
         if resolved_url is None:
             resolved_url = resolve_service_now_url(href)
         if resolved_url != href:
@@ -520,7 +601,26 @@ class MD(MarkdownConverter):
 def to_markdown(soup) -> str:
     md = MD(heading_style="ATX", bullets="-").convert_soup(soup)
     md = re.sub(r"\n{3,}", "\n\n", md).strip() + "\n"
+    md = restore_attachment_placeholders(md)
     return ensure_fragment_targets(preserve_toc_anchors(md))
+
+
+def restore_attachment_placeholders(markdown: str) -> str:
+    pattern = re.compile(
+        r"\*?\[attachment not copied:\s*(?P<name>[^\]]+)\]\*?\s*"
+        r"\[open the file\]\((?P<url>[^)\s]+)(?:\s+[^)]*)?\)",
+        re.I,
+    )
+    image_extensions = {".avif", ".bmp", ".gif", ".jpeg", ".jpg", ".png", ".svg", ".webp"}
+
+    def replace(match: re.Match[str]) -> str:
+        name = re.sub(r"\\([\\_*`\[\]])", r"\1", match.group("name")).strip()
+        link = f"[{name}]({match.group('url')})"
+        if Path(name).suffix.casefold() in image_extensions:
+            return f"![{name}]({match.group('url')})"
+        return link
+
+    return pattern.sub(replace, markdown)
 
 
 def normalize_markdown_heading_links(markdown: str) -> str:

@@ -19,8 +19,9 @@ def main() -> int:
     for source in sorted(DOCS.rglob("*.md")):
         text = source.read_text(encoding="utf-8")
         confluence_links = re.findall(
-            r"https?://[^)\s]*atlassian\.net/wiki/"
-            r"(?:spaces/|pages/|display/|pages/viewpage\.action)",
+            r"https?://[^)\s]*(?:atlassian\.net|confluence\.[^/]+)/"
+            r"(?:wiki/)?"
+            r"(?:spaces/[^/?#]+/pages/\d+|pages/viewpage\.action|display/[^/?#]+(?:/|$))",
             text,
             re.I,
         )

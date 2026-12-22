@@ -289,6 +289,111 @@ class ConfluenceMigrationTests(unittest.TestCase):
         self.assertIsNone(soup.find("a"))
         self.assertIn("External Topic", soup.get_text())
 
+    def test_unresolved_modern_confluence_page_links_become_plain_text(self):
+        storage = """
+        <p><a href="https://analog-ee.atlassian.net/spaces/OTHER/pages/999/External+Topic">External Topic</a></p>
+        """
+
+        soup, _ = preprocess(storage, "1", {}, {})
+
+        self.assertIsNone(soup.find("a"))
+        self.assertIn("External Topic", soup.get_text())
+
+    def test_external_hyperlinks_are_not_rewritten_by_matching_page_title(self):
+        storage = """
+        <p><a href="https://example.com/how-to-deploy">External guide</a></p>
+        """
+
+        soup, _ = preprocess(
+            storage,
+            "1",
+            {},
+            {"How To Deploy": "../how-to-deploy.md"},
+        )
+
+        self.assertEqual(
+            soup.find("a")["href"],
+            "https://example.com/how-to-deploy",
+        )
+
+    def test_legacy_attachment_paths_are_downloaded_from_original_page_site(self):
+        storage = """
+        <p><strong>Original:</strong>
+          <a href="https://analog-ee.atlassian.net/spaces/EEKMS/pages/99/Guide">Guide</a>
+        </p>
+        <p><em>[attachment not copied: screen.png]</em>
+          <a href="../../../assets/99/screen.png">open the file</a>
+        </p>
+        """
+        references = {}
+
+        soup, _ = preprocess(
+            storage,
+            "99",
+            {},
+            {},
+            attachment_refs=references,
+            confluence_base="https://analog.atlassian.net/wiki",
+        )
+
+        self.assertIn(
+            (
+                "https://analog-ee.atlassian.net/wiki",
+                "99",
+                "screen.png",
+            ),
+            references,
+        )
+        self.assertIn(
+            "![screen.png](../assets/99/screen.png)",
+            to_markdown(soup),
+        )
+
+    def test_non_image_attachment_placeholder_remains_a_download_link(self):
+        markdown = to_markdown(
+            preprocess(
+                '<p><em>[attachment not copied: manual.pdf]</em> '
+                '<a href="../../../assets/99/manual.pdf">open the file</a></p>',
+                "99",
+                {},
+                {},
+            )[0]
+        )
+
+        self.assertIn("[manual.pdf](../assets/99/manual.pdf)", markdown)
+        self.assertNotIn("![manual.pdf]", markdown)
+
+    def test_unlisted_ri_attachment_uses_original_page_site(self):
+        storage = """
+        <p><strong>Original:</strong>
+          <a href="https://analog-ee.atlassian.net/spaces/EEKMS/pages/99/Guide">Guide</a>
+        </p>
+        <ac:image><ri:attachment ri:filename="diagram.png" /></ac:image>
+        """
+        references = {}
+
+        soup, _ = preprocess(
+            storage,
+            "99",
+            {},
+            {},
+            attachment_refs=references,
+            confluence_base="https://analog.atlassian.net/wiki",
+        )
+
+        self.assertEqual(
+            soup.find("img")["src"],
+            "../assets/99/diagram.png",
+        )
+        self.assertIn(
+            (
+                "https://analog-ee.atlassian.net/wiki",
+                "99",
+                "diagram.png",
+            ),
+            references,
+        )
+
     def test_external_space_attachments_are_queued_for_download(self):
         storage = """
         <img src="https://analog-ee.atlassian.net/wiki/download/attachments/109849119/etx%20screen.png?token=abc" />
