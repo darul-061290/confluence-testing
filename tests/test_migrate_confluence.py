@@ -700,6 +700,28 @@ class ConfluenceMigrationTests(unittest.TestCase):
             "wiki/download/attachments/222/diagram.png",
         )
 
+    def test_attachment_api_fallback_uses_attachment_id(self):
+        cf = Confluence("https://analog.atlassian.net/wiki", "user", "token")
+        response = Mock(
+            status_code=200,
+            json=Mock(
+                return_value={
+                    "results": [{"id": "987", "title": "diagram.png"}],
+                }
+            ),
+        )
+        cf.s.get = Mock(return_value=response)
+
+        url = cf.attachment_api_download_url(
+            "222", "diagram.png", "https://analog.atlassian.net/wiki"
+        )
+
+        self.assertEqual(
+            url,
+            "https://analog.atlassian.net/wiki/rest/api/content/222/"
+            "child/attachment/987/download",
+        )
+
     def test_space_pages_fetches_every_page_across_batches(self):
         batches = [
             [{"id": str(i)} for i in range(100)],

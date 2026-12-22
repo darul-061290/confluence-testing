@@ -226,6 +226,32 @@ class Confluence:
                 return out
             start += 100
 
+    def attachment_api_download_url(
+        self, pid: str, filename: str, site_base: str | None = None
+    ) -> str | None:
+        start = 0
+        while True:
+            path = f"/rest/api/content/{pid}/child/attachment"
+            if site_base:
+                path = f"{site_base.rstrip('/')}{path}"
+            try:
+                data = self.get(path, limit=100, start=start).json()
+            except requests.HTTPError as exc:
+                status = exc.response.status_code if exc.response is not None else None
+                if status in (404, 410):
+                    return None
+                raise
+            for attachment in data["results"]:
+                if safe_attachment_filename(attachment["title"]) == filename:
+                    return (
+                        f"{site_base.rstrip('/') if site_base else self.base}"
+                        f"/rest/api/content/{pid}/child/attachment/"
+                        f"{attachment['id']}/download"
+                    )
+            if len(data["results"]) < 100:
+                return None
+            start += 100
+
     def download(self, rel: str, dest: Path, site_base: str | None = None):
         if site_base and not rel.startswith("http"):
             relative = rel.lstrip("/")
@@ -1057,6 +1083,23 @@ def main():
                     status = (
                         fallback_exc.response.status_code
                         if fallback_exc.response is not None
+                        else None
+                    )
+                    if status not in (404, 410):
+                        raise
+            api_url = cf.attachment_api_download_url(page_id, dest.name, site_base)
+            if api_url and api_url not in (url, fallback_url):
+                try:
+                    cf.download(api_url, dest)
+                    print(
+                        f"Recovered attachment {dest.name} on {page_id} "
+                        "through the Confluence attachment API"
+                    )
+                    return True
+                except requests.HTTPError as api_exc:
+                    status = (
+                        api_exc.response.status_code
+                        if api_exc.response is not None
                         else None
                     )
                     if status not in (404, 410):
