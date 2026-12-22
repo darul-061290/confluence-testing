@@ -144,7 +144,7 @@ class Confluence:
         absolute = path.startswith("http")
         url = path if absolute else f"{self.base}{path}"
         r = self.s.get(url, **kwargs)
-        if r.status_code == 401:
+        if r.status_code in (401, 404):
             if absolute:
                 parts = urlsplit(url)
                 if not (

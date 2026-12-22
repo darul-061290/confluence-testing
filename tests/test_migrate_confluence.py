@@ -677,6 +677,29 @@ class ConfluenceMigrationTests(unittest.TestCase):
             "wiki/download/attachments/2/diagram.png?token=abc",
         )
 
+    def test_attachment_404_retries_through_tenant_gateway(self):
+        cf = Confluence("https://analog.atlassian.net/wiki", "user", "token")
+        not_found = Mock(status_code=404)
+        success = Mock(status_code=200)
+        cf.s.get = Mock(side_effect=[not_found, success])
+        tenant_info = Mock(
+            status_code=200,
+            json=Mock(return_value={"cloudId": "analog-cloud-id"}),
+        )
+
+        with patch("scripts.migrate_confluence.requests.get", return_value=tenant_info):
+            response = cf._request(
+                "https://analog.atlassian.net/wiki/download/attachments/222/diagram.png",
+                stream=True,
+            )
+
+        self.assertIs(response, success)
+        self.assertEqual(
+            cf.s.get.call_args_list[1].args[0],
+            "https://api.atlassian.com/ex/confluence/analog-cloud-id/"
+            "wiki/download/attachments/222/diagram.png",
+        )
+
     def test_space_pages_fetches_every_page_across_batches(self):
         batches = [
             [{"id": str(i)} for i in range(100)],
