@@ -10,6 +10,7 @@ from scripts.migrate_confluence import (
     assign_paths,
     build_nav,
     preprocess,
+    safe_attachment_filename,
     to_markdown,
 )
 
@@ -144,9 +145,9 @@ class ConfluenceMigrationTests(unittest.TestCase):
 
     def test_external_image_urls_use_matching_page_attachments(self):
         storage = """
-        <p><a href="https://analog.atlassian.net/wiki/download/attachments/2/capture.png">Image</a></p>
+        <p><a href="https://analog.atlassian.net/wiki/download/attachments/1/capture.png">Image</a></p>
         <ac:image>
-          <ri:url ri:value="https://analog.atlassian.net/wiki/download/attachments/2/capture.png" />
+          <ri:url ri:value="https://analog.atlassian.net/wiki/download/attachments/1/capture.png" />
         </ac:image>
         """
 
@@ -166,15 +167,42 @@ class ConfluenceMigrationTests(unittest.TestCase):
         <img src="/wiki/download/attachments/2/diagram.png" alt="Diagram" />
         """
 
+        refs = {}
         soup, files = preprocess(
             storage,
             "1",
             {"diagram.png": "/rest/api/content/1/child/attachment/2/download"},
             {},
+            attachment_refs=refs,
         )
 
-        self.assertEqual(soup.find("img")["src"], "../assets/1/diagram.png")
-        self.assertIn("diagram.png", files)
+        self.assertEqual(soup.find("img")["src"], "../assets/2/diagram.png")
+        self.assertEqual(files, {})
+        self.assertIn(("", "2", "diagram.png"), refs)
+
+    def test_resized_attachment_urls_use_the_original_filename(self):
+        storage = """
+        <img src="https://analog-ee.atlassian.net/wiki/download/attachments/2/resize/diagram.png" />
+        """
+
+        refs = {}
+        soup, _ = preprocess(
+            storage,
+            "1",
+            {},
+            {},
+            attachment_refs=refs,
+        )
+
+        self.assertEqual(soup.find("img")["src"], "../assets/2/diagram.png")
+        self.assertIn(
+            (
+                "https://analog-ee.atlassian.net/wiki",
+                "2",
+                "diagram.png",
+            ),
+            refs,
+        )
 
     def test_confluence_page_urls_use_page_ids(self):
         storage = """
@@ -231,10 +259,25 @@ class ConfluenceMigrationTests(unittest.TestCase):
         <p><a href="https://analog.atlassian.net/wiki/download/attachments/2/diagram.png">Diagram</a></p>
         """
 
-        soup, files = preprocess(storage, "1", {}, {})
+        refs = {}
+        soup, files = preprocess(
+            storage,
+            "1",
+            {},
+            {},
+            attachment_refs=refs,
+        )
 
         self.assertEqual(soup.find("a")["href"], "../assets/2/diagram.png")
-        self.assertIn("diagram.png", files)
+        self.assertEqual(files, {})
+        self.assertIn(
+            (
+                "https://analog.atlassian.net/wiki",
+                "2",
+                "diagram.png",
+            ),
+            refs,
+        )
 
     def test_unresolved_confluence_page_links_become_plain_text(self):
         storage = """
@@ -245,6 +288,56 @@ class ConfluenceMigrationTests(unittest.TestCase):
 
         self.assertIsNone(soup.find("a"))
         self.assertIn("External Topic", soup.get_text())
+
+    def test_external_space_attachments_are_queued_for_download(self):
+        storage = """
+        <img src="https://analog-ee.atlassian.net/wiki/download/attachments/109849119/etx%20screen.png?token=abc" />
+        """
+        references = {}
+
+        soup, _ = preprocess(
+            storage,
+            "1",
+            {},
+            {},
+            attachment_refs=references,
+            confluence_base="https://analog.atlassian.net/wiki",
+        )
+
+        self.assertEqual(
+            soup.find("img")["src"],
+            "../assets/109849119/etx%20screen.png",
+        )
+        self.assertEqual(
+            references[
+                (
+                    "https://analog-ee.atlassian.net/wiki",
+                    "109849119",
+                    "etx screen.png",
+                )
+            ],
+            "https://analog-ee.atlassian.net/wiki/download/attachments/"
+            "109849119/etx%20screen.png?token=abc",
+        )
+
+    def test_attachment_filenames_are_portable(self):
+        filename = safe_attachment_filename("screenshot?token=secret.png")
+
+        self.assertNotRegex(filename, r'[<>:"/\\|?*\x00-\x1f]')
+        self.assertTrue(filename.endswith(".png"))
+
+    def test_missing_local_fragments_get_targets(self):
+        markdown = to_markdown(
+            preprocess(
+                '<p><a href="#legacy-section">Jump</a></p><p>Content</p>',
+                "1",
+                {},
+                {},
+            )[0]
+        )
+
+        self.assertIn('<span id="legacy-section"></span>', markdown)
+        self.assertIn("[Jump](#legacy-section)", markdown)
 
     def test_service_now_images_match_uploaded_attachment_by_sys_id(self):
         storage = """
@@ -309,6 +402,29 @@ class ConfluenceMigrationTests(unittest.TestCase):
                          "https://example.atlassian.net/wiki/rest/api/content")
         self.assertEqual(cf.s.get.call_args_list[1].args[0],
                          "https://api.atlassian.com/ex/confluence/cloud-id/rest/api/content")
+
+    def test_external_wiki_download_uses_tenant_gateway_path(self):
+        cf = Confluence("https://example.atlassian.net/wiki", "user", "token")
+        unauthorized = Mock(status_code=401)
+        success = Mock(status_code=200)
+        cf.s.get = Mock(side_effect=[unauthorized, success])
+        tenant_info = Mock(
+            status_code=200,
+            json=Mock(return_value={"cloudId": "external-cloud-id"}),
+        )
+
+        with patch("scripts.migrate_confluence.requests.get", return_value=tenant_info):
+            response = cf._request(
+                "https://analog-ee.atlassian.net/wiki/download/attachments/2/diagram.png",
+                stream=True,
+            )
+
+        self.assertIs(response, success)
+        self.assertEqual(
+            cf.s.get.call_args_list[1].args[0],
+            "https://api.atlassian.com/ex/confluence/external-cloud-id/"
+            "download/attachments/2/diagram.png",
+        )
 
     def test_space_pages_fetches_every_page_across_batches(self):
         batches = [
