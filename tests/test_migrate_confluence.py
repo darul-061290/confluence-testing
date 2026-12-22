@@ -566,6 +566,16 @@ class ConfluenceMigrationTests(unittest.TestCase):
 
         self.assertNotRegex(filename, r'[<>:"/\\|?*\x00-\x1f]')
         self.assertTrue(filename.endswith(".png"))
+        self.assertLessEqual(len(filename.encode("utf-8")), 180)
+
+        long_suffix = safe_attachment_filename(
+            f"image_token={'a' * 160}.{'b' * 160}"
+        )
+        self.assertLessEqual(len(long_suffix.encode("utf-8")), 180)
+
+        unicode_name = safe_attachment_filename(f"{'📷' * 70}.png")
+        self.assertLessEqual(len(unicode_name.encode("utf-8")), 180)
+        self.assertTrue(unicode_name.endswith(".png"))
 
     def test_missing_local_fragments_get_targets(self):
         markdown = to_markdown(

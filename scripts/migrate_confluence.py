@@ -59,10 +59,16 @@ def safe_attachment_filename(filename: str) -> str:
         filename = "attachment"
     if filename.split(".", 1)[0].upper() in WINDOWS_RESERVED_NAMES:
         filename = f"_{filename}"
-    if len(filename) > 180:
+    if len(filename.encode("utf-8")) > 180:
         suffix = Path(filename).suffix
+        if len(suffix.encode("utf-8")) > 32:
+            suffix = ""
         digest = hashlib.sha256(filename.encode("utf-8")).hexdigest()[:10]
-        filename = f"{filename[: 165 - len(suffix)]}-{digest}{suffix}"
+        stem = filename[: -len(suffix)] if suffix else filename
+        prefix_limit = 180 - len(suffix.encode("utf-8")) - len(digest) - 1
+        while stem and len(stem.encode("utf-8")) > prefix_limit:
+            stem = stem[:-1]
+        filename = f"{stem}-{digest}{suffix}"
     return filename
 
 
