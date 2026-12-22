@@ -28,6 +28,8 @@ jobs:
           python-version: "3.12"
           cache: pip
       - run: pip install -r requirements.txt
+      - name: Run migration tests
+        run: python -m unittest discover -s tests -v
       - name: Sync Confluence documentation
         id: confluence_sync
         run: |
@@ -74,6 +76,8 @@ jobs:
         env:
           NO_MKDOCS_2_WARNING: "1"
       - uses: actions/configure-pages@v5
+        with:
+          enablement: true
       - uses: actions/upload-pages-artifact@v3
         with:
           path: site
