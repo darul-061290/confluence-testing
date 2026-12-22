@@ -10,6 +10,7 @@ from scripts.migrate_confluence import (
     assign_paths,
     build_nav,
     preprocess,
+    rewrite_failed_attachment_links,
     safe_attachment_filename,
     to_markdown,
 )
@@ -576,6 +577,28 @@ class ConfluenceMigrationTests(unittest.TestCase):
         unicode_name = safe_attachment_filename(f"{'📷' * 70}.png")
         self.assertLessEqual(len(unicode_name.encode("utf-8")), 180)
         self.assertTrue(unicode_name.endswith(".png"))
+
+    def test_unavailable_images_keep_the_confluence_image_url(self):
+        markdown = "![screenshot](../../assets/123/screenshot%20one.png)"
+        failures = [
+            {
+                "page_id": "123",
+                "filename": "screenshot one.png",
+                "source_url": (
+                    "https://analog.atlassian.net/wiki/download/attachments/"
+                    "123/screenshot%20one.png"
+                ),
+                "status": "404",
+            }
+        ]
+
+        rewritten = rewrite_failed_attachment_links(markdown, failures)
+
+        self.assertEqual(
+            rewritten,
+            "![screenshot](https://analog.atlassian.net/wiki/download/attachments/"
+            "123/screenshot%20one.png)",
+        )
 
     def test_missing_local_fragments_get_targets(self):
         markdown = to_markdown(

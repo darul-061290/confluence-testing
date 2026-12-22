@@ -72,6 +72,32 @@ def safe_attachment_filename(filename: str) -> str:
     return filename
 
 
+def absolute_attachment_url(url: str, site_base: str) -> str:
+    if urlsplit(url).scheme:
+        return url
+    relative = url.lstrip("/")
+    if site_base.rstrip("/").endswith("/wiki") and relative.startswith("wiki/"):
+        relative = relative[5:]
+    return f"{site_base.rstrip('/')}/{relative}"
+
+
+def rewrite_failed_attachment_links(
+    markdown: str, failures: list[dict[str, str]]
+) -> str:
+    for failure in failures:
+        source_url = failure.get("source_url", "")
+        if not source_url:
+            continue
+        local_path = re.compile(
+            r"(?:\.\./)*assets/"
+            + re.escape(failure["page_id"])
+            + "/"
+            + re.escape(quote(failure["filename"], safe=""))
+        )
+        markdown = local_path.sub(source_url, markdown)
+    return markdown
+
+
 def confluence_page_id(parts) -> str | None:
     page_id = parse_qs(parts.query).get("pageId", [None])[0]
     if page_id:
@@ -262,10 +288,7 @@ class Confluence:
 
     def download(self, rel: str, dest: Path, site_base: str | None = None):
         if site_base and not rel.startswith("http"):
-            relative = rel.lstrip("/")
-            if site_base.rstrip("/").endswith("/wiki") and relative.startswith("wiki/"):
-                relative = relative[5:]
-            rel = f"{site_base.rstrip('/')}/{relative}"
+            rel = absolute_attachment_url(rel, site_base)
         r = self._request(rel, timeout=120, stream=True)
         dest.parent.mkdir(parents=True, exist_ok=True)
         with open(dest, "wb") as f:
@@ -1114,7 +1137,10 @@ def main():
                         raise
             print(f"WARNING: Skipped unavailable attachment {dest.name} on {page_id}: HTTP {status}")
             failed_attachments.append({"page_id": page_id, "filename": dest.name,
-                                       "source_url": url, "status": str(status)})
+                                       "source_url": absolute_attachment_url(
+                                           url, site_base or cf.base
+                                       ),
+                                       "status": str(status)})
             return False
     for n in nodes:
         atts = cf.attachments(n["id"])
@@ -1166,6 +1192,7 @@ def main():
         md = to_markdown(soup)
         depth = n["path"].count("/") - 1
         md = md.replace("../assets/", "../" * depth + "assets/") if depth else md.replace("../assets/", "assets/")
+        md = rewrite_failed_attachment_links(md, failed_attachments)
         out = docs / n["path"]
         out.parent.mkdir(parents=True, exist_ok=True)
         out.write_text(f"# {n['title']}\n\n{md}", encoding="utf-8")
