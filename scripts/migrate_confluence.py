@@ -290,7 +290,7 @@ def preprocess(
         None,
     )
 
-    def find_original_site_base() -> str:
+    def find_original_site_base() -> tuple[str, bool]:
         fallback = None
         for link in soup.find_all("a", href=True):
             parts = urlsplit(link["href"])
@@ -300,12 +300,12 @@ def preprocess(
             page_id = confluence_page_id(parts)
             parent_text = link.parent.get_text(" ", strip=True) if link.parent else ""
             if page_id == pid or re.search(r"\boriginal\b", parent_text, re.I):
-                return confluence_site_base(parts)
+                return confluence_site_base(parts), True
             if fallback is None and is_confluence_page_url(parts):
                 fallback = confluence_site_base(parts)
-        return fallback or (confluence_base or "")
+        return fallback or (confluence_base or ""), False
 
-    source_site_base = find_original_site_base()
+    source_site_base, source_site_is_explicit = find_original_site_base()
 
     def resolve_service_now_url(url: str) -> str:
         if (
@@ -365,8 +365,20 @@ def preprocess(
                 if is_trusted_confluence_host(parts.hostname)
                 else (confluence_base or "")
             )
+            source_url = url
+            if (
+                (parts.hostname or "").casefold() == "confluence.analog.com"
+                and source_site_is_explicit
+                and (urlsplit(source_site_base).hostname or "").casefold()
+                != (parts.hostname or "").casefold()
+            ):
+                site_base = source_site_base
+                source_url = (
+                    f"{site_base.rstrip('/')}/download/attachments/"
+                    f"{attachment_page_id}/{quote(attachment_filename, safe='')}"
+                )
             safe_name = safe_attachment_filename(attachment_filename)
-            attachment_refs[(site_base, attachment_page_id, safe_name)] = url
+            attachment_refs[(site_base, attachment_page_id, safe_name)] = source_url
             return (
                 f"../assets/{attachment_page_id}/"
                 f"{quote(safe_name, safe='')}"

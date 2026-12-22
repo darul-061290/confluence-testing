@@ -462,6 +462,43 @@ class ConfluenceMigrationTests(unittest.TestCase):
             references,
         )
 
+    def test_inaccessible_legacy_attachment_host_uses_original_cloud_page(self):
+        storage = """
+        <p><strong>Original:</strong>
+          <a href="https://analog-ee.atlassian.net/spaces/EEKMS/pages/99/Guide">Guide</a>
+        </p>
+        <img src="https://confluence.analog.com/download/attachments/99/diagram.png" />
+        """
+        references = {}
+
+        soup, _ = preprocess(
+            storage,
+            "99",
+            {},
+            {},
+            attachment_refs=references,
+            confluence_base="https://analog.atlassian.net/wiki",
+        )
+
+        self.assertIn(
+            (
+                "https://analog-ee.atlassian.net/wiki",
+                "99",
+                "diagram.png",
+            ),
+            references,
+        )
+        self.assertEqual(
+            references[
+                (
+                    "https://analog-ee.atlassian.net/wiki",
+                    "99",
+                    "diagram.png",
+                )
+            ],
+            "https://analog-ee.atlassian.net/wiki/download/attachments/99/diagram.png",
+        )
+
     def test_legacy_confluence_page_links_become_plain_text(self):
         storage = """
         <p><a href="https://confluence.analog.com/display/OTHER/Old+Topic">Old Topic</a></p>
