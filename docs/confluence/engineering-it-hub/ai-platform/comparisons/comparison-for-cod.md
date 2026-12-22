@@ -1,36 +1,12 @@
 # Comparison for Code Assist tools
 
-**Original:** [https://analog.atlassian.net/wiki/spaces/CLOUDINFRA/pages/163156195/Comparison+for+Code+Assist+tools](comparison-for-cod.md)
-
-<span id="source-system"></span><span id="confluence"></span>
-
-|  |  |
-| --- | --- |
-| Source system | Confluence |
-| Source page ID | 1788503236 |
-| Space | CLOUDINFRA |
-| Created | 2026-04-29T12:02:40.803-04:00 |
-| Created by | Kieran Horan |
-| Last updated | 2026-04-29T12:11:31.577-04:00 |
-| Last updated by | Kieran Horan |
-| Version | 1 |
-| Placed under | AI |
-| Copied at | 2026-10-07T11:43:02 |
-
-*This page is a read-only copy. Edits belong on the original.*
+<details class="confluence-expand"><summary>Source metadata</summary><p><strong>Original:</strong> <a href="comparison-for-cod.md">https://analog.atlassian.net/wiki/spaces/CLOUDINFRA/pages/163156195/Comparison+for+Code+Assist+tools</a></p><span id="source-system"></span><span id="confluence"></span><table><tbody><tr><th>Source system</th><td>Confluence</td></tr><tr><th>Source page ID</th><td>1788503236</td></tr><tr><th>Space</th><td>CLOUDINFRA</td></tr><tr><th>Created</th><td>2026-04-29T12:02:40.803-04:00</td></tr><tr><th>Created by</th><td>Kieran Horan</td></tr><tr><th>Last updated</th><td>2026-04-29T12:11:31.577-04:00</td></tr><tr><th>Last updated by</th><td>Kieran Horan</td></tr><tr><th>Version</th><td>1</td></tr><tr><th>Placed under</th><td>AI</td></tr><tr><th>Copied at</th><td>2026-10-07T11:43:02</td></tr></tbody></table><p><em>This page is a read-only copy. Edits belong on the original.</em></p></details>
 
 ## 1. Overview
 
 <span id="item"></span><span id="claude-code-anthropic-enterprise"></span><span id="gemini-code-assist-google-enterprise"></span>
 
-| Item | Claude Code (Anthropic – Enterprise) | Gemini Code Assist (Google – Enterprise) |
-| --- | --- | --- |
-| Vendor | Anthropic | Google |
-| Product | Claude Code | Gemini Code Assist |
-| Edition | Enterprise | Enterprise |
-| Primary Delivery | IDE plugin + CLI | IDE plugin + Cloud tooling |
-| Target Users | Software engineers, platform engineers | Software engineers, cloud developers |
-| Typical Use Cases | General software development, refactoring, testing | Software development, Google Cloud‑centric workflows |
+<table><tbody><tr><th>Item</th><th>Claude Code (Anthropic – Enterprise)</th><th>Gemini Code Assist (Google – Enterprise)</th></tr><tr><td>Vendor</td><td>Anthropic</td><td>Google</td></tr><tr><td>Product</td><td>Claude Code</td><td>Gemini Code Assist</td></tr><tr><td>Edition</td><td>Enterprise</td><td>Enterprise</td></tr><tr><td>Primary Delivery</td><td>IDE plugin + CLI</td><td>IDE plugin + Cloud tooling</td></tr><tr><td>Target Users</td><td>Software engineers, platform engineers</td><td>Software engineers, cloud developers</td></tr><tr><td>Typical Use Cases</td><td>General software development, refactoring, testing</td><td>Software development, Google Cloud‑centric workflows</td></tr></tbody></table>
 
 ---
 
@@ -52,14 +28,7 @@ Gemini Code Assist is a first‑party Google Cloud product tightly integrated wi
 
 <span id="capability"></span><span id="claude-code"></span><span id="gemini-code-assist"></span>
 
-| Capability | Claude Code | Gemini Code Assist |
-| --- | --- | --- |
-| VS Code | ✅ | ✅ |
-| JetBrains IDEs | ✅ | ✅ |
-| Android Studio | ❌ | ✅ |
-| Browser / Cloud IDE | ❌ | ✅ (Cloud Shell / Workstations) |
-| CLI / Terminal | ✅ (Claude Code CLI) | ✅ (Gemini CLI – separate install) |
-| Remote Dev / Containers | ✅ | ✅ |
+<table><tbody><tr><th>Capability</th><th>Claude Code</th><th>Gemini Code Assist</th></tr><tr><td>VS Code</td><td>✅</td><td>✅</td></tr><tr><td>JetBrains IDEs</td><td>✅</td><td>✅</td></tr><tr><td>Android Studio</td><td>❌</td><td>✅</td></tr><tr><td>Browser / Cloud IDE</td><td>❌</td><td>✅ (Cloud Shell / Workstations)</td></tr><tr><td>CLI / Terminal</td><td>✅ (Claude Code CLI)</td><td>✅ (Gemini CLI – separate install)</td></tr><tr><td>Remote Dev / Containers</td><td>✅</td><td>✅</td></tr></tbody></table>
 
 ---
 
@@ -67,16 +36,7 @@ Gemini Code Assist is a first‑party Google Cloud product tightly integrated wi
 
 <span id="feature"></span><span id="claude-code"></span><span id="gemini-code-assist"></span>
 
-| Feature | Claude Code | Gemini Code Assist |
-| --- | --- | --- |
-| Inline Code Completion | ✅ | ✅ |
-| Chat (Context‑aware) | ✅ | ✅ |
-| Code Generation | ✅ | ✅ |
-| Explain / Refactor | ✅ | ✅ |
-| Test Generation | ✅ | ✅ |
-| Diff Review Before Apply | ✅ | ✅ |
-| Multi‑file Context | ✅ | ✅ |
-| Repository‑aware Responses | ✅ | ✅ |
+<table><tbody><tr><th>Feature</th><th>Claude Code</th><th>Gemini Code Assist</th></tr><tr><td>Inline Code Completion</td><td>✅</td><td>✅</td></tr><tr><td>Chat (Context‑aware)</td><td>✅</td><td>✅</td></tr><tr><td>Code Generation</td><td>✅</td><td>✅</td></tr><tr><td>Explain / Refactor</td><td>✅</td><td>✅</td></tr><tr><td>Test Generation</td><td>✅</td><td>✅</td></tr><tr><td>Diff Review Before Apply</td><td>✅</td><td>✅</td></tr><tr><td>Multi‑file Context</td><td>✅</td><td>✅</td></tr><tr><td>Repository‑aware Responses</td><td>✅</td><td>✅</td></tr></tbody></table>
 
 **Notes:**
 
@@ -91,13 +51,7 @@ Gemini Code Assist is a first‑party Google Cloud product tightly integrated wi
 
 <span id="aspect"></span><span id="claude-code"></span><span id="gemini-code-assist"></span>
 
-| Aspect | Claude Code | Gemini Code Assist |
-| --- | --- | --- |
-| Primary Models | Claude family (e.g., Claude 3.x / 4.x\*) | Gemini family (e.g., Gemini 1.5 / 2.x\*) |
-| Multi‑model Support | ✅ (configuration dependent) | ❌ (Gemini only) |
-| Bring‑Your‑Own‑Model | ✅ (architecture dependent) | ❌ |
-| User‑selectable Models | ✅ (policy dependent) | ❌ |
-| Approx. Context Window | Large | Large |
+<table><tbody><tr><th>Aspect</th><th>Claude Code</th><th>Gemini Code Assist</th></tr><tr><td>Primary Models</td><td>Claude family (e.g., Claude 3.x / 4.x*)</td><td>Gemini family (e.g., Gemini 1.5 / 2.x*)</td></tr><tr><td>Multi‑model Support</td><td>✅ (configuration dependent)</td><td>❌ (Gemini only)</td></tr><tr><td>Bring‑Your‑Own‑Model</td><td>✅ (architecture dependent)</td><td>❌</td></tr><tr><td>User‑selectable Models</td><td>✅ (policy dependent)</td><td>❌</td></tr><tr><td>Approx. Context Window</td><td>Large</td><td>Large</td></tr></tbody></table>
 
 \* Specific model versions depend on vendor roadmap and enterprise contract.
 
@@ -107,13 +61,7 @@ Gemini Code Assist is a first‑party Google Cloud product tightly integrated wi
 
 <span id="aspect"></span><span id="claude-code"></span><span id="gemini-code-assist"></span>
 
-| Aspect | Claude Code | Gemini Code Assist |
-| --- | --- | --- |
-| Public Code Training | Yes | Yes |
-| Vendor Proprietary Data | Yes | Yes |
-| Customer Private Code Usage | Configurable | Configurable (Code Customization) |
-| Data Used for Model Training | No (Enterprise) | No (Enterprise) |
-| Citations in Responses | Supported | Supported |
+<table><tbody><tr><th>Aspect</th><th>Claude Code</th><th>Gemini Code Assist</th></tr><tr><td>Public Code Training</td><td>Yes</td><td>Yes</td></tr><tr><td>Vendor Proprietary Data</td><td>Yes</td><td>Yes</td></tr><tr><td>Customer Private Code Usage</td><td>Configurable</td><td>Configurable (Code Customization)</td></tr><tr><td>Data Used for Model Training</td><td>No (Enterprise)</td><td>No (Enterprise)</td></tr><tr><td>Citations in Responses</td><td>Supported</td><td>Supported</td></tr></tbody></table>
 
 ---
 
@@ -123,13 +71,7 @@ Gemini Code Assist is a first‑party Google Cloud product tightly integrated wi
 
 <span id="capability"></span><span id="claude-code"></span><span id="gemini-code-assist"></span>
 
-| Capability | Claude Code | Gemini Code Assist |
-| --- | --- | --- |
-| Central Admin Console | ✅ | ✅ |
-| SSO (Enterprise IdP) | ✅ | ✅ |
-| SCIM / Automated Provisioning | ✅ | ✅ |
-| Role‑based Access Control | ✅ | ✅ |
-| Project / Workspace Scoping | ✅ | ✅ (via GCP projects) |
+<table><tbody><tr><th>Capability</th><th>Claude Code</th><th>Gemini Code Assist</th></tr><tr><td>Central Admin Console</td><td>✅</td><td>✅</td></tr><tr><td>SSO (Enterprise IdP)</td><td>✅</td><td>✅</td></tr><tr><td>SCIM / Automated Provisioning</td><td>✅</td><td>✅</td></tr><tr><td>Role‑based Access Control</td><td>✅</td><td>✅</td></tr><tr><td>Project / Workspace Scoping</td><td>✅</td><td>✅ (via GCP projects)</td></tr></tbody></table>
 
 ---
 
@@ -137,13 +79,7 @@ Gemini Code Assist is a first‑party Google Cloud product tightly integrated wi
 
 <span id="capability"></span><span id="claude-code"></span><span id="gemini-code-assist"></span>
 
-| Capability | Claude Code | Gemini Code Assist |
-| --- | --- | --- |
-| Org‑wide Policies | ✅ | ✅ |
-| Feature Enable / Disable | ✅ | ✅ |
-| Model / Capability Restrictions | ✅ | ❌ |
-| Managed Settings Files | ✅ | ✅ |
-| Network / Proxy Controls | ✅ | ✅ |
+<table><tbody><tr><th>Capability</th><th>Claude Code</th><th>Gemini Code Assist</th></tr><tr><td>Org‑wide Policies</td><td>✅</td><td>✅</td></tr><tr><td>Feature Enable / Disable</td><td>✅</td><td>✅</td></tr><tr><td>Model / Capability Restrictions</td><td>✅</td><td>❌</td></tr><tr><td>Managed Settings Files</td><td>✅</td><td>✅</td></tr><tr><td>Network / Proxy Controls</td><td>✅</td><td>✅</td></tr></tbody></table>
 
 ---
 
@@ -153,13 +89,7 @@ Gemini Code Assist is a first‑party Google Cloud product tightly integrated wi
 
 <span id="aspect"></span><span id="claude-code"></span><span id="gemini-code-assist"></span>
 
-| Aspect | Claude Code | Gemini Code Assist |
-| --- | --- | --- |
-| Code / Prompt Sent to Vendor | Yes | Yes |
-| Training on Customer Data | No (Enterprise) | No (Enterprise) |
-| Data Retention Controls | Contract‑based | Contract‑based |
-| Tenant Isolation | Yes | Yes |
-| Regional Processing Options | Limited | Yes |
+<table><tbody><tr><th>Aspect</th><th>Claude Code</th><th>Gemini Code Assist</th></tr><tr><td>Code / Prompt Sent to Vendor</td><td>Yes</td><td>Yes</td></tr><tr><td>Training on Customer Data</td><td>No (Enterprise)</td><td>No (Enterprise)</td></tr><tr><td>Data Retention Controls</td><td>Contract‑based</td><td>Contract‑based</td></tr><tr><td>Tenant Isolation</td><td>Yes</td><td>Yes</td></tr><tr><td>Regional Processing Options</td><td>Limited</td><td>Yes</td></tr></tbody></table>
 
 ---
 
@@ -167,13 +97,7 @@ Gemini Code Assist is a first‑party Google Cloud product tightly integrated wi
 
 <span id="area"></span><span id="claude-code"></span><span id="gemini-code-assist"></span>
 
-| Area | Claude Code | Gemini Code Assist |
-| --- | --- | --- |
-| SOC 2 | ✅ | ✅ |
-| ISO 27001 | ✅ | ✅ |
-| GDPR Alignment | ✅ | ✅ |
-| Enterprise DPA | ✅ | ✅ |
-| ARB / Legal Review | Required | Required |
+<table><tbody><tr><th>Area</th><th>Claude Code</th><th>Gemini Code Assist</th></tr><tr><td>SOC 2</td><td>✅</td><td>✅</td></tr><tr><td>ISO 27001</td><td>✅</td><td>✅</td></tr><tr><td>GDPR Alignment</td><td>✅</td><td>✅</td></tr><tr><td>Enterprise DPA</td><td>✅</td><td>✅</td></tr><tr><td>ARB / Legal Review</td><td>Required</td><td>Required</td></tr></tbody></table>
 
 ---
 
@@ -183,12 +107,7 @@ Gemini Code Assist is a first‑party Google Cloud product tightly integrated wi
 
 <span id="aspect"></span><span id="claude-code"></span><span id="gemini-code-assist"></span>
 
-| Aspect | Claude Code | Gemini Code Assist |
-| --- | --- | --- |
-| Pricing Model | Per‑user / Contractual | Per‑user |
-| Usage‑based Pricing | Possible | Limited |
-| Minimum Commit | Contract dependent | Contract dependent |
-| Trial Availability | Possible | Possible |
+<table><tbody><tr><th>Aspect</th><th>Claude Code</th><th>Gemini Code Assist</th></tr><tr><td>Pricing Model</td><td>Per‑user / Contractual</td><td>Per‑user</td></tr><tr><td>Usage‑based Pricing</td><td>Possible</td><td>Limited</td></tr><tr><td>Minimum Commit</td><td>Contract dependent</td><td>Contract dependent</td></tr><tr><td>Trial Availability</td><td>Possible</td><td>Possible</td></tr></tbody></table>
 
 ---
 
@@ -196,13 +115,7 @@ Gemini Code Assist is a first‑party Google Cloud product tightly integrated wi
 
 <span id="capability"></span><span id="claude-code"></span><span id="gemini-code-assist"></span>
 
-| Capability | Claude Code | Gemini Code Assist |
-| --- | --- | --- |
-| Usage Metrics | ✅ | ✅ |
-| Per‑User Visibility | ✅ | ✅ |
-| Budget Alerts | ✅ | ✅ |
-| Central Reporting | ✅ | ✅ |
-| Chargeback Support | ✅ | ✅ (via GCP billing) |
+<table><tbody><tr><th>Capability</th><th>Claude Code</th><th>Gemini Code Assist</th></tr><tr><td>Usage Metrics</td><td>✅</td><td>✅</td></tr><tr><td>Per‑User Visibility</td><td>✅</td><td>✅</td></tr><tr><td>Budget Alerts</td><td>✅</td><td>✅</td></tr><tr><td>Central Reporting</td><td>✅</td><td>✅</td></tr><tr><td>Chargeback Support</td><td>✅</td><td>✅ (via GCP billing)</td></tr></tbody></table>
 
 ---
 
@@ -210,13 +123,7 @@ Gemini Code Assist is a first‑party Google Cloud product tightly integrated wi
 
 <span id="area"></span><span id="claude-code"></span><span id="gemini-code-assist"></span>
 
-| Area | Claude Code | Gemini Code Assist |
-| --- | --- | --- |
-| GitHub / GitLab | ✅ | ✅ |
-| CI/CD Awareness | Limited | Limited |
-| API Access | ✅ | ✅ |
-| Gateway / Proxy Integration | ✅ | ❌ |
-| Cloud Platform Alignment | Cloud‑agnostic | Google Cloud‑centric |
+<table><tbody><tr><th>Area</th><th>Claude Code</th><th>Gemini Code Assist</th></tr><tr><td>GitHub / GitLab</td><td>✅</td><td>✅</td></tr><tr><td>CI/CD Awareness</td><td>Limited</td><td>Limited</td></tr><tr><td>API Access</td><td>✅</td><td>✅</td></tr><tr><td>Gateway / Proxy Integration</td><td>✅</td><td>❌</td></tr><tr><td>Cloud Platform Alignment</td><td>Cloud‑agnostic</td><td>Google Cloud‑centric</td></tr></tbody></table>
 
 ---
 
@@ -240,12 +147,7 @@ Gemini Code Assist is a first‑party Google Cloud product tightly integrated wi
 
 <span id="area"></span><span id="claude-code"></span><span id="gemini-code-assist"></span>
 
-| Area | Claude Code | Gemini Code Assist |
-| --- | --- | --- |
-| Enterprise Fit | TBD | TBD |
-| Security Fit | TBD | TBD |
-| Cost Predictability | TBD | TBD |
-| Developer Acceptance | TBD | TBD |
+<table><tbody><tr><th>Area</th><th>Claude Code</th><th>Gemini Code Assist</th></tr><tr><td>Enterprise Fit</td><td>TBD</td><td>TBD</td></tr><tr><td>Security Fit</td><td>TBD</td><td>TBD</td></tr><tr><td>Cost Predictability</td><td>TBD</td><td>TBD</td></tr><tr><td>Developer Acceptance</td><td>TBD</td><td>TBD</td></tr></tbody></table>
 
 **Final Recommendation:**  
 `<To be determined after pilot / risk review>`

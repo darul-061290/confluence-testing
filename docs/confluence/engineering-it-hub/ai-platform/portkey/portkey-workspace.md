@@ -1,23 +1,6 @@
 # Portkey Workspace Guide
 
-**Original:** [https://analog.atlassian.net/wiki/spaces/CLOUDINFRA/pages/163152175/Portkey+Workspace+Guide](portkey-workspace.md)
-
-<span id="source-system"></span><span id="confluence"></span>
-
-|  |  |
-| --- | --- |
-| **Source system** | Confluence |
-| **Source page ID** | 1731019396 |
-| **Space** | CLOUDINFRA |
-| **Created** | 2026-03-11T05:19:29.883-04:00 |
-| **Created by** | Conor Hayes |
-| **Last updated** | 2026-06-05T11:04:12.600-04:00 |
-| **Last updated by** | Conor Hayes |
-| **Version** | 8 |
-| **Placed under** | AI |
-| **Copied at** | 2026-10-07T11:43:02 |
-
-*This page is a read-only copy. Edits belong on the original.*
+<details class="confluence-expand"><summary>Source metadata</summary><p local-id="978ce7eafaa0"><strong>Original:</strong> <a href="portkey-workspace.md">https://analog.atlassian.net/wiki/spaces/CLOUDINFRA/pages/163152175/Portkey+Workspace+Guide</a></p><span id="source-system"></span><span id="confluence"></span><table ac:local-id="54aec21096b3" data-layout="align-start"><tbody><tr ac:local-id="e6d1d8eb9d54"><th ac:local-id="b48d9831a381"><p local-id="5f8206f08bc3"><strong>Source system</strong></p></th><td ac:local-id="02878a77fc81"><p local-id="9b69f52d836b">Confluence</p></td></tr><tr ac:local-id="01005644d512"><th ac:local-id="c64d6137681e"><p local-id="5144f86d8732"><strong>Source page ID</strong></p></th><td ac:local-id="995edeaf37ba"><p local-id="1436d7b4c7e0">1731019396</p></td></tr><tr ac:local-id="fbc3385d9a12"><th ac:local-id="6dd2445de7b8"><p local-id="846d610525b0"><strong>Space</strong></p></th><td ac:local-id="3e69cbcf84e9"><p local-id="3227876550b7">CLOUDINFRA</p></td></tr><tr ac:local-id="62de504290ad"><th ac:local-id="1ab1dfcbfb65"><p local-id="8af6b2e57c0a"><strong>Created</strong></p></th><td ac:local-id="fc04d6ce9d5e"><p local-id="1707cf2f4d07">2026-03-11T05:19:29.883-04:00</p></td></tr><tr ac:local-id="632c5448c65e"><th ac:local-id="71d6d1bc779a"><p local-id="887fb93a886c"><strong>Created by</strong></p></th><td ac:local-id="5cb7bf6f83e0"><p local-id="4f5a715da7ab">Conor Hayes</p></td></tr><tr ac:local-id="bcf7064794be"><th ac:local-id="1054e5ed859f"><p local-id="dc0cc4a6887f"><strong>Last updated</strong></p></th><td ac:local-id="9bb1e48a47bc"><p local-id="f6caa3758093">2026-06-05T11:04:12.600-04:00</p></td></tr><tr ac:local-id="359b49599413"><th ac:local-id="5f907fcbe4d9"><p local-id="ddebb0315b89"><strong>Last updated by</strong></p></th><td ac:local-id="ad09d9261458"><p local-id="f406525b5c77">Conor Hayes</p></td></tr><tr ac:local-id="ec8f8f93ccd9"><th ac:local-id="6e262b5ecaf9"><p local-id="6ba1b5ae2e36"><strong>Version</strong></p></th><td ac:local-id="f003154a976f"><p local-id="f13003892dda">8</p></td></tr><tr ac:local-id="0ffc87245bad"><th ac:local-id="3a3b9b25a65b"><p local-id="776ff85999ee"><strong>Placed under</strong></p></th><td ac:local-id="4a38af26e8ea"><p local-id="fccdebc2e791">AI</p></td></tr><tr ac:local-id="699a54e08bcc"><th ac:local-id="30e2f572aa51"><p local-id="d89fd3753259"><strong>Copied at</strong></p></th><td ac:local-id="db0926137757"><p local-id="cbe5f492e06e">2026-10-07T11:43:02</p></td></tr></tbody></table><p local-id="bfd96547b298"><em>This page is a read-only copy. Edits belong on the original.</em></p></details>
 
 A Portkey workspace is intended for users who have trialed an application in the "Global" workspace and now need an expanded budget for their project or access to the full suite of tools provided by Portkey including:
 
@@ -38,7 +21,7 @@ Note: An ARB is required to be completed and approved as part of the form. Pleas
 
 Once you have a workspace created and are added to it you can login to [Portkey using the SSO option](https://app.portkey.ai/) and select your new workspace from the dropdown in the top left corner of the screen:
 
-*[attachment not copied: image-2026-3-11\_9-30-36.png]* [open the file](../../../assets/337281083/image-2026-3-11_9-30-36.png)
+![image-2026-3-11_9-30-36.png](../../../assets/163152175/image-2026-3-11_9-30-36.png)
 
 ![image-2026-3-11_9-30-36.png](../../../assets/337281083/image-2026-3-11_9-30-36.png)
 
@@ -46,7 +29,7 @@ Once you have a workspace created and are added to it you can login to [Portkey 
 
 To add a new user to Portkey you can select the "Members" tab and "Add Member":
 
-*[attachment not copied: image-2026-3-11\_9-34-7.png]* [open the file](../../../assets/337281083/image-2026-3-11_9-34-7.png)
+![image-2026-3-11_9-34-7.png](../../../assets/163152175/image-2026-3-11_9-34-7.png)
 
 ![image-2026-3-11_9-34-7.png](../../../assets/337281083/image-2026-3-11_9-34-7.png)
 
@@ -61,7 +44,7 @@ All API keys created should have appropriate metadata added to them, eg:
 
 ![image-2026-3-11_9-37-11.png](../../../assets/337281083/image-2026-3-11_9-37-11.png)
 
-*[attachment not copied: image-2026-3-11\_9-37-11.png]* [open the file](../../../assets/337281083/image-2026-3-11_9-37-11.png)
+![image-2026-3-11_9-37-11.png](../../../assets/163152175/image-2026-3-11_9-37-11.png)
 
 For a list of required metadata please see [Organization Guardrails](portkey-workspace.md).
 
@@ -71,7 +54,7 @@ If more than one key is required in a workspace it is recommended that all keys 
 
 The list of available models for your workspace can be viewed from the "Model Catalog" tab:
 
-*[attachment not copied: image-2026-3-11\_9-40-41.png]* [open the file](../../../assets/337281083/image-2026-3-11_9-40-41.png)
+![image-2026-3-11_9-40-41.png](../../../assets/163152175/image-2026-3-11_9-40-41.png)
 
 ![image-2026-3-11_9-40-41.png](../../../assets/337281083/image-2026-3-11_9-40-41.png)
 
@@ -105,7 +88,7 @@ All requests must contain a "\_user" and a "project" metadata key-value pair.
 
 This metadata can be attached to the API keys by updating the API keys metadata, eg:
 
-*[attachment not copied: image-2026-3-11\_9-50-51.png]* [open the file](../../../assets/337281083/image-2026-3-11_9-50-51.png)
+![image-2026-3-11_9-50-51.png](../../../assets/163152175/image-2026-3-11_9-50-51.png)
 
 ![image-2026-3-11_9-50-51.png](../../../assets/337281083/image-2026-3-11_9-50-51.png)
 

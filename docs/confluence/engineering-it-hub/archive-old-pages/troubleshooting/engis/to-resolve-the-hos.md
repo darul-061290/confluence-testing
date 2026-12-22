@@ -1,23 +1,6 @@
 # To resolve the host_key issue while ssh into the machine and the Display issue.
 
-**Original:** [https://analog.atlassian.net/wiki/spaces/ENGIS/pages/337020483/To+resolve+the+host\_key+issue+while+ssh+into+the+machine+and+the+Display+issue.](to-resolve-the-hos.md)
-
-<span id="source-system"></span><span id="confluence"></span>
-
-|  |  |
-| --- | --- |
-| Source system | Confluence |
-| Source page ID | 1316432416 |
-| Space | ENGIS |
-| Created | 2025-01-27T11:57:27.228-05:00 |
-| Created by | Nandha Kannan |
-| Last updated | 2025-07-14T09:04:07.551-04:00 |
-| Last updated by | Nandha Kannan |
-| Version | 2 |
-| Placed under | Engineering |
-| Copied at | 2026-10-07T11:43:02 |
-
-*This page is a read-only copy. Edits belong on the original.*
+<details class="confluence-expand"><summary>Source metadata</summary><p><strong>Original:</strong> <a href="to-resolve-the-hos.md">https://analog.atlassian.net/wiki/spaces/ENGIS/pages/337020483/To+resolve+the+host_key+issue+while+ssh+into+the+machine+and+the+Display+issue.</a></p><span id="source-system"></span><span id="confluence"></span><table><tbody><tr><th>Source system</th><td>Confluence</td></tr><tr><th>Source page ID</th><td>1316432416</td></tr><tr><th>Space</th><td>ENGIS</td></tr><tr><th>Created</th><td>2025-01-27T11:57:27.228-05:00</td></tr><tr><th>Created by</th><td>Nandha Kannan</td></tr><tr><th>Last updated</th><td>2025-07-14T09:04:07.551-04:00</td></tr><tr><th>Last updated by</th><td>Nandha Kannan</td></tr><tr><th>Version</th><td>2</td></tr><tr><th>Placed under</th><td>Engineering</td></tr><tr><th>Copied at</th><td>2026-10-07T11:43:02</td></tr></tbody></table><p><em>This page is a read-only copy. Edits belong on the original.</em></p></details>
 
 Hello Everyone,  
   
@@ -26,7 +9,7 @@ To resolve this issue we have created a certain steps:
   
  
 
-*[attachment not copied: Screenshot 2025-01-27 114555.png]* [open the file](../../../../assets/337020483/Screenshot%202025-01-27%20114555.png)
+![Screenshot 2025-01-27 114555.png](../../../../assets/337020483/Screenshot%202025-01-27%20114555.png)
 
   
   
@@ -39,7 +22,7 @@ Step 1 :
 2. Copy the ssh-rsa key line fully.   
   
 
-*[attachment not copied: Screenshot 2025-01-27 114711.png]* [open the file](../../../../assets/337020483/Screenshot%202025-01-27%20114711.png)
+![Screenshot 2025-01-27 114711.png](../../../../assets/337020483/Screenshot%202025-01-27%20114711.png)
 
   
   
@@ -55,7 +38,7 @@ Step 2 :
   
 Command : cat $USER/.ssh/known\_hosts |grep <FQDN(hostname of the target machine)>
 
-*[attachment not copied: image-2025-7-14\_18-31-1.png]* [open the file](../../../../assets/337020483/image-2025-7-14_18-31-1.png)
+![image-2025-7-14_18-31-1.png](../../../../assets/337020483/image-2025-7-14_18-31-1.png)
 
 Step 3: if you are able to complete this far.  
   

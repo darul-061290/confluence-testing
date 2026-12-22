@@ -1,41 +1,11 @@
 # What is the maximum amount of resources I can configure my VDI for? How much does it cost?
 
-**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109848803/What+is+the+maximum+amount+of+resources+I+can+configure+my+VDI+for+How+much+does+it+cost](what-is-the-maximu.md)
-
-<span id="source-system"></span><span id="confluence"></span>
-
-|  |  |
-| --- | --- |
-| Source system | Confluence |
-| Source page ID | 109848803 |
-| Space | EEKMS |
-| Created | 2024-08-02T10:03:37.185Z |
-| Created by | Sidhartha Mohanty |
-| Last updated | 2025-06-12T05:52:35.232Z |
-| Last updated by | Pragul Rajendran |
-| Version | 11 |
-| Placed under | Engineering |
-| Copied at | 2026-10-07T11:43:02 |
-| Labels | autovm, engineering-infrastructure, faq-article, user, eekms-kb-article |
-
-*This page is a read-only copy. Edits belong on the original.*
+<details class="confluence-expand"><summary>Source metadata</summary><p><strong>Original:</strong> <a href="what-is-the-maximu.md">https://analog-ee.atlassian.net/spaces/EEKMS/pages/109848803/What+is+the+maximum+amount+of+resources+I+can+configure+my+VDI+for+How+much+does+it+cost</a></p><span id="source-system"></span><span id="confluence"></span><table><tbody><tr><th>Source system</th><td>Confluence</td></tr><tr><th>Source page ID</th><td>109848803</td></tr><tr><th>Space</th><td>EEKMS</td></tr><tr><th>Created</th><td>2024-08-02T10:03:37.185Z</td></tr><tr><th>Created by</th><td>Sidhartha Mohanty</td></tr><tr><th>Last updated</th><td>2025-06-12T05:52:35.232Z</td></tr><tr><th>Last updated by</th><td>Pragul Rajendran</td></tr><tr><th>Version</th><td>11</td></tr><tr><th>Placed under</th><td>Engineering</td></tr><tr><th>Copied at</th><td>2026-10-07T11:43:02</td></tr><tr><th>Labels</th><td>autovm, engineering-infrastructure, faq-article, user, eekms-kb-article</td></tr></tbody></table><p><em>This page is a read-only copy. Edits belong on the original.</em></p></details>
 
 <span id="default-recommended"></span><span id="minimum"></span><span id="maximum"></span><span id="cost-per-additional-year"></span>
 
-|  | Default/Recommended | Minimum | Maximum | Cost per additional/year |
-| --- | --- | --- | --- | --- |
-| Cores | 6 | 2 | 8 | 2 cores for $200 |
-| RAM | 16GB | 6 | 64GB | 2 GB for $50 |
-| Total cost | $800/year | $0 | $2,200 |  |
+<table class="relative-table wrapped" style="width: 29.5026%;"><colgroup><col style="width: 7.83486%;"/><col style="width: 44.8478%;"/><col style="width: 17.5609%;"/><col style="width: 21.8836%;"/><col style="width: 7.83486%;"/></colgroup><tbody><tr><th scope="col"><br/></th><th scope="col">Default/Recommended</th><th scope="col">Minimum</th><th scope="col">Maximum</th><th scope="col">Cost per additional/year</th></tr><tr><td>Cores</td><td>6</td><td>2</td><td>8</td><td>2 cores for $200</td></tr><tr><td>RAM</td><td>16GB</td><td>6</td><td>64GB</td><td>2 GB for $50</td></tr><tr><td>Total cost</td><td>$800/year</td><td>$0</td><td>$2,200</td><td><br/></td></tr></tbody></table>
 
 <span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1214070"></span>
 
-|  |  |
-| --- | --- |
-| Audience | Who is this article intended for? Select from System Admin, User, or Support Agent. |
-| Document Type | What type of document is this?  Select from How-to article, Troubleshooting article, Informational Article, or FAQ. |
-| Related tool or process | Which tool or process is this article related to? Select from the list of options. |
-| UDE Function | Which UDE Functional area does this relate to? |
-| Author |  |
-| Contributors | *[contributors macro removed in this copy — reports on the copy, not the original]* |
-| Date updated | *[lastmodifieddate macro removed in this copy — reports on the copy, not the original]*   On this page  Related articles OPTIONAL: Use this section to list articles that are related to the current article based on the labels you select. Click on the Content by Label macro below to edit it. Update the Label field by typing in the label of your interest. To refine the search results, select Add a filter > Label to add additional labels.    *[contentbylabel macro removed in this copy — resolves against the new space]* |
+<table class="relative-table wrapped" style="width: 96.0936%;"><colgroup><col style="width: 26.3459%;"/><col style="width: 73.7038%;"/></colgroup><tbody><tr><th>Audience</th><td><div class="content-wrapper"><p><ac:placeholder>Who is this article intended for? Select from System Admin, User, or Support Agent.</ac:placeholder></p><p></p></div></td></tr><tr><th>Document Type</th><td><div class="content-wrapper"><p><ac:placeholder>What type of document is this?  Select from How-to article, Troubleshooting article, Informational Article, or FAQ.</ac:placeholder></p><p></p></div></td></tr><tr><th colspan="1">Related tool or process</th><td colspan="1"><div class="content-wrapper"><p><ac:placeholder>Which tool or process is this article related to? Select from the list of options.</ac:placeholder></p><p></p></div></td></tr><tr><th colspan="1">UDE Function</th><td colspan="1"><div class="content-wrapper"><p><ac:placeholder>Which UDE Functional area does this relate to?</ac:placeholder></p></div></td></tr><tr><th><div class="content-wrapper"><p>Author</p></div></th><td><div class="content-wrapper"><p></p></div></td></tr><tr><th colspan="1">Contributors</th><td colspan="1"><div class="content-wrapper"><p></p><p><em>[contributors macro removed in this copy — reports on the copy, not the original]</em></p><p></p></div></td></tr><tr><th>Date updated</th><td><div class="content-wrapper"><p></p><p><em>[lastmodifieddate macro removed in this copy — reports on the copy, not the original]</em></p><p class="auto-cursor-target"><br/></p><h3>On this page</h3><h3></h3><p class="auto-cursor-target"><br/></p><h3>Related articles</h3><p><ac:placeholder>OPTIONAL: Use this section to list articles that are related to the current article based on the labels you select. Click on the Content by Label macro below to edit it. Update the Label field by typing in the label of your interest. To refine the search results, select Add a filter &gt; Label to add additional labels.</ac:placeholder></p><p></p><p><em>[contentbylabel macro removed in this copy — resolves against the new space]</em></p><p></p><p class="auto-cursor-target"><br/></p><p></p></div></td></tr></tbody></table>

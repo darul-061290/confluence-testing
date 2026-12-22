@@ -1,24 +1,6 @@
 # How can I check the availability of licenses in ADI?
 
-**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109839055/How+can+I+check+the+availability+of+licenses+in+ADI](how-can-i-check-th.md)
-
-<span id="source-system"></span><span id="confluence"></span>
-
-|  |  |
-| --- | --- |
-| Source system | Confluence |
-| Source page ID | 109839055 |
-| Space | EEKMS |
-| Created | 2023-05-04T09:02:14.573Z |
-| Created by | Prarthana Ajith |
-| Last updated | 2024-05-27T10:50:56.155Z |
-| Last updated by | Poornauday Gurijala |
-| Version | 12 |
-| Placed under | Engineering |
-| Copied at | 2026-10-07T11:43:02 |
-| Labels | infrastructure, user, faq-article, engineering-infrastructure, eekms-kb-article |
-
-*This page is a read-only copy. Edits belong on the original.*
+<details class="confluence-expand"><summary>Source metadata</summary><p local-id="e4a4d722ebfd"><strong>Original:</strong> <a href="how-can-i-check-th.md">https://analog-ee.atlassian.net/spaces/EEKMS/pages/109839055/How+can+I+check+the+availability+of+licenses+in+ADI</a></p><span id="source-system"></span><span id="confluence"></span><table ac:local-id="eeb64b6988d4" data-layout="default"><tbody><tr ac:local-id="6760ed234ad8"><th ac:local-id="7b39d787640b"><p local-id="7841c4d8c70a">Source system</p></th><td ac:local-id="db00b4bc93d7"><p local-id="c5bcc4dddaa3">Confluence</p></td></tr><tr ac:local-id="4484b4275eee"><th ac:local-id="207f37f60829"><p local-id="16a448f7718d">Source page ID</p></th><td ac:local-id="0ffa14b6a1e4"><p local-id="29e927dc0243">109839055</p></td></tr><tr ac:local-id="c4aeabec66ec"><th ac:local-id="40b16525e43b"><p local-id="491c8f4cce5e">Space</p></th><td ac:local-id="b8b253a64bc5"><p local-id="08a049c38bf7">EEKMS</p></td></tr><tr ac:local-id="e826fc450ef4"><th ac:local-id="262c6f72a05d"><p local-id="6acf6fe810ba">Created</p></th><td ac:local-id="4fea6b9942ff"><p local-id="db4ac3db793c">2023-05-04T09:02:14.573Z</p></td></tr><tr ac:local-id="f0c4cb8d060c"><th ac:local-id="6cd91c8cb751"><p local-id="6b13fb2ecad8">Created by</p></th><td ac:local-id="7afdd469364d"><p local-id="687d50dddba3">Prarthana Ajith</p></td></tr><tr ac:local-id="c02e93b8107a"><th ac:local-id="e7eced2a0846"><p local-id="256db99bbf01">Last updated</p></th><td ac:local-id="c685056b6def"><p local-id="0f56625bafbb">2024-05-27T10:50:56.155Z</p></td></tr><tr ac:local-id="fc2fee705700"><th ac:local-id="174d74314f08"><p local-id="55749ad0ce18">Last updated by</p></th><td ac:local-id="4fca5d28440d"><p local-id="4e84e8333061">Poornauday Gurijala</p></td></tr><tr ac:local-id="641c6b429b96"><th ac:local-id="8081066f3e17"><p local-id="b5fc05966555">Version</p></th><td ac:local-id="cc771b37c99a"><p local-id="c346c9c63452">12</p></td></tr><tr ac:local-id="7ce1a8ed7902"><th ac:local-id="1f7d93c6f67d"><p local-id="87f929d44f23">Placed under</p></th><td ac:local-id="ba4e341648c8"><p local-id="c129e0517ab2">Engineering</p></td></tr><tr ac:local-id="72670a56b150"><th ac:local-id="c900a102bb23"><p local-id="aab85f3d3cbb">Copied at</p></th><td ac:local-id="5441098a7443"><p local-id="3d2ab6baf218">2026-10-07T11:43:02</p></td></tr><tr ac:local-id="8836191d9e89"><th ac:local-id="c33dc2e756bd"><p local-id="47a4b8ea7776">Labels</p></th><td ac:local-id="3e93e804eb01"><p local-id="d11925030c43">infrastructure, user, faq-article, engineering-infrastructure, eekms-kb-article</p></td></tr></tbody></table><p local-id="2dd8da7b4318"><em>This page is a read-only copy. Edits belong on the original.</em></p></details>
 
 ## Purpose:
 
@@ -35,12 +17,4 @@ Check license availability and historical license usage.
 
 <span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1082953"></span>
 
-|  |  |
-| --- | --- |
-| Audience | Who is this article intended for? Select from System Admin, User, or Support Agent. |
-| Document Type | What type of document is this?  Select from How-to article, Troubleshooting article, Informational Article, or FAQ. |
-| Related tool or process | Which tool or process is this article related to? Select from the list of options. |
-| UDE Function | Which UDE functional area does this relate to? |
-| Author |  |
-| Contributors | *[contributors macro removed in this copy — reports on the copy, not the original]* |
-| Date updated | *[lastmodifieddate macro removed in this copy — reports on the copy, not the original]* |
+<table ac:local-id="0e60ac2bc552" data-layout="full-width"><colgroup><col style="width: 163.0px;"/><col style="width: 455.0px;"/></colgroup><tbody><tr ac:local-id="cad7400e9f51"><th ac:local-id="4080ddf4ec6a"><p local-id="3d628a1f9470">Audience</p></th><td ac:local-id="71dc53c83b78"><p local-id="97a85f836c6e"><ac:placeholder ac:local-id="a741d1f5ca53">Who is this article intended for? Select from System Admin, User, or Support Agent.</ac:placeholder></p><p local-id="fd072b130972"></p></td></tr><tr ac:local-id="1f5b21cfb86b"><th ac:local-id="b0689ed871f6"><p local-id="51a281235ab3">Document Type</p></th><td ac:local-id="5243b3cf1e70"><p local-id="c5ff1ebf10b3"><ac:placeholder ac:local-id="2b9ea46dfb34">What type of document is this?  Select from How-to article, Troubleshooting article, Informational Article, or FAQ.</ac:placeholder></p><p local-id="90e049f0cd57"></p></td></tr><tr ac:local-id="fc1e7abe9216"><th ac:local-id="25405f0897f5"><p local-id="a623871879d8">Related tool or process</p></th><td ac:local-id="e6e1480a1c5f"><p local-id="5c53bfafe9c1"><ac:placeholder ac:local-id="7068b532bc03">Which tool or process is this article related to? Select from the list of options.</ac:placeholder></p><p local-id="dd62a6a05678"></p></td></tr><tr ac:local-id="04475ccc2e40"><th ac:local-id="e521949c612d"><p local-id="8cc9b36e6d6e">UDE Function</p></th><td ac:local-id="fc245a067d27"><p local-id="060194a83bc9"><ac:placeholder ac:local-id="afce9e748e78">Which UDE functional area does this relate to? </ac:placeholder></p><p local-id="ec6df1f922f3"></p></td></tr><tr ac:local-id="3d3830d9425a"><th ac:local-id="327852324379"><p local-id="92809e0d7f12">Author</p></th><td ac:local-id="e39f758e6bde"><p local-id="fbb4097f77fa"></p></td></tr><tr ac:local-id="abf899364086"><th ac:local-id="684e5ed670b3"><p local-id="973745cc55e4">Contributors</p></th><td ac:local-id="058bee0d4a94"><p local-id="cd247b7fe2c0"></p><p local-id="4d8b9b13a413"><em>[contributors macro removed in this copy — reports on the copy, not the original]</em></p><p local-id="7f17c5696062"></p></td></tr><tr ac:local-id="7b5408ea62c8"><th ac:local-id="6317c6c8d957"><p local-id="eb7f0336569c">Date updated</p></th><td ac:local-id="7a1d9047a4c6"><p local-id="a06fe12fdda6"></p><p local-id="ef8cab27bbf2"><em>[lastmodifieddate macro removed in this copy — reports on the copy, not the original]</em></p><p local-id="650d77ee3014"></p></td></tr></tbody></table>

@@ -1,23 +1,6 @@
 # Codex CLI
 
-**Original:** [https://analog.atlassian.net/wiki/spaces/CLOUDINFRA/pages/163152953/Codex+CLI](codex-cli.md)
-
-<span id="source-system"></span><span id="confluence"></span>
-
-|  |  |
-| --- | --- |
-| Source system | Confluence |
-| Source page ID | 1528370478 |
-| Space | CLOUDINFRA |
-| Created | 2025-09-15T07:48:01.481-04:00 |
-| Created by | Conor Hayes |
-| Last updated | 2025-09-15T08:02:52.160-04:00 |
-| Last updated by | Conor Hayes |
-| Version | 1 |
-| Placed under | AI |
-| Copied at | 2026-10-07T11:43:02 |
-
-*This page is a read-only copy. Edits belong on the original.*
+<details class="confluence-expand"><summary>Source metadata</summary><p><strong>Original:</strong> <a href="codex-cli.md">https://analog.atlassian.net/wiki/spaces/CLOUDINFRA/pages/163152953/Codex+CLI</a></p><span id="source-system"></span><span id="confluence"></span><table><tbody><tr><th>Source system</th><td>Confluence</td></tr><tr><th>Source page ID</th><td>1528370478</td></tr><tr><th>Space</th><td>CLOUDINFRA</td></tr><tr><th>Created</th><td>2025-09-15T07:48:01.481-04:00</td></tr><tr><th>Created by</th><td>Conor Hayes</td></tr><tr><th>Last updated</th><td>2025-09-15T08:02:52.160-04:00</td></tr><tr><th>Last updated by</th><td>Conor Hayes</td></tr><tr><th>Version</th><td>1</td></tr><tr><th>Placed under</th><td>AI</td></tr><tr><th>Copied at</th><td>2026-10-07T11:43:02</td></tr></tbody></table><p><em>This page is a read-only copy. Edits belong on the original.</em></p></details>
 
 [Codex CLI](https://github.com/openai/codex) is OpenAI's lightweight command-line interface for interacting with AI models, ideal for developers and analysts to quickly prototype and test prompts.
 
@@ -30,7 +13,7 @@
 
 ### Requirements
 
-Before starting to use Codex CLI please [request an API key for Portkey](../../portkey/index.md), our AI gateway tool.
+Before starting to use Codex CLI please [request an API key for Portkey](https://hub.analog.com/@/tools/portkey/), our AI gateway tool.
 
 ### Installation:
 

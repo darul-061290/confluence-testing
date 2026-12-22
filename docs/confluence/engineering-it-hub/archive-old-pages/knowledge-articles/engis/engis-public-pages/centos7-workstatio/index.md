@@ -1,23 +1,6 @@
 # CentOS7 Workstation Upgrade
 
-**Original:** [https://analog.atlassian.net/wiki/spaces/ENGIS/pages/337021879/CentOS7+Workstation+Upgrade](index.md)
-
-<span id="source-system"></span><span id="confluence"></span>
-
-|  |  |
-| --- | --- |
-| Source system | Confluence |
-| Source page ID | 119326829 |
-| Space | ENGIS |
-| Created | 2019-12-13T14:29:44.964-05:00 |
-| Created by | Jerry Hershkowitz |
-| Last updated | 2023-11-29T08:24:16.205-05:00 |
-| Last updated by | Unknown User (jdunn) |
-| Version | 7 |
-| Placed under | Engineering |
-| Copied at | 2026-10-07T11:43:02 |
-
-*This page is a read-only copy. Edits belong on the original.*
+<details class="confluence-expand"><summary>Source metadata</summary><p><strong>Original:</strong> <a href="index.md">https://analog.atlassian.net/wiki/spaces/ENGIS/pages/337021879/CentOS7+Workstation+Upgrade</a></p><span id="source-system"></span><span id="confluence"></span><table><tbody><tr><th>Source system</th><td>Confluence</td></tr><tr><th>Source page ID</th><td>119326829</td></tr><tr><th>Space</th><td>ENGIS</td></tr><tr><th>Created</th><td>2019-12-13T14:29:44.964-05:00</td></tr><tr><th>Created by</th><td>Jerry Hershkowitz</td></tr><tr><th>Last updated</th><td>2023-11-29T08:24:16.205-05:00</td></tr><tr><th>Last updated by</th><td>Unknown User (jdunn)</td></tr><tr><th>Version</th><td>7</td></tr><tr><th>Placed under</th><td>Engineering</td></tr><tr><th>Copied at</th><td>2026-10-07T11:43:02</td></tr></tbody></table><p><em>This page is a read-only copy. Edits belong on the original.</em></p></details>
 
 This is a late-2019, early 2020 project.
 

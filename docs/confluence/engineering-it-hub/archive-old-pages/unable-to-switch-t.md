@@ -1,24 +1,6 @@
 # Unable to switch tabs using "Left Alt + Tab"
 
-**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109842980/Unable+to+switch+tabs+using+Left+Alt+Tab](unable-to-switch-t.md)
-
-<span id="source-system"></span><span id="confluence"></span>
-
-|  |  |
-| --- | --- |
-| Source system | Confluence |
-| Source page ID | 109842980 |
-| Space | EEKMS |
-| Created | 2024-03-04T04:50:18.996Z |
-| Created by | Govardhan Mallangi |
-| Last updated | 2025-02-27T07:19:55.091Z |
-| Last updated by | Former user (Deleted) |
-| Version | 9 |
-| Placed under | Engineering |
-| Copied at | 2026-10-07T11:43:02 |
-| Labels | user, troubleshooting-article, engineering-infrastructure, vdi, eekms-kb-article |
-
-*This page is a read-only copy. Edits belong on the original.*
+<details class="confluence-expand"><summary>Source metadata</summary><p local-id="a906916c-6657-3fdb-b754-79c74048de68"><strong>Original:</strong> <a href="unable-to-switch-t.md">https://analog-ee.atlassian.net/spaces/EEKMS/pages/109842980/Unable+to+switch+tabs+using+Left+Alt+Tab</a></p><span id="source-system"></span><span id="confluence"></span><table ac:local-id="2ece8df2-1983-3635-a290-b1514fe3ec88" data-layout="default"><tbody><tr ac:local-id="63d9d425-1cc7-34a8-a3cd-e40a93a0af8c"><th ac:local-id="8e25e271-d3b2-3938-8c96-1c9ceffba3cc"><p local-id="289488c0-c4dd-38a8-9c02-bce9d5cf8f84">Source system</p></th><td ac:local-id="21ac58cf-07c9-38a2-a8e3-5e80cb01a96a"><p local-id="2bb9b450-d645-3096-8d59-ab470a444226">Confluence</p></td></tr><tr ac:local-id="d9ab786f-0e74-3e00-9387-03ffcef62ff2"><th ac:local-id="fd2ef71d-66b3-3f56-99c1-b4ac7fb35fdd"><p local-id="b4e7da5b-fbc4-39f1-85bf-0d1f7c11a29e">Source page ID</p></th><td ac:local-id="9b2f6360-ebe3-37f5-99f0-fae1226382ff"><p local-id="669067fd-7242-318b-ba8f-5bf499039632">109842980</p></td></tr><tr ac:local-id="097f32c7-0100-31b5-aab0-489bfa35285d"><th ac:local-id="6a025f14-29a3-3070-8a5a-aa72c7a18f83"><p local-id="6762a516-a738-32ed-93de-144eb7f98cfb">Space</p></th><td ac:local-id="630f0f77-e8dd-3a71-bbb1-4376befc2ea8"><p local-id="78260f1c-0543-3819-a3cc-ed87790aa38d">EEKMS</p></td></tr><tr ac:local-id="4ddd42fe-f0c9-3e14-8f4f-799b42cb23ef"><th ac:local-id="640a6eee-8fd3-3ed9-8b23-6980f41c9dce"><p local-id="8cd04b65-4638-3fe7-823f-87fbf3e2933c">Created</p></th><td ac:local-id="88c2dd9e-74cb-3d10-b7e2-3abba5154665"><p local-id="8e80d311-0682-3f48-8da8-246d5f49b227">2024-03-04T04:50:18.996Z</p></td></tr><tr ac:local-id="5fe5045f-5b49-3dfa-b778-d89d299343b6"><th ac:local-id="b3a4c168-e543-3cc6-b926-4e5b0f6f5f35"><p local-id="715cb5c6-0981-3800-98a9-6a928d827c3e">Created by</p></th><td ac:local-id="13fb1663-f0c7-3335-9384-aa0c47521664"><p local-id="0411d903-47bb-3ac2-b99c-dfc7d9f081d6">Govardhan Mallangi</p></td></tr><tr ac:local-id="26e3585a-ed3c-354c-ac8d-7e7dbabf2901"><th ac:local-id="aaf0f37b-fb0a-305f-8a01-9dabc320d2a0"><p local-id="454b4b63-1c62-3f4c-84ab-127e44ea15df">Last updated</p></th><td ac:local-id="a2dfeebe-0740-3d4e-9920-4b0c6ccae8f0"><p local-id="d4ad9ffb-9478-3d38-8f39-a72d75f011c7">2025-02-27T07:19:55.091Z</p></td></tr><tr ac:local-id="a886000e-5da3-36f8-82fc-7d158731a6a0"><th ac:local-id="1184f30d-5c4c-396c-984d-a5f2f50d8d5c"><p local-id="aa098a1f-5abb-32bb-8a11-1692cc0662da">Last updated by</p></th><td ac:local-id="c36b5068-c691-373e-a00f-e9981664ecb2"><p local-id="4dca300d-c96a-3c99-9254-f7db40ae4669">Former user (Deleted)</p></td></tr><tr ac:local-id="fe6d06f8-97ff-3e85-942a-018afb8d680b"><th ac:local-id="cd52ed78-4cd1-3be3-824e-4f4e2385509c"><p local-id="372cf7e5-43c9-318b-a2a7-8643b77feb25">Version</p></th><td ac:local-id="8335665c-958d-31f0-a913-408a34fedc16"><p local-id="66bcc283-2cd9-3794-9079-36faf6520fe9">9</p></td></tr><tr ac:local-id="1d750d80-09d6-31bc-9a1d-65b9dc3195fb"><th ac:local-id="54dd0498-014e-3963-a54b-d7fd809005d6"><p local-id="988a7b58-ca63-30c5-83b2-7cdcaf30c7ae">Placed under</p></th><td ac:local-id="c669aa6e-f51c-30c4-b4d7-34ccecb4d263"><p local-id="0a248bd2-ae82-3ba3-babc-69e2b67a8c94">Engineering</p></td></tr><tr ac:local-id="5d6d0f21-7648-3a8e-9be5-1eb8b5c9f69f"><th ac:local-id="42f0f4f3-0df6-37d1-af37-8c8381e82afe"><p local-id="76c18177-bc31-328d-84d4-348c8afebd79">Copied at</p></th><td ac:local-id="f42b16c0-587c-3b30-a654-af0b661b84ec"><p local-id="b36bd50d-1be7-38fb-88e9-bf1f5fe0e0e8">2026-10-07T11:43:02</p></td></tr><tr ac:local-id="68c98785-a905-3c0e-b118-fa16e388174e"><th ac:local-id="17359ef8-fadc-3c03-b232-356d65beaf7d"><p local-id="b1b757c8-927f-319a-a543-45913a76fd25">Labels</p></th><td ac:local-id="deaddea7-19b2-354a-86e2-38763ba4877b"><p local-id="eff19b43-59c0-3446-9ab1-618257c62825">user, troubleshooting-article, engineering-infrastructure, vdi, eekms-kb-article</p></td></tr></tbody></table><p local-id="c5c39e22-7095-316e-965b-06983e636621"><em>This page is a read-only copy. Edits belong on the original.</em></p></details>
 
 # Issue
 
@@ -34,21 +16,13 @@ To resolve this issue, do the following:
 
 1. Create a copy session of the ETX profile (windows Mode or Multi Monitor Mode)
 
-   *[attachment not copied: image-2024-3-4\_11-34-47.png]* [open the file](../../assets/109842980/image-2024-3-4_11-34-47.png)
+   ![image-2024-3-4_11-34-47.png](../../assets/109842980/image-2024-3-4_11-34-47.png)
 2. Enter to "**Edit**" option on profile and then select "**Advance mode**".
 
-   *[attachment not copied: image-2024-3-4\_11-36-27.png]* [open the file](../../assets/109842980/image-2024-3-4_11-36-27.png)
+   ![image-2024-3-4_11-36-27.png](../../assets/109842980/image-2024-3-4_11-36-27.png)
 3. Go to **Input** column and make changes of Alt option as " **Both Remote.** "
 
-   *[attachment not copied: image-2024-3-4\_11-33-15.png]* [open the file](../../assets/109842980/image-2024-3-4_11-33-15.png)
+   ![image-2024-3-4_11-33-15.png](../../assets/109842980/image-2024-3-4_11-33-15.png)
 <span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1091241"></span>
 
-|  |  |
-| --- | --- |
-| Audience | Who is this article intended for? Select from System Admin, User, or Support Agent. |
-| Document Type | What type of document is this?  Select from How-to article, Troubleshooting article, Informational Article, or FAQ. |
-| Related tool or process | Which tool or process is this article related to? Select from the list of options. |
-| UDE Function | Which UDE Functional area does this relate to? |
-| Author |  |
-| Contributors | Govardhan Mallangi |
-| Date updated | *[lastmodifieddate macro removed in this copy — reports on the copy, not the original]* |
+<table ac:local-id="487a14d4-aa83-3f43-90f9-843d2b9d9d91" data-layout="full-width"><colgroup><col style="width: 324.05px;"/><col style="width: 906.56px;"/></colgroup><tbody><tr ac:local-id="12388745-9a4e-38d4-969a-93c2f4dd9813"><th ac:local-id="f4396fc0-7428-3995-9c6d-9d15c45d6a7d"><p local-id="75f0b28f-c3bb-3a42-95e5-c76838f4ae27">Audience</p></th><td ac:local-id="0f5258da-3376-34bc-8aa5-74f04431140d"><p local-id="f5c5f91d-2a1b-3728-9642-7bf1ef6c50ce"><ac:placeholder>Who is this article intended for? Select from System Admin, User, or Support Agent.</ac:placeholder></p><p local-id="8bca856b-eb72-3cd3-b715-76c16ee724cc"></p></td></tr><tr ac:local-id="ece8ccf3-0bc4-317f-96cc-8abe3c2fe5f8"><th ac:local-id="08ec4633-9dce-3455-94b0-fa14c3c766c6"><p local-id="05dde0f1-5afd-3bc1-a555-8aa15fcd5bf0">Document Type</p></th><td ac:local-id="d695de0f-ae4e-37f6-8bf7-ecd3bea90359"><p local-id="941d21ab-8d81-3968-988f-b17f4e609d14"><ac:placeholder>What type of document is this?  Select from How-to article, Troubleshooting article, Informational Article, or FAQ.</ac:placeholder></p><p local-id="69447ed5-5bc8-3a33-a3d9-58e69a1562c0"></p></td></tr><tr ac:local-id="35193657-0c97-305a-877b-6f899983adaf"><th ac:local-id="75f75bc2-c170-3830-8199-f6ad48ade3ff"><p local-id="6bfce2c7-91fe-326e-8122-3be530f9ea4b">Related tool or process</p></th><td ac:local-id="d5c71707-cda9-3da7-ac9c-e1fbad54e962"><p local-id="1a65d743-59ac-33e8-bd4b-d1453d09017c"><ac:placeholder>Which tool or process is this article related to? Select from the list of options.</ac:placeholder></p><p local-id="05b4b927-cd2f-3cd2-bfac-fb5239051d79"></p></td></tr><tr ac:local-id="efdcd400-bb33-3821-810e-77c123b66c2a"><th ac:local-id="b14497d7-eebe-3e68-b3b5-0ca4d0ce1b7b"><p local-id="39b863a5-3206-3228-893d-669d5492a789">UDE Function</p></th><td ac:local-id="fe2e26a7-30cf-3c38-9ba0-32e5b443f814"><p local-id="bdc0e3c1-bbd6-3f92-9ce4-8647e0ace8a3"><ac:placeholder>Which UDE Functional area does this relate to? </ac:placeholder></p><p local-id="a1f43d81-072c-3720-92db-69a745281435"></p></td></tr><tr ac:local-id="01c2f2f4-1383-30fe-b4e1-bcf2cf34a310"><th ac:local-id="d37cb505-c966-36a1-ad8c-923ab8cb595b"><p local-id="d3814aca-efbb-39b0-a4b1-a1bb59fc2e46">Author</p></th><td ac:local-id="bb719d52-945c-3388-9d7e-63d21b9fae6e"><p local-id="b72b5cac-cf34-343f-8455-1a75893197fb"></p></td></tr><tr ac:local-id="20f68628-b39c-364a-bc22-6d89673ff7b0"><th ac:local-id="cac61543-779c-3f68-bfea-3e80e91edb21"><p local-id="87f9c415-31c1-3c9d-a63c-7f6497867303">Contributors</p></th><td ac:local-id="9c0b6557-2169-3da3-905f-0aea6465438f"><p local-id="3172fa9b-c507-3f38-886f-3aedcc5be99e">Govardhan Mallangi </p></td></tr><tr ac:local-id="0278c2e3-cc62-3856-b572-6848d65eb6ba"><th ac:local-id="aa168494-483b-3e0d-a8d6-7acb9b5771c0"><p local-id="e4a0408d-ff6a-3373-8a1d-32ea695e37cb">Date updated</p></th><td ac:local-id="acd29b6f-018e-38ff-9ecd-d9943653c139"><p local-id="5571ac09-c19d-3922-a14a-e9376fc67562"></p><p local-id="01660ced-5b26-33ba-a9d0-b5f8bcbb84cd"><em>[lastmodifieddate macro removed in this copy — reports on the copy, not the original]</em></p><p local-id="46012a33-d0d1-361e-86d3-aadb70e625d7"></p></td></tr></tbody></table>

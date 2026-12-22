@@ -1,37 +1,12 @@
 # [svn] Eng IS - How to Access CIFS Shares from Windows Machine
 
-**Original:** <https://analogdevicesprod.service-now.com/kb_view.do?sysparm_article=KB0010319>
-
-<span id="source-system"></span><span id="servicenow"></span>
-
-|  |  |
-| --- | --- |
-| Source system | ServiceNow |
-| KB number | KB0010319 |
-| Sys ID | 9da4a6000fc14bd8f6e733d300d1b2eb |
-| Knowledge base | Analog IT Knowledge |
-| ServiceNow category | Engineering IS |
-| Workflow state | Published |
-| Published | 2026-05-20T00:00:00 |
-| Valid to | 2027-05-19T00:00:00 |
-| Author | Howard Motley |
-| Views / uses | 5.0 / 145.0 |
-| Placed under | Engineering |
-| Copied at | 2026-10-07T11:43:02 |
-| Labels | Analog IT Knowledge, Engineering IS, Published |
-
-*This page is a read-only copy. Edits belong on the original.*
+<details class="confluence-expand"><summary>Source metadata</summary><p><strong>Original:</strong> <a href="https://analogdevicesprod.service-now.com/kb_view.do?sysparm_article=KB0010319">https://analogdevicesprod.service-now.com/kb_view.do?sysparm_article=KB0010319</a></p><span id="source-system"></span><span id="servicenow"></span><table><tbody><tr><th>Source system</th><td>ServiceNow</td></tr><tr><th>KB number</th><td>KB0010319</td></tr><tr><th>Sys ID</th><td>9da4a6000fc14bd8f6e733d300d1b2eb</td></tr><tr><th>Knowledge base</th><td>Analog IT Knowledge</td></tr><tr><th>ServiceNow category</th><td>Engineering IS</td></tr><tr><th>Workflow state</th><td>Published</td></tr><tr><th>Published</th><td>2026-05-20T00:00:00</td></tr><tr><th>Valid to</th><td>2027-05-19T00:00:00</td></tr><tr><th>Author</th><td>Howard Motley</td></tr><tr><th>Views / uses</th><td>5.0 / 145.0</td></tr><tr><th>Placed under</th><td>Engineering</td></tr><tr><th>Copied at</th><td>2026-10-07T11:43:02</td></tr><tr><th>Labels</th><td>Analog IT Knowledge, Engineering IS, Published</td></tr></tbody></table><p><em>This page is a read-only copy. Edits belong on the original.</em></p></details>
 
 **How to Access CIFS Shares from Windows Machine**
 
 <span id="escalation"></span><span id="categorization"></span>
 
-|  |  |  |  |
-| --- | --- | --- | --- |
-| Escalation | | Categorization | |
-| L1 | For Windows Machine related issues IT Service Desk | Service | Endpoint Productivity Devices |
-| L1 | For CIFS Shared related issues Eng IS | Service Offering | Windows OS |
-| L2 | Regional Endpoint Productivity Devices Support |
+<table border="1" cellpadding="0" cellspacing="0" style="border-collapse: collapse;width: 98.0%;border-spacing: 0.0px;border: 0.0px solid rgb(0,0,0);height: 186.875px;"><colgroup><col style="width: 56.75px;"/><col style="width: 479.75px;"/><col style="width: 201.75px;"/><col style="width: 327.75px;"/></colgroup><tbody><tr style="height: 42.6111px;"><td colspan="2" style="border: 1.0pt solid rgb(0,0,0);width: 522.0pt;color: white;font-size: 18.0pt;font-weight: bold;font-family: Verdana , sans-serif;vertical-align: middle;padding-top: 1.0px;padding-right: 1.0px;padding-left: 1.0px;font-style: normal;white-space: nowrap;height: 42.6111px;text-align: center;"><span style="color: rgb(0,0,0);">Escalation</span></td><td colspan="2" style="border: 1.0pt solid rgb(0,0,0);width: 693.0pt;color: white;font-size: 18.0pt;font-weight: bold;font-family: Verdana , sans-serif;vertical-align: middle;padding-top: 1.0px;padding-right: 1.0px;padding-left: 1.0px;font-style: normal;white-space: nowrap;height: 42.6111px;text-align: center;"><span style="color: rgb(0,0,0);">Categorization</span></td></tr><tr style="height: 57.1667px;"><td style="width: 95.0pt;font-size: 14.0pt;font-weight: bold;font-family: Verdana , sans-serif;vertical-align: middle;border-width: 1.0pt;border-color: rgb(0,0,0);padding-top: 1.0px;padding-right: 1.0px;padding-left: 1.0px;font-style: normal;white-space: nowrap;height: 57.1667px;text-align: center;"><span style="color: rgb(0,0,0);">L1</span></td><td style="width: 427.0pt;font-size: 14.0pt;font-family: Verdana , sans-serif;vertical-align: middle;border-width: 1.0pt;border-color: rgb(0,0,0);padding-top: 1.0px;padding-right: 1.0px;padding-left: 1.0px;font-weight: 400;font-style: normal;white-space: nowrap;height: 57.1667px;text-align: center;"><span style="color: rgb(0,0,0);">For Windows Machine related issues</span><br/><span style="color: rgb(0,0,0);">IT Service Desk </span></td><td style="width: 209.0pt;font-size: 14.0pt;font-weight: bold;font-family: Verdana , sans-serif;vertical-align: middle;border-width: 1.0pt;border-style: none solid solid none;border-color: rgb(0,0,0);padding-top: 1.0px;padding-right: 1.0px;padding-left: 1.0px;font-style: normal;white-space: nowrap;height: 57.1667px;text-align: center;"><span style="color: rgb(0,0,0);">Service</span></td><td style="width: 484.0pt;font-size: 14.0pt;font-family: Verdana , sans-serif;vertical-align: middle;border-width: 1.0pt;border-style: none solid solid none;border-color: rgb(0,0,0);padding-top: 1.0px;padding-right: 1.0px;padding-left: 1.0px;font-weight: 400;font-style: normal;white-space: nowrap;height: 57.1667px;text-align: center;"><span style="color: rgb(0,0,0);">Endpoint Productivity Devices</span></td></tr><tr style="height: 56.7222px;"><td style="width: 95.0pt;font-size: 14.0pt;font-weight: bold;font-family: Verdana , sans-serif;vertical-align: middle;border-width: 1.0pt;border-style: none solid solid;border-color: rgb(0,0,0);padding-top: 1.0px;padding-right: 1.0px;padding-left: 1.0px;font-style: normal;white-space: nowrap;height: 56.7222px;text-align: center;"><span style="color: rgb(0,0,0);">L1</span></td><td style="width: 427.0pt;font-size: 14.0pt;font-family: Verdana , sans-serif;vertical-align: middle;border-width: 1.0pt;border-style: none solid solid none;border-color: rgb(0,0,0);padding-top: 1.0px;padding-right: 1.0px;padding-left: 1.0px;font-weight: 400;font-style: normal;white-space: nowrap;height: 56.7222px;text-align: center;"><span style="color: rgb(0,0,0);">For CIFS Shared related issues</span><br/><span style="color: rgb(0,0,0);">Eng IS</span></td><td rowspan="2" style="border-width: 1.0pt;border-style: none solid solid;border-color: rgb(0,0,0);width: 209.0pt;font-size: 14.0pt;font-weight: bold;font-family: Verdana , sans-serif;vertical-align: middle;padding-top: 1.0px;padding-right: 1.0px;padding-left: 1.0px;font-style: normal;white-space: nowrap;height: 87.0972px;text-align: center;"><span style="color: rgb(0,0,0);">Service Offering</span></td><td rowspan="2" style="border-width: 1.0pt;border-style: none solid solid;border-color: rgb(0,0,0);width: 484.0pt;font-size: 14.0pt;font-family: Verdana , sans-serif;vertical-align: middle;padding-top: 1.0px;padding-right: 1.0px;padding-left: 1.0px;font-weight: 400;font-style: normal;white-space: nowrap;height: 87.0972px;text-align: center;"><span style="color: rgb(0,0,0);">Windows OS</span></td></tr><tr style="height: 30.375px;"><td style="width: 95.0pt;font-size: 14.0pt;font-weight: bold;font-family: Verdana , sans-serif;vertical-align: middle;border-width: 1.0pt;border-style: none solid solid;border-color: rgb(0,0,0);padding-top: 1.0px;padding-right: 1.0px;padding-left: 1.0px;font-style: normal;white-space: nowrap;height: 30.375px;text-align: center;">L2</td><td style="width: 427.0pt;font-size: 14.0pt;font-family: Verdana , sans-serif;vertical-align: middle;border-width: 1.0pt;border-style: none solid solid none;border-color: rgb(0,0,0);padding-top: 1.0px;padding-right: 1.0px;padding-left: 1.0px;font-weight: 400;font-style: normal;white-space: nowrap;height: 30.375px;text-align: center;">Regional Endpoint Productivity Devices Support</td></tr></tbody></table>
 
 ## 
 

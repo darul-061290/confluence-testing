@@ -1,32 +1,10 @@
 # VS Code Development Environment Setup Guide
 
-**Original:** [https://analog.atlassian.net/wiki/spaces/ENGIS/pages/337019340/VS+Code+Development+Environment+Setup+Guide](vs-code-developmen.md)
-
-<span id="source-system"></span><span id="confluence"></span>
-
-|  |  |
-| --- | --- |
-| Source system | Confluence |
-| Source page ID | 1878122909 |
-| Space | ENGIS |
-| Created | 2026-07-13T17:07:01.262-04:00 |
-| Created by | Jared Rathbun |
-| Last updated | 2026-07-21T11:46:40.921-04:00 |
-| Last updated by | Jared Rathbun |
-| Version | 4 |
-| Placed under | Engineering |
-| Copied at | 2026-10-07T11:43:02 |
-| Labels | unrestored-unknown-attachment |
-
-*This page is a read-only copy. Edits belong on the original.*
+<details class="confluence-expand"><summary>Source metadata</summary><p><strong>Original:</strong> <a href="vs-code-developmen.md">https://analog.atlassian.net/wiki/spaces/ENGIS/pages/337019340/VS+Code+Development+Environment+Setup+Guide</a></p><span id="source-system"></span><span id="confluence"></span><table><tbody><tr><th>Source system</th><td>Confluence</td></tr><tr><th>Source page ID</th><td>1878122909</td></tr><tr><th>Space</th><td>ENGIS</td></tr><tr><th>Created</th><td>2026-07-13T17:07:01.262-04:00</td></tr><tr><th>Created by</th><td>Jared Rathbun</td></tr><tr><th>Last updated</th><td>2026-07-21T11:46:40.921-04:00</td></tr><tr><th>Last updated by</th><td>Jared Rathbun</td></tr><tr><th>Version</th><td>4</td></tr><tr><th>Placed under</th><td>Engineering</td></tr><tr><th>Copied at</th><td>2026-10-07T11:43:02</td></tr><tr><th>Labels</th><td>unrestored-unknown-attachment</td></tr></tbody></table><p><em>This page is a read-only copy. Edits belong on the original.</em></p></details>
 
 <span id="objective"></span><span id="guide-you-through-installing-and-setting-up-vs-code-on-a-windows-pc-and-mac"></span>
 
-|  |  |
-| --- | --- |
-| **Objective** | Guide you through installing and setting up VS Code on a Windows PC and Mac. |
-| **Document Owner** | Jared Rathbun |
-| **Prerequisites** | - Administrator permissions on your machine - General understanding of SSH - An ADI GitHub Account   - If you do not have one, request one [here](https://jira.analog.com/servicedesk/customer/portal/15/create/1143). - Access to ADI GitHub Copilot   - If you don't have access, request it [here](https://jira.analog.com/servicedesk/customer/portal/15/create/1317). |
+<table class="wrapped"><colgroup> <col/> <col/> </colgroup><tbody><tr><td style="text-align: left;vertical-align: top;"><strong>Objective</strong></td><td style="text-align: left;vertical-align: top;">Guide you through installing and setting up VS Code on a Windows PC and Mac.</td></tr><tr><td style="text-align: left;vertical-align: top;"><strong>Document Owner</strong></td><td style="text-align: left;vertical-align: top;"><div class="content-wrapper"><p><span class="copied-mention">Jared Rathbun</span></p></div></td></tr><tr><td><strong>Prerequisites</strong></td><td><ul><li>Administrator permissions on your machine</li><li>General understanding of SSH</li><li>An ADI GitHub Account<ul><li>If you do not have one, request one <a href="https://jira.analog.com/servicedesk/customer/portal/15/create/1143">here</a>.</li></ul></li><li>Access to ADI GitHub Copilot<ul><li>If you don't have access, request it <a href="https://jira.analog.com/servicedesk/customer/portal/15/create/1317">here</a>.</li></ul></li></ul></td></tr></tbody></table>
 
 # What is Visual Studio Code?
 
@@ -49,69 +27,20 @@ You can install VS Code either by downloading the official installer or from the
 
 ### MacOS/Linux
 
-**Option 1 — Official download:**
+<details class="confluence-expand"><summary>macOS</summary><p><strong>Option 1 — Official download:</strong></p><ol><li>Go to <a href="https://code.visualstudio.com/download">https://code.visualstudio.com/download</a> and download the Mac Universal build.</li><li>Open the downloaded <code>.zip</code> and drag <strong>Visual Studio Code.app</strong> into your <strong>Applications</strong> folder.</li><li>Launch VS Code from Applications or Spotlight (<code>CMD + SPACE</code>, type "code").</li></ol><p><strong>Option 2 — Homebrew:</strong></p><pre><code class="language-bash">brew install --cask visual-studio-code</code></pre><p><strong>Add the <code>code</code> command to your PATH:</strong> open the Command Palette (<code>CMD + SHIFT + P</code>) and run <strong>Shell Command: Install 'code' command in PATH</strong>.</p></details>
 
-1. Go to <https://code.visualstudio.com/download> and download the Mac Universal build.
-2. Open the downloaded `.zip` and drag **Visual Studio Code.app** into your **Applications** folder.
-3. Launch VS Code from Applications or Spotlight (`CMD + SPACE`, type "code").
+<details class="confluence-expand"><summary>Linux — Debian/Ubuntu</summary><p>Download and install the latest <code>.deb</code> in one line:</p><pre><code class="language-bash">curl -L "https://update.code.visualstudio.com/latest/linux-deb-x64/stable" -o /tmp/code.deb &amp;&amp; sudo apt install -y /tmp/code.deb</code></pre><p>This also registers Microsoft's apt repository, so future updates arrive through <code>sudo apt upgrade</code>.</p></details>
 
-**Option 2 — Homebrew:**
-
-```bash
-brew install --cask visual-studio-code
-```
-
-**Add the `code` command to your PATH:** open the Command Palette (`CMD + SHIFT + P`) and run **Shell Command: Install 'code' command in PATH**.
-
-Download and install the latest `.deb` in one line:
-
-```bash
-curl -L "https://update.code.visualstudio.com/latest/linux-deb-x64/stable" -o /tmp/code.deb && sudo apt install -y /tmp/code.deb
-```
-
-This also registers Microsoft's apt repository, so future updates arrive through `sudo apt upgrade`.
-
-**Option 1 — One-liner (installs the latest `.rpm` directly):**
-
-```bash
-curl -L "https://update.code.visualstudio.com/latest/linux-rpm-x64/stable" -o /tmp/code.rpm && sudo dnf install -y /tmp/code.rpm
-```
-
-**Option 2 — Microsoft yum repository (recommended, enables automatic updates via `dnf`):**
-
-```bash
-sudo rpm --import https://packages.microsoft.com/keys/microsoft.asc
-echo -e "[code]\nname=Visual Studio Code\nbaseurl=https://packages.microsoft.com/yumrepos/vscode\nenabled=1\ngpgcheck=1\ngpgkey=https://packages.microsoft.com/keys/microsoft.asc" | sudo tee /etc/yum.repos.d/vscode.repo > /dev/null
+<details class="confluence-expand"><summary>Linux — RHEL/CentOS/Fedora</summary><p><strong>Option 1 — One-liner (installs the latest <code>.rpm</code> directly):</strong></p><pre><code class="language-bash">curl -L "https://update.code.visualstudio.com/latest/linux-rpm-x64/stable" -o /tmp/code.rpm &amp;&amp; sudo dnf install -y /tmp/code.rpm</code></pre><p><strong>Option 2 — Microsoft yum repository (recommended, enables automatic updates via <code>dnf</code>):</strong></p><pre><code class="language-bash">sudo rpm --import https://packages.microsoft.com/keys/microsoft.asc
+echo -e "[code]\nname=Visual Studio Code\nbaseurl=https://packages.microsoft.com/yumrepos/vscode\nenabled=1\ngpgcheck=1\ngpgkey=https://packages.microsoft.com/keys/microsoft.asc" | sudo tee /etc/yum.repos.d/vscode.repo &gt; /dev/null
 sudo dnf check-update
-sudo dnf install -y code
-```
+sudo dnf install -y code</code></pre><p>On older RHEL 7 systems, replace <code>dnf</code> with <code>yum</code>.</p></details>
 
-On older RHEL 7 systems, replace `dnf` with `yum`.
-
-```bash
-sudo snap install code --classic
-```
+<details class="confluence-expand"><summary>Linux — Any distribution (snap)</summary><pre><code class="language-bash">sudo snap install code --classic</code></pre></details>
 
 ### Windows
 
-**Option 1 — Official download:**
-
-1. Go to <https://code.visualstudio.com/download> and download the **User Installer** (x64). The User Installer does not require administrator rights.
-2. Run the installer and accept the defaults.
-3. On the **Select Additional Tasks** screen, make sure **Add to PATH** is checked. Optionally check the "Open with Code" context-menu options.
-4. Finish the installer and launch VS Code.
-
-**Option 2 — winget (Windows Package Manager):**
-
-```powershell
-winget install Microsoft.VisualStudioCode
-```
-
-**Option 3 — PowerShell one-liner (silent install):**
-
-```powershell
-Invoke-WebRequest -Uri "https://update.code.visualstudio.com/latest/win32-x64-user/stable" -OutFile "$env:TEMP\VSCodeSetup.exe"; Start-Process "$env:TEMP\VSCodeSetup.exe" -ArgumentList "/VERYSILENT /MERGETASKS=!runcode,addtopath" -Wait
-```
+<details class="confluence-expand"><summary>Windows</summary><p><strong>Option 1 — Official download:</strong></p><ol><li>Go to <a href="https://code.visualstudio.com/download">https://code.visualstudio.com/download</a> and download the <strong>User Installer</strong> (x64). The User Installer does not require administrator rights.</li><li>Run the installer and accept the defaults.</li><li>On the <strong>Select Additional Tasks</strong> screen, make sure <strong>Add to PATH</strong> is checked. Optionally check the "Open with Code" context-menu options.</li><li>Finish the installer and launch VS Code.</li></ol><p><strong>Option 2 — winget (Windows Package Manager):</strong></p><pre><code class="language-powershell">winget install Microsoft.VisualStudioCode</code></pre><p><strong>Option 3 — PowerShell one-liner (silent install):</strong></p><pre><code class="language-powershell">Invoke-WebRequest -Uri "https://update.code.visualstudio.com/latest/win32-x64-user/stable" -OutFile "$env:TEMP\VSCodeSetup.exe"; Start-Process "$env:TEMP\VSCodeSetup.exe" -ArgumentList "/VERYSILENT /MERGETASKS=!runcode,addtopath" -Wait</code></pre></details>
 
 **Verify the installation** (all platforms) — open a new terminal and run:
 
@@ -123,17 +52,11 @@ If a version number prints, VS Code is installed and on your PATH.
 
 # UI Breakdown
 
-*[attachment not copied: VS Code UI Breakdown.png]* [open the file](../../../../assets/337019340/VS%20Code%20UI%20Breakdown.png)
+![VS Code UI Breakdown.png](../../../../assets/337019340/VS%20Code%20UI%20Breakdown.png)
 
 <span id="ui-element"></span><span id="use-case"></span>
 
-| UI Element | Use Case |
-| --- | --- |
-| **Admin/Setting Panel** | The panel that holds settings - color themes, user settings, account management, etc. |
-| **Activity Bar** | The panel you select components in. Here is a breakdown of common components. More on this below. |
-| **Primary Side Bar** | The contents for the component that was selected in the Activity Bar. |
-| **Editor Region** | The main window you work in - this holds the contents of the files you open in the Primary Side Bar. |
-| **Panel** | A general purpose resizable panel at the bottom of the window. Usually hosts one or more terminal sessions. |
+<table class="wrapped relative-table" style="width: 72.2169%;"><colgroup> <col style="width: 43.317%;"/> <col style="width: 56.683%;"/> </colgroup><tbody><tr><th><p>UI Element</p></th><th><p>Use Case</p></th></tr><tr><td><p><strong>Admin/Setting Panel</strong></p></td><td><p>The panel that holds settings - color themes, user settings, account management, etc.</p></td></tr><tr><td><strong>Activity Bar</strong></td><td><p>The panel you select components in. Here is a breakdown of common components. More on this below.</p></td></tr><tr><td><p><strong>Primary Side Bar</strong></p></td><td><p>The contents for the component that was selected in the Activity Bar.</p></td></tr><tr><td><p><strong>Editor Region</strong></p></td><td><p>The main window you work in - this holds the contents of the files you open in the Primary Side Bar.</p></td></tr><tr><td><p><strong>Panel</strong></p></td><td><p>A general purpose resizable panel at the bottom of the window. Usually hosts one or more terminal sessions.</p></td></tr></tbody></table>
 
 ### Activity Bar Components
 
@@ -141,32 +64,29 @@ The below grid of components are the components which you will frequently intera
 
 <span id="explorer-attachment-not-copied-image-2026-7-9-17-3-34-png-open-the-file-file-browser-that-lists-files-in-a-tree-structure"></span><span id="search-attachment-not-copied-image-2026-7-9-17-4-39-png-open-the-file-searches-any-files-content-that-is-visible-in-the-explorer-allows-for-find-replace-functions"></span><span id="source-control-attachment-not-copied-image-2026-7-9-17-5-41-png-open-the-file-ui-utility-for-working-with-git-in-favor-of-the-command-line"></span><span id="debugger-attachment-not-copied-image-2026-7-9-17-6-45-png-open-the-file-debugger-assistive-tool-that-can-debug-scripts-applications"></span>
 
-|  |  |  |  |
-| --- | --- | --- | --- |
-| **Explorer**    *[attachment not copied: image-2026-7-9\_17-3-34.png]* [open the file](../../../../assets/337019340/image-2026-7-9_17-3-34.png)    File browser that lists files in a tree structure | **Search**    *[attachment not copied: image-2026-7-9\_17-4-39.png]* [open the file](../../../../assets/337019340/image-2026-7-9_17-4-39.png)    Searches any file's content that is visible in the explorer. Allows for find/replace functions | **Source Control**    *[attachment not copied: image-2026-7-9\_17-5-41.png]* [open the file](../../../../assets/337019340/image-2026-7-9_17-5-41.png)    UI Utility for working with Git in favor of the command line | **Debugger**    *[attachment not copied: image-2026-7-9\_17-6-45.png]* [open the file](../../../../assets/337019340/image-2026-7-9_17-6-45.png)    Debugger assistive tool that can debug scripts/applications |
-| **Extensions**    *[attachment not copied: image-2026-7-9\_17-7-30.png]* [open the file](../../../../assets/337019340/image-2026-7-9_17-7-30.png)    The marketplace for installing extensions (syntax formatting/highlighting, AI tools, etc.) | **Remote Explorer**    *[attachment not copied: image-2026-7-9\_17-8-36.png]* [open the file](../../../../assets/337019340/image-2026-7-9_17-8-36.png)    Supports opening VS Code sessions in SSH Tunnels, inside of Docker containers, etc.  Dropdown for selecting SSH vs. Docker is highlighted in Red | **Copilot Chat/Claude Code**    *[attachment not copied: image-2026-7-9\_17-10-34.png]* [open the file](../../../../assets/337019340/image-2026-7-9_17-10-34.png)    Two extensions installed in the **extensions** component. Allows for AI prompting, agent orchestration, and live code suggestions  **Claude Code -** Requires enterprise ADI account or Portkey configurations  **Copilot Chat -**  Requires login to GitHub Copilot | **Extensions**    *[attachment not copied: image-2026-7-9\_17-13-8.png]* [open the file](../../../../assets/337019340/image-2026-7-9_17-13-8.png)    Any extensions installed by the user via the Extension marketplace will show a logo below the default components. Can be shown/hidden by right clicking on the Activity Bar's background |
+<table class="wrapped"><colgroup> <col style="width: 25.0%;"/> <col style="width: 25.0%;"/> <col style="width: 25.0%;"/> <col style="width: 25.0%;"/> </colgroup><tbody><tr><td><div class="content-wrapper"><p style="text-align: center;"><strong>Explorer</strong></p><p style="text-align: center;"><strong> </strong></p><p><em>[attachment not copied: image-2026-7-9_17-3-34.png]</em> <a href="../../../../assets/337019340/image-2026-7-9_17-3-34.png">open the file</a></p> <p></p><p style="text-align: center;"><strong> </strong>File browser that lists files in a tree structure</p></div></td><td><div class="content-wrapper"><p style="text-align: center;"><strong>Search</strong></p><p style="text-align: center;"><strong> </strong></p><p><em>[attachment not copied: image-2026-7-9_17-4-39.png]</em> <a href="../../../../assets/337019340/image-2026-7-9_17-4-39.png">open the file</a></p> <p></p><p style="text-align: center;">Searches any file's content that is visible in the explorer. Allows for <span style="letter-spacing: 0.0px;">find/replace functions</span></p></div></td><td><div class="content-wrapper"><p style="text-align: center;"><strong>Source Control</strong></p><p style="text-align: center;"><strong> </strong></p><p><em>[attachment not copied: image-2026-7-9_17-5-41.png]</em> <a href="../../../../assets/337019340/image-2026-7-9_17-5-41.png">open the file</a></p> <p></p><p style="text-align: center;">UI Utility for working with Git in favor of the command line</p></div></td><td><div class="content-wrapper"><p style="text-align: center;"><strong>Debugger</strong></p><p style="text-align: center;"><strong> </strong></p><p><em>[attachment not copied: image-2026-7-9_17-6-45.png]</em> <a href="../../../../assets/337019340/image-2026-7-9_17-6-45.png">open the file</a></p> <p></p><p style="text-align: center;">Debugger assistive tool that can debug scripts/applications</p></div></td></tr><tr><td><div class="content-wrapper"><p style="text-align: center;"><strong>Extensions</strong></p><p style="text-align: center;"><strong> </strong></p><p><em>[attachment not copied: image-2026-7-9_17-7-30.png]</em> <a href="../../../../assets/337019340/image-2026-7-9_17-7-30.png">open the file</a></p> <p></p><p style="text-align: center;">The marketplace for installing extensions (syntax formatting/highlighting, AI tools, etc.)</p></div></td><td><div class="content-wrapper"><p style="text-align: center;"><strong>Remote Explorer</strong></p><p style="text-align: center;"></p><p><em>[attachment not copied: image-2026-7-9_17-8-36.png]</em> <a href="../../../../assets/337019340/image-2026-7-9_17-8-36.png">open the file</a></p><p></p><p style="text-align: center;">Supports opening VS Code sessions in SSH Tunnels, inside of Docker containers, etc.</p><p style="text-align: center;">Dropdown for selecting SSH vs. Docker is <span style="color:var(--ds-background-accent-red-bolder,#c9372c);">highlighted in Red</span></p></div></td><td><div class="content-wrapper"><p style="text-align: center;"><strong>Copilot Chat/Claude Code</strong></p><p style="text-align: center;"><strong> </strong></p><p><em>[attachment not copied: image-2026-7-9_17-10-34.png]</em> <a href="../../../../assets/337019340/image-2026-7-9_17-10-34.png">open the file</a></p> <p></p><p style="text-align: center;">Two extensions installed in the <strong>extensions </strong>component. Allows for AI prompting, agent orchestration, and live code suggestions</p><p style="text-align: center;"><strong><span style="color:var(--ds-background-accent-red-bolder,#c9372c);">Claude Code</span> - </strong>Requires enterprise ADI account or Portkey configurations</p><p style="text-align: center;"><strong><span style="color:var(--ds-icon-accent-blue,#1d7afc);">Copilot Chat </span>- </strong> Requires login to GitHub Copilot</p></div></td><td><div class="content-wrapper"><p style="text-align: center;"><strong>Extensions</strong></p><p style="text-align: center;"><strong> </strong></p><p><em>[attachment not copied: image-2026-7-9_17-13-8.png]</em> <a href="../../../../assets/337019340/image-2026-7-9_17-13-8.png">open the file</a></p> <p></p><p style="text-align: center;">Any extensions installed by the user via the Extension marketplace will show a logo below the default components. Can be shown/hidden by right clicking on the Activity Bar's background</p></div></td></tr></tbody></table>
 
 # Common VS Code Operations
 
 - Many extensions/settings/operations can be performed by using the command palette. To open it, type `CTRL + SHIFT + P` . A window like this will appear in the middle of the screen:
 
-*[attachment not copied: image-2026-7-9\_17-35-17.png]* [open the file](../../../../assets/337019340/image-2026-7-9_17-35-17.png)
+![image-2026-7-9_17-35-17.png](../../../../assets/337019340/image-2026-7-9_17-35-17.png)
 
 You can now type for the setting you are looking for. Claude Code: Logout for example.
 
 - VS Code manages it's settings using a settings.json file. To edit the settings, you can search `settings` in the command palette. This will display 4 options, 2 that open a JSON file, and two that open a searchable UI. You can use either.
 
-*[attachment not copied: image-2026-7-9\_17-37-36.png]* [open the file](../../../../assets/337019340/image-2026-7-9_17-37-36.png)
+![image-2026-7-9_17-37-36.png](../../../../assets/337019340/image-2026-7-9_17-37-36.png)
 
 - In some cases, you may find that VS Code "froze" or that it takes a while to load. If this happens, reload the window using `CTRL + SHIFT + P` for the Command Palette. Type `reload` .This will open a window like the following:
 
-*[attachment not copied: image-2026-7-9\_17-31-21.png]* [open the file](../../../../assets/337019340/image-2026-7-9_17-31-21.png)
+![image-2026-7-9_17-31-21.png](../../../../assets/337019340/image-2026-7-9_17-31-21.png)
 
 You will see "Developer: Reload Window" appear. Click that.
 
 - You may want to change your color theme. You can install different themes in the Extensions marketplace. To change to a specific theme, search for `theme` in the Command Palette. You will see the following:
 
-*[attachment not copied: image-2026-7-9\_17-40-15.png]* [open the file](../../../../assets/337019340/image-2026-7-9_17-40-15.png)
+![image-2026-7-9_17-40-15.png](../../../../assets/337019340/image-2026-7-9_17-40-15.png)
 
 Click this and you will be able to select between your installed themes.
 
@@ -185,34 +105,34 @@ To log into GitHub Copilot Chat that uses ADI approved AI models, perform the fo
 
 1. 1. Go to the download page and select your platform.
 
-      *[attachment not copied: VS Code admin.png]* [open the file](../../../../assets/337019340/VS%20Code%20admin.png)
+      ![VS Code admin.png](../../../../assets/337019340/VS%20Code%20admin.png)
    2. VS Code will automatically sync your personalization settings to your ADI GitHub account, making migrating to new machines/reinstalls easier. A window will appear in the middle of the screen allowing you to select the items to sync. You can keep all of them toggled. Then, click the "Sign In" button.
 
-      *[attachment not copied: image-2026-7-10\_11-40-56.png]* [open the file](../../../../assets/337019340/image-2026-7-10_11-40-56.png)
+      ![image-2026-7-10_11-40-56.png](../../../../assets/337019340/image-2026-7-10_11-40-56.png)
    3. Select "Sign in with GitHub".
 
-      *[attachment not copied: image-2026-7-10\_11-42-28.png]* [open the file](../../../../assets/337019340/image-2026-7-10_11-42-28.png)
+      ![image-2026-7-10_11-42-28.png](../../../../assets/337019340/image-2026-7-10_11-42-28.png)
    4. A browser will open with a callback URL to GitHub. Log in with your ADI GitHub account - not a personal account if you have one.
 
-      *[attachment not copied: image-2026-7-10\_11-43-4.png]* [open the file](../../../../assets/337019340/image-2026-7-10_11-43-4.png)
+      ![image-2026-7-10_11-43-4.png](../../../../assets/337019340/image-2026-7-10_11-43-4.png)
    5. Authorize access to the adi-innersource GitHub organization. Click "Authorize" - not "Continue".
 
-      *[attachment not copied: image-2026-7-10\_11-45-3.png]* [open the file](../../../../assets/337019340/image-2026-7-10_11-45-3.png)
+      ![image-2026-7-10_11-45-3.png](../../../../assets/337019340/image-2026-7-10_11-45-3.png)
    6. Back in VS Code, you will see a prompt for allowing Copilot to sign in using the GitHub account you just configured. Allow this.
 
-      *[attachment not copied: image-2026-7-10\_11-45-44.png]* [open the file](../../../../assets/337019340/image-2026-7-10_11-45-44.png)
+      ![image-2026-7-10_11-45-44.png](../../../../assets/337019340/image-2026-7-10_11-45-44.png)
    7. Navigate back to the Admin/Settings Panel. You should see your ADI GitHub username listed
 
-      *[attachment not copied: copilot-logged-in.png]* [open the file](../../../../assets/337019340/copilot-logged-in.png)
+      ![copilot-logged-in.png](../../../../assets/337019340/copilot-logged-in.png)
    8. Now, in the Activity Bar, click on the Chat component. You will see a window open in the Primary Side Bar. This is the prompting window. Test out a prompt but saying "Hello" to Copilot.   
 
-      *[attachment not copied: image-2026-7-10\_11-55-14.png]* [open the file](../../../../assets/337019340/image-2026-7-10_11-55-14.png)
+      ![image-2026-7-10_11-55-14.png](../../../../assets/337019340/image-2026-7-10_11-55-14.png)
 
 ### Understanding how to use GitHub Copilot Chat
 
 The main components you interact with in the Chat window are the prompting window, the model selection, and the agent selection.
 
-*[attachment not copied: Copilot Chat Fixed.png]* [open the file](../../../../assets/337019340/Copilot%20Chat%20Fixed.png)
+![Copilot Chat Fixed.png](../../../../assets/337019340/Copilot%20Chat%20Fixed.png)
 
 - - **Prompt Window**
     - This is where your prompt is entered
@@ -239,15 +159,15 @@ In order to integrate Claude Code into VS Code, you should first install the CLI
 ### Install the Claude Code Extension
 
 1. 1. Navigate to the Extensions component of the Activity Bar. Search for "Claude Code" and install "Claude Code for VS Code". **IMPORTANT: Make sure you install the Anthropic-provided extension.**
-      1. *[attachment not copied: image-2026-7-10\_13-16-58.png]* [open the file](../../../../assets/337019340/image-2026-7-10_13-16-58.png)
+      1. ![image-2026-7-10_13-16-58.png](../../../../assets/337019340/image-2026-7-10_13-16-58.png)
    2. Once installed, you should see a new icon for Claude Code. It is a star-shaped icon. Click on this. You will be prompted to log in on your first time opening the extension. View the configuration instructions below for your relative account access.
-      1. *[attachment not copied: image-2026-7-10\_13-21-13.png]* [open the file](../../../../assets/337019340/image-2026-7-10_13-21-13.png)
+      1. ![image-2026-7-10_13-21-13.png](../../../../assets/337019340/image-2026-7-10_13-21-13.png)
 
 ### Using Portkey
 
 If you do not have a Claude Code Enterprise account, you must use Portkey to supply Claude Code with the correct models to work with. To do this, follow the [installation guide](https://hub.analog.com/@/tools/claude-code/getting-started/) on ADI Hub. Once you have configured Claude with Portkey, you should be able to use the Claude Code extension in VS Code.
 
-**NOTE:** Upon copying and pasting the contents of the settings.json into your environment, you may see some errors regarding an API error to Portkey. This is likely an issue with using an older model. To patch your configuration with a newer model, visit the [ADI Hub](../../../ai-platform/portkey/index.md) to view the list of supported models. To patch the settings.json file, do the following:
+**NOTE:** Upon copying and pasting the contents of the settings.json into your environment, you may see some errors regarding an API error to Portkey. This is likely an issue with using an older model. To patch your configuration with a newer model, visit the [ADI Hub](https://hub.analog.com/@/tools/portkey/) to view the list of supported models. To patch the settings.json file, do the following:
 
 1. 1. In an editor of your choice (use the CLI shortcut - `code ~/.claude/settings.json` ), replace the slugs for the respective Claude model (Opus, Sonnet, Haiku, or Fable).
       1. The keys you are looking to replace are:
@@ -266,7 +186,7 @@ If you do not have a Claude Code Enterprise account, you must use Portkey to sup
 
 ADI is in the process of rolling out Claude Code enterprise company-wide. This means that configurations, settings, and options which users previously had to configure are now managed for them. To use Claude Code enterprise, you must log into your ADI Enterprise account. Upon installing the Claude Code extension you will see a log in prompt:
 
-*[attachment not copied: image-2026-7-13\_16-47-36.png]* [open the file](../../../../assets/337019340/image-2026-7-13_16-47-36.png)
+![image-2026-7-13_16-47-36.png](../../../../assets/337019340/image-2026-7-13_16-47-36.png)
 
 You should click the "Claude.ai Subscription" button. A web browser will open to log you in.
 
@@ -274,19 +194,19 @@ You should click the "Claude.ai Subscription" button. A web browser will open to
 
 VS Code offers the ability to open multiple terminals inside of the application while editing files at the same time. This is useful in situations where you need to edit files on a remote server and debug/view logs at the same time. This is located in the "Panel" section.
 
-*[attachment not copied: image-2026-7-10\_13-25-2.png]* [open the file](../../../../assets/337019340/image-2026-7-10_13-25-2.png)
+![image-2026-7-10_13-25-2.png](../../../../assets/337019340/image-2026-7-10_13-25-2.png)
 
 To navigate to the terminal, click on the "Terminal" button at the top of the panel **(red box).** By default, one shell is opened. To open more than one shell at a time, click on the "+" button on the right hand panel **(green box)**. This will reveal a dropdown to select the shell.
 
-*[attachment not copied: image-2026-7-10\_13-27-8.png]* [open the file](../../../../assets/337019340/image-2026-7-10_13-27-8.png)
+![image-2026-7-10_13-27-8.png](../../../../assets/337019340/image-2026-7-10_13-27-8.png)
 
 If 2 or more terminals are opened, a sub-panel appears on the right hand side of the Panel.
 
-*[attachment not copied: image-2026-7-10\_13-28-25.png]* [open the file](../../../../assets/337019340/image-2026-7-10_13-28-25.png)
+![image-2026-7-10_13-28-25.png](../../../../assets/337019340/image-2026-7-10_13-28-25.png)
 
 From this panel, you can drag multiple shells out of side panel and split them. For example, here are 3 terminals split:
 
-*[attachment not copied: image-2026-7-10\_13-29-44.png]* [open the file](../../../../assets/337019340/image-2026-7-10_13-29-44.png)
+![image-2026-7-10_13-29-44.png](../../../../assets/337019340/image-2026-7-10_13-29-44.png)
 
 # Using Remote Tunnels (SSH in VS Code)
 
@@ -294,11 +214,11 @@ From this panel, you can drag multiple shells out of side panel and split them. 
 
 In order to SSH to other machines from VS Code, an additional extension is required. This is the "Remote - SSH" extension. To install it, navigate to the extension marketplace and search for "Remote". You will see the extension. Install it.
 
-*[attachment not copied: image-2026-7-10\_13-32-10.png]* [open the file](../../../../assets/337019340/image-2026-7-10_13-32-10.png)
+![image-2026-7-10_13-32-10.png](../../../../assets/337019340/image-2026-7-10_13-32-10.png)
 
 Then, navigate to the **Remote Explorer** component in the Activity Bar. This is how you will interact with the machines you are SSH'ing to.
 
-*[attachment not copied: image-2026-7-10\_13-33-19.png]* [open the file](../../../../assets/337019340/image-2026-7-10_13-33-19.png)
+![image-2026-7-10_13-33-19.png](../../../../assets/337019340/image-2026-7-10_13-33-19.png)
 
 ### Connecting to Systems
 
@@ -310,16 +230,16 @@ There are multiple ways to interact with the servers you would like to SSH to. I
 
 1. 1. Hover over the "SSH" dropdown. You will see a "+" sign on the right hand side. Click the "+" sign.
 
-      *[attachment not copied: image-2026-7-10\_13-40-31.png]* [open the file](../../../../assets/337019340/image-2026-7-10_13-40-31.png)
+      ![image-2026-7-10_13-40-31.png](../../../../assets/337019340/image-2026-7-10_13-40-31.png)
    2. Enter the host's information. For example, **jrathbun@jrathbun-lx01.engus1.analog.com**.  
 
-      *[attachment not copied: image-2026-7-10\_13-41-21.png]* [open the file](../../../../assets/337019340/image-2026-7-10_13-41-21.png)
+      ![image-2026-7-10_13-41-21.png](../../../../assets/337019340/image-2026-7-10_13-41-21.png)
    3. Select the SSH config file to update. This is typically the first entry.
 
-      *[attachment not copied: image-2026-7-10\_13-42-39.png]* [open the file](../../../../assets/337019340/image-2026-7-10_13-42-39.png)
+      ![image-2026-7-10_13-42-39.png](../../../../assets/337019340/image-2026-7-10_13-42-39.png)
    4. You should now see the host in the Remote Explorer. Click the arrow to connect in the current window. To open a new VS Code session in this host, click the box with a plus.
 
-      *[attachment not copied: image-2026-7-10\_13-43-35.png]* [open the file](../../../../assets/337019340/image-2026-7-10_13-43-35.png)
+      ![image-2026-7-10_13-43-35.png](../../../../assets/337019340/image-2026-7-10_13-43-35.png)
    5. The window will update. You will be prompted for your password (unless you have a pre-configured SSH key).
    6. You will then be prompted for a 2FA authentication code. This can either be a Yubikey entry, or a Duo TOTP digit.
    7. You will now be connected to the host (it may take a second or two to load)
@@ -328,12 +248,12 @@ There are multiple ways to interact with the servers you would like to SSH to. I
 
 - - In situations where you frequently connect to a host, for example your VDI, it is easier to add an SSH key configuration to your SSH config file (located at ~/.ssh/config). Once you add hosts here, you will be presented with a list of the entries in the config file.  
 
-    *[attachment not copied: image-2026-7-10\_13-48-21.png]* [open the file](../../../../assets/337019340/image-2026-7-10_13-48-21.png)
+    ![image-2026-7-10_13-48-21.png](../../../../assets/337019340/image-2026-7-10_13-48-21.png)
   - You can now hover over each host and connect using either the arrow or box with a plus sign, similar to the manual connection method.
 
 # Configuration and Use Walkthrough Recording
 
-*[attachment not copied: VS Code Install Doc Test-20260710\_150530-Meeting Recording.mp4]* [open the file](../../../../assets/337019340/VS%20Code%20Install%20Doc%20Test-20260710_150530-Meeting%20Recording.mp4)
+[VS Code Install Doc Test-20260710_150530-Meeting Recording.mp4](../../../../assets/337019340/VS%20Code%20Install%20Doc%20Test-20260710_150530-Meeting%20Recording.mp4)
 
 is a walkthrough of Jared Rathbun walking Dionis Espaillat through configuring and using VS Code. It may be helpful to others to follow as you set up your environment. The recording features the following:
 
@@ -344,7 +264,7 @@ is a walkthrough of Jared Rathbun walking Dionis Espaillat through configuring a
 5. AI Usage
    1. AI Model context, token usage and cost management (not necessarily related to this guide)
 
-*[attachment not copied: VS Code UI Breakdown.png]* [open the file](../../../../assets/337019340/VS%20Code%20UI%20Breakdown.png)
+![VS Code UI Breakdown.png](../../../../assets/337019340/VS%20Code%20UI%20Breakdown.png)
 
 # Extensions Library
 
@@ -354,9 +274,4 @@ To add a new item, please make sure to add the Extension's name, a short descrip
 
 <span id="extension-name"></span><span id="description"></span><span id="marketplace-link"></span><span id="extension-type-themes-language-support-formatters-etc"></span><span id="added-by"></span>
 
-| Extension Name | Description | Marketplace Link | Extension Type (themes, language support, formatters, etc.) | Added By |
-| --- | --- | --- | --- | --- |
-| Gitlens | Shows visual Git branch and commit information | <https://marketplace.visualstudio.com/items?itemName=eamodio.gitlens> | Language Support | Jared Rathbun |
-| Rainbow CSV | Color codes CSV files by column | <https://marketplace.visualstudio.com/items?itemName=mechatroner.rainbow-csv> | Formatters | Jared Rathbun |
-| GitHub Theme | GitHub Color Theme | <https://marketplace.visualstudio.com/items?itemName=GitHub.github-vscode-theme> | Theme | Jared Rathbun |
-| VS Code Icons | Adds icons to the explorer window on a per-language level. For example, a Python (.py) script has a small Python logo next to it | <https://marketplace.visualstudio.com/items?itemName=vscode-icons-team.vscode-icons> | Language Support | Jared Rathbun |
+<table class="wrapped"><colgroup> <col/> <col/> <col/> <col/> <col/> </colgroup><tbody><tr><th scope="col">Extension Name</th><th scope="col">Description</th><th scope="col">Marketplace Link</th><th scope="col">Extension Type (themes, language support, formatters, etc.)</th><th scope="col">Added By</th></tr><tr><td>Gitlens</td><td>Shows visual Git branch and commit information</td><td><a href="https://marketplace.visualstudio.com/items?itemName=eamodio.gitlens">https://marketplace.visualstudio.com/items?itemName=eamodio.gitlens</a></td><td>Language Support</td><td><div class="content-wrapper"><span class="copied-mention">Jared Rathbun</span> </div></td></tr><tr><td>Rainbow CSV</td><td>Color codes CSV files by column</td><td><a href="https://marketplace.visualstudio.com/items?itemName=mechatroner.rainbow-csv">https://marketplace.visualstudio.com/items?itemName=mechatroner.rainbow-csv</a></td><td>Formatters</td><td><div class="content-wrapper"><span class="copied-mention">Jared Rathbun</span> </div></td></tr><tr><td>GitHub Theme</td><td>GitHub Color Theme</td><td><a href="https://marketplace.visualstudio.com/items?itemName=GitHub.github-vscode-theme">https://marketplace.visualstudio.com/items?itemName=GitHub.github-vscode-theme</a></td><td>Theme</td><td><div class="content-wrapper"><p><span class="copied-mention">Jared Rathbun</span> </p></div></td></tr><tr><td>VS Code Icons</td><td>Adds icons to the explorer window on a per-language level. For example, a Python (.py) script has a small Python logo next to it</td><td><a href="https://marketplace.visualstudio.com/items?itemName=vscode-icons-team.vscode-icons">https://marketplace.visualstudio.com/items?itemName=vscode-icons-team.vscode-icons</a></td><td>Language Support</td><td><div class="content-wrapper"><p><span class="copied-mention">Jared Rathbun</span> </p></div></td></tr></tbody></table>

@@ -14,5 +14,5 @@ Your template will become available in the Create dialog for this space.
 
 **Related pages**
 
-!!! info
+!!! info "Useful hint"
     *Confluence Administrators can also make templates that are available across your whole Confluence instance.*

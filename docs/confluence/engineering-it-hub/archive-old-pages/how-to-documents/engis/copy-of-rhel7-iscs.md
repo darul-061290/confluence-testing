@@ -1,23 +1,6 @@
 # Copy of RHEL7 iscsi Multipath Setup
 
-**Original:** [https://analog.atlassian.net/wiki/spaces/ENGIS/pages/337025664/Copy+of+RHEL7+iscsi+Multipath+Setup](copy-of-rhel7-iscs.md)
-
-<span id="source-system"></span><span id="confluence"></span>
-
-|  |  |
-| --- | --- |
-| Source system | Confluence |
-| Source page ID | 1714631264 |
-| Space | ENGIS |
-| Created | 2026-02-23T11:07:23.536-05:00 |
-| Created by | Bob Lansley |
-| Last updated | 2026-02-23T11:07:54.213-05:00 |
-| Last updated by | Bob Lansley |
-| Version | 1 |
-| Placed under | Engineering |
-| Copied at | 2026-10-07T11:43:02 |
-
-*This page is a read-only copy. Edits belong on the original.*
+<details class="confluence-expand"><summary>Source metadata</summary><p><strong>Original:</strong> <a href="copy-of-rhel7-iscs.md">https://analog.atlassian.net/wiki/spaces/ENGIS/pages/337025664/Copy+of+RHEL7+iscsi+Multipath+Setup</a></p><span id="source-system"></span><span id="confluence"></span><table><tbody><tr><th>Source system</th><td>Confluence</td></tr><tr><th>Source page ID</th><td>1714631264</td></tr><tr><th>Space</th><td>ENGIS</td></tr><tr><th>Created</th><td>2026-02-23T11:07:23.536-05:00</td></tr><tr><th>Created by</th><td>Bob Lansley</td></tr><tr><th>Last updated</th><td>2026-02-23T11:07:54.213-05:00</td></tr><tr><th>Last updated by</th><td>Bob Lansley</td></tr><tr><th>Version</th><td>1</td></tr><tr><th>Placed under</th><td>Engineering</td></tr><tr><th>Copied at</th><td>2026-10-07T11:43:02</td></tr></tbody></table><p><em>This page is a read-only copy. Edits belong on the original.</em></p></details>
 
 #### Quick Links
 

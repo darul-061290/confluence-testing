@@ -29,11 +29,7 @@ X11 uses a cookie stored in `~/.Xauthority` to authorize connections to the X se
 
 <span id="check"></span><span id="command"></span><span id="expected-result"></span>
 
-| Check | Command | Expected result |
-| --- | --- | --- |
-| Display is set | `echo $DISPLAY` | A value such as `:10.0` or `localhost:10.0` |
-| Home directory is writable | `ls -ld ~` | Owned by you, with write permission |
-| Correct user | `whoami` | Your own user ID |
+<table ac:local-id="9bd12e27d366" data-layout="default"><tbody><tr ac:local-id="07060476e075"><th ac:local-id="2c2aed1165a2"><p local-id="52d4d95a3b63">Check</p></th><th ac:local-id="87919ab18fec"><p local-id="47f2bc3daf66">Command</p></th><th ac:local-id="c663e2e5727d"><p local-id="01ea259ab8c9">Expected result</p></th></tr><tr ac:local-id="7482de1f7259"><td ac:local-id="98816c734137"><p local-id="2fd54a183490">Display is set</p></td><td ac:local-id="6eba843b3bea"><p local-id="6934f312f9a2"><code>echo $DISPLAY</code></p></td><td ac:local-id="f443e3ec8770"><p local-id="d70f513e2330">A value such as <code>:10.0</code> or <code>localhost:10.0</code></p></td></tr><tr ac:local-id="898cd035cef2"><td ac:local-id="c3866109b046"><p local-id="a3a048c04530">Home directory is writable</p></td><td ac:local-id="d832cb48b224"><p local-id="74d776daef9f"><code>ls -ld ~</code></p></td><td ac:local-id="cc1b8c8e031d"><p local-id="f93564cde05c">Owned by you, with write permission</p></td></tr><tr ac:local-id="134356f2fa64"><td ac:local-id="1d50b01847ec"><p local-id="5c8e31974e55">Correct user</p></td><td ac:local-id="19325b0f1f24"><p local-id="1d85e0980535"><code>whoami</code></p></td><td ac:local-id="dda29610e4d0"><p local-id="f65e97d7cf46">Your own user ID</p></td></tr></tbody></table>
 
 !!! info
     If `$DISPLAY` is empty, stop here and reconnect your session before continuing.
@@ -99,15 +95,7 @@ hostname/unix:10  MIT-MAGIC-COOKIE-1  <hex string>
 
 <span id="symptom"></span><span id="likely-cause"></span><span id="action"></span>
 
-| Symptom | Likely cause | Action |
-| --- | --- | --- |
-| `xauth: file ... does not exist` | File was missing | Complete Steps 2 to 4 |
-| `xauth: unable to generate an authority file name` | `$HOME` or `$DISPLAY` not set | Check `echo $HOME $DISPLAY` |
-| `Can't open display` | `$DISPLAY` not set or wrong | Reconnect the session |
-| `X11 connection rejected because of wrong authentication` | Stale cookie | Run `rm ~/.Xauthority`, then repeat Steps 2 to 5 |
-| `xauth list` is empty after Step 4 | X server refused the request | Log out, log back in, and repeat the steps |
-| Works in the shell but not over SSH | X forwarding is off | Connect with `ssh -X` or `ssh -Y` |
-| Still fails | Disk quota or home directory problem | Check `quota -s` or `df -h ~` |
+<table ac:local-id="ec4d371b9d8f" data-layout="default"><tbody><tr ac:local-id="72ab661fb8ac"><th ac:local-id="d251624cd60c"><p local-id="0f060f39580d">Symptom</p></th><th ac:local-id="6cb811f11d90"><p local-id="b459e7ecc5a8">Likely cause</p></th><th ac:local-id="37c0d9c83703"><p local-id="aa3306adcc30">Action</p></th></tr><tr ac:local-id="15166c87bb22"><td ac:local-id="7bd641ffd962"><p local-id="1b93102d4884"><code>xauth: file ... does not exist</code></p></td><td ac:local-id="6e47ae122f33"><p local-id="da91d6ea8055">File was missing</p></td><td ac:local-id="cec765981813"><p local-id="e3d7f22d084e">Complete Steps 2 to 4</p></td></tr><tr ac:local-id="826426671172"><td ac:local-id="3d3a0b2d2f62"><p local-id="de88b9644103"><code>xauth: unable to generate an authority file name</code></p></td><td ac:local-id="6a89c5ada0ef"><p local-id="533474db98d6"><code>$HOME</code> or <code>$DISPLAY</code> not set</p></td><td ac:local-id="77a574be4e03"><p local-id="6fe6a3166b1d">Check <code>echo $HOME $DISPLAY</code></p></td></tr><tr ac:local-id="207442893a23"><td ac:local-id="e5257653f78c"><p local-id="c03c008d89fa"><code>Can't open display</code></p></td><td ac:local-id="6d96edb0f54b"><p local-id="8172ddf43c28"><code>$DISPLAY</code> not set or wrong</p></td><td ac:local-id="b630d8b90ce5"><p local-id="4197c2924e37">Reconnect the session</p></td></tr><tr ac:local-id="18c3530075c3"><td ac:local-id="ccc8da800b2f"><p local-id="8994b18f8495"><code>X11 connection rejected because of wrong authentication</code></p></td><td ac:local-id="9a3adb80e49e"><p local-id="82245c658cce">Stale cookie</p></td><td ac:local-id="b3a352c42406"><p local-id="635e17fa7c11">Run <code>rm ~/.Xauthority</code>, then repeat Steps 2 to 5</p></td></tr><tr ac:local-id="4f69c4f0955b"><td ac:local-id="0fbfa42863a4"><p local-id="4424b31e7955"><code>xauth list</code> is empty after Step 4</p></td><td ac:local-id="3a6266835a97"><p local-id="08fa5926c5d6">X server refused the request</p></td><td ac:local-id="6a8d7d473963"><p local-id="2d02afff7392">Log out, log back in, and repeat the steps</p></td></tr><tr ac:local-id="025926786a59"><td ac:local-id="e2eef2a9d8e3"><p local-id="22208ae1b80a">Works in the shell but not over SSH</p></td><td ac:local-id="f12d9717e9c0"><p local-id="a13c88ce2092">X forwarding is off</p></td><td ac:local-id="c38e960930a6"><p local-id="e8e42f058639">Connect with <code>ssh -X</code> or <code>ssh -Y</code></p></td></tr><tr ac:local-id="23c1feab27a7"><td ac:local-id="01e73d71b1b8"><p local-id="3f28c6942d1b">Still fails</p></td><td ac:local-id="0b8d00b2e286"><p local-id="d3f22181e480">Disk quota or home directory problem</p></td><td ac:local-id="cb6e15011124"><p local-id="7441d71af691">Check <code>quota -s</code> or <code>df -h ~</code></p></td></tr></tbody></table>
 
 ## Impact Analysis
 
@@ -126,13 +114,13 @@ hostname/unix:10  MIT-MAGIC-COOKIE-1  <hex string>
 
 ## FAQ
 
-Yes. The file is recreated at the next login or by `xauth generate`.
+<details class="confluence-expand"><summary>Is it safe to delete ~/.Xauthority?</summary><p local-id="df32a2858087">Yes. The file is recreated at the next login or by <code>xauth generate</code>.</p></details>
 
-The file holds an authentication cookie, so only the owner should be able to read or write it.
+<details class="confluence-expand"><summary>Why must the permissions be 600?</summary><p local-id="0fffbfb9912a">The file holds an authentication cookie, so only the owner should be able to read or write it.</p></details>
 
-Usually not. If it is unset, applications default to `~/.Xauthority`. Set it only if it points to the wrong file.
+<details class="confluence-expand"><summary>Do I need to set XAUTHORITY at all?</summary><p local-id="7b92b8755fbd">Usually not. If it is unset, applications default to <code>~/.Xauthority</code>. Set it only if it points to the wrong file.</p></details>
 
-No. Running applications are unaffected.
+<details class="confluence-expand"><summary>Will this close my running applications?</summary><p local-id="53a7539232e2">No. Running applications are unaffected.</p></details>
 
 ## Escalation
 
@@ -150,11 +138,6 @@ xauth list
 - Ensure the `$DISPLAY` variable is set correctly before running any `xauth` command.
 <span id="category"></span><span id="linux-gui-x11-authentication"></span>
 
-|  |  |
-| --- | --- |
-| **Category** | Linux | GUI | X11 Authentication |
-| **Severity** | Medium (GUI applications unavailable) |
-| **Author** | Praveen Futado |
-| **Owner** | Praveen Futado |
+<table ac:local-id="00af91050525" data-layout="default"><tbody><tr ac:local-id="86a02fb17616"><th ac:local-id="4b6f1845fb00"><p local-id="6c1104397bf2"><strong>Category</strong></p></th><td ac:local-id="cc1207fba411"><p local-id="626357cae1e6">Linux | GUI | X11 Authentication</p></td></tr><tr ac:local-id="429a54d6d836"><th ac:local-id="3e43e1a04f66"><p local-id="3bf31b8763d6"><strong>Severity</strong></p></th><td ac:local-id="feb1e65815c7"><p local-id="fa5fc70b6b90">Medium (GUI applications unavailable)</p></td></tr><tr ac:local-id="ec75cb4c93e3"><th ac:local-id="c60c616e682f"><p local-id="2e553c8357db"><strong>Author</strong></p></th><td ac:local-id="5e36f2f8bc76"><p local-id="164ebd6d2173">Praveen Futado</p></td></tr><tr ac:local-id="791dae051a62"><th ac:local-id="607c21f5bf77"><p local-id="e2a659564d75"><strong>Owner</strong></p></th><td ac:local-id="44eafa30f4b4"><p local-id="003db91b6f40">Praveen Futado</p></td></tr></tbody></table>
 
 **On this page**

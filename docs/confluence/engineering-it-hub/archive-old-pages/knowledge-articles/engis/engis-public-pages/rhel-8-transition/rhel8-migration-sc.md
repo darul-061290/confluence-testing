@@ -1,25 +1,8 @@
 # RHEL8 Migration Schedule - IT Communication
 
-**Original:** [https://analog.atlassian.net/wiki/spaces/ENGIS/pages/337020250/RHEL8+Migration+Schedule+-+IT+Communication](rhel8-migration-sc.md)
+<details class="confluence-expand"><summary>Source metadata</summary><p><strong>Original:</strong> <a href="rhel8-migration-sc.md">https://analog.atlassian.net/wiki/spaces/ENGIS/pages/337020250/RHEL8+Migration+Schedule+-+IT+Communication</a></p><span id="source-system"></span><span id="confluence"></span><table><tbody><tr><th>Source system</th><td>Confluence</td></tr><tr><th>Source page ID</th><td>1242019213</td></tr><tr><th>Space</th><td>ENGIS</td></tr><tr><th>Created</th><td>2024-10-28T00:31:43.122-04:00</td></tr><tr><th>Created by</th><td>Sajan Varier</td></tr><tr><th>Last updated</th><td>2024-10-30T21:26:38.554-04:00</td></tr><tr><th>Last updated by</th><td>Sajan Varier</td></tr><tr><th>Version</th><td>2</td></tr><tr><th>Placed under</th><td>Engineering</td></tr><tr><th>Copied at</th><td>2026-10-07T11:43:02</td></tr></tbody></table><p><em>This page is a read-only copy. Edits belong on the original.</em></p></details>
 
-<span id="source-system"></span><span id="confluence"></span>
-
-|  |  |
-| --- | --- |
-| Source system | Confluence |
-| Source page ID | 1242019213 |
-| Space | ENGIS |
-| Created | 2024-10-28T00:31:43.122-04:00 |
-| Created by | Sajan Varier |
-| Last updated | 2024-10-30T21:26:38.554-04:00 |
-| Last updated by | Sajan Varier |
-| Version | 2 |
-| Placed under | Engineering |
-| Copied at | 2026-10-07T11:43:02 |
-
-*This page is a read-only copy. Edits belong on the original.*
-
-*[attachment not copied: image-2024-10-28\_10-7-45-1.png]* [open the file](../../../../../../assets/337020250/image-2024-10-28_10-7-45-1.png)
+![image-2024-10-28_10-7-45-1.png](../../../../../../assets/337020250/image-2024-10-28_10-7-45-1.png)
 
 **OVERVIEW**
 
@@ -44,13 +27,7 @@ The release of RHEL8 to production is planned to begin on a phased basis startin
 
 <span id="sdc-location"></span><span id="start-end-date"></span>
 
-|  |  |  |  |  |
-| --- | --- | --- | --- | --- |
-| **SDC Location** | **Start & End Date** |  | **SDC Location** | **Start & End Date** |
-| Wilmington | Nov 10 | San Jose | Dec 21 – Dec 22 |
-| Beijing , Cavite (ADGT) | Nov 16 – Nov 17 | Milan | Dec 26 – Dec 27 |
-| Ashburn | Nov 28 – Nov 30 | Limerick | Dec 27 – Dec 28 |
-| Mead - AWS | Dec 7 – Dec 8 | Bangalore | Dec 28 – Dec 30 |
+<table><tbody><tr><td><p><strong>SDC Location</strong></p></td><td><p><strong>Start &amp; End Date</strong></p></td><td rowspan="5"><p><strong> </strong></p></td><td><p><strong>SDC Location</strong></p></td><td><p><strong>Start &amp; End Date</strong></p></td></tr><tr><td><p>Wilmington</p></td><td><p>Nov 10</p></td><td><p>San Jose</p></td><td><p>Dec 21 – Dec 22</p></td></tr><tr><td><p>Beijing , Cavite (ADGT)</p></td><td><p>Nov 16 – Nov 17</p></td><td><p>Milan</p></td><td><p>Dec 26 – Dec 27</p></td></tr><tr><td><p>Ashburn</p></td><td><p>Nov 28 – Nov 30</p></td><td><p>Limerick</p></td><td><p>Dec 27 – Dec 28</p></td></tr><tr><td><p>Mead - AWS</p></td><td><p>Dec 7 – Dec 8</p></td><td><p>Bangalore</p></td><td><p>Dec 28 – Dec 30</p></td></tr></tbody></table>
 
 **ACTION REQUIRED**
 

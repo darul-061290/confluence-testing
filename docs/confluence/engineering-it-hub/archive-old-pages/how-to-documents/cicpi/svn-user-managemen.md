@@ -1,35 +1,14 @@
 # [svn] User Management Guidelines for CICPI Project(s)
 
-**Original:** <https://analogdevicesprod.service-now.com/kb_view.do?sysparm_article=KB0011508>
-
-<span id="source-system"></span><span id="servicenow"></span>
-
-|  |  |
-| --- | --- |
-| Source system | ServiceNow |
-| KB number | KB0011508 |
-| Sys ID | f702dd309328f290f669377efaba1097 |
-| Knowledge base | Analog IT Knowledge |
-| ServiceNow category | CICPI |
-| Workflow state | Published |
-| Published | 2025-10-27T00:00:00 |
-| Valid to | 2026-10-10T00:00:00 |
-| Author | Pragul Rajendran |
-| Views / uses | 1.0 / 22.0 |
-| Placed under | Engineering |
-| Copied at | 2026-10-07T11:43:02 |
-| Labels | Analog IT Knowledge, CICPI, Published |
-
-*This page is a read-only copy. Edits belong on the original.*
+<details class="confluence-expand"><summary>Source metadata</summary><p><strong>Original:</strong> <a href="https://analogdevicesprod.service-now.com/kb_view.do?sysparm_article=KB0011508">https://analogdevicesprod.service-now.com/kb_view.do?sysparm_article=KB0011508</a></p><span id="source-system"></span><span id="servicenow"></span><table><tbody><tr><th>Source system</th><td>ServiceNow</td></tr><tr><th>KB number</th><td>KB0011508</td></tr><tr><th>Sys ID</th><td>f702dd309328f290f669377efaba1097</td></tr><tr><th>Knowledge base</th><td>Analog IT Knowledge</td></tr><tr><th>ServiceNow category</th><td>CICPI</td></tr><tr><th>Workflow state</th><td>Published</td></tr><tr><th>Published</th><td>2025-10-27T00:00:00</td></tr><tr><th>Valid to</th><td>2026-10-10T00:00:00</td></tr><tr><th>Author</th><td>Pragul Rajendran</td></tr><tr><th>Views / uses</th><td>1.0 / 22.0</td></tr><tr><th>Placed under</th><td>Engineering</td></tr><tr><th>Copied at</th><td>2026-10-07T11:43:02</td></tr><tr><th>Labels</th><td>Analog IT Knowledge, CICPI, Published</td></tr></tbody></table><p><em>This page is a read-only copy. Edits belong on the original.</em></p></details>
 
 **User Management Guidelines for CICPI Project(s)**
 
 <span id="escalation"></span><span id="categorization"></span>
 
-| **Escalation** | | **Categorization** | |
-| --- | --- | --- | --- |
-| **L1** | IT Service Desk | **Service** | Engineering Design Infrastructure & HPC |
-| **L2** | Eng IS Support | **Service Offering** | CICPI |
+<table border="1" style="height: 130.672px;width: 100.0%;border-collapse: collapse;margin-left: auto;margin-right: auto;"><thead><tr style="text-align: center;height: 26.1406px;"><td colspan="2" style="background-color: rgb(35,111,161);height: 26.1406px;width: 46.6414%;"><span style="font-size: 14.0pt;color: rgb(255,255,255);"><strong>Escalation</strong></span><strong><span style="font-size: 12.0pt;"><br/></span></strong></td><td colspan="2" style="background-color: rgb(35,111,161);height: 26.1406px;width: 53.264%;"><span style="font-size: 14.0pt;color: rgb(255,255,255);"><strong>Categorization</strong></span><strong><span style="font-size: 12.0pt;"><br/></span></strong></td></tr></thead><tbody><tr style="height: 52.2812px;"><td style="width: 13.3396%;text-align: center;height: 52.2812px;"><span style="font-size: 12.0pt;"><strong>L1</strong><strong><br/></strong></span></td><td style="width: 33.3018%;text-align: center;height: 52.2812px;"><span style="font-size: 12.0pt;">IT Service Desk <br/></span></td><td style="text-align: center;width: 19.9622%;height: 52.2812px;"><span style="font-size: 12.0pt;"><strong>Service</strong><strong><br/></strong></span></td><td style="width: 33.3018%;text-align: center;height: 52.2812px;"><span style="font-size: 12.0pt;">Engineering Design Infrastructure &amp; HPC </span></td></tr><tr style="height: 52.25px;text-align: center;"><td style="height: 52.25px;text-align: center;width: 13.3396%;"><span style="font-size: 12.0pt;"><strong>L2</strong><strong><br/></strong></span></td><td style="width: 33.3018%;height: 52.25px;">
+<p><span style="font-size: 14.0pt;"><span style="font-size: 12.0pt;">Eng IS Support </span><br/></span></p>
+</td><td style="height: 52.25px;text-align: center;width: 19.9622%;"><span style="font-size: 12.0pt;"><strong>Service Offering</strong><strong><br/></strong></span></td><td style="width: 33.3018%;height: 52.25px;"><span style="font-size: 12.0pt;">CICPI </span></td></tr></tbody></table>
 
 **Purpose:**
 
@@ -107,7 +86,18 @@ Ii.if there are no user id's or only sosadmin is there or all user id's are expi
 
 <span id="related-kbs"></span><span id="version-history"></span>
 
-|  |  |
-| --- | --- |
-| **Related KBs** | **Version History** |
-| **N/A** | - *ML - 1/11/24 - Update and standardize the Knowledge Base article format, including adding Meta.* - *JA - 10/10/25 - Republished* |
+<table border="0" cellpadding="0" cellspacing="0" class="MsoNormalTable" style="width: 99.0%;border-collapse: collapse;"><tbody><tr style="height: 58.0pt;"><td style="width: 45.82%;border: solid windowtext 1.0pt;background: rgb(53,152,219);padding: 0.0in 5.4pt 0.0in 5.4pt;" valign="top">
+<p style="text-align: center;margin: 0.0in;font-size: 11.0pt;font-family: Calibri , sans-serif;"> </p>
+<p style="text-align: center;margin: 0.0in;font-size: 11.0pt;font-family: Calibri , sans-serif;"><strong><span style="font-size: 12.0pt;font-family: Verdana , sans-serif;color: white;">Related KBs</span></strong></p>
+</td><td style="width: 54.16%;border: solid windowtext 1.0pt;border-left: none;background: rgb(53,152,219);padding: 0.0in 5.4pt 0.0in 5.4pt;" valign="top">
+<p style="text-align: center;margin: 0.0in;font-size: 11.0pt;font-family: Calibri , sans-serif;"> </p>
+<p style="text-align: center;margin: 0.0in;font-size: 11.0pt;font-family: Calibri , sans-serif;"><strong><span style="font-size: 12.0pt;font-family: Verdana , sans-serif;color: white;">Version History</span></strong></p>
+<p style="margin: 0.0in;font-size: 11.0pt;font-family: Calibri , sans-serif;"><span style='font-size: 12.0pt;font-family: "Times New Roman" , serif;color: black;'> </span></p>
+</td></tr><tr style="height: 82.7pt;"><td style="width: 45.82%;border: solid windowtext 1.0pt;border-top: none;padding: 0.0in 5.4pt 0.0in 5.4pt;" valign="top">
+<p style="text-align: center;margin: 0.0in;font-size: 11.0pt;font-family: Calibri , sans-serif;"><strong><span style="font-size: 12.0pt;font-family: Verdana , sans-serif;color: black;"> </span></strong></p>
+<p style="text-align: center;margin: 0.0in;font-size: 11.0pt;font-family: Calibri , sans-serif;"><strong><span style="font-size: 12.0pt;font-family: Verdana , sans-serif;color: black;">N/A</span></strong></p>
+</td><td style="width: 54.16%;border-top: none;border-left: none;border-bottom: solid windowtext 1.0pt;border-right: solid windowtext 1.0pt;padding: 0.0in 5.4pt 0.0in 5.4pt;" valign="top">
+<p style="text-align: center;margin: 0.0in;font-size: 11.0pt;font-family: Calibri , sans-serif;"> </p>
+<ul style="margin-bottom: 0.0in;margin-top: 0.0px;list-style-position: inside;"><li style="font-size: 10.0pt;font-family: Verdana , sans-serif;color: black;font-style: italic;"><em><span style="font-size: 10.0pt;">ML - 1/11/24 - Update and standardize the Knowledge Base article format, including adding Meta.</span></em></li><li style="font-size: 10.0pt;font-family: Verdana , sans-serif;color: black;font-style: italic;"><em><span style="font-size: 10.0pt;">JA - 10/10/25 - Republished</span></em></li></ul>
+<p style="margin: 0.0in;font-size: 11.0pt;font-family: Calibri , sans-serif;"> </p>
+</td></tr></tbody></table>

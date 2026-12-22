@@ -1,23 +1,5 @@
 # ETX FAQs
 
-**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109857186/ETX+FAQs](index.md)
-
-<span id="source-system"></span><span id="confluence"></span>
-
-|  |  |
-| --- | --- |
-| Source system | Confluence |
-| Source page ID | 109857186 |
-| Space | EEKMS |
-| Created | 2025-03-20T10:19:31.585Z |
-| Created by | Former user (Deleted) |
-| Last updated | 2025-05-06T06:17:16.146Z |
-| Last updated by | Sidhartha Mohanty |
-| Version | 2 |
-| Placed under | Engineering |
-| Copied at | 2026-10-07T11:43:02 |
-| Labels | eekms-parent-page, eekms-kb-article |
-
-*This page is a read-only copy. Edits belong on the original.*
+<details class="confluence-expand"><summary>Source metadata</summary><p><strong>Original:</strong> <a href="index.md">https://analog-ee.atlassian.net/spaces/EEKMS/pages/109857186/ETX+FAQs</a></p><span id="source-system"></span><span id="confluence"></span><table><tbody><tr><th>Source system</th><td>Confluence</td></tr><tr><th>Source page ID</th><td>109857186</td></tr><tr><th>Space</th><td>EEKMS</td></tr><tr><th>Created</th><td>2025-03-20T10:19:31.585Z</td></tr><tr><th>Created by</th><td>Former user (Deleted)</td></tr><tr><th>Last updated</th><td>2025-05-06T06:17:16.146Z</td></tr><tr><th>Last updated by</th><td>Sidhartha Mohanty</td></tr><tr><th>Version</th><td>2</td></tr><tr><th>Placed under</th><td>Engineering</td></tr><tr><th>Copied at</th><td>2026-10-07T11:43:02</td></tr><tr><th>Labels</th><td>eekms-parent-page, eekms-kb-article</td></tr></tbody></table><p><em>This page is a read-only copy. Edits belong on the original.</em></p></details>
 
 *[children macro removed in this copy — resolves against the new space]*

@@ -1,23 +1,6 @@
 # ETX Client Launch Failure – “Failed to start ETX client” (Compatibility Setting Scenario)
 
-**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109953622/ETX+Client+Launch+Failure+Failed+to+start+ETX+client+Compatibility+Setting+Scenario](etx-client-launch.md)
-
-<span id="source-system"></span><span id="confluence"></span>
-
-|  |  |
-| --- | --- |
-| Source system | Confluence |
-| Source page ID | 109953622 |
-| Space | EEKMS |
-| Created | 2026-05-20T05:41:40.139Z |
-| Created by | Nandha Kannan |
-| Last updated | 2026-06-28T17:17:08.015Z |
-| Last updated by | Nandha Kannan |
-| Version | 5 |
-| Placed under | Engineering |
-| Copied at | 2026-10-07T11:43:02 |
-
-*This page is a read-only copy. Edits belong on the original.*
+<details class="confluence-expand"><summary>Source metadata</summary><p><strong>Original:</strong> <a href="etx-client-launch.md">https://analog-ee.atlassian.net/spaces/EEKMS/pages/109953622/ETX+Client+Launch+Failure+Failed+to+start+ETX+client+Compatibility+Setting+Scenario</a></p><span id="source-system"></span><span id="confluence"></span><table><tbody><tr><th>Source system</th><td>Confluence</td></tr><tr><th>Source page ID</th><td>109953622</td></tr><tr><th>Space</th><td>EEKMS</td></tr><tr><th>Created</th><td>2026-05-20T05:41:40.139Z</td></tr><tr><th>Created by</th><td>Nandha Kannan</td></tr><tr><th>Last updated</th><td>2026-06-28T17:17:08.015Z</td></tr><tr><th>Last updated by</th><td>Nandha Kannan</td></tr><tr><th>Version</th><td>5</td></tr><tr><th>Placed under</th><td>Engineering</td></tr><tr><th>Copied at</th><td>2026-10-07T11:43:02</td></tr></tbody></table><p><em>This page is a read-only copy. Edits belong on the original.</em></p></details>
 
 ## **Issue Summary**
 
@@ -181,9 +164,9 @@ After removing the compatibility flag:
 
 ## **Image Reference**
 
-*[attachment not copied: Screenshot 2026-05-19 160019 (1).png]* [open the file](../../../assets/109953622/Screenshot%202026-05-19%20160019%20%281%29.png)
+![Screenshot 2026-05-19 160019 (1).png](../../../assets/109953622/Screenshot%202026-05-19%20160019%20%281%29.png)
 
-*[attachment not copied: Screenshot 2026-05-19 154900 (1).png]* [open the file](../../../assets/109953622/Screenshot%202026-05-19%20154900%20%281%29.png)
+![Screenshot 2026-05-19 154900 (1).png](../../../assets/109953622/Screenshot%202026-05-19%20154900%20%281%29.png)
 
 ---
 
@@ -197,11 +180,4 @@ After removing the compatibility flag:
 
 <span id="audience"></span><span id="green-user-red-linux-admin"></span>
 
-| **Audience** |  |
-| --- | --- |
-| **Document Type** |  |
-| **Related Tools** |  |
-| **UDE-Function** |  |
-| **Author** | Nandha Kannan |
-| **Date Published** |  |
-| **Date updated** |  |
+<table data-layout="default"><tbody><tr><th><p><strong>Audience</strong></p></th><th><p></p></th></tr><tr><td data-highlight-colour="#f4f5f7"><p><strong>Document Type</strong></p></td><td data-highlight-colour="#f4f5f7"><p></p></td></tr><tr><td data-highlight-colour="#f4f5f7"><p><strong>Related Tools</strong></p></td><td data-highlight-colour="#f4f5f7"><p></p></td></tr><tr><td data-highlight-colour="#f4f5f7"><p><strong>UDE-Function</strong></p></td><td data-highlight-colour="#f4f5f7"><p></p></td></tr><tr><td data-highlight-colour="#f4f5f7"><p><strong>Author</strong></p></td><td data-highlight-colour="#f4f5f7"><p><span class="copied-mention">Nandha Kannan</span></p></td></tr><tr><td data-highlight-colour="#f4f5f7"><p><strong>Date Published</strong></p></td><td data-highlight-colour="#f4f5f7"><p></p></td></tr><tr><td data-highlight-colour="#f4f5f7"><p><strong>Date updated</strong></p></td><td data-highlight-colour="#f4f5f7"><p></p></td></tr></tbody></table>

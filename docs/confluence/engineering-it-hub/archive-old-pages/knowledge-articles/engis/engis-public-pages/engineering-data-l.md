@@ -1,23 +1,6 @@
 # Engineering Data Lifecycle Management
 
-**Original:** [https://analog.atlassian.net/wiki/spaces/ENGIS/pages/337019653/Engineering+Data+Lifecycle+Management](engineering-data-l.md)
-
-<span id="source-system"></span><span id="confluence"></span>
-
-|  |  |
-| --- | --- |
-| Source system | Confluence |
-| Source page ID | 1223049287 |
-| Space | ENGIS |
-| Created | 2024-10-10T12:35:29.342-04:00 |
-| Created by | Richard Adams |
-| Last updated | 2024-11-14T15:30:47.652-05:00 |
-| Last updated by | Richard Adams |
-| Version | 4 |
-| Placed under | Engineering |
-| Copied at | 2026-10-07T11:43:02 |
-
-*This page is a read-only copy. Edits belong on the original.*
+<details class="confluence-expand"><summary>Source metadata</summary><p><strong>Original:</strong> <a href="engineering-data-l.md">https://analog.atlassian.net/wiki/spaces/ENGIS/pages/337019653/Engineering+Data+Lifecycle+Management</a></p><span id="source-system"></span><span id="confluence"></span><table><tbody><tr><th>Source system</th><td>Confluence</td></tr><tr><th>Source page ID</th><td>1223049287</td></tr><tr><th>Space</th><td>ENGIS</td></tr><tr><th>Created</th><td>2024-10-10T12:35:29.342-04:00</td></tr><tr><th>Created by</th><td>Richard Adams</td></tr><tr><th>Last updated</th><td>2024-11-14T15:30:47.652-05:00</td></tr><tr><th>Last updated by</th><td>Richard Adams</td></tr><tr><th>Version</th><td>4</td></tr><tr><th>Placed under</th><td>Engineering</td></tr><tr><th>Copied at</th><td>2026-10-07T11:43:02</td></tr></tbody></table><p><em>This page is a read-only copy. Edits belong on the original.</em></p></details>
 
 #### Summary and Drivers:
 

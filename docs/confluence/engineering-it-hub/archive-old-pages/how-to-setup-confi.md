@@ -1,24 +1,6 @@
 # How to Setup/Configure Pidgin
 
-**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109840486/How+to+Setup+Configure+Pidgin](how-to-setup-confi.md)
-
-<span id="source-system"></span><span id="confluence"></span>
-
-|  |  |
-| --- | --- |
-| Source system | Confluence |
-| Source page ID | 109840486 |
-| Space | EEKMS |
-| Created | 2019-02-22T08:14:31.501Z |
-| Created by | Former user (Deleted) |
-| Last updated | 2024-05-27T10:45:07.140Z |
-| Last updated by | Poornauday Gurijala |
-| Version | 8 |
-| Placed under | Engineering |
-| Copied at | 2026-10-07T11:43:02 |
-| Labels | user, how-to-article, engineering-infrastructure, linux, eekms-kb-article |
-
-*This page is a read-only copy. Edits belong on the original.*
+<details class="confluence-expand"><summary>Source metadata</summary><p local-id="c85a6db1-73e5-360f-a8e3-28716f5c8149"><strong>Original:</strong> <a href="how-to-setup-confi.md">https://analog-ee.atlassian.net/spaces/EEKMS/pages/109840486/How+to+Setup+Configure+Pidgin</a></p><span id="source-system"></span><span id="confluence"></span><table ac:local-id="d7cd3410-68fe-3eeb-bd46-a69a2633f9d8" data-layout="default"><tbody><tr ac:local-id="9becdb0f-630f-39a9-a210-841ab01bcf3d"><th ac:local-id="d1063344-f0a6-368b-9d09-01ed4fcb0497"><p local-id="654ead24-abb2-3b51-9a9d-93bc98f4a82c">Source system</p></th><td ac:local-id="7800ee18-e013-32a8-a2a9-137a26f768e4"><p local-id="ddf49f2b-905b-3df6-97f6-a020576e2983">Confluence</p></td></tr><tr ac:local-id="aa1194c1-ec1c-325c-b502-f2402677eca4"><th ac:local-id="c432e584-7ba5-390a-80db-6a52ca7d6ef9"><p local-id="779107bc-a052-3045-b59f-4b7759a58eb7">Source page ID</p></th><td ac:local-id="2820c2ac-fc16-3ffd-9b44-5969026e3ab2"><p local-id="2a4c7a29-0117-3aab-917c-bab3a236b4b1">109840486</p></td></tr><tr ac:local-id="ecc4f20d-8338-3531-ba80-da7e170be08f"><th ac:local-id="47f6b531-71d8-38c1-8cce-34d567006f44"><p local-id="87edeea3-6d6f-3b63-88d5-768762debd0a">Space</p></th><td ac:local-id="fe985bd6-0bdf-3033-a23d-1b0230daad64"><p local-id="a03bf681-0c97-31eb-8239-4d10cd229404">EEKMS</p></td></tr><tr ac:local-id="19288457-c809-3fd5-bb8f-7c6ba2d47c1d"><th ac:local-id="9e90b46a-1ffb-3e09-9b3b-9662169abc05"><p local-id="0e1f8510-1f47-35dc-be63-b0fcb4f77946">Created</p></th><td ac:local-id="685b994d-c7b5-3802-b417-b30b9d638c6b"><p local-id="c001ebbe-eef2-369f-b2d4-52c610e809a5">2019-02-22T08:14:31.501Z</p></td></tr><tr ac:local-id="8ae82ab9-292d-3019-9cbc-02274225c560"><th ac:local-id="cd418977-04df-37b5-9cfb-8b79c32fd056"><p local-id="c20528e0-78f0-326b-88c1-7fc039654607">Created by</p></th><td ac:local-id="a98ebdf2-f9be-3d69-9345-fb6c92ba2377"><p local-id="6997bf86-483c-3df1-bbb3-a89decafb4a8">Former user (Deleted)</p></td></tr><tr ac:local-id="d085e143-f949-33df-b3a8-6efc5db9fa42"><th ac:local-id="f3b5a555-0111-3400-85db-eb5933bacbae"><p local-id="2bfe81ff-b86c-31d8-a515-40a0ff442f30">Last updated</p></th><td ac:local-id="60e5bc83-c61b-3016-b372-c4291ffbc12b"><p local-id="98f60028-8156-3343-980a-18c770a291c4">2024-05-27T10:45:07.140Z</p></td></tr><tr ac:local-id="7c28ac98-aab7-308a-ab1c-e14cadbd5865"><th ac:local-id="e75ed50d-3ab5-319c-ad66-eaecce21d74a"><p local-id="73d69f43-0919-39c0-b132-fec33ca7fbb2">Last updated by</p></th><td ac:local-id="42265e12-27b9-3730-b497-ba3926319d37"><p local-id="418ab11e-2216-3b77-8576-006479f2be88">Poornauday Gurijala</p></td></tr><tr ac:local-id="bc704247-938d-3861-a7b6-e80c6f9214ec"><th ac:local-id="a04f0c04-f5b0-3676-acb8-6c7fb472c3c9"><p local-id="b1574638-84d5-3949-b262-ad097d4083f0">Version</p></th><td ac:local-id="d54e61fd-65e0-366e-a316-0508633fa86b"><p local-id="9501d558-bcf7-3933-8de1-4a8013334735">8</p></td></tr><tr ac:local-id="48d8eaf7-f971-382f-83b1-1ab5bd1205c5"><th ac:local-id="0944cba0-565c-3589-a26f-cb7627dbf75e"><p local-id="ec15830d-d506-3dd3-a374-012ababdcd6d">Placed under</p></th><td ac:local-id="b0d492fa-e21b-3b47-9085-685e66bf7906"><p local-id="07156581-c893-348d-8176-a65fede7cb93">Engineering</p></td></tr><tr ac:local-id="e127cc31-062a-3bb0-98c8-37edb15d20aa"><th ac:local-id="db0ac5ad-08bc-359c-9343-65e87f7f1960"><p local-id="e5f5830c-fb33-30fc-9dca-419e0994f85e">Copied at</p></th><td ac:local-id="d76e9d80-4121-30c3-bac0-53dc09fc6e7e"><p local-id="9b7b359f-5b6c-3899-8eca-6c1b501c5a06">2026-10-07T11:43:02</p></td></tr><tr ac:local-id="b4254853-7b42-3a10-aaf8-fd6fa317ed03"><th ac:local-id="6fbc279e-9d2c-3840-9c6f-4a57d471d8e9"><p local-id="70f5e2b1-5681-3c81-823d-ecc900e5a6ad">Labels</p></th><td ac:local-id="d10720f9-f998-36be-847e-39880c30f8ce"><p local-id="1957c64c-15f7-3997-8cbc-c9ab48becda5">user, how-to-article, engineering-infrastructure, linux, eekms-kb-article</p></td></tr></tbody></table><p local-id="452e4437-6e61-35c4-bef7-6bf1d6441983"><em>This page is a read-only copy. Edits belong on the original.</em></p></details>
 
 # Summary
 
@@ -30,7 +12,7 @@ To configure Pidgin on their Linux desktops, do the following:
 
 1. From terminal type “pidgin” command Then it will Open pidgin Account setup.
 
-   *[attachment not copied: image2019-2-22\_14-33-31.png]* [open the file](../../assets/109840486/image2019-2-22_14-33-31.png)
+   ![image2019-2-22_14-33-31.png](../../assets/109840486/image2019-2-22_14-33-31.png)
 2. Click on **Add**->**Basic->Protocol->Office Communicator**
 3. Add the followings:
 
@@ -40,7 +22,7 @@ To configure Pidgin on their Linux desktops, do the following:
    - Remember Password: [REDACTED - credential removed] tick
    - Local Alias: Venkat Avvari (User Name)
 
-     *[attachment not copied: image2019-2-22\_14-34-25.png]* [open the file](../../assets/109840486/image2019-2-22_14-34-25.png)
+     ![image2019-2-22_14-34-25.png](../../assets/109840486/image2019-2-22_14-34-25.png)
 4. Click **Add**
 5. Once you click on Add, it asks for SSL Certificate Verification Accept.  
    Certificate for [nwdlyncint.ad.analog.com](http://nwdlyncint.ad.analog.com) : **Accept** Accept  
@@ -51,12 +33,4 @@ To configure Pidgin on their Linux desktops, do the following:
 
 <span id="audience"></span><span id="who-is-this-article-intended-for-redacted-credential-removed-from-system-admin-user-or-support-agent-user-1047036"></span>
 
-|  |  |
-| --- | --- |
-| Audience | Who is this article intended for? [REDACTED - credential removed] from System Admin, User, or Support Agent. |
-| Document Type | What type of document is this?  [REDACTED - credential removed] from How-to article, Troubleshooting article, Informational Article, or FAQ. |
-| Related tool or process | Which tool or process is this article related to? [REDACTED - credential removed] from the list of options. |
-| UDE Function | Which UDE Functional area does this relate to? |
-| Author |  |
-| Contributors | *[contributors macro removed in this copy — reports on the copy, not the original]* |
-| Date updated | *[lastmodifieddate macro removed in this copy — reports on the copy, not the original]* |
+<table ac:local-id="28fe280c-0f09-38a6-9daf-34d61d179f70" data-layout="full-width"><colgroup><col style="width: 324.05px;"/><col style="width: 906.56px;"/></colgroup><tbody><tr ac:local-id="878788fc-d135-3f8d-98a6-876b8ad80431"><th ac:local-id="6938c922-5ac9-3023-ae0d-0cae931f8a41"><p local-id="5220221a-5c04-390d-8564-57e0346914e1">Audience</p></th><td ac:local-id="3f5a4d75-e0b4-3c39-a5d3-cad957a3b462"><p local-id="1c28592f-39cd-362d-8992-3120a0278586"><ac:placeholder>Who is this article intended for? [REDACTED - credential removed] from System Admin, User, or Support Agent.</ac:placeholder></p><p local-id="2f8407cd-4e86-3773-b519-4064db18e0fb"></p></td></tr><tr ac:local-id="486eeada-cf93-35ad-a921-796ccba710eb"><th ac:local-id="581084f9-dcdf-3a0d-86ef-4693950f95f4"><p local-id="ad1283db-ba55-3854-ac25-334c38e8a4f3">Document Type</p></th><td ac:local-id="34d20cb4-5939-37be-8cfd-922affd475f9"><p local-id="346eba2f-80ae-3590-97d8-f195ae8a8289"><ac:placeholder>What type of document is this?  [REDACTED - credential removed] from How-to article, Troubleshooting article, Informational Article, or FAQ.</ac:placeholder></p><p local-id="13cf9275-c54b-372a-9240-8c78ce06b7ad"></p></td></tr><tr ac:local-id="e33dacdf-c410-3352-8683-c01b58afbff2"><th ac:local-id="6c1d4a95-e171-3f0d-bcf9-9da2020809ce"><p local-id="ad327587-2b6f-354d-9fda-6f9507d5e3c5">Related tool or process</p></th><td ac:local-id="82263336-1cb4-3c22-8c62-d48d2c90e8cb"><p local-id="d3492587-f1cc-3a55-be26-c6efaf3687eb"><ac:placeholder>Which tool or process is this article related to? [REDACTED - credential removed] from the list of options.</ac:placeholder></p><p local-id="61ccae76-e0ea-38dc-81b2-6702cc0aa64a"></p></td></tr><tr ac:local-id="573167d8-29d1-39a0-b6eb-d503ab983183"><th ac:local-id="a5c78900-917a-3184-bf2b-d3198052aa65"><p local-id="33e91d49-9f1f-339b-bdd9-68b32392cef8">UDE Function</p></th><td ac:local-id="c9513a99-4024-3aa5-9df8-e8ed64cff564"><p local-id="f34727d5-25b0-3928-bf3b-670737f296ed"><ac:placeholder>Which UDE Functional area does this relate to? </ac:placeholder></p><p local-id="0fe3e490-a2e8-3f10-980b-74b572eec2e1"></p></td></tr><tr ac:local-id="a6cec4f5-a35f-30a9-9a0d-a832537f87f1"><th ac:local-id="25ffb9c9-2560-3c06-b8b9-6fee6bb517ac"><p local-id="a1fb32b2-db18-301d-a04a-772dbfc0a198">Author</p></th><td ac:local-id="ad78b01b-9130-3627-8dd7-a4e72fde3884"><p local-id="6c6f4504-3ad9-3924-9323-4001be64d457"></p></td></tr><tr ac:local-id="2c12f609-0f55-33e7-8310-78ce0690a1d8"><th ac:local-id="00e2da0b-70a4-3c07-b36e-55d608f9972c"><p local-id="f89487fc-47a5-32b5-9afe-452f018727d6">Contributors</p></th><td ac:local-id="44adf3bf-f3fa-39d1-b421-840b192089b3"><p local-id="9fe12e21-fd39-3cad-93b6-b0ba23259282"></p><p local-id="b90df931-7295-3d0e-b0f9-d2575f68fb57"><em>[contributors macro removed in this copy — reports on the copy, not the original]</em></p><p local-id="b6c33994-e12a-3d9e-8cda-0a79facb6368"></p></td></tr><tr ac:local-id="de8bb81a-be30-3010-ac33-bf60ec864c76"><th ac:local-id="0e0e9fe6-a8d6-38a5-8e3f-542fe2db1fbb"><p local-id="f387bab3-5e21-3a8d-9352-60171bb8e50e">Date updated</p></th><td ac:local-id="24d66f00-5b17-3e1e-a3d9-085c44b1acb4"><p local-id="4b067a26-4347-3e0b-9b44-c496bbf3cfa6"></p><p local-id="828a1703-99f1-3096-af84-01cd2e15ed60"><em>[lastmodifieddate macro removed in this copy — reports on the copy, not the original]</em></p><p local-id="cecb2436-3324-3446-bf16-00efc6469680"></p></td></tr></tbody></table>

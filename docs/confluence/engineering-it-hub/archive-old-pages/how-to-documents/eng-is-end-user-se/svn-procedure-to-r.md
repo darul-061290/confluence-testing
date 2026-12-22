@@ -1,28 +1,6 @@
 # [svn] Procedure to request access on jiraent portal - https://jiraent.web.analog.com
 
-**Original:** <https://analogdevicesprod.service-now.com/kb_view.do?sysparm_article=KB0011477>
-
-<span id="source-system"></span><span id="servicenow"></span>
-
-|  |  |
-| --- | --- |
-| Source system | ServiceNow |
-| KB number | KB0011477 |
-| Sys ID | 1925473e2fc60f9021feb86e8ea4e376 |
-| Knowledge base | Analog IT Knowledge |
-| ServiceNow category | ENG IS End User Self-Help |
-| Service | Engineering Infrastructure |
-| Service offering | Other - Engineering Development Environment |
-| Workflow state | Published |
-| Published | 2026-07-17T00:00:00 |
-| Valid to | 2027-07-17T00:00:00 |
-| Author | Pragul Rajendran |
-| Views / uses | 9.0 / 17.0 |
-| Placed under | Engineering |
-| Copied at | 2026-10-07T11:43:02 |
-| Labels | Analog IT Knowledge, ENG IS End User Self-Help, Engineering Infrastructure, Other - Engineering Development Environment, Published |
-
-*This page is a read-only copy. Edits belong on the original.*
+<details class="confluence-expand"><summary>Source metadata</summary><p><strong>Original:</strong> <a href="https://analogdevicesprod.service-now.com/kb_view.do?sysparm_article=KB0011477">https://analogdevicesprod.service-now.com/kb_view.do?sysparm_article=KB0011477</a></p><span id="source-system"></span><span id="servicenow"></span><table><tbody><tr><th>Source system</th><td>ServiceNow</td></tr><tr><th>KB number</th><td>KB0011477</td></tr><tr><th>Sys ID</th><td>1925473e2fc60f9021feb86e8ea4e376</td></tr><tr><th>Knowledge base</th><td>Analog IT Knowledge</td></tr><tr><th>ServiceNow category</th><td>ENG IS End User Self-Help</td></tr><tr><th>Service</th><td>Engineering Infrastructure</td></tr><tr><th>Service offering</th><td>Other - Engineering Development Environment</td></tr><tr><th>Workflow state</th><td>Published</td></tr><tr><th>Published</th><td>2026-07-17T00:00:00</td></tr><tr><th>Valid to</th><td>2027-07-17T00:00:00</td></tr><tr><th>Author</th><td>Pragul Rajendran</td></tr><tr><th>Views / uses</th><td>9.0 / 17.0</td></tr><tr><th>Placed under</th><td>Engineering</td></tr><tr><th>Copied at</th><td>2026-10-07T11:43:02</td></tr><tr><th>Labels</th><td>Analog IT Knowledge, ENG IS End User Self-Help, Engineering Infrastructure, Other - Engineering Development Environment, Published</td></tr></tbody></table><p><em>This page is a read-only copy. Edits belong on the original.</em></p></details>
 
 **Intro -** Access to jiraent portal is provided using AD account "**Enterprise JIRA License Holders** " so user who needs access to jiraent would need to raise a request on getit portal for the same, once approved by Shannon Davis , user should have the required access 
 

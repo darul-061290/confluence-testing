@@ -1,23 +1,6 @@
 # Guardrails in Portkey
 
-**Original:** [https://analog.atlassian.net/wiki/spaces/CLOUDINFRA/pages/163152995/Guardrails+in+Portkey](index.md)
-
-<span id="source-system"></span><span id="confluence"></span>
-
-|  |  |
-| --- | --- |
-| Source system | Confluence |
-| Source page ID | 1540214030 |
-| Space | CLOUDINFRA |
-| Created | 2025-09-25T07:22:29.028-04:00 |
-| Created by | Denis Looby |
-| Last updated | 2025-09-25T09:33:07.677-04:00 |
-| Last updated by | Denis Looby |
-| Version | 2 |
-| Placed under | AI |
-| Copied at | 2026-10-07T11:43:02 |
-
-*This page is a read-only copy. Edits belong on the original.*
+<details class="confluence-expand"><summary>Source metadata</summary><p><strong>Original:</strong> <a href="index.md">https://analog.atlassian.net/wiki/spaces/CLOUDINFRA/pages/163152995/Guardrails+in+Portkey</a></p><span id="source-system"></span><span id="confluence"></span><table><tbody><tr><th>Source system</th><td>Confluence</td></tr><tr><th>Source page ID</th><td>1540214030</td></tr><tr><th>Space</th><td>CLOUDINFRA</td></tr><tr><th>Created</th><td>2025-09-25T07:22:29.028-04:00</td></tr><tr><th>Created by</th><td>Denis Looby</td></tr><tr><th>Last updated</th><td>2025-09-25T09:33:07.677-04:00</td></tr><tr><th>Last updated by</th><td>Denis Looby</td></tr><tr><th>Version</th><td>2</td></tr><tr><th>Placed under</th><td>AI</td></tr><tr><th>Copied at</th><td>2026-10-07T11:43:02</td></tr></tbody></table><p><em>This page is a read-only copy. Edits belong on the original.</em></p></details>
 
 ## **What Are Guardrails?**
 
@@ -112,7 +95,7 @@ For bedrock and Azure you hook it to your subscription so they could probably be
 
 When a guardrail evaluates a request or response, it returns a result and executes actions based on whether the check **passes (On Success)** or **fails (On Failure)**.
 
-*[attachment not copied: image-2025-9-25\_14-29-29.png]* [open the file](../../../../assets/163152995/image-2025-9-25_14-29-29.png)
+![image-2025-9-25_14-29-29.png](../../../../assets/163152995/image-2025-9-25_14-29-29.png)
 
 ### **On Success / On Failure Options**
 
@@ -144,24 +127,24 @@ But one or two have more detailed options which will be listed here.
 
 ## Moderate Content
 
-*[attachment not copied: image-2025-9-25\_14-26-41.png]* [open the file](../../../../assets/163152995/image-2025-9-25_14-26-41.png)
+![image-2025-9-25_14-26-41.png](../../../../assets/163152995/image-2025-9-25_14-26-41.png)
 
 This one has a selection of which type of content to block.
 
 ## No PII
 
-*[attachment not copied: image-2025-9-25\_14-27-28.png]* [open the file](../../../../assets/163152995/image-2025-9-25_14-27-28.png)
+![image-2025-9-25_14-27-28.png](../../../../assets/163152995/image-2025-9-25_14-27-28.png)
 
 This one allows the selection of the types of PII to be filtered
 
 ## Check Language
 
-*[attachment not copied: image-2025-9-25\_14-28-33.png]* [open the file](../../../../assets/163152995/image-2025-9-25_14-28-33.png)
+![image-2025-9-25_14-28-33.png](../../../../assets/163152995/image-2025-9-25_14-28-33.png)
 
 This one has an extensive list of languages much more than in the screen shot.
 
 ## Basic Checks
 
-*[attachment not copied: image-2025-9-25\_14-30-46.png]* [open the file](../../../../assets/163152995/image-2025-9-25_14-30-46.png)
+![image-2025-9-25_14-30-46.png](../../../../assets/163152995/image-2025-9-25_14-30-46.png)
 
 This is a selection of some of the basic checks

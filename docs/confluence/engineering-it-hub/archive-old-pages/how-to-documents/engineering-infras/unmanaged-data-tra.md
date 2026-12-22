@@ -1,24 +1,6 @@
 # Unmanaged data transfer from L-Maxim to L-ADI
 
-**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109839134/Unmanaged+data+transfer+from+L-Maxim+to+L-ADI](unmanaged-data-tra.md)
-
-<span id="source-system"></span><span id="confluence"></span>
-
-|  |  |
-| --- | --- |
-| Source system | Confluence |
-| Source page ID | 109839134 |
-| Space | EEKMS |
-| Created | 2023-05-04T09:24:37.781Z |
-| Created by | Prarthana Ajith |
-| Last updated | 2024-05-27T10:50:59.025Z |
-| Last updated by | Poornauday Gurijala |
-| Version | 13 |
-| Placed under | Engineering |
-| Copied at | 2026-10-07T11:43:02 |
-| Labels | migration, user, engineering-infrastructure, how-to-article, eekms-kb-article |
-
-*This page is a read-only copy. Edits belong on the original.*
+<details class="confluence-expand"><summary>Source metadata</summary><p><strong>Original:</strong> <a href="unmanaged-data-tra.md">https://analog-ee.atlassian.net/spaces/EEKMS/pages/109839134/Unmanaged+data+transfer+from+L-Maxim+to+L-ADI</a></p><span id="source-system"></span><span id="confluence"></span><table><tbody><tr><th>Source system</th><td>Confluence</td></tr><tr><th>Source page ID</th><td>109839134</td></tr><tr><th>Space</th><td>EEKMS</td></tr><tr><th>Created</th><td>2023-05-04T09:24:37.781Z</td></tr><tr><th>Created by</th><td>Prarthana Ajith</td></tr><tr><th>Last updated</th><td>2024-05-27T10:50:59.025Z</td></tr><tr><th>Last updated by</th><td>Poornauday Gurijala</td></tr><tr><th>Version</th><td>13</td></tr><tr><th>Placed under</th><td>Engineering</td></tr><tr><th>Copied at</th><td>2026-10-07T11:43:02</td></tr><tr><th>Labels</th><td>migration, user, engineering-infrastructure, how-to-article, eekms-kb-article</td></tr></tbody></table><p><em>This page is a read-only copy. Edits belong on the original.</em></p></details>
 
 Summary
 
@@ -67,28 +49,8 @@ The following table provides information about guest machine hostnames and corre
 
 <span id="sites"></span><span id="guest-machines"></span>
 
-| Sites | Guest Machines |
-| --- | --- |
-| Ashburn | [guest.engus1.analog.com](http://guest.engus1.analog.com) |
-| Bangalore | [guest.adbldesign.analog.com](http://guest.adbldesign.analog.com) |
-| Beijing | [guest.bdcdesign.analog.com](http://guest.bdcdesign.analog.com) |
-| Cairo | [guest.caidesign.analog.com](http://guest.caidesign.analog.com) |
-| Cavite | [guest.adgtdesign.analog.com](http://guest.adgtdesign.analog.com) |
-| Colorado | [guest.csdesign.analog.com](http://guest.csdesign.analog.com) |
-| Limerick | [guest.adbvdesign.analog.com](http://guest.adbvdesign.analog.com) |
-| Munich | [guest.mundesign.analog.com](http://guest.mundesign.analog.com) |
-| San Clara/San Jose | [guest.adsiv.analog.com](http://guest.adsiv.analog.com) |
-| Valencia | [guest.valdesign.analog.com](http://guest.valdesign.analog.com) |
-| Wilmington | [guest.adsdesign.analog.com](http://guest.adsdesign.analog.com) |
+<table class="wrapped"><colgroup><col/><col/></colgroup><tbody><tr><th>Sites</th><th>Guest Machines</th></tr><tr><td>Ashburn</td><td><a href="http://guest.engus1.analog.com">guest.engus1.analog.com</a></td></tr><tr><td>Bangalore</td><td><a href="http://guest.adbldesign.analog.com">guest.adbldesign.analog.com</a></td></tr><tr><td colspan="1">Beijing</td><td colspan="1"><a href="http://guest.bdcdesign.analog.com">guest.bdcdesign.analog.com</a></td></tr><tr><td colspan="1">Cairo</td><td colspan="1"><a href="http://guest.caidesign.analog.com">guest.caidesign.analog.com</a></td></tr><tr><td colspan="1">Cavite</td><td colspan="1"><a href="http://guest.adgtdesign.analog.com">guest.adgtdesign.analog.com</a></td></tr><tr><td colspan="1">Colorado </td><td colspan="1"><a href="http://guest.csdesign.analog.com">guest.csdesign.analog.com</a></td></tr><tr><td colspan="1">Limerick</td><td colspan="1"><a href="http://guest.adbvdesign.analog.com">guest.adbvdesign.analog.com</a></td></tr><tr><td colspan="1">Munich</td><td colspan="1"><a href="http://guest.mundesign.analog.com">guest.mundesign.analog.com</a></td></tr><tr><td colspan="1">San Clara/San Jose</td><td colspan="1"><a href="http://guest.adsiv.analog.com">guest.adsiv.analog.com</a></td></tr><tr><td colspan="1">Valencia</td><td colspan="1"><a href="http://guest.valdesign.analog.com">guest.valdesign.analog.com</a></td></tr><tr><td colspan="1">Wilmington</td><td colspan="1"><a href="http://guest.adsdesign.analog.com">guest.adsdesign.analog.com</a></td></tr></tbody></table>
 
 <span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1082777"></span>
 
-|  |  |
-| --- | --- |
-| Audience | Who is this article intended for? Select from System Admin, User, or Support Agent. |
-| Document Type | What type of document is this?  Select from How-to article, Troubleshooting article, Informational Article, or FAQ. |
-| Related tool or process | Which tool or process is this article related to? Select from the list of options. |
-| UDE Function | Which UDE Functional area does this relate to? |
-| Author |  |
-| Contributors | *[contributors macro removed in this copy — reports on the copy, not the original]* |
-| Date updated | *[lastmodifieddate macro removed in this copy — reports on the copy, not the original]* |
+<table class="relative-table wrapped" style="letter-spacing: 0.0px;width: 96.0936%;"><colgroup><col style="width: 26.3459%;"/><col style="width: 73.7038%;"/></colgroup><tbody><tr><th>Audience</th><td><div class="content-wrapper"><p><ac:placeholder>Who is this article intended for? Select from System Admin, User, or Support Agent.</ac:placeholder></p><p></p></div></td></tr><tr><th>Document Type</th><td><div class="content-wrapper"><p><ac:placeholder>What type of document is this?  Select from How-to article, Troubleshooting article, Informational Article, or FAQ.</ac:placeholder></p><p></p></div></td></tr><tr><th colspan="1">Related tool or process</th><td colspan="1"><div class="content-wrapper"><p><ac:placeholder>Which tool or process is this article related to? Select from the list of options.</ac:placeholder></p><p></p></div></td></tr><tr><th colspan="1">UDE Function</th><td colspan="1"><div class="content-wrapper"><p><ac:placeholder>Which UDE Functional area does this relate to? </ac:placeholder></p><p></p></div></td></tr><tr><th>Author</th><td><div class="content-wrapper"><p></p></div></td></tr><tr><th colspan="1">Contributors</th><td colspan="1"><div class="content-wrapper"><p></p><p><em>[contributors macro removed in this copy — reports on the copy, not the original]</em></p><p></p></div></td></tr><tr><th>Date updated</th><td><div class="content-wrapper"><p></p><p><em>[lastmodifieddate macro removed in this copy — reports on the copy, not the original]</em></p><p class="auto-cursor-target"><br/></p><p></p></div></td></tr></tbody></table>

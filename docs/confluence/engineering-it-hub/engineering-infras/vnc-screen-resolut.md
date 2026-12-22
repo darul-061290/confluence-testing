@@ -122,10 +122,7 @@ note2d5343de59a0panel\_c1
 
 <span id="symptom"></span><span id="action"></span>
 
-| Symptom | Action |
-| --- | --- |
-| Only one resolution is listed by `xrandr` | Add the required resolutions as described in Step 3, then create a new session. |
-| The resolution does not change after `xrandr -s` | Re-run `xrandr` and confirm the index number, then use a new VNC session. |
+<table ac:local-id="6169251ae873" data-layout="default"><tbody><tr ac:local-id="18889d45dbb8"><th ac:local-id="d9758b10ccde"><p local-id="9cd721503497">Symptom</p></th><th ac:local-id="a701746ac899"><p local-id="8254ad866dd5">Action</p></th></tr><tr ac:local-id="9530fd209ce1"><td ac:local-id="1a183fd8e964"><p local-id="ad23f20afd71">Only one resolution is listed by <code>xrandr</code></p></td><td ac:local-id="971d010bae63"><p local-id="009a4e841f4e">Add the required resolutions as described in Step 3, then create a new session.</p></td></tr><tr ac:local-id="36df4149e610"><td ac:local-id="1a66abbdb627"><p local-id="3dbc2b4d4fa3">The resolution does not change after <code>xrandr -s</code></p></td><td ac:local-id="e50f0ce68c44"><p local-id="e1e55fa08503">Re-run <code>xrandr</code> and confirm the index number, then use a new VNC session.</p></td></tr></tbody></table>
 
 ## Escalation
 
@@ -137,12 +134,6 @@ If the issue persists, contact [Engineering IT](https://getit.corpnt.analog.com/
 
 <span id="audience"></span><span id="user"></span>
 
-|  |  |
-| --- | --- |
-| **Audience** | User |
-| **Document Type** | How-to article |
-| **UDE Function** | Engineering Infrastructure |
-| **Author** | Praveen Futado |
-| **Owner** | Praveen Futado |
+<table ac:local-id="003f6c90d29d" data-layout="default"><tbody><tr ac:local-id="d9f419d212ce"><th ac:local-id="678c066a6153"><p local-id="e721b296ea09"><strong>Audience</strong></p></th><td ac:local-id="04b7e3fd1e21"><p local-id="469a4b69708b">User</p></td></tr><tr ac:local-id="54576b38770e"><th ac:local-id="3734c386b5bf"><p local-id="637e96f82779"><strong>Document Type</strong></p></th><td ac:local-id="6f34bd6f7596"><p local-id="0665eb438ce3">How-to article</p></td></tr><tr ac:local-id="2e5abe3cd1d4"><th ac:local-id="ae05654a800a"><p local-id="62d54cd412cb"><strong>UDE Function</strong></p></th><td ac:local-id="185a363e957e"><p local-id="1784a03e4e28">Engineering Infrastructure</p></td></tr><tr ac:local-id="b8e11dfb43bc"><th ac:local-id="82ee11cf70d8"><p local-id="04be9db62e67"><strong>Author</strong></p></th><td ac:local-id="515eda7d3921"><p local-id="c8383022cde9">Praveen Futado</p></td></tr><tr ac:local-id="d70ff781807e"><th ac:local-id="1202a4615032"><p local-id="36549511d61a"><strong>Owner</strong></p></th><td ac:local-id="5567b08ef2ab"><p local-id="31889f907ed1">Praveen Futado</p></td></tr></tbody></table>
 
 **On this page**

@@ -8,17 +8,7 @@ The **Resource Allocation Booking (RAB)** tool lets you reserve compute boxes fr
 
 <span id="what-you-see"></span><span id="what-to-do"></span>
 
-| What you see | What to do |
-| --- | --- |
-| Error: could not connect to -1 | See . Submit a ticket to fix your location. |
-| Error: could not connect to .[domain].analog.com | RAB is not supported at your site. See . |
-| Error: unable to authenticate with public key (when searching) | Submit a ticket. See . |
-| RS jobs are running on my reserved box | This is expected in some cases. See . |
-| My job stays pending on an MBD host | See . |
-| My reservation did not start or end on time | See . |
-| I got a warning email about my idle reservation | See . |
-| I am running out of quota | See . |
-| rlogin says "Connection reset by peer" | Use `ssh` instead. See . |
+<table ac:local-id="df9e3a536252" data-layout="default"><tbody><tr ac:local-id="52601cd537f1"><th ac:local-id="9b80e4a4e8d7"><p local-id="1072aff39be3">What you see</p></th><th ac:local-id="bf852d5ce5eb"><p local-id="e227a662c54d">What to do</p></th></tr><tr ac:local-id="5e81f92819c9"><td ac:local-id="f622beaa2f3c"><p local-id="5d09b6e9d6a1">Error: could not connect to -1</p></td><td ac:local-id="de4f466bf03c"><p local-id="37d1240959db">See . Submit a ticket to fix your location.</p></td></tr><tr ac:local-id="7b652826907b"><td ac:local-id="a41f0e223524"><p local-id="be27da223854">Error: could not connect to .[domain].analog.com</p></td><td ac:local-id="5c17913be253"><p local-id="bec0cd3213ae">RAB is not supported at your site. See .</p></td></tr><tr ac:local-id="f3a490f69845"><td ac:local-id="147214e03e2d"><p local-id="a2d595688f43">Error: unable to authenticate with public key (when searching)</p></td><td ac:local-id="3480a286c98d"><p local-id="8128664ca72a">Submit a ticket. See .</p></td></tr><tr ac:local-id="12058ffdca8d"><td ac:local-id="cf6bf36068b2"><p local-id="d0651972056e">RS jobs are running on my reserved box</p></td><td ac:local-id="97207bc3a537"><p local-id="27a4e2d90c7b">This is expected in some cases. See .</p></td></tr><tr ac:local-id="51c637b3924d"><td ac:local-id="af4006060383"><p local-id="60318389934f">My job stays pending on an MBD host</p></td><td ac:local-id="b1fd8014d2b0"><p local-id="20403ebdd980">See .</p></td></tr><tr ac:local-id="7548296c68b9"><td ac:local-id="aae2302188a6"><p local-id="48738ad53af3">My reservation did not start or end on time</p></td><td ac:local-id="9a46aa5ec4b8"><p local-id="9ba767a2ce82">See .</p></td></tr><tr ac:local-id="2b8c5857acb0"><td ac:local-id="7c26c17e2c30"><p local-id="ff34c7579473">I got a warning email about my idle reservation</p></td><td ac:local-id="e71e8b4e8751"><p local-id="7d976c904939">See .</p></td></tr><tr ac:local-id="ab1bb51d9662"><td ac:local-id="1bd592a0186f"><p local-id="d96dd73c3c3f">I am running out of quota</p></td><td ac:local-id="133f5b86c375"><p local-id="d48d32834110">See .</p></td></tr><tr ac:local-id="9b1e5297ee76"><td ac:local-id="7f7afb6a941a"><p local-id="75c1e5bc3f61">rlogin says "Connection reset by peer"</p></td><td ac:local-id="e3375aceda24"><p local-id="38be19214fb8">Use <code>ssh</code> instead. See .</p></td></tr></tbody></table>
 
 ## Before You Reserve
 
@@ -75,11 +65,7 @@ Each site has limited compute resources, and RAB pulls reserved boxes out of the
 
 <span id="when"></span><span id="what-happens"></span>
 
-| When | What happens |
-| --- | --- |
-| First 4 days | You receive two reminder emails. Your reservation is not changed. Log in and run your jobs as planned, or cancel the reservation to release the resource. |
-| Day 5 | You receive a third email warning that the reservation will be cancelled in 48 hours if the box is still not used properly. The server is reopened to the RS farm, but you can still log in and use it. If you log in and use the box, RAB detects it and makes the box dedicated to you again. |
-| Day 7 | If the box is still not used properly, your reservation is cancelled. You receive an email, all your logins and processes are ended, and the box returns to the RS farm for the next reservation. |
+<table ac:local-id="adcd6ce7a936" data-layout="default"><tbody><tr ac:local-id="4c378d2dce59"><th ac:local-id="b391a3eca186"><p local-id="1783e954c6e8">When</p></th><th ac:local-id="b083e611f094"><p local-id="e2694877ffad">What happens</p></th></tr><tr ac:local-id="4729a0e9698e"><td ac:local-id="935cf26ec932"><p local-id="d27115da1841">First 4 days</p></td><td ac:local-id="a15ef980acfe"><p local-id="22f190cd4308">You receive two reminder emails. Your reservation is not changed. Log in and run your jobs as planned, or cancel the reservation to release the resource.</p></td></tr><tr ac:local-id="d9a014e7d673"><td ac:local-id="78551615db39"><p local-id="3d3f3ea77e6e">Day 5</p></td><td ac:local-id="5ec575a7ba55"><p local-id="4535aa36fbd9">You receive a third email warning that the reservation will be cancelled in 48 hours if the box is still not used properly. The server is reopened to the RS farm, but you can still log in and use it. If you log in and use the box, RAB detects it and makes the box dedicated to you again.</p></td></tr><tr ac:local-id="64d9168db639"><td ac:local-id="50b51f548549"><p local-id="d47350a1a51f">Day 7</p></td><td ac:local-id="18232b96ed2d"><p local-id="640b553792a2">If the box is still not used properly, your reservation is cancelled. You receive an email, all your logins and processes are ended, and the box returns to the RS farm for the next reservation.</p></td></tr></tbody></table>
 
 !!! tip
     **Tip:** if you no longer need a box, cancel the reservation so others can use it.
@@ -119,7 +105,7 @@ Do not reboot the box yourself, because other people's jobs may be running on it
 
 ## May Be Dedicated Hosts
 
-MBD hosts let you run large jobs on RS machines without reserving them through RAB, so other jobs do not squash yours. For the full reservation process, see [Reserve-A-Box](#).
+MBD hosts let you run large jobs on RS machines without reserving them through RAB, so other jobs do not squash yours. For the full reservation process, see Reserve-A-Box.
 
 ### Which jobs can run on an MBD host?
 
@@ -173,12 +159,6 @@ If you cannot resolve a RAB issue with this guide, submit a ticket to [Engineeri
 
 <span id="audience"></span><span id="user"></span>
 
-|  |  |
-| --- | --- |
-| **Audience** | User |
-| **Document Type** | FAQ and troubleshooting guide |
-| **Related tool or process** | RAB, RS, MBD |
-| **Author** | Praveen Futado |
-| **Owner** | Praveen Futado |
+<table ac:local-id="913ab994fd82" data-layout="default"><tbody><tr ac:local-id="914e2286fea8"><th ac:local-id="28c06231e4ae"><p local-id="9ea2d70e4341"><strong>Audience</strong></p></th><td ac:local-id="dafbda36e38b"><p local-id="61a8ca42ad09">User</p></td></tr><tr ac:local-id="ac8a11d0ba16"><th ac:local-id="026748fb2d05"><p local-id="3ae4b8784210"><strong>Document Type</strong></p></th><td ac:local-id="23e93c5b2f3f"><p local-id="e878e5a8da1a">FAQ and troubleshooting guide</p></td></tr><tr ac:local-id="025a3ef3ac6d"><th ac:local-id="af1a5ff34416"><p local-id="400d86c247e6"><strong>Related tool or process</strong></p></th><td ac:local-id="e0dffe5d37c1"><p local-id="db6743fbacec">RAB, RS, MBD</p></td></tr><tr ac:local-id="8d4d01f1e745"><th ac:local-id="eef93527908d"><p local-id="a50171777907"><strong>Author</strong></p></th><td ac:local-id="12a78fc94767"><p local-id="5d0a0eb671f6">Praveen Futado</p></td></tr><tr ac:local-id="414d7291b7b0"><th ac:local-id="e7dcdeae2035"><p local-id="eada03fa6f05"><strong>Owner</strong></p></th><td ac:local-id="1b89ba7b76db"><p local-id="3cb8ecebdcf9">Praveen Futado</p></td></tr></tbody></table>
 
 **On this page**

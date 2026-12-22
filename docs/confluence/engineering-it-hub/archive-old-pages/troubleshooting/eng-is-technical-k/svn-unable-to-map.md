@@ -1,37 +1,12 @@
 # [svn] Unable to MAP the Network drive
 
-**Original:** <https://analogdevicesprod.service-now.com/kb_view.do?sysparm_article=KB0012064>
-
-<span id="source-system"></span><span id="servicenow"></span>
-
-|  |  |
-| --- | --- |
-| Source system | ServiceNow |
-| KB number | KB0012064 |
-| Sys ID | 9d5ce0b12f8f4f1021feb86e8ea4e36f |
-| Knowledge base | Analog IT Knowledge |
-| ServiceNow category | ENG IS Technical KBs |
-| Service | Engineering Infrastructure |
-| Service offering | Samba/CIFS |
-| Workflow state | Published |
-| Published | 2026-09-01T00:00:00 |
-| Valid to | 2027-09-01T00:00:00 |
-| Author | Satyanarayana Nalla |
-| Views / uses | 3.0 / 62.0 |
-| Placed under | Engineering |
-| Copied at | 2026-10-07T11:43:02 |
-| Labels | Analog IT Knowledge, ENG IS Technical KBs, Engineering Infrastructure, Samba/CIFS, Published |
-
-*This page is a read-only copy. Edits belong on the original.*
+<details class="confluence-expand"><summary>Source metadata</summary><p><strong>Original:</strong> <a href="https://analogdevicesprod.service-now.com/kb_view.do?sysparm_article=KB0012064">https://analogdevicesprod.service-now.com/kb_view.do?sysparm_article=KB0012064</a></p><span id="source-system"></span><span id="servicenow"></span><table><tbody><tr><th>Source system</th><td>ServiceNow</td></tr><tr><th>KB number</th><td>KB0012064</td></tr><tr><th>Sys ID</th><td>9d5ce0b12f8f4f1021feb86e8ea4e36f</td></tr><tr><th>Knowledge base</th><td>Analog IT Knowledge</td></tr><tr><th>ServiceNow category</th><td>ENG IS Technical KBs</td></tr><tr><th>Service</th><td>Engineering Infrastructure</td></tr><tr><th>Service offering</th><td>Samba/CIFS</td></tr><tr><th>Workflow state</th><td>Published</td></tr><tr><th>Published</th><td>2026-09-01T00:00:00</td></tr><tr><th>Valid to</th><td>2027-09-01T00:00:00</td></tr><tr><th>Author</th><td>Satyanarayana Nalla</td></tr><tr><th>Views / uses</th><td>3.0 / 62.0</td></tr><tr><th>Placed under</th><td>Engineering</td></tr><tr><th>Copied at</th><td>2026-10-07T11:43:02</td></tr><tr><th>Labels</th><td>Analog IT Knowledge, ENG IS Technical KBs, Engineering Infrastructure, Samba/CIFS, Published</td></tr></tbody></table><p><em>This page is a read-only copy. Edits belong on the original.</em></p></details>
 
 ****MAP Network Drive using CIFS Path****
 
 <span id="escalation"></span><span id="categorization"></span>
 
-| **Escalation** | | **Categorization** | |
-| --- | --- | --- | --- |
-| **L1** | IT Service Desk | **Service** | Engineering Development Environment |
-| **L2** | ENG IS | **Service Offering** | Samba/CIFS |
+<table border="1" cellpadding="10" style="height: 99.184px;width: 1117.34px;"><thead><tr style="height: 25.0px;"><td colspan="2" style="height: 25.0px;width: 441.875px;text-align: center;"><span style="color: rgb(0,0,0);font-size: 14.0pt;"><strong>Escalation</strong></span></td><td colspan="2" style="height: 25.0px;width: 589.896px;text-align: center;"><span style="color: rgb(0,0,0);font-size: 14.0pt;"><strong>Categorization</strong></span></td></tr></thead><tbody><tr style="height: 27.9861px;"><td style="width: 73.7153px;height: 27.9861px;"><span style="font-size: 14.0pt;color: rgb(0,0,0);"><strong>L1</strong></span></td><td style="width: 368.16px;height: 27.9861px;"><span style="font-size: 14.0pt;color: rgb(0,0,0);">IT Service Desk</span></td><td style="width: 221.667px;height: 27.9861px;"><span style="font-size: 14.0pt;color: rgb(0,0,0);"><strong>Service</strong></span></td><td style="width: 368.229px;height: 27.9861px;"><span style="font-size: 14.0pt;color: rgb(0,0,0);">Engineering Development Environment</span></td></tr><tr style="height: 46.1979px;"><td style="height: 46.1979px;width: 73.7153px;"><span style="font-size: 14.0pt;color: rgb(0,0,0);"><strong>L2</strong></span></td><td style="width: 368.16px;height: 46.1979px;"><span style="font-size: 14.0pt;color: rgb(0,0,0);">ENG IS</span></td><td style="height: 46.1979px;width: 221.667px;"><span style="color: rgb(0,0,0);font-size: 14.0pt;"><strong>Service Offering</strong></span></td><td style="width: 368.229px;height: 46.1979px;"><span style="font-size: 14.0pt;color: rgb(0,0,0);">Samba/CIFS</span></td></tr></tbody></table>
 
 **I****ssue: Unable to MAP Network drive using CIFS path.**
 

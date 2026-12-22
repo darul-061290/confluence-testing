@@ -6,10 +6,10 @@
 
 ## Contents
 
-- [FinOps Tool User Guide](finops-t-337281699.md)
+- [FinOps Tool User Guide](finops-tool-user-g.md)
 - [Plutus Help Doc](plutus-help-doc.md)
 - [Plutus User Guide](plutus-user-guide.md)
-- [FinOps Tool User Guide Support](finops-tool-user-g.md)
+- [FinOps Tool User Guide Support](finops-t-337281674.md)
 - [Scope For Personas Views](scope-for-personas/index.md)
 - [Plutus Help Doc ( Account Owner & Project Admins)](plutus-help-doc-ac.md)
 - [Plutus Help Doc ( Cloud Admin)](plutus-help-doc-cl.md)

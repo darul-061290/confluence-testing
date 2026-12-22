@@ -1,23 +1,6 @@
 # Working with Jira Guide
 
-**Original:** [https://analog.atlassian.net/wiki/spaces/ENGIS/pages/337019336/Working+with+Jira+Guide](working-with-jira.md)
-
-<span id="source-system"></span><span id="confluence"></span>
-
-|  |  |
-| --- | --- |
-| Source system | Confluence |
-| Source page ID | 1871017539 |
-| Space | ENGIS |
-| Created | 2026-07-07T14:21:13.326-04:00 |
-| Created by | Jared Rathbun |
-| Last updated | 2026-07-07T14:54:17.751-04:00 |
-| Last updated by | Jared Rathbun |
-| Version | 7 |
-| Placed under | Engineering |
-| Copied at | 2026-10-07T11:43:02 |
-
-*This page is a read-only copy. Edits belong on the original.*
+<details class="confluence-expand"><summary>Source metadata</summary><p><strong>Original:</strong> <a href="working-with-jira.md">https://analog.atlassian.net/wiki/spaces/ENGIS/pages/337019336/Working+with+Jira+Guide</a></p><span id="source-system"></span><span id="confluence"></span><table><tbody><tr><th>Source system</th><td>Confluence</td></tr><tr><th>Source page ID</th><td>1871017539</td></tr><tr><th>Space</th><td>ENGIS</td></tr><tr><th>Created</th><td>2026-07-07T14:21:13.326-04:00</td></tr><tr><th>Created by</th><td>Jared Rathbun</td></tr><tr><th>Last updated</th><td>2026-07-07T14:54:17.751-04:00</td></tr><tr><th>Last updated by</th><td>Jared Rathbun</td></tr><tr><th>Version</th><td>7</td></tr><tr><th>Placed under</th><td>Engineering</td></tr><tr><th>Copied at</th><td>2026-10-07T11:43:02</td></tr></tbody></table><p><em>This page is a read-only copy. Edits belong on the original.</em></p></details>
 
 This guide defines the standards and conventions for creating and managing issues in the **ENGIS** Jira project. All team members should follow these guidelines to ensure consistency across the board.
 
@@ -31,13 +14,7 @@ Issue Type Hierarchy
 
 <span id="issue-type"></span><span id="purpose"></span><span id="when-to-use"></span><span id="can-have-children"></span>
 
-| **Issue Type** | **Purpose** | **When to Use** | **Can Have Children?** |
-| --- | --- | --- | --- |
-| **Epic** | A large body of work that groups related Stories, Tasks, and Bugs under a single strategic initiative. | Use when work spans multiple sprints or represents a major capability or initiative (e.g., "Migrate Storage Infrastructure to Cloud"). | Yes — Stories, Tasks, Bugs |
-| **Story** | A user-facing feature or capability described from the perspective of the end user or stakeholder. | Use when delivering a discrete, user-observable capability. The scope of stories is at your discretion, but they must have an achievable definition of done. | Yes — Subtasks |
-| **Task** | A unit of technical or operational work that does not directly map to a user-facing feature. | Use for infrastructure work, configuration changes, documentation, or any work that is necessary but not a user story (e.g., "Upgrade Kubernetes nodes to v1.29"). | Yes — Subtasks |
-| **Subtask** | A smaller, granular piece of work that is a component of a parent Story or Task. | Use to break down a Story or Task into distinct actionable steps that can be individually assigned and tracked. Subtasks must always have a parent. | No |
-| **Bug** | A defect, failure, or unintended behavior in an existing system or service. | Use when documenting a problem that needs to be diagnosed and fixed. Include reproduction steps, observed vs. expected behavior, and environment details in the description. | Yes — Subtasks |
+<table class="wrapped"><tbody><tr><th><strong>Issue Type</strong></th><th><strong>Purpose</strong></th><th><strong>When to Use</strong></th><th><strong>Can Have Children?</strong></th></tr><tr><td><strong>Epic</strong></td><td>A large body of work that groups related Stories, Tasks, and Bugs under a single strategic initiative.</td><td>Use when work spans multiple sprints or represents a major capability or initiative (e.g., "Migrate Storage Infrastructure to Cloud").</td><td>Yes — Stories, Tasks, Bugs</td></tr><tr><td><strong>Story</strong></td><td>A user-facing feature or capability described from the perspective of the end user or stakeholder.</td><td>Use when delivering a discrete, user-observable capability. The scope of stories is at your discretion, but they must have an achievable definition of done.</td><td>Yes — Subtasks</td></tr><tr><td><strong>Task</strong></td><td>A unit of technical or operational work that does not directly map to a user-facing feature.</td><td>Use for infrastructure work, configuration changes, documentation, or any work that is necessary but not a user story (e.g., "Upgrade Kubernetes nodes to v1.29").</td><td>Yes — Subtasks</td></tr><tr><td><strong>Subtask</strong></td><td>A smaller, granular piece of work that is a component of a parent Story or Task.</td><td>Use to break down a Story or Task into distinct actionable steps that can be individually assigned and tracked. Subtasks must always have a parent.</td><td>No</td></tr><tr><td><strong>Bug</strong></td><td>A defect, failure, or unintended behavior in an existing system or service.</td><td>Use when documenting a problem that needs to be diagnosed and fixed. Include reproduction steps, observed vs. expected behavior, and environment details in the description.</td><td>Yes — Subtasks</td></tr></tbody></table>
 
 ## Creating the Title and Description
 
@@ -68,26 +45,13 @@ Labels categorize issues by the functional domain or capability area they belong
 
 <span id="label"></span><span id="domain"></span><span id="use-when"></span>
 
-| **Label** | **Domain** | **Use When** |
-| --- | --- | --- |
-| `ICEngGovtEnclave` | Government Enclave | Work related to government-classified or enclave environments, compliance with government security requirements, or isolated government tenant infrastructure. |
-| `ICEngBusinessContinuity` | Business Continuity | DR planning, backup and recovery, failover testing, RTO/RPO-related work, or any effort to ensure operational resilience. |
-| `ICEngCoreOperations` | Core Operations | Day-to-day operational tasks, runbook updates, incident response, maintenance windows, or process improvements to operations workflows. |
-| `ICEngCustomerEngagement` | Customer Engagement | Work directly tied to customer-facing services, onboarding, customer requests, or improving customer experience and SLA adherence. |
-| `ICEngLinux/UnixPlatforms` | Linux / Unix Platforms | OS-level work on Linux or Unix systems, including patching, kernel tuning, package management, and platform hardening. |
-| `ICEngStorage` | Storage | SAN, NAS, NFS, object storage, storage provisioning, capacity expansion, or storage performance issues. |
-| `ICEngCloud` | Cloud | Public, private, or hybrid cloud infrastructure work including provisioning, cloud migrations, cloud-native service configuration, and cost optimization. |
-| `ICEngSW/Containerization` | Software / Containerization | Container platform work (Docker, Podman, Kubernetes, OpenShift), image management, Helm charts, or software deployment pipelines. |
-| `ICEngCoreInfra/Sys-Mgt` | Core Infrastructure / Systems Management | Physical and virtual infrastructure management, server lifecycle, network configuration, DNS, DHCP, monitoring, and systems management tooling. |
-| `ICEngEnvCodeBase` | Environment Code Base | Infrastructure-as-code, automation scripts, configuration management (Ansible, Terraform, etc.), or any work on the environment's code repositories. |
-| `ICEngIAM` | Identity & Access Management | User provisioning, LDAP/AD integration, role-based access control, secrets management, certificate management, or authentication and authorization changes. |
-| `ICEngHPC` | High-Performance Computing | HPC cluster management, job scheduling (Slurm, PBS), interconnects, parallel file systems, or compute-intensive workload support. |
+<table class="wrapped"><tbody><tr><th><strong>Label</strong></th><th><strong>Domain</strong></th><th><strong>Use When</strong></th></tr><tr><td><code>ICEngGovtEnclave</code></td><td>Government Enclave</td><td>Work related to government-classified or enclave environments, compliance with government security requirements, or isolated government tenant infrastructure.</td></tr><tr><td><code>ICEngBusinessContinuity</code></td><td>Business Continuity</td><td>DR planning, backup and recovery, failover testing, RTO/RPO-related work, or any effort to ensure operational resilience.</td></tr><tr><td><code>ICEngCoreOperations</code></td><td>Core Operations</td><td>Day-to-day operational tasks, runbook updates, incident response, maintenance windows, or process improvements to operations workflows.</td></tr><tr><td><code>ICEngCustomerEngagement</code></td><td>Customer Engagement</td><td>Work directly tied to customer-facing services, onboarding, customer requests, or improving customer experience and SLA adherence.</td></tr><tr><td><code>ICEngLinux/UnixPlatforms</code></td><td>Linux / Unix Platforms</td><td>OS-level work on Linux or Unix systems, including patching, kernel tuning, package management, and platform hardening.</td></tr><tr><td><code>ICEngStorage</code></td><td>Storage</td><td>SAN, NAS, NFS, object storage, storage provisioning, capacity expansion, or storage performance issues.</td></tr><tr><td><code>ICEngCloud</code></td><td>Cloud</td><td>Public, private, or hybrid cloud infrastructure work including provisioning, cloud migrations, cloud-native service configuration, and cost optimization.</td></tr><tr><td><code>ICEngSW/Containerization</code></td><td>Software / Containerization</td><td>Container platform work (Docker, Podman, Kubernetes, OpenShift), image management, Helm charts, or software deployment pipelines.</td></tr><tr><td><code>ICEngCoreInfra/Sys-Mgt</code></td><td>Core Infrastructure / Systems Management</td><td>Physical and virtual infrastructure management, server lifecycle, network configuration, DNS, DHCP, monitoring, and systems management tooling.</td></tr><tr><td><code>ICEngEnvCodeBase</code></td><td>Environment Code Base</td><td>Infrastructure-as-code, automation scripts, configuration management (Ansible, Terraform, etc.), or any work on the environment's code repositories.</td></tr><tr><td><code>ICEngIAM</code></td><td>Identity &amp; Access Management</td><td>User provisioning, LDAP/AD integration, role-based access control, secrets management, certificate management, or authentication and authorization changes.</td></tr><tr><td><code>ICEngHPC</code></td><td>High-Performance Computing</td><td>HPC cluster management, job scheduling (Slurm, PBS), interconnects, parallel file systems, or compute-intensive workload support.</td></tr></tbody></table>
 
 ### Choosing the Correct Label
 
 Due to Jira's ability to easily create new labels, it is recommended to search "ICEng" in the Labels field. This will show a list of all labels the team uses.
 
-*[attachment not copied: image-2026-7-7\_14-42-28.png]* [open the file](../../../../assets/337019336/image-2026-7-7_14-42-28.png)
+![image-2026-7-7_14-42-28.png](../../../../assets/337019336/image-2026-7-7_14-42-28.png)
 
 ### Labeling Rules
 
@@ -106,7 +70,7 @@ For **Epics** and **Bugs**, the Start Date and End Date fields are located in th
 
 Screenshot: Big Picture Tab — Start and End Date Fields (Epic / Bug)
 
-*[attachment not copied: image-2026-7-7\_14-44-19.png]* [open the file](../../../../assets/337019336/image-2026-7-7_14-44-19.png)
+![image-2026-7-7_14-44-19.png](../../../../assets/337019336/image-2026-7-7_14-44-19.png)
 
 ### Stories, Tasks, and Subtasks — Time and Effort Tab
 
@@ -114,7 +78,7 @@ For **Stories**, **Tasks**, and **Subtasks**, the Start Date and End Date fields
 
 Screenshot: Time and Effort Tab — Start and End Date Fields (Story / Task / Subtask)
 
-*[attachment not copied: image-2026-7-7\_14-43-38.png]* [open the file](../../../../assets/337019336/image-2026-7-7_14-43-38.png)
+![image-2026-7-7_14-43-38.png](../../../../assets/337019336/image-2026-7-7_14-43-38.png)
 
 ### Date Guidelines
 

@@ -1,23 +1,6 @@
 # Plutus Help Doc
 
-**Original:** [https://analog.atlassian.net/wiki/spaces/CLOUDINFRA/pages/163152915/Plutus+Help+Doc](plutus-help-doc.md)
-
-<span id="source-system"></span><span id="confluence"></span>
-
-|  |  |
-| --- | --- |
-| Source system | Confluence |
-| Source page ID | 1901019113 |
-| Space | CLOUDINFRA |
-| Created | 2026-07-29T05:45:54.877-04:00 |
-| Created by | Anju KV |
-| Last updated | 2026-07-29T05:50:31.621-04:00 |
-| Last updated by | Anju KV |
-| Version | 2 |
-| Placed under | Cloud |
-| Copied at | 2026-10-07T11:43:02 |
-
-*This page is a read-only copy. Edits belong on the original.*
+<details class="confluence-expand"><summary>Source metadata</summary><p><strong>Original:</strong> <a href="plutus-help-doc.md">https://analog.atlassian.net/wiki/spaces/CLOUDINFRA/pages/163152915/Plutus+Help+Doc</a></p><span id="source-system"></span><span id="confluence"></span><table><tbody><tr><th>Source system</th><td>Confluence</td></tr><tr><th>Source page ID</th><td>1901019113</td></tr><tr><th>Space</th><td>CLOUDINFRA</td></tr><tr><th>Created</th><td>2026-07-29T05:45:54.877-04:00</td></tr><tr><th>Created by</th><td>Anju KV</td></tr><tr><th>Last updated</th><td>2026-07-29T05:50:31.621-04:00</td></tr><tr><th>Last updated by</th><td>Anju KV</td></tr><tr><th>Version</th><td>2</td></tr><tr><th>Placed under</th><td>Cloud</td></tr><tr><th>Copied at</th><td>2026-10-07T11:43:02</td></tr></tbody></table><p><em>This page is a read-only copy. Edits belong on the original.</em></p></details>
 
 ## 1. Landing Page – Account Ownership Overview
 
@@ -42,7 +25,7 @@ The Landing Page provides a consolidated dashboard view of account ownership val
 - Helps identify validation gaps across CSPs instantly.
 - Provides visibility into account health across the cloud service provider.
 
-### *[attachment not copied: image-2026-5-13\_19-31-8.png]* [open the file](../../../assets/163152915/image-2026-5-13_19-31-8.png)
+### ![image-2026-5-13_19-31-8.png](../../../assets/163152915/image-2026-5-13_19-31-8.png)
 
 > **Figure 1: Landing Page – Account Ownership Overview**
 
@@ -62,7 +45,7 @@ This page provides detailed account validation status across all CSPs, including
 - Displays validated and pending validation accounts.
 - Provides an action to submit the account for validation.
 
-### *[attachment not copied: image-2026-7-29\_13-11-49.png]* [open the file](../../../assets/163152915/image-2026-7-29_13-11-49.png)
+### ![image-2026-7-29_13-11-49.png](../../../assets/163152915/image-2026-7-29_13-11-49.png)
 
 > **Figure 2: Account Management – Account Validation Page**
 
@@ -83,7 +66,7 @@ This page provides detailed account validation status across all CSPs, including
 
 **Figure 3: Account Management – Account Validation**
 
-*[attachment not copied: image-2026-7-29\_13-23-22.png]* [open the file](../../../assets/163152915/image-2026-7-29_13-23-22.png)
+![image-2026-7-29_13-23-22.png](../../../assets/163152915/image-2026-7-29_13-23-22.png)
 
 ---
 
@@ -108,7 +91,7 @@ This page allows users to search, filter, and modify account details using advan
   - Allows modification of selected account details
   - Updates are saved based on validation rules and permissions
 
-*[attachment not copied: image-2026-5-13\_19-32-41.png]* [open the file](../../../assets/163152915/image-2026-5-13_19-32-41.png)
+![image-2026-5-13_19-32-41.png](../../../assets/163152915/image-2026-5-13_19-32-41.png)
 
 > **Figure 3: Account Modification Page – Filter & Edit View**
 
@@ -142,7 +125,7 @@ This page provides a consolidated view of accounts that have data issues or inco
 
 ---
 
-### *[attachment not copied: image-2026-5-13\_19-35-5.png]* [open the file](../../../assets/163152915/image-2026-5-13_19-35-5.png)
+### ![image-2026-5-13_19-35-5.png](../../../assets/163152915/image-2026-5-13_19-35-5.png)
 
 > **Figure 4: Account Anomalies Overview Page**
 
@@ -187,6 +170,6 @@ The **Account Status** page provides a consolidated view of all onboarded clou
 
 ---
 
-*[attachment not copied: image-2026-6-8\_12-59-57.png]* [open the file](../../../assets/163152915/image-2026-6-8_12-59-57.png)
+![image-2026-6-8_12-59-57.png](../../../assets/163152915/image-2026-6-8_12-59-57.png)
 
 **Figure 6: Account Management – Account Status Page**

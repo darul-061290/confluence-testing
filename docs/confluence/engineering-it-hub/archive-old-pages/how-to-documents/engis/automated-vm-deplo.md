@@ -1,24 +1,6 @@
 # Automated VM Deployment at Milan
 
-**Original:** [https://analog.atlassian.net/wiki/spaces/ENGIS/pages/337020088/Automated+VM+Deployment+at+Milan](automated-vm-deplo.md)
-
-<span id="source-system"></span><span id="confluence"></span>
-
-|  |  |
-| --- | --- |
-| Source system | Confluence |
-| Source page ID | 1429071625 |
-| Space | ENGIS |
-| Created | 2025-06-06T03:48:39.996-04:00 |
-| Created by | Pragul Rajendran |
-| Last updated | 2026-01-16T21:11:05.464-05:00 |
-| Last updated by | Pragul Rajendran |
-| Version | 10 |
-| Placed under | Engineering |
-| Copied at | 2026-10-07T11:43:02 |
-| Labels | kb-how-to-article |
-
-*This page is a read-only copy. Edits belong on the original.*
+<details class="confluence-expand"><summary>Source metadata</summary><p><strong>Original:</strong> <a href="automated-vm-deplo.md">https://analog.atlassian.net/wiki/spaces/ENGIS/pages/337020088/Automated+VM+Deployment+at+Milan</a></p><span id="source-system"></span><span id="confluence"></span><table><tbody><tr><th>Source system</th><td>Confluence</td></tr><tr><th>Source page ID</th><td>1429071625</td></tr><tr><th>Space</th><td>ENGIS</td></tr><tr><th>Created</th><td>2025-06-06T03:48:39.996-04:00</td></tr><tr><th>Created by</th><td>Pragul Rajendran</td></tr><tr><th>Last updated</th><td>2026-01-16T21:11:05.464-05:00</td></tr><tr><th>Last updated by</th><td>Pragul Rajendran</td></tr><tr><th>Version</th><td>10</td></tr><tr><th>Placed under</th><td>Engineering</td></tr><tr><th>Copied at</th><td>2026-10-07T11:43:02</td></tr><tr><th>Labels</th><td>kb-how-to-article</td></tr></tbody></table><p><em>This page is a read-only copy. Edits belong on the original.</em></p></details>
 
 The following information outlines the prerequisites and procedure to invoke the bulk deployment script for VDI Deployment at Milan site with minimal user inputs
 
@@ -78,7 +60,7 @@ The following information outlines the prerequisites and procedure to invoke the
 
                         urllib3, six, idna, dnspython, charset-normalizer, certifi, requests, pyvmomi, pymongo, hvac
 
-!!! info
+!!! info "Important Note"
     **Steps** **1.1 ,****1.2 and 2 are one time steps and hence they need not have to be repeated for any subsequent VM builds**
 
 ## **3. Command execution:**

@@ -1,142 +1,23 @@
 # Claude Code Troubleshooting Guide
 
-**Source:** [ADI Hub troubleshooting page](../../archive-old-pages/troubleshooting/index.md), extracted . The page contains no images.
+<details class="confluence-expand"><summary>🔖 Source</summary><p local-id="69e91a85"><strong>Source:</strong> <a href="https://hub.analog.com/@/tools/claude-code/setup-and-connection/troubleshooting/">ADI Hub troubleshooting page</a>, extracted <time datetime="2026-11-20" local-id="0996f229"></time>. The page contains no images.</p></details>
 
-!!! info
-    Most fixes require a terminal restart. After making changes: close all terminal windows, open a fresh terminal, then run `claude`.
+<details class="confluence-expand"><summary>ℹ️ Note: After any fix below</summary><div data-admonition="info"><p local-id="437809e7">Most fixes require a terminal restart. After making changes: close all terminal windows, open a fresh terminal, then run <code>claude</code>.</p></div></details>
 
-<span id="what-you-see"></span><span id="go-to"></span>
-
-| What you see | Go to |
-| --- | --- |
-| Login prompt, selected wrong option | Wrong login method |
-| Browser keeps redirecting back to SSO prompt | SSO login loop |
-| No “Welcome to the ADI Main organization” message | Login does not complete |
-| Requests route through Portkey after Enterprise login | Still using Portkey |
-| Server settings, model restrictions, or policies not showing up | Remote settings not applied |
-| `claude` returns “command not found” | Claude not found on PATH |
+<details class="confluence-expand"><summary>🔍 Quick reference</summary><span id="what-you-see"></span><span id="go-to"></span><table ac:local-id="6e679dc3" data-layout="align-start" data-table-width="698"><tbody><tr ac:local-id="794c04af"><th ac:local-id="3b99e72a" valign="top"><p local-id="440e772e">What you see</p></th><th ac:local-id="0d08e1f4" valign="top"><p local-id="1d6f4c74">Go to</p></th></tr><tr ac:local-id="6dfeccc1"><td ac:local-id="13c10767" valign="top"><p local-id="13f47349">Login prompt, selected wrong option</p></td><td ac:local-id="1b6f0e80" valign="top"><p local-id="7ebfb9b9">Wrong login method</p></td></tr><tr ac:local-id="2c8c09a2"><td ac:local-id="62417681" valign="top"><p local-id="1f2f9773">Browser keeps redirecting back to SSO prompt</p></td><td ac:local-id="40c1bd18" valign="top"><p local-id="6236fc9d">SSO login loop</p></td></tr><tr ac:local-id="7e262744"><td ac:local-id="6336183c" valign="top"><p local-id="0cde9363">No “Welcome to the ADI Main organization” message</p></td><td ac:local-id="4f09f90b" valign="top"><p local-id="07a9ee5d">Login does not complete</p></td></tr><tr ac:local-id="6e85de26"><td ac:local-id="164a74bc" valign="top"><p local-id="76de48dd">Requests route through Portkey after Enterprise login</p></td><td ac:local-id="4922309c" valign="top"><p local-id="11d712aa">Still using Portkey</p></td></tr><tr ac:local-id="53f2c366"><td ac:local-id="71cdd582" valign="top"><p local-id="2d4d9367">Server settings, model restrictions, or policies not showing up</p></td><td ac:local-id="2780ead9" valign="top"><p local-id="0496261a">Remote settings not applied</p></td></tr><tr ac:local-id="5f590a64"><td ac:local-id="3ca4f8e7" valign="top"><p local-id="7da14a5e"><code>claude</code> returns “command not found”</p></td><td ac:local-id="6a563701" valign="top"><p local-id="0ce12499">Claude not found on PATH</p></td></tr></tbody></table></details>
 
 ### **User Common Issue**
 
-**What you see:** Claude connects to an Anthropic Console or third-party account. The welcome message does not mention “the ADI Main organization,” or you see a personal username. Prompts may also fail or return errors.
+<details class="confluence-expand"><summary>🔑 Wrong login method</summary><p local-id="23e656e7"><strong>What you see:</strong> Claude connects to an Anthropic Console or third-party account. The welcome message does not mention “the ADI Main organization,” or you see a personal username. Prompts may also fail or return errors.</p><p local-id="1e830b71"><strong>Symptom:</strong> You selected the wrong option at the <code>/login</code> prompt, or you selected Continue with email instead of Continue with SSO. Logging in with an email address and password can create a personal organization rather than connecting you to an ADI organization.</p><p local-id="7860b1ba"><strong>Fix:</strong></p><ol local-id="7bffd799" start="1"><li local-id="25d3b0c6"><p local-id="009201e8">Run <code>/logout</code>.</p></li><li local-id="40a3710e"><p local-id="7acfccb3">Restart your terminal.</p></li><li local-id="5e2d7fd9"><p local-id="755194b3">Run <code>claude</code>, then <code>/login</code>.</p></li><li local-id="03bf204c"><p local-id="593fba37">Select Option 1, “Claude account with subscription (Pro, Max, Team, or Enterprise).”</p></li><li local-id="6a7276f4"><p local-id="32ac957c">Type your full analog.com email address, then select Continue with SSO. Don’t select Continue with email.</p></li><li local-id="6be00524"><p local-id="2476c025">Complete SSO authentication with your ADI credentials.</p></li><li local-id="1c300b67"><p local-id="4417fabd">Select ADI Main when prompted to choose an organization, unless you received instructions naming a different one.</p></li></ol><p local-id="440cf988"><strong>Verify:</strong></p><ol local-id="08c5ff77" start="1"><li local-id="1538dc31"><p local-id="45b39794">Close your terminal, open a new one, and run <code>claude</code>.</p></li><li local-id="2033fdca"><p local-id="5fd3f83c">Confirm it shows “Welcome to the ADI Main organization.”</p></li><li local-id="23918245"><p local-id="49f1942c">Send a test prompt and confirm you get a valid response.</p></li></ol></details>
 
-**Symptom:** You selected the wrong option at the `/login` prompt, or you selected Continue with email instead of Continue with SSO. Logging in with an email address and password can create a personal organization rather than connecting you to an ADI organization.
+<details class="confluence-expand"><summary>🔁 SSO login loop</summary><p local-id="1bc82382"><strong>What you see:</strong> The browser opens the ADI SSO page, you authenticate, but it repeatedly redirects to the login prompt. The terminal never receives an authorization token.</p><p local-id="7e30fab9"><strong>Symptom:</strong> Browser authentication keeps redirecting without completing login. This issue is commonly encountered in Linux VDI environments, where the SSO authentication process may not complete successfully within the VDI browser.</p><p local-id="8a033710"><strong>Fix:</strong></p><ol local-id="8430b15d" start="1"><li local-id="f81d6e31"><p local-id="c06dcebc">Run <code>/logout</code>.</p></li><li local-id="2fe281ab"><p local-id="ba8abc57">Close all terminal windows.</p></li><li local-id="9693bd26"><p local-id="69ecca44">Open a fresh terminal and run <code>claude</code>.</p></li><li local-id="50ea6004"><p local-id="808243c6">Run <code>/login</code> and authenticate using your ADI SSO credentials.</p></li></ol><p local-id="87765ebb">If the SSO login loop persists, particularly on Linux VDI:</p><img alt="Screenshot 2026-11-26 081456.png" src="../../../assets/392267139/Screenshot%202026-11-26%20081456.png"/><ol local-id="ffa87e1c" start="1"><li local-id="9c386541"><p local-id="bbc94444">Run <code>/login</code> in your terminal.</p></li><li local-id="271b9102"><p local-id="c72f7569">Press <code>c</code> to copy the authentication URL displayed in the terminal.</p></li><li local-id="6247afae"><p local-id="5b83fdd4">Open a browser outside your Linux VDI environment.</p></li><li local-id="3d04788b"><p local-id="283aa995">Paste the copied URL into the browser and complete ADI SSO authentication.</p></li><li local-id="4a6396d9"><p local-id="d6a65fba">Select Copy code in your browser to copy the authorization code.</p></li><li local-id="ac84215c"><p local-id="7d989618">Return to your VDI terminal and paste the authorization code when prompted.</p></li></ol><div data-admonition="note"><p local-id="b9ec1aad"><strong>Important:</strong> Always copy the authentication URL directly from the terminal, not the browser's address bar. Browser URLs containing localhost will not work when opened outside the VDI environment.</p></div><p local-id="86d62859">If the browser does not open automatically:</p><ol local-id="77342d2e" start="1"><li local-id="f7666a24"><p local-id="571b9110">Press <code>c</code> to copy the authentication URL displayed in the terminal.</p></li><li local-id="c1ec2225"><p local-id="86c50d77">Paste the URL into your browser manually.</p></li><li local-id="7e67568b"><p local-id="92931557">Complete authentication.</p></li><li local-id="238e3c49"><p local-id="56e332cb">Select Copy code to copy the authorization code.</p></li><li local-id="e7491724"><p local-id="1fc2a3eb">Paste the code back into the terminal when prompted.</p></li></ol><p local-id="c29e73eb"><strong>Verify:</strong></p><ol local-id="ff7be8e6" start="1"><li local-id="314feeb9"><p local-id="81decf90">Close your terminal, open a new one, and run <code>claude</code>.</p></li><li local-id="f639d470"><p local-id="3cac0229">Confirm it displays “Welcome to the ADI Main organization.”</p></li><li local-id="f69d0449"><p local-id="48dbc98a">Send a test prompt and confirm you receive a valid response.</p></li></ol></details>
 
-**Fix:**
+<details class="confluence-expand"><summary>⏳ Login does not complete</summary><p local-id="de661cdc"><strong>What you see:</strong> The browser completes SSO, but the terminal hangs or shows no welcome message. You may see a timeout or a generic error.</p><p local-id="2558fe23"><strong>Symptom:</strong> The terminal does not confirm a successful login after you authenticate in the browser.</p><p local-id="9c0b5452"><strong>Fix:</strong></p><ol local-id="c867bf1e" start="1"><li local-id="d1ea0d13"><p local-id="114f5a89">Check for leftover Portkey configuration that may override the connection. See Still using Portkey. Remove if found.</p></li><li local-id="fc6633f0"><p local-id="47d32816">Run <code>/logout</code>.</p></li><li local-id="d3a7090d"><p local-id="660e7fe8">Restart your terminal.</p></li><li local-id="932af5a5"><p local-id="1e3675e6">Run <code>claude</code>, then <code>/login</code>.</p></li><li local-id="b87edfd8"><p local-id="451266eb">Select Option 1, “Claude account with subscription (Pro, Max, Team, or Enterprise).”</p></li><li local-id="37041456"><p local-id="a8200c44">Complete SSO authentication with your ADI credentials.</p></li></ol><p local-id="75343414"><strong>Verify:</strong></p><ol local-id="9cb7da96" start="1"><li local-id="08bd947b"><p local-id="9da3c746">Close your terminal, open a new one, and run <code>claude</code>.</p></li><li local-id="60668ef4"><p local-id="a7c3be4a">Confirm it shows “Welcome to the ADI Main organization.”</p></li><li local-id="d47b6b67"><p local-id="f1872452">Send a test prompt and confirm you get a valid response.</p></li></ol></details>
 
-1. Run `/logout`.
-2. Restart your terminal.
-3. Run `claude`, then `/login`.
-4. Select Option 1, “Claude account with subscription (Pro, Max, Team, or Enterprise).”
-5. Type your full analog.com email address, then select Continue with SSO. Don’t select Continue with email.
-6. Complete SSO authentication with your ADI credentials.
-7. Select ADI Main when prompted to choose an organization, unless you received instructions naming a different one.
-
-**Verify:**
-
-1. Close your terminal, open a new one, and run `claude`.
-2. Confirm it shows “Welcome to the ADI Main organization.”
-3. Send a test prompt and confirm you get a valid response.
-
-**What you see:** The browser opens the ADI SSO page, you authenticate, but it repeatedly redirects to the login prompt. The terminal never receives an authorization token.
-
-**Symptom:** Browser authentication keeps redirecting without completing login. This issue is commonly encountered in Linux VDI environments, where the SSO authentication process may not complete successfully within the VDI browser.
-
-**Fix:**
-
-1. Run `/logout`.
-2. Close all terminal windows.
-3. Open a fresh terminal and run `claude`.
-4. Run `/login` and authenticate using your ADI SSO credentials.
-
-If the SSO login loop persists, particularly on Linux VDI:
-
-![Screenshot 2026-11-26 081456.png](../../../assets/392267139/Screenshot%202026-11-26%20081456.png)
-
-1. Run `/login` in your terminal.
-2. Press `c` to copy the authentication URL displayed in the terminal.
-3. Open a browser outside your Linux VDI environment.
-4. Paste the copied URL into the browser and complete ADI SSO authentication.
-5. Select Copy code in your browser to copy the authorization code.
-6. Return to your VDI terminal and paste the authorization code when prompted.
-
-!!! note
-    **Important:** Always copy the authentication URL directly from the terminal, not the browser's address bar. Browser URLs containing localhost will not work when opened outside the VDI environment.
-
-If the browser does not open automatically:
-
-1. Press `c` to copy the authentication URL displayed in the terminal.
-2. Paste the URL into your browser manually.
-3. Complete authentication.
-4. Select Copy code to copy the authorization code.
-5. Paste the code back into the terminal when prompted.
-
-**Verify:**
-
-1. Close your terminal, open a new one, and run `claude`.
-2. Confirm it displays “Welcome to the ADI Main organization.”
-3. Send a test prompt and confirm you receive a valid response.
-
-**What you see:** The browser completes SSO, but the terminal hangs or shows no welcome message. You may see a timeout or a generic error.
-
-**Symptom:** The terminal does not confirm a successful login after you authenticate in the browser.
-
-**Fix:**
-
-1. Check for leftover Portkey configuration that may override the connection. See Still using Portkey. Remove if found.
-2. Run `/logout`.
-3. Restart your terminal.
-4. Run `claude`, then `/login`.
-5. Select Option 1, “Claude account with subscription (Pro, Max, Team, or Enterprise).”
-6. Complete SSO authentication with your ADI credentials.
-
-**Verify:**
-
-1. Close your terminal, open a new one, and run `claude`.
-2. Confirm it shows “Welcome to the ADI Main organization.”
-3. Send a test prompt and confirm you get a valid response.
-
-**What you see:** Errors mentioning `api.portkey.ai`, unexpected model responses, or logs showing requests going to Portkey instead of the Enterprise endpoint. You may also see authentication failures if your Portkey API key expired.
-
-**Symptom:** Requests still route through the Portkey gateway after you complete Enterprise login.
-
-**Fix:** A leftover `ANTHROPIC_BASE_URL` or `ANTHROPIC_AUTH_TOKEN` in your configuration overrides the Enterprise connection. Remove all Portkey references from these locations:
-
-**Fix:** A leftover `ANTHROPIC_BASE_URL` or `ANTHROPIC_AUTH_TOKEN` in your configuration overrides the Enterprise connection. Remove all Portkey references from these locations:
-
-**1. Run the removal script, recommended:** Follow the removal script instructions on the Migrate from Portkey page.
-
-**If removal or restoration fails:** Verify that no Claude Code sessions are still open in any terminal or IDE, including VS Code or JetBrains, then run the script again. Open sessions can hold locks on configuration files, which stops the script from removing or restoring them.
-
-**2. Or remove manually:** Remove these values wherever they appear:
-
-```
-"ANTHROPIC_AUTH_TOKEN": "portkey",
+<details class="confluence-expand"><summary>📡 Still using Portkey</summary><p local-id="76554475"><strong>What you see:</strong> Errors mentioning <code>api.portkey.ai</code>, unexpected model responses, or logs showing requests going to Portkey instead of the Enterprise endpoint. You may also see authentication failures if your Portkey API key expired.</p><p local-id="f36d5d51"><strong>Symptom:</strong> Requests still route through the Portkey gateway after you complete Enterprise login.</p><p local-id="cccdd925"><strong>Fix:</strong> A leftover <code>ANTHROPIC_BASE_URL</code> or <code>ANTHROPIC_AUTH_TOKEN</code> in your configuration overrides the Enterprise connection. Remove all Portkey references from these locations:</p><p local-id="a3edfccd"><strong>Fix:</strong> A leftover <code>ANTHROPIC_BASE_URL</code> or <code>ANTHROPIC_AUTH_TOKEN</code> in your configuration overrides the Enterprise connection. Remove all Portkey references from these locations:</p><p local-id="f67ebced"><strong>1. Run the removal script, recommended:</strong> Follow the removal script instructions on the Migrate from Portkey page.</p><p local-id="5d0c25ab"><strong>If removal or restoration fails:</strong> Verify that no Claude Code sessions are still open in any terminal or IDE, including VS Code or JetBrains, then run the script again. Open sessions can hold locks on configuration files, which stops the script from removing or restoring them.</p><p local-id="a39bb68e"><strong>2. Or remove manually:</strong> Remove these values wherever they appear:</p><pre><code>"ANTHROPIC_AUTH_TOKEN": "portkey",
 "ANTHROPIC_BASE_URL": "https://api.portkey.ai",
-"ANTHROPIC_CUSTOM_HEADERS": "x-portkey-api-key: YOUR_API_KEY\nx-portkey-provider: @bedrock-global"
-```
-
-Check all locations for your platform.
-
-### **💻 Windows**
-
-**managed-settings.json:** Navigate to `DRIVE:\Program Files\ClaudeCode`. Copy `managed-settings.json` to a temp location, remove Portkey references, then replace the original. Grant administrator privileges when prompted.
-
-**User settings.json:** Open `%USERPROFILE%\.claude\settings.json` and remove Portkey references from the `env` section.
-
-**Environment variables:** Open System Properties > Environment Variables and remove these from both System and User variables:
-
-```
-ANTHROPIC_AUTH_TOKEN=portkey
-ANTHROPIC_BASE_URL=https://api.portkey.ai
-```
-
-### **🍎 macOS**
-
-**managed-settings.json:** Run with administrator access:
-
-```
-sudo /usr/libexec/PlistBuddy \
+"ANTHROPIC_CUSTOM_HEADERS": "x-portkey-api-key: YOUR_API_KEY\nx-portkey-provider: @bedrock-global"</code></pre><p local-id="27017b37">Check all locations for your platform.</p><h3 local-id="1cc37675"><strong>💻 Windows</strong></h3><p local-id="9c26c0a1"><strong>managed-settings.json:</strong> Navigate to <code>DRIVE:\Program Files\ClaudeCode</code>. Copy <code>managed-settings.json</code> to a temp location, remove Portkey references, then replace the original. Grant administrator privileges when prompted.</p><p local-id="5fbe1efa"><strong>User settings.json:</strong> Open <code>%USERPROFILE%\.claude\settings.json</code> and remove Portkey references from the <code>env</code> section.</p><p local-id="d7d361a0"><strong>Environment variables:</strong> Open System Properties &gt; Environment Variables and remove these from both System and User variables:</p><pre><code>ANTHROPIC_AUTH_TOKEN=portkey
+ANTHROPIC_BASE_URL=https://api.portkey.ai</code></pre><h3 local-id="7642d33f"><strong>🍎 macOS</strong></h3><p local-id="9b1b1f25"><strong>managed-settings.json:</strong> Run with administrator access:</p><pre><code>sudo /usr/libexec/PlistBuddy \
  -c "Delete :env:ANTHROPIC_AUTH_TOKEN" \
  "/Library/Managed Preferences/com.anthropic.claudecode.plist"
 
@@ -146,115 +27,12 @@ sudo /usr/libexec/PlistBuddy \
 
 sudo /usr/libexec/PlistBuddy \
  -c "Delete :env:ANTHROPIC_CUSTOM_HEADERS" \
- "/Library/Managed Preferences/com.anthropic.claudecode.plist"
-```
+ "/Library/Managed Preferences/com.anthropic.claudecode.plist"</code></pre><p local-id="b43180d3"><strong>User settings.json:</strong> Open <code>~/.claude/settings.json</code> and remove Portkey references from the <code>env</code> section.</p><p local-id="8c20c0ab"><strong>Environment variables:</strong> Remove these from your shell startup files, such as <code>~/.bashrc</code>, <code>~/.zshrc</code>, or <code>~/.profile</code>:</p><pre><code>ANTHROPIC_AUTH_TOKEN=portkey
+ANTHROPIC_BASE_URL=https://api.portkey.ai</code></pre><h3 local-id="563a7f19"><strong>🐧 Linux / WSL</strong></h3><p local-id="e1bb192e"><strong>managed-settings.json:</strong> Run <code>find / -name "managed-settings.json" 2&gt;/dev/null</code> to locate the file, then run <code>sudo nano managed-settings.json</code> to remove Portkey lines.</p><p local-id="bf91f58f"><strong>User settings.json:</strong> Open <code>~/.claude/settings.json</code> and remove Portkey references from the <code>env</code> section.</p><p local-id="7e9e6777"><strong>Environment variables:</strong> Remove these from your shell startup files, such as <code>~/.bashrc</code>, <code>~/.zshrc</code>, or <code>~/.profile</code>:</p><pre><code>ANTHROPIC_AUTH_TOKEN=portkey
+ANTHROPIC_BASE_URL=https://api.portkey.ai</code></pre><p local-id="b3bcdf85"><strong>Verify:</strong></p><ol local-id="36adce18" start="1"><li local-id="0f6c44a3"><p local-id="c75d29b0">Close your terminal, open a new one, and run <code>claude</code>.</p></li><li local-id="36031970"><p local-id="09245d3c">Confirm it shows “Welcome to the ADI Main organization.” If it does not, run <code>/login</code> and authenticate again.</p></li><li local-id="1fa0c371"><p local-id="2cb31453">Send a test prompt and confirm you get a valid response with no Portkey errors.</p></li></ol></details>
 
-**User settings.json:** Open `~/.claude/settings.json` and remove Portkey references from the `env` section.
+<details class="confluence-expand"><summary>🌐 Remote settings not applied</summary><p local-id="cab92abe"><strong>What you see:</strong> Claude does not show “Welcome to the ADI Main organization” on launch. You can select restricted models, or organization settings appear missing from your session.</p><p local-id="5eee3098"><strong>Symptom:</strong> Server-pushed configuration does not take effect after a successful Enterprise login.</p><p local-id="e400853d"><strong>Fix:</strong> Claude Code writes <code>remote-settings.json</code> only after a successful Enterprise login. If the file does not exist or contains outdated content:</p><ol local-id="a0760698" start="1"><li local-id="35dad49a"><p local-id="beef1d96">Confirm you see “Welcome to the ADI Main organization” when launching <code>claude</code>. If not, fix your login first. See the login sections above.</p></li><li local-id="e7b4f800"><p local-id="20e349f6">Run <code>/logout</code>.</p></li><li local-id="0bf9e404"><p local-id="cd844e43">Restart your terminal.</p></li><li local-id="eb8343a7"><p local-id="bced6919">Run <code>claude</code> and complete <code>/login</code> again. Claude Code downloads fresh server configuration on each new login.</p></li></ol><p local-id="0f61662f"><code>remote-settings.json</code> location:</p><span id="platform"></span><span id="path"></span><table ac:local-id="dcaa0295" data-layout="align-start" data-table-width="656"><colgroup><col style="width: 334.0px;"/><col style="width: 797.0px;"/></colgroup><tbody><tr ac:local-id="130f07f4"><th ac:local-id="3dd9113d" valign="top"><p local-id="02ae4faa">Platform</p></th><th ac:local-id="f64db1cf" valign="top"><p local-id="4c1525bd">Path</p></th></tr><tr ac:local-id="c21b6ef0"><td ac:local-id="5bb9882a" valign="top"><p local-id="66888770">Windows</p></td><td ac:local-id="bb830173" valign="top"><p local-id="7e82baaa"><code>C:\Users\USERNAME\.claude\remote-settings.json</code></p></td></tr><tr ac:local-id="48c5edb5"><td ac:local-id="ec886bbf" valign="top"><p local-id="b22f3a10">WSL / macOS / Linux</p></td><td ac:local-id="d88cc0a9" valign="top"><p local-id="dbd150c9"><code>~/.claude/remote-settings.json</code></p></td></tr></tbody></table><p local-id="769df1d3"><strong>Verify:</strong></p><ol local-id="009ff8b5" start="1"><li local-id="e4733025"><p local-id="3208fd7d">Check that <code>remote-settings.json</code> exists at the path above with a recent modification timestamp.</p></li><li local-id="5a370fa9"><p local-id="ae1793b3">Open it and confirm it contains your organization’s expected settings.</p></li><li local-id="851cb8ff"><p local-id="6df5c07c">Close your terminal, open a new one, and run <code>claude</code>. Confirm it shows “Welcome to the ADI Main organization.”</p></li><li local-id="a3f705ac"><p local-id="e7dba91a">Send a test prompt and confirm the system enforces restricted models or policies.</p></li></ol></details>
 
-**Environment variables:** Remove these from your shell startup files, such as `~/.bashrc`, `~/.zshrc`, or `~/.profile`:
+<details class="confluence-expand"><summary>🔧 Claude not found on PATH</summary><p local-id="04f8dde3"><strong>What you see:</strong></p><span id="windows-claude-is-not-recognized-as-an-internal-or-external-command-operable-program-or-batch-file-macos-linux-claude-command-not-found"></span><table ac:local-id="410b8678" data-layout="align-start" data-table-width="760"><tbody><tr ac:local-id="79863eb3"><td ac:local-id="7d0822e3" valign="top"><ul local-id="04164862"><li local-id="6f873c0f"><p local-id="584f6668">Windows: <code>'claude' is not recognized as an internal or external command, operable program or batch file.</code></p></li><li local-id="00bcd69b"><p local-id="24d55c40">macOS/Linux: <code>claude: command not found</code></p></li></ul></td></tr></tbody></table><p local-id="de0c4b7b"><strong>Symptom:</strong> Your system cannot find the <code>claude</code> binary after installation.</p><p local-id="f3183c7a"><strong>Fix:</strong> The installer places the binary in a directory that your system PATH may not include.</p><h3 local-id="c9c516b8"><strong>🪟 Windows</strong></h3><p local-id="c8d3dc54"><strong>Default install location:</strong> <code>%USERPROFILE%\.claude\bin</code></p><p local-id="c57ca3ff"><strong>Add to PATH for current session:</strong></p><pre><code>$env:Path += ";$env:USERPROFILE\.claude\bin"</code></pre><p local-id="680c959b"><strong>Make permanent:</strong> Add <code>%USERPROFILE%\.claude\bin</code> to your User PATH through System Properties &gt; Environment Variables, then restart your terminal.</p><h3 local-id="ad561543"><strong>🍎 macOS / Linux</strong></h3><p local-id="60c5a3f4"><strong>Default install location:</strong> <code>~/.local/bin</code></p><p local-id="1cf1485a"><strong>Add to PATH for current session:</strong></p><pre><code class="language-bash">export PATH="$HOME/.local/bin:$PATH"</code></pre><p local-id="452461ac"><strong>Make permanent:</strong> Add the line above to your shell profile, such as <code>~/.bashrc</code>, <code>~/.zshrc</code>, or <code>~/.profile</code>, then restart your terminal.</p><p local-id="b986e6dd"><strong>Verify:</strong></p><ol local-id="6b55f7d0" start="1"><li local-id="471554e7"><p local-id="b933d578">Restart your terminal.</p></li><li local-id="858a7c15"><p local-id="977a230f">Run <code>claude --version</code>. It prints the installed version number.</p></li></ol></details>
 
-```
-ANTHROPIC_AUTH_TOKEN=portkey
-ANTHROPIC_BASE_URL=https://api.portkey.ai
-```
-
-### **🐧 Linux / WSL**
-
-**managed-settings.json:** Run `find / -name "managed-settings.json" 2>/dev/null` to locate the file, then run `sudo nano managed-settings.json` to remove Portkey lines.
-
-**User settings.json:** Open `~/.claude/settings.json` and remove Portkey references from the `env` section.
-
-**Environment variables:** Remove these from your shell startup files, such as `~/.bashrc`, `~/.zshrc`, or `~/.profile`:
-
-```
-ANTHROPIC_AUTH_TOKEN=portkey
-ANTHROPIC_BASE_URL=https://api.portkey.ai
-```
-
-**Verify:**
-
-1. Close your terminal, open a new one, and run `claude`.
-2. Confirm it shows “Welcome to the ADI Main organization.” If it does not, run `/login` and authenticate again.
-3. Send a test prompt and confirm you get a valid response with no Portkey errors.
-
-**What you see:** Claude does not show “Welcome to the ADI Main organization” on launch. You can select restricted models, or organization settings appear missing from your session.
-
-**Symptom:** Server-pushed configuration does not take effect after a successful Enterprise login.
-
-**Fix:** Claude Code writes `remote-settings.json` only after a successful Enterprise login. If the file does not exist or contains outdated content:
-
-1. Confirm you see “Welcome to the ADI Main organization” when launching `claude`. If not, fix your login first. See the login sections above.
-2. Run `/logout`.
-3. Restart your terminal.
-4. Run `claude` and complete `/login` again. Claude Code downloads fresh server configuration on each new login.
-
-`remote-settings.json` location:
-
-<span id="platform"></span><span id="path"></span>
-
-| Platform | Path |
-| --- | --- |
-| Windows | `C:\Users\USERNAME\.claude\remote-settings.json` |
-| WSL / macOS / Linux | `~/.claude/remote-settings.json` |
-
-**Verify:**
-
-1. Check that `remote-settings.json` exists at the path above with a recent modification timestamp.
-2. Open it and confirm it contains your organization’s expected settings.
-3. Close your terminal, open a new one, and run `claude`. Confirm it shows “Welcome to the ADI Main organization.”
-4. Send a test prompt and confirm the system enforces restricted models or policies.
-
-**What you see:**
-
-<span id="windows-claude-is-not-recognized-as-an-internal-or-external-command-operable-program-or-batch-file-macos-linux-claude-command-not-found"></span>
-
-|  |
-| --- |
-| - Windows: `'claude' is not recognized as an internal or external command, operable program or batch file.` - macOS/Linux: `claude: command not found` |
-
-**Symptom:** Your system cannot find the `claude` binary after installation.
-
-**Fix:** The installer places the binary in a directory that your system PATH may not include.
-
-### **🪟 Windows**
-
-**Default install location:** `%USERPROFILE%\.claude\bin`
-
-**Add to PATH for current session:**
-
-```
-$env:Path += ";$env:USERPROFILE\.claude\bin"
-```
-
-**Make permanent:** Add `%USERPROFILE%\.claude\bin` to your User PATH through System Properties > Environment Variables, then restart your terminal.
-
-### **🍎 macOS / Linux**
-
-**Default install location:** `~/.local/bin`
-
-**Add to PATH for current session:**
-
-```bash
-export PATH="$HOME/.local/bin:$PATH"
-```
-
-**Make permanent:** Add the line above to your shell profile, such as `~/.bashrc`, `~/.zshrc`, or `~/.profile`, then restart your terminal.
-
-**Verify:**
-
-1. Restart your terminal.
-2. Run `claude --version`. It prints the installed version number.
-
-When multiple configuration files exist, Claude Code applies them in this order. Highest priority wins.
-
-<span id="file"></span><span id="owner"></span><span id="priority"></span>
-
-| File | Owner | Priority |
-| --- | --- | --- |
-| `remote-settings.json` | Claude Code Enterprise, server pushes this | Highest |
-| `managed-settings.json` | IT administrator | High |
-| `settings.json`, user level | Developer | Medium |
-| `settings.json`, project level | Developer | Low |
-| Environment variables | Developer / IT administrator | Varies |
-
-A higher priority file always overrides a conflicting lower priority file. Use this table to identify why a setting does not take effect.
+<details class="confluence-expand"><summary>📁 Configuration file priority</summary><p local-id="8546d956">When multiple configuration files exist, Claude Code applies them in this order. Highest priority wins.</p><span id="file"></span><span id="owner"></span><span id="priority"></span><table ac:local-id="fe3795b8" data-layout="align-start" data-table-width="734"><colgroup><col style="width: 312.0px;"/><col style="width: 464.0px;"/><col style="width: 355.0px;"/></colgroup><tbody><tr ac:local-id="80057dc7"><th ac:local-id="af569137" valign="top"><p local-id="566989cb">File</p></th><th ac:local-id="7ee7f87d" valign="top"><p local-id="a4fe9a33">Owner</p></th><th ac:local-id="ed21b6e5" valign="top"><p local-id="6a009474">Priority</p></th></tr><tr ac:local-id="88c99e06"><td ac:local-id="4c71e9a7" valign="top"><p local-id="21ecb987"><code>remote-settings.json</code></p></td><td ac:local-id="782341d5" valign="top"><p local-id="073e560a">Claude Code Enterprise, server pushes this</p></td><td ac:local-id="f24d5bde" valign="top"><p local-id="52745ef7">Highest</p></td></tr><tr ac:local-id="4ea40137"><td ac:local-id="3105fa1f" valign="top"><p local-id="b106f861"><code>managed-settings.json</code></p></td><td ac:local-id="b9d959e2" valign="top"><p local-id="7f9c8588">IT administrator</p></td><td ac:local-id="a1f7bc9b" valign="top"><p local-id="ccd9c77c">High</p></td></tr><tr ac:local-id="791b6ebd"><td ac:local-id="9f9c167f" valign="top"><p local-id="d6e117ab"><code>settings.json</code>, user level</p></td><td ac:local-id="eab1bf6f" valign="top"><p local-id="c832353a">Developer</p></td><td ac:local-id="94de4d25" valign="top"><p local-id="e14df3d7">Medium</p></td></tr><tr ac:local-id="5365b92c"><td ac:local-id="786a960e" valign="top"><p local-id="6209da8d"><code>settings.json</code>, project level</p></td><td ac:local-id="ebbb2572" valign="top"><p local-id="e0888237">Developer</p></td><td ac:local-id="91037149" valign="top"><p local-id="d485f4bf">Low</p></td></tr><tr ac:local-id="596357e0"><td ac:local-id="4c14e5c9" valign="top"><p local-id="5e5fba99">Environment variables</p></td><td ac:local-id="8372f98a" valign="top"><p local-id="7f9ba209">Developer / IT administrator</p></td><td ac:local-id="3ee0bf82" valign="top"><p local-id="a21e89d8">Varies</p></td></tr></tbody></table><p local-id="c2d485fa">A higher priority file always overrides a conflicting lower priority file. Use this table to identify why a setting does not take effect.</p></details>

@@ -1,38 +1,32 @@
 # [svn] Global - Get CAD Portal
 
-**Original:** <https://analogdevicesprod.service-now.com/kb_view.do?sysparm_article=KB0012665>
-
-<span id="source-system"></span><span id="servicenow"></span>
-
-|  |  |
-| --- | --- |
-| Source system | ServiceNow |
-| KB number | KB0012665 |
-| Sys ID | 4b9b04752fef3e100b23017e8ea4e3a6 |
-| Knowledge base | Analog IT Knowledge |
-| ServiceNow category | Engineering Development Environment |
-| Service | Engineering and User Services |
-| Service offering | Get CAD Portal |
-| Workflow state | Published |
-| Published | 2026-03-26T00:00:00 |
-| Valid to | 2027-03-11T00:00:00 |
-| Author | Jonathan Angeles |
-| Views / uses | 18.0 / 82.0 |
-| Placed under | Engineering |
-| Copied at | 2026-10-07T11:43:02 |
-| Labels | Analog IT Knowledge, Engineering Development Environment, Engineering and User Services, Get CAD Portal, Published |
-
-*This page is a read-only copy. Edits belong on the original.*
+<details class="confluence-expand"><summary>Source metadata</summary><p><strong>Original:</strong> <a href="https://analogdevicesprod.service-now.com/kb_view.do?sysparm_article=KB0012665">https://analogdevicesprod.service-now.com/kb_view.do?sysparm_article=KB0012665</a></p><span id="source-system"></span><span id="servicenow"></span><table><tbody><tr><th>Source system</th><td>ServiceNow</td></tr><tr><th>KB number</th><td>KB0012665</td></tr><tr><th>Sys ID</th><td>4b9b04752fef3e100b23017e8ea4e3a6</td></tr><tr><th>Knowledge base</th><td>Analog IT Knowledge</td></tr><tr><th>ServiceNow category</th><td>Engineering Development Environment</td></tr><tr><th>Service</th><td>Engineering and User Services</td></tr><tr><th>Service offering</th><td>Get CAD Portal</td></tr><tr><th>Workflow state</th><td>Published</td></tr><tr><th>Published</th><td>2026-03-26T00:00:00</td></tr><tr><th>Valid to</th><td>2027-03-11T00:00:00</td></tr><tr><th>Author</th><td>Jonathan Angeles</td></tr><tr><th>Views / uses</th><td>18.0 / 82.0</td></tr><tr><th>Placed under</th><td>Engineering</td></tr><tr><th>Copied at</th><td>2026-10-07T11:43:02</td></tr><tr><th>Labels</th><td>Analog IT Knowledge, Engineering Development Environment, Engineering and User Services, Get CAD Portal, Published</td></tr></tbody></table><p><em>This page is a read-only copy. Edits belong on the original.</em></p></details>
 
 **Global - Get CAD Portal**
 
 <span id="escalation"></span><span id="categorization"></span>
 
-|  |  |  |  |
-| --- | --- | --- | --- |
-| **Escalation** | | **Categorization** | |
-| **L1** | IT Service Desk | **Service** | Engineering and User Services |
-| **L2** | submit a EEhelp ticket [here](https://jira.analog.com/servicedesk/customer/portal/15/create/108 "https://jira.analog.com/servicedesk/customer/portal/15/create/108"). | **Service Offering** | Get CAD Portal |
+<table border="0" cellpadding="0" cellspacing="0" class="MsoNormalTable" style="width: 99.24%;border-collapse: collapse;height: 126.1px;"><tbody><tr style="height: 36.8667px;"><td colspan="2" style="width: 44.6534%;border: 1.0px solid rgb(0,0,0);background: rgb(35,111,161);padding: 0.75pt;height: 36.8667px;">
+<p style="text-align: center;margin: 0.0in;font-size: 11.0pt;font-family: Calibri , sans-serif;"><strong><span style="font-size: 12.0pt;font-family: Verdana , sans-serif;color: white;">Escalation</span></strong></p>
+</td><td colspan="2" style="width: 55.2669%;border: 1.0px solid rgb(0,0,0);background: rgb(35,111,161);padding: 0.75pt;height: 36.8667px;">
+<p style="text-align: center;margin: 0.0in;font-size: 11.0pt;font-family: Calibri , sans-serif;"><strong><span style="font-size: 12.0pt;font-family: Verdana , sans-serif;color: white;">Categorization</span></strong></p>
+</td></tr><tr style="height: 42.3167px;"><td style="width: 9.84861%;border: 1.0px solid rgb(0,0,0);padding: 0.75pt;height: 42.3167px;">
+<p style="text-align: center;margin: 0.0in;font-size: 11.0pt;font-family: Calibri , sans-serif;"><strong><span style="font-size: 12.0pt;font-family: Verdana , sans-serif;">L1</span></strong></p>
+</td><td style="width: 34.8048%;padding: 0.75pt;height: 42.3167px;border: 1.0px solid rgb(0,0,0);">
+<p style="text-align: center;margin: 0.0in;font-size: 11.0pt;font-family: Calibri , sans-serif;"><span style="font-size: 12.0pt;font-family: Verdana , sans-serif;">IT Service Desk</span></p>
+</td><td style="width: 18.4542%;padding: 0.75pt;height: 42.3167px;border: 1.0px solid rgb(0,0,0);">
+<p style="text-align: center;margin: 0.0in;font-size: 11.0pt;font-family: Calibri , sans-serif;"><strong><span style="font-size: 12.0pt;font-family: Verdana , sans-serif;">Service</span></strong></p>
+</td><td style="width: 36.8127%;padding: 0.75pt;height: 42.3167px;border: 1.0px solid rgb(0,0,0);">
+<p style="text-align: center;margin: 0.0in;font-size: 11.0pt;font-family: Calibri , sans-serif;"><span style="font-size: 14.0pt;">Engineering and User Services</span></p>
+</td></tr><tr style="height: 46.9167px;"><td style="width: 9.84861%;border: 1.0px solid rgb(0,0,0);padding: 0.75pt;height: 46.9167px;">
+<p style="text-align: center;margin: 0.0in;font-size: 11.0pt;font-family: Calibri , sans-serif;"><strong><span style="font-size: 12.0pt;font-family: Verdana , sans-serif;">L2</span></strong></p>
+</td><td style="width: 34.8048%;padding: 0.75pt;height: 46.9167px;border: 1.0px solid rgb(0,0,0);">
+<p style="text-align: center;margin: 0.0in;font-size: 11.0pt;font-family: Calibri , sans-serif;"><span style="font-size: 12.0pt;font-family: verdana , geneva;">submit a EEhelp ticket <a href="https://jira.analog.com/servicedesk/customer/portal/15/create/108" rel="nofollow" title="https://jira.analog.com/servicedesk/customer/portal/15/create/108">here</a>.</span></p>
+</td><td style="width: 18.4542%;padding: 0.75pt;height: 46.9167px;border: 1.0px solid rgb(0,0,0);">
+<p style="text-align: center;margin: 0.0in;font-size: 11.0pt;font-family: Calibri , sans-serif;"><strong><span style="font-size: 12.0pt;font-family: Verdana , sans-serif;">Service Offering</span></strong></p>
+</td><td style="width: 36.8127%;padding: 0.75pt;height: 46.9167px;border: 1.0px solid rgb(0,0,0);">
+<p style="text-align: center;margin: 0.0in;font-size: 11.0pt;font-family: Calibri , sans-serif;">Get CAD Portal</p>
+</td></tr></tbody></table>
 
 ## Table of Contents
 
@@ -114,12 +108,7 @@ Virtual desktop interface. It's basically a virtual machine that's a workstation
 
 <span id="default-recommended"></span><span id="minimum"></span><span id="maximum"></span><span id="cost-per-additional-year"></span>
 
-|  |  |  |  |  |
-| --- | --- | --- | --- | --- |
-|  | Default/Recommended | Minimum | Maximum | Cost per additional/year |
-| Cores | 6 | 2 | 8 | 2 cores for $200 |
-| RAM | 16GB | 6GB | 64GB | 2 GB for $50 |
-| Total cost | $800/year | $0 | $2,200 |  |
+<table style="width: 829.763px;margin-left: 40.0px;"><tbody style="padding-left: 40.0px;"><tr style="padding-left: 40.0px;"><td style="padding-left: 40.0px;"> </td><td style="padding-left: 40.0px;"><span style="font-size: 14.0pt;">Default/Recommended</span></td><td style="padding-left: 40.0px;"><span style="font-size: 14.0pt;">Minimum</span></td><td style="padding-left: 40.0px;"><span style="font-size: 14.0pt;">Maximum</span></td><td style="padding-left: 40.0px;"><span style="font-size: 14.0pt;">Cost per additional/year</span></td></tr><tr style="padding-left: 40.0px;"><td style="padding-left: 40.0px;"><span style="font-size: 14.0pt;">Cores</span></td><td style="padding-left: 40.0px;"><span style="font-size: 14.0pt;">6</span></td><td style="padding-left: 40.0px;"><span style="font-size: 14.0pt;">2</span></td><td style="padding-left: 40.0px;"><span style="font-size: 14.0pt;">8</span></td><td style="padding-left: 40.0px;"><span style="font-size: 14.0pt;">2 cores for $200</span></td></tr><tr style="padding-left: 40.0px;"><td style="padding-left: 40.0px;"><span style="font-size: 14.0pt;">RAM</span></td><td style="padding-left: 40.0px;"><span style="font-size: 14.0pt;">16GB</span></td><td style="padding-left: 40.0px;"><span style="font-size: 14.0pt;">6GB</span></td><td style="padding-left: 40.0px;"><span style="font-size: 14.0pt;">64GB</span></td><td style="padding-left: 40.0px;"><span style="font-size: 14.0pt;">2 GB for $50</span></td></tr><tr style="padding-left: 40.0px;"><td style="padding-left: 40.0px;"><span style="font-size: 14.0pt;">Total cost</span></td><td style="padding-left: 40.0px;"><span style="font-size: 14.0pt;">$800/year</span></td><td style="padding-left: 40.0px;"><span style="font-size: 14.0pt;">$0</span></td><td style="padding-left: 40.0px;"><span style="font-size: 14.0pt;">$2,200</span></td><td style="padding-left: 40.0px;"> </td></tr></tbody></table>
 
 ### **Can I get more than 64GB of RAM?**
 
@@ -155,13 +144,24 @@ Here it is in action (Just plug the value returned into VNC viewer like shown):
 
 <span id="related-kbs"></span><span id="version-history"></span>
 
+<table border="0" cellpadding="0" cellspacing="0" class="MsoNormalTable" style="width: 99.0%;border-collapse: collapse;"><tbody><tr style="height: 58.0pt;"><td style="width: 45.82%;border: 1.0px solid rgb(0,0,0);background: rgb(35,111,161);padding: 0.0in 5.4pt;" valign="top">
+<p style="text-align: center;margin: 0.0in;font-size: 11.0pt;font-family: Calibri , sans-serif;"><span style="color: black;"> </span></p>
 <span id="mcetoc_1ia4ncrto8"></span>
 
 <span id="mcetoc_1i9ti827bq"></span>
 
+<p style="text-align: center;margin: 0.0in;font-size: 11.0pt;font-family: Calibri , sans-serif;"><strong><span style="font-size: 12.0pt;font-family: Verdana , sans-serif;color: white;">Related KBs</span></strong></p>
+</td><td style="width: 54.16%;border: 1.0px solid rgb(0,0,0);background: rgb(35,111,161);padding: 0.0in 5.4pt;" valign="top">
+<p style="text-align: center;margin: 0.0in;font-size: 11.0pt;font-family: Calibri , sans-serif;"><span style="color: black;"> </span></p>
 <span id="mcetoc_1i9ti827br"></span>
 
-|  |  |
-| --- | --- |
-| **Related KBs** | **Version History** |
-| **N/A** | - JLA - Created KBA - 10/14/2024 - JLA - Updated KBA - 11/7/2024 |
+<p style="text-align: center;margin: 0.0in;font-size: 11.0pt;font-family: Calibri , sans-serif;"><strong><span style="font-size: 12.0pt;font-family: Verdana , sans-serif;color: white;">Version History</span></strong></p>
+<p style="margin: 0.0in;font-size: 11.0pt;font-family: Calibri , sans-serif;"><span style='font-size: 12.0pt;font-family: "Times New Roman" , serif;color: black;'> </span></p>
+</td></tr><tr style="height: 82.7pt;"><td style="width: 45.82%;border: 1.0px solid rgb(0,0,0);padding: 0.0in 5.4pt;" valign="top">
+<p style="text-align: center;margin: 0.0in;font-size: 11.0pt;font-family: Calibri , sans-serif;"><strong><span style="font-size: 12.0pt;font-family: Verdana , sans-serif;color: black;"> </span></strong></p>
+<p style="text-align: center;margin: 0.0in;font-size: 11.0pt;font-family: Calibri , sans-serif;"><strong><span style="font-size: 12.0pt;font-family: Verdana , sans-serif;color: black;">N/A</span></strong></p>
+</td><td style="width: 54.16%;padding: 0.0in 5.4pt;border: 1.0px solid rgb(0,0,0);" valign="top">
+<p style="text-align: left;padding-left: 80.0px;"> </p>
+<ul style="list-style-position: inside;"><li style="text-align: left;font-size: 12.0pt;"><span style="font-size: 12.0pt;">JLA - Created KBA - 10/14/2024</span></li><li style="text-align: left;font-size: 12.0pt;"><span style="font-size: 12.0pt;">JLA - Updated KBA - 11/7/2024</span></li></ul>
+<p style="margin: 0.0in;font-size: 11.0pt;font-family: Calibri , sans-serif;"><span style='font-size: 12.0pt;font-family: "Times New Roman" , serif;'> </span></p>
+</td></tr></tbody></table>

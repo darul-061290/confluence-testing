@@ -1,28 +1,6 @@
 # [svn] Post install  "syntax error" on newly installed VM
 
-**Original:** <https://analogdevicesprod.service-now.com/kb_view.do?sysparm_article=KB0011681>
-
-<span id="source-system"></span><span id="servicenow"></span>
-
-|  |  |
-| --- | --- |
-| Source system | ServiceNow |
-| KB number | KB0011681 |
-| Sys ID | 168d0f3a2fca0f9021feb86e8ea4e357 |
-| Knowledge base | Analog IT Knowledge |
-| ServiceNow category | ETX |
-| Service | Engineering Infrastructure |
-| Service offering | Linux - CentOS/Redhat/Ubuntu |
-| Workflow state | Published |
-| Published | 2026-07-17T00:00:00 |
-| Valid to | 2027-07-17T00:00:00 |
-| Author | Pragul Rajendran |
-| Views / uses | 4.0 / 2.0 |
-| Placed under | Engineering |
-| Copied at | 2026-10-07T11:43:02 |
-| Labels | Analog IT Knowledge, ETX, Engineering Infrastructure, Linux - CentOS/Redhat/Ubuntu, Published |
-
-*This page is a read-only copy. Edits belong on the original.*
+<details class="confluence-expand"><summary>Source metadata</summary><p><strong>Original:</strong> <a href="https://analogdevicesprod.service-now.com/kb_view.do?sysparm_article=KB0011681">https://analogdevicesprod.service-now.com/kb_view.do?sysparm_article=KB0011681</a></p><span id="source-system"></span><span id="servicenow"></span><table><tbody><tr><th>Source system</th><td>ServiceNow</td></tr><tr><th>KB number</th><td>KB0011681</td></tr><tr><th>Sys ID</th><td>168d0f3a2fca0f9021feb86e8ea4e357</td></tr><tr><th>Knowledge base</th><td>Analog IT Knowledge</td></tr><tr><th>ServiceNow category</th><td>ETX</td></tr><tr><th>Service</th><td>Engineering Infrastructure</td></tr><tr><th>Service offering</th><td>Linux - CentOS/Redhat/Ubuntu</td></tr><tr><th>Workflow state</th><td>Published</td></tr><tr><th>Published</th><td>2026-07-17T00:00:00</td></tr><tr><th>Valid to</th><td>2027-07-17T00:00:00</td></tr><tr><th>Author</th><td>Pragul Rajendran</td></tr><tr><th>Views / uses</th><td>4.0 / 2.0</td></tr><tr><th>Placed under</th><td>Engineering</td></tr><tr><th>Copied at</th><td>2026-10-07T11:43:02</td></tr><tr><th>Labels</th><td>Analog IT Knowledge, ETX, Engineering Infrastructure, Linux - CentOS/Redhat/Ubuntu, Published</td></tr></tbody></table><p><em>This page is a read-only copy. Edits belong on the original.</em></p></details>
 
 **Post install  "syntax error" on newly installed VM**
 

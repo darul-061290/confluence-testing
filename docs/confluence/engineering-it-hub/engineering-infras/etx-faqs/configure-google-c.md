@@ -1,23 +1,6 @@
 # Configure Google Chrome as the Default Browser in ETX
 
-**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/491683842/Configure+Google+Chrome+as+the+Default+Browser+in+ETX](configure-google-c.md)
-
-<span id="source-system"></span><span id="confluence"></span>
-
-|  |  |
-| --- | --- |
-| Source system | Confluence |
-| Source page ID | 491683842 |
-| Space | EEKMS |
-| Created | 2026-09-10T22:38:19.374Z |
-| Created by | Nandha Kannan |
-| Last updated | 2026-09-10T22:58:37.469Z |
-| Last updated by | Nandha Kannan |
-| Version | 2 |
-| Placed under | Engineering |
-| Copied at | 2026-10-07T11:43:02 |
-
-*This page is a read-only copy. Edits belong on the original.*
+<details class="confluence-expand"><summary>Source metadata</summary><p><strong>Original:</strong> <a href="configure-google-c.md">https://analog-ee.atlassian.net/spaces/EEKMS/pages/491683842/Configure+Google+Chrome+as+the+Default+Browser+in+ETX</a></p><span id="source-system"></span><span id="confluence"></span><table><tbody><tr><th>Source system</th><td>Confluence</td></tr><tr><th>Source page ID</th><td>491683842</td></tr><tr><th>Space</th><td>EEKMS</td></tr><tr><th>Created</th><td>2026-09-10T22:38:19.374Z</td></tr><tr><th>Created by</th><td>Nandha Kannan</td></tr><tr><th>Last updated</th><td>2026-09-10T22:58:37.469Z</td></tr><tr><th>Last updated by</th><td>Nandha Kannan</td></tr><tr><th>Version</th><td>2</td></tr><tr><th>Placed under</th><td>Engineering</td></tr><tr><th>Copied at</th><td>2026-10-07T11:43:02</td></tr></tbody></table><p><em>This page is a read-only copy. Edits belong on the original.</em></p></details>
 
 !!! info
     This guide removes custom Firefox associations and configures a local Google Chrome launcher as the default browser for HTTP, HTTPS, and HTML content.

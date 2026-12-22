@@ -1,38 +1,32 @@
 # [svn] Global - Helix SWARM Support Guide
 
-**Original:** <https://analogdevicesprod.service-now.com/kb_view.do?sysparm_article=KB0011363>
-
-<span id="source-system"></span><span id="servicenow"></span>
-
-|  |  |
-| --- | --- |
-| Source system | ServiceNow |
-| KB number | KB0011363 |
-| Sys ID | ad2e4e42933d5ed0f669377efaba10d6 |
-| Knowledge base | Analog IT Knowledge |
-| ServiceNow category | Engineering Development Environment |
-| Service | Engineering Infrastructure |
-| Service offering | Engineering Applications |
-| Workflow state | Published |
-| Published | 2024-11-25T00:00:00 |
-| Valid to | 2025-11-12T00:00:00 |
-| Author | Reneil Tan |
-| Views / uses | 1.0 / 90.0 |
-| Placed under | Engineering |
-| Copied at | 2026-10-07T11:43:02 |
-| Labels | Analog IT Knowledge, Engineering Development Environment, Engineering Infrastructure, Engineering Applications, Published |
-
-*This page is a read-only copy. Edits belong on the original.*
+<details class="confluence-expand"><summary>Source metadata</summary><p><strong>Original:</strong> <a href="https://analogdevicesprod.service-now.com/kb_view.do?sysparm_article=KB0011363">https://analogdevicesprod.service-now.com/kb_view.do?sysparm_article=KB0011363</a></p><span id="source-system"></span><span id="servicenow"></span><table><tbody><tr><th>Source system</th><td>ServiceNow</td></tr><tr><th>KB number</th><td>KB0011363</td></tr><tr><th>Sys ID</th><td>ad2e4e42933d5ed0f669377efaba10d6</td></tr><tr><th>Knowledge base</th><td>Analog IT Knowledge</td></tr><tr><th>ServiceNow category</th><td>Engineering Development Environment</td></tr><tr><th>Service</th><td>Engineering Infrastructure</td></tr><tr><th>Service offering</th><td>Engineering Applications</td></tr><tr><th>Workflow state</th><td>Published</td></tr><tr><th>Published</th><td>2024-11-25T00:00:00</td></tr><tr><th>Valid to</th><td>2025-11-12T00:00:00</td></tr><tr><th>Author</th><td>Reneil Tan</td></tr><tr><th>Views / uses</th><td>1.0 / 90.0</td></tr><tr><th>Placed under</th><td>Engineering</td></tr><tr><th>Copied at</th><td>2026-10-07T11:43:02</td></tr><tr><th>Labels</th><td>Analog IT Knowledge, Engineering Development Environment, Engineering Infrastructure, Engineering Applications, Published</td></tr></tbody></table><p><em>This page is a read-only copy. Edits belong on the original.</em></p></details>
 
 **Global - Helix SWARM Support Guide**
 
 <span id="escalation"></span><span id="categorization"></span>
 
-|  |  |  |  |
-| --- | --- | --- | --- |
-| **Escalation** | | **Categorization** | |
-| **L1** | IT Service Desk | **Service** | Engineering Development Environment |
-| **L2** | ENG IS Support | **Service Offering** | Engineering Applications |
+<table border="0" cellpadding="0" cellspacing="0" class="MsoNormalTable" style="width: 99.24%;border-collapse: collapse;"><tbody><tr style="height: 29.95pt;"><td colspan="2" style="width: 44.64%;border: inset 1.0pt;background: rgb(53,152,219);padding: 0.75pt 0.75pt 0.75pt 0.75pt;">
+<p style='text-align: center;margin: 0.0in;font-size: 12.0pt;font-family: "Times New Roman" , serif;'><strong><span style="font-family: Verdana , sans-serif;color: white;">Escalation</span></strong></p>
+</td><td colspan="2" style="width: 55.26%;border: inset 1.0pt;border-left: none;background: rgb(53,152,219);padding: 0.75pt 0.75pt 0.75pt 0.75pt;">
+<p style='text-align: center;margin: 0.0in;font-size: 12.0pt;font-family: "Times New Roman" , serif;'><strong><span style="font-family: Verdana , sans-serif;color: white;">Categorization</span></strong></p>
+</td></tr><tr style="height: 34.05pt;"><td style="width: 9.84%;border: inset 1.0pt;border-top: none;padding: 0.75pt 0.75pt 0.75pt 0.75pt;">
+<p style='text-align: center;margin: 0.0in;font-size: 12.0pt;font-family: "Times New Roman" , serif;'><strong><span style="font-family: Verdana , sans-serif;">L1</span></strong></p>
+</td><td style="width: 34.8%;border-top: none;border-left: none;border-bottom: inset 1.0pt;border-right: inset 1.0pt;padding: 0.75pt 0.75pt 0.75pt 0.75pt;">
+<p style='text-align: center;margin: 0.0in;font-size: 12.0pt;font-family: "Times New Roman" , serif;'><span style="font-family: Verdana , sans-serif;">IT Service Desk</span></p>
+</td><td style="width: 18.46%;border-top: none;border-left: none;border-bottom: inset 1.0pt;border-right: inset 1.0pt;padding: 0.75pt 0.75pt 0.75pt 0.75pt;">
+<p style='text-align: center;margin: 0.0in;font-size: 12.0pt;font-family: "Times New Roman" , serif;'><strong><span style="font-family: Verdana , sans-serif;">Service</span></strong></p>
+</td><td style="width: 36.78%;border-top: none;border-left: none;border-bottom: inset 1.0pt;border-right: inset 1.0pt;padding: 0.75pt 0.75pt 0.75pt 0.75pt;">
+<p style='text-align: center;margin: 0.0in;font-size: 12.0pt;font-family: "Times New Roman" , serif;'><span style="font-family: Verdana , sans-serif;"> <span style="font-size: 12.0pt;">Engineering Development Environment</span></span></p>
+</td></tr><tr style="height: 37.5pt;"><td style="width: 9.84%;border: inset 1.0pt;border-top: none;padding: 0.75pt 0.75pt 0.75pt 0.75pt;">
+<p style='text-align: center;margin: 0.0in;font-size: 12.0pt;font-family: "Times New Roman" , serif;'><strong><span style="font-family: Verdana , sans-serif;">L2</span></strong></p>
+</td><td style="width: 34.8%;border-top: none;border-left: none;border-bottom: inset 1.0pt;border-right: inset 1.0pt;padding: 0.75pt 0.75pt 0.75pt 0.75pt;">
+<p style='text-align: center;margin: 0.0in;font-size: 12.0pt;font-family: "Times New Roman" , serif;'><span style="font-family: Verdana , sans-serif;">ENG IS Support</span></p>
+</td><td style="width: 18.46%;border-top: none;border-left: none;border-bottom: inset 1.0pt;border-right: inset 1.0pt;padding: 0.75pt 0.75pt 0.75pt 0.75pt;">
+<p style='text-align: center;margin: 0.0in;font-size: 12.0pt;font-family: "Times New Roman" , serif;'><strong><span style="font-family: Verdana , sans-serif;">Service Offering</span></strong></p>
+</td><td style="width: 36.78%;border-top: none;border-left: none;border-bottom: inset 1.0pt;border-right: inset 1.0pt;padding: 0.75pt 0.75pt 0.75pt 0.75pt;">
+<p style='text-align: center;margin: 0.0in;font-size: 12.0pt;font-family: "Times New Roman" , serif;'><span style="font-family: Verdana , sans-serif;"> <span style="font-size: 12.0pt;">Engineering Applications</span></span></p>
+</td></tr></tbody></table>
 
 ## Table of Contents
 
@@ -86,6 +80,12 @@ Username and Password is the **Linux Account**
 
 <span id="relevant-kbs"></span><span id="version-history"></span>
 
-| **Relevant KBs** | **Version History** |
-| --- | --- |
-| - [Global – CADBUG/Engineering Enablement Support Guide for ITSD](https://analogdevicesprod.service-now.com/kb_view.do?sys_kb_id=9338a68587219910aef9db573cbb359a&sysparm_rank=2&sysparm_tsqueryId=e8b3f3ac87f7d5d06cae8b9acebb357d) - [Global - ITSD Scope of Support for EE / CAD Applications](https://analogdevicesprod.service-now.com/kb_view.do?sys_kb_id=9d6ede46873d9d90aef9db573cbb35c6&sysparm_rank=5&sysparm_tsqueryId=e8b3f3ac87f7d5d06cae8b9acebb357d) - [Linux Authorization and Authentication](https://analogdevicesprod.service-now.com/kb_view.do?sys_kb_id=cb5ee937877999d0587c31573cbb35f9&sysparm_rank=9&sysparm_tsqueryId=e8b3f3ac87f7d5d06cae8b9acebb357d) - [Linux Password Reset](https://analogdevicesprod.service-now.com/kb_view.do?sys_kb_id=7f32e61d87369190587c31573cbb3563&sysparm_rank=12&sysparm_tsqueryId=e8b3f3ac87f7d5d06cae8b9acebb357d) - [Global - ETX - Exceed TurboX - Support Guide](https://analogdevicesprod.service-now.com/kb_view.do?sys_kb_id=6f2bf81687f05d10aef9db573cbb35d4&sysparm_rank=4&sysparm_tsqueryId=e8b3f3ac87f7d5d06cae8b9acebb357d) | - *JC 13/12 - Updated KB* - *AD 11/12/24 - Updated KB format* |
+<table border="1" style="width: 100.0%;border-collapse: collapse;margin-left: auto;margin-right: auto;"><thead><tr style="text-align: center;"><td scope="rowgroup" style="width: 50.0%;background-color: rgb(0,204,255);height: 0.0px;text-align: center;vertical-align: middle;">
+<h1><strong><span style="font-size: 12.0pt;">Relevant KBs</span></strong></h1>
+</td><td scope="rowgroup" style="width: 50.0%;height: 25.0px;background-color: rgb(0,204,255);text-align: center;vertical-align: middle;">
+<h1><strong><span style="font-size: 12.0pt;">Version History</span></strong></h1>
+</td></tr></thead><tbody><tr style="text-align: left;"><td scope="rowgroup" style="width: 50.0%;text-align: left;vertical-align: top;height: 19.0px;">
+<ul style="list-style-position: inside;"><li style="color: rgb(51,102,255);font-size: 10.0pt;"><a href="https://analogdevicesprod.service-now.com/kb_view.do?sys_kb_id=9338a68587219910aef9db573cbb359a&amp;sysparm_rank=2&amp;sysparm_tsqueryId=e8b3f3ac87f7d5d06cae8b9acebb357d">Global – CADBUG/Engineering Enablement Support Guide for ITSD</a></li><li style="color: rgb(51,102,255);font-size: 10.0pt;"><a href="https://analogdevicesprod.service-now.com/kb_view.do?sys_kb_id=9d6ede46873d9d90aef9db573cbb35c6&amp;sysparm_rank=5&amp;sysparm_tsqueryId=e8b3f3ac87f7d5d06cae8b9acebb357d">Global - ITSD Scope of Support for EE / CAD Applications</a></li><li style="color: rgb(51,102,255);font-size: 10.0pt;"><a href="https://analogdevicesprod.service-now.com/kb_view.do?sys_kb_id=cb5ee937877999d0587c31573cbb35f9&amp;sysparm_rank=9&amp;sysparm_tsqueryId=e8b3f3ac87f7d5d06cae8b9acebb357d">Linux Authorization and Authentication</a></li><li style="color: rgb(51,102,255);font-size: 10.0pt;"><a href="https://analogdevicesprod.service-now.com/kb_view.do?sys_kb_id=7f32e61d87369190587c31573cbb3563&amp;sysparm_rank=12&amp;sysparm_tsqueryId=e8b3f3ac87f7d5d06cae8b9acebb357d">Linux Password Reset</a></li><li style="color: rgb(51,102,255);font-size: 10.0pt;"><a href="https://analogdevicesprod.service-now.com/kb_view.do?sys_kb_id=6f2bf81687f05d10aef9db573cbb35d4&amp;sysparm_rank=4&amp;sysparm_tsqueryId=e8b3f3ac87f7d5d06cae8b9acebb357d">Global - ETX - Exceed TurboX - Support Guide</a></li></ul>
+</td><td scope="rowgroup" style="width: 50.0%;text-align: left;vertical-align: top;height: 19.0px;">
+<ul style="list-style-position: inside;"><li style="font-size: 10.0pt;color: rgb(0,0,0);"><em>JC 13/12 - Updated KB</em></li><li style="font-size: 10.0pt;color: rgb(0,0,0);"><em>AD 11/12/24 - Updated KB format</em></li></ul>
+</td></tr></tbody></table>

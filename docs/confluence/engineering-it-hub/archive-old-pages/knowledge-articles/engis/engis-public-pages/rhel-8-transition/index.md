@@ -1,42 +1,11 @@
 # RHEL 8 Transition
 
-**Original:** [https://analog.atlassian.net/wiki/spaces/ENGIS/pages/337018909/RHEL+8+Transition](index.md)
-
-<span id="source-system"></span><span id="confluence"></span>
-
-|  |  |
-| --- | --- |
-| Source system | Confluence |
-| Source page ID | 928953915 |
-| Space | ENGIS |
-| Created | 2023-11-29T08:24:54.939-05:00 |
-| Created by | Unknown User (jdunn) |
-| Last updated | 2024-12-27T02:31:53.621-05:00 |
-| Last updated by | Sajan Varier |
-| Version | 12 |
-| Placed under | Engineering |
-| Copied at | 2026-10-07T11:43:02 |
-
-*This page is a read-only copy. Edits belong on the original.*
+<details class="confluence-expand"><summary>Source metadata</summary><p><strong>Original:</strong> <a href="index.md">https://analog.atlassian.net/wiki/spaces/ENGIS/pages/337018909/RHEL+8+Transition</a></p><span id="source-system"></span><span id="confluence"></span><table><tbody><tr><th>Source system</th><td>Confluence</td></tr><tr><th>Source page ID</th><td>928953915</td></tr><tr><th>Space</th><td>ENGIS</td></tr><tr><th>Created</th><td>2023-11-29T08:24:54.939-05:00</td></tr><tr><th>Created by</th><td>Unknown User (jdunn)</td></tr><tr><th>Last updated</th><td>2024-12-27T02:31:53.621-05:00</td></tr><tr><th>Last updated by</th><td>Sajan Varier</td></tr><tr><th>Version</th><td>12</td></tr><tr><th>Placed under</th><td>Engineering</td></tr><tr><th>Copied at</th><td>2026-10-07T11:43:02</td></tr></tbody></table><p><em>This page is a read-only copy. Edits belong on the original.</em></p></details>
 
 <span id="sdc-datacenter"></span><span id="migration-timeline-cy24"></span>
 
-| **SDC Datacenter​** | **Migration Timeline(CY24)​** |
-| --- | --- |
-| ~~USA-Wilmington​~~ | ~~Nov 10 (Sun)~~ |
-| ~~CHN-Beijing​~~ | ~~Nov 16 (Sat) – 17 (Sun)​~~ |
-| ~~PHL -ADGT​~~ | ~~Nov 16 (Sat) – 17 (Sun)​~~ |
-| ~~USA-Ashburn​~~ | ~~Nov 28 (Thu) – 30 (Sat)​~~ |
-| AWS – Mead (USA, IN)​ | Dec 26 (Thu) – 27 (Fri)​ |
-| USA-San Jose​ | ~~Dec 21 (Sat) – 22 (Sun)~~​ |
-| IRL-Limerick & ITA-Milan​ | Dec 26 (Thu) – 28 (Sat)​ |
-| IND-Bangalore ​ | Dec 28 (Sat) – 30 (Mon)​ |
+<table class="wrapped"><tbody><tr><th scope="col"><p><strong>SDC Datacenter​</strong></p></th><th scope="col"><p><strong>Migration Timeline(CY24)​</strong></p></th></tr><tr><td><p><s>USA-Wilmington​</s></p></td><td><p><s>Nov 10 (Sun)</s></p></td></tr><tr><td><p><s>CHN-Beijing​</s></p></td><td><p><s>Nov 16 (Sat) – 17 (Sun)​</s></p></td></tr><tr><td><p><s>PHL -ADGT​</s></p></td><td><p><s>Nov 16 (Sat) – 17 (Sun)​</s></p></td></tr><tr><td><p><s>USA-Ashburn​</s></p></td><td><p><s>Nov 28 (Thu) – 30 (Sat)​</s></p></td></tr><tr><td><p>AWS – Mead (USA, IN)​</p></td><td><p>Dec 26 (Thu) – 27 (Fri)​</p></td></tr><tr><td><p>USA-San Jose​</p></td><td><p><s>Dec 21 (Sat) – 22 (Sun)</s>​</p></td></tr><tr><td><p>IRL-Limerick &amp; ITA-Milan​</p></td><td><p>Dec 26 (Thu) – 28 (Sat)​</p></td></tr><tr><td><p>IND-Bangalore ​</p></td><td><p>Dec 28 (Sat) – 30 (Mon)​</p></td></tr></tbody></table>
 
 <span id="rhel8-transition-contacts"></span><span id="org"></span><span id="region"></span><span id="role"></span>
 
-| RHEL8 Transition Contacts | Org | Region | Role |
-| --- | --- | --- | --- |
-| Sajan Varier | IT | APAC | IT RHEL8 Testing Coordinator |
-| Anand Gonsalves | IT | APAC | IT RHEL8 Testing Coordinator |
-| Unknown User (jdunn) | IT | USA East | IT RHEL8 Testing Coordinator |
-| James Brady | EE | EMEA | EE RHEL8 Testing Coordinator |
+<table class="wrapped"><colgroup><col/><col/><col/><col/></colgroup><tbody><tr><th scope="col">RHEL8 Transition Contacts</th><th scope="col">Org</th><th scope="col">Region</th><th scope="col">Role</th></tr><tr><td><div class="content-wrapper"><p><span class="copied-mention">Sajan Varier</span> </p></div></td><td>IT</td><td>APAC</td><td>IT RHEL8 Testing Coordinator</td></tr><tr><td><div class="content-wrapper"><p><span class="copied-mention">Anand Gonsalves</span> </p></div></td><td>IT</td><td>APAC</td><td>IT RHEL8 Testing Coordinator</td></tr><tr><td><div class="content-wrapper"><p><span class="copied-mention">Unknown User (jdunn)</span> </p></div></td><td>IT</td><td>USA East</td><td>IT RHEL8 Testing Coordinator</td></tr><tr><td><div class="content-wrapper"><span class="copied-mention">James Brady</span> </div></td><td>EE</td><td>EMEA</td><td>EE RHEL8 Testing Coordinator</td></tr></tbody></table>

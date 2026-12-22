@@ -1,35 +1,32 @@
 # [svn] Global - Accessing console of old PowerEdge R610 servers
 
-**Original:** <https://analogdevicesprod.service-now.com/kb_view.do?sysparm_article=KB0011517>
-
-<span id="source-system"></span><span id="servicenow"></span>
-
-|  |  |
-| --- | --- |
-| Source system | ServiceNow |
-| KB number | KB0011517 |
-| Sys ID | 3504610f2fe6475021feb86e8ea4e335 |
-| Knowledge base | Analog IT Knowledge |
-| ServiceNow category | Compute Servers (CLLs) |
-| Workflow state | Published |
-| Published | 2026-08-11T00:00:00 |
-| Valid to | 2027-08-11T00:00:00 |
-| Author | Pragul Rajendran |
-| Views / uses | 8.0 / 8.0 |
-| Placed under | Engineering |
-| Copied at | 2026-10-07T11:43:02 |
-| Labels | Analog IT Knowledge, Compute Servers (CLLs), Published |
-
-*This page is a read-only copy. Edits belong on the original.*
+<details class="confluence-expand"><summary>Source metadata</summary><p><strong>Original:</strong> <a href="https://analogdevicesprod.service-now.com/kb_view.do?sysparm_article=KB0011517">https://analogdevicesprod.service-now.com/kb_view.do?sysparm_article=KB0011517</a></p><span id="source-system"></span><span id="servicenow"></span><table><tbody><tr><th>Source system</th><td>ServiceNow</td></tr><tr><th>KB number</th><td>KB0011517</td></tr><tr><th>Sys ID</th><td>3504610f2fe6475021feb86e8ea4e335</td></tr><tr><th>Knowledge base</th><td>Analog IT Knowledge</td></tr><tr><th>ServiceNow category</th><td>Compute Servers (CLLs)</td></tr><tr><th>Workflow state</th><td>Published</td></tr><tr><th>Published</th><td>2026-08-11T00:00:00</td></tr><tr><th>Valid to</th><td>2027-08-11T00:00:00</td></tr><tr><th>Author</th><td>Pragul Rajendran</td></tr><tr><th>Views / uses</th><td>8.0 / 8.0</td></tr><tr><th>Placed under</th><td>Engineering</td></tr><tr><th>Copied at</th><td>2026-10-07T11:43:02</td></tr><tr><th>Labels</th><td>Analog IT Knowledge, Compute Servers (CLLs), Published</td></tr></tbody></table><p><em>This page is a read-only copy. Edits belong on the original.</em></p></details>
 
 **Global - Accessing console of old PowerEdge R610 servers**
 
 <span id="escalation"></span><span id="categorization"></span>
 
-| **Escalation** | | **Categorization** | |
-| --- | --- | --- | --- |
-| **L1** | IT Service Desk | **Service** | Engineering Development Environment |
-| **L2** | ENG IS Support | **Service Offering** | Other - Engineering Development Environment |
+<table border="1" cellpadding="0" cellspacing="0" class="MsoNormalTable" style="width: 100.0%;border-collapse: collapse;"><thead><tr style="height: 18.75pt;"><td colspan="2" style="width: 46.7327%;padding: 0.75pt;">
+<p style="margin: 0.0in;text-align: center;line-height: normal;font-size: 11.0pt;font-family: Calibri , sans-serif;"><span style="font-size: 14.0pt;font-family: verdana , geneva;"><strong><span style="color: black;">Escalation</span></strong></span></p>
+</td><td colspan="2" style="width: 53.3281%;padding: 0.75pt;">
+<p style="margin: 0.0in;text-align: center;line-height: normal;font-size: 11.0pt;font-family: Calibri , sans-serif;"><span style="font-size: 14.0pt;font-family: verdana , geneva;"><strong><span style="color: black;">Categorization</span></strong></span></p>
+</td></tr></thead><tbody><tr style="height: 21.0pt;"><td style="width: 13.3791%;padding: 0.75pt;">
+<p style="margin: 0.0in;text-align: center;line-height: normal;font-size: 11.0pt;font-family: Calibri , sans-serif;"><span style="font-size: 14.0pt;font-family: verdana , geneva;"><strong>L1</strong></span></p>
+</td><td style="width: 33.3536%;padding: 0.75pt;">
+<p style="margin: 0.0in;text-align: center;line-height: normal;font-size: 11.0pt;font-family: Calibri , sans-serif;"><span style="font-size: 14.0pt;font-family: verdana , geneva;">IT Service Desk</span></p>
+</td><td style="width: 19.9745%;padding: 0.75pt;">
+<p style="margin: 0.0in;text-align: center;line-height: normal;font-size: 11.0pt;font-family: Calibri , sans-serif;"><span style="font-size: 14.0pt;font-family: verdana , geneva;"><strong>Service</strong></span></p>
+</td><td style="width: 33.3536%;padding: 0.75pt;">
+<p style="margin: 0.0in;text-align: center;line-height: normal;font-size: 11.0pt;font-family: Calibri , sans-serif;"><span style="font-size: 14.0pt;font-family: verdana , geneva;">Engineering Development Environment</span></p>
+</td></tr><tr style="height: 14.25pt;"><td style="width: 13.3791%;padding: 0.75pt;">
+<p style="margin: 0.0in;text-align: center;line-height: normal;font-size: 11.0pt;font-family: Calibri , sans-serif;"><span style="font-size: 14.0pt;font-family: verdana , geneva;"><strong>L2</strong></span></p>
+</td><td style="width: 33.3536%;padding: 0.75pt;">
+<p style="margin: 0.0in;text-align: center;line-height: normal;font-size: 11.0pt;font-family: Calibri , sans-serif;"><span style="font-size: 14.0pt;font-family: verdana , geneva;">ENG IS Support</span></p>
+</td><td style="width: 19.9745%;padding: 0.75pt;">
+<p style="margin: 0.0in;text-align: center;line-height: normal;font-size: 11.0pt;font-family: Calibri , sans-serif;"><span style="font-size: 14.0pt;font-family: verdana , geneva;"><strong>Service Offering</strong></span></p>
+</td><td style="width: 33.3536%;padding: 0.75pt;">
+<p style="margin: 0.0in;text-align: center;line-height: normal;font-size: 11.0pt;font-family: Calibri , sans-serif;"><span style="font-size: 14.0pt;font-family: verdana , geneva;">Other - Engineering Development Environment</span></p>
+</td></tr></tbody></table>
 
  
 

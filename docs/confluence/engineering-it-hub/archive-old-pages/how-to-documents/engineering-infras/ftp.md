@@ -1,24 +1,8 @@
 # FTP
 
-**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109845225/FTP](ftp.md)
+<span id="propdata"></span>
 
-<span id="source-system"></span><span id="confluence"></span>
-
-|  |  |
-| --- | --- |
-| Source system | Confluence |
-| Source page ID | 109845225 |
-| Space | EEKMS |
-| Created | 2024-05-08T12:23:53.137Z |
-| Created by | Poornauday Gurijala |
-| Last updated | 2026-05-30T13:07:04.495Z |
-| Last updated by | Nivaldo Junior |
-| Version | 5 |
-| Placed under | Engineering |
-| Copied at | 2026-10-07T11:43:02 |
-| Labels | none, user, faq-article, eekms-kb-article |
-
-*This page is a read-only copy. Edits belong on the original.*
+<details class="confluence-expand"><summary>Source metadata</summary><p><strong>Original:</strong> <a href="ftp.md">https://analog-ee.atlassian.net/spaces/EEKMS/pages/109845225/FTP</a></p><span id="source-system"></span><span id="confluence"></span><table><tbody><tr><th>Source system</th><td>Confluence</td></tr><tr><th>Source page ID</th><td>109845225</td></tr><tr><th>Space</th><td>EEKMS</td></tr><tr><th>Created</th><td>2024-05-08T12:23:53.137Z</td></tr><tr><th>Created by</th><td>Poornauday Gurijala</td></tr><tr><th>Last updated</th><td>2026-05-30T13:07:04.495Z</td></tr><tr><th>Last updated by</th><td>Nivaldo Junior</td></tr><tr><th>Version</th><td>5</td></tr><tr><th>Placed under</th><td>Engineering</td></tr><tr><th>Copied at</th><td>2026-10-07T11:43:02</td></tr><tr><th>Labels</th><td>none, user, faq-article, eekms-kb-article</td></tr></tbody></table><p><em>This page is a read-only copy. Edits belong on the original.</em></p></details>
 
 FTP
 
@@ -64,18 +48,7 @@ Use the following ADI internal anonymous ftp servers to exchange proprietary dat
 
 <span id="group-location"></span><span id="anonymous-ftp-server"></span>
 
-| Group/Location | Anonymous FTP Server |
-| --- | --- |
-| ADBVDESIGN, Limerick | ftp.adbvdesign.analog.com |
-| ADSC, Santa Clara | ftp.adsc.analog.com |
-| CLD, Greensboro | ftp.cld.analog.com |
-| CPD, Norwood | ftp.spd.analog.com |
-| RSTC, Wilmington | ftp.adsdesign.analog.com |
-| ADSENG, Wilmington | ftp.adsdesign.analog.com |
-| NWLABS, Oregon | ftp.adsdesign.analog.com |
-| NJDESIGN, New Jersey | ftp.adsdesign.analog.com |
-| ADSTEST, Wilmington | Does not have an anonymous FTP server. |
-| ADSCAMB, Cambridgre | ftp.adscamb.analog.com |
+<table class="wrapped"><tbody><tr><th>Group/Location</th><th>Anonymous FTP Server</th></tr><tr><td>ADBVDESIGN, Limerick</td><td>ftp.adbvdesign.analog.com</td></tr><tr><td>ADSC, Santa Clara</td><td>ftp.adsc.analog.com</td></tr><tr><td>CLD, Greensboro</td><td>ftp.cld.analog.com</td></tr><tr><td>CPD, Norwood</td><td>ftp.spd.analog.com</td></tr><tr><td>RSTC, Wilmington</td><td>ftp.adsdesign.analog.com</td></tr><tr><td>ADSENG, Wilmington</td><td>ftp.adsdesign.analog.com</td></tr><tr><td>NWLABS, Oregon</td><td>ftp.adsdesign.analog.com</td></tr><tr><td>NJDESIGN, New Jersey</td><td>ftp.adsdesign.analog.com</td></tr><tr><td>ADSTEST, Wilmington</td><td>Does not have an anonymous FTP server.</td></tr><tr><td>ADSCAMB, Cambridgre</td><td>ftp.adscamb.analog.com</td></tr></tbody></table>
 
 The example below is how to log in and transfer data to ADBVDESIGN.
 
@@ -124,12 +97,4 @@ ftp>put <filename>
 
 <span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1178234"></span>
 
-|  |  |
-| --- | --- |
-| Audience | Who is this article intended for? Select from System Admin, User, or Support Agent. |
-| Document Type | What type of document is this?  Select from How-to article, Troubleshooting article, Informational Article, or FAQ. |
-| Related tool or process | Which tool or process is this article related to? Select from the list of options. |
-| UDE Function | Which UDE Functional area does this relate to? |
-| Author |  |
-| Contributors | *[contributors macro removed in this copy — reports on the copy, not the original]* |
-| Date updated | *[lastmodifieddate macro removed in this copy — reports on the copy, not the original]*   On this page  Related articles OPTIONAL: Use this section to list articles that are related to the current article based on the labels you select. Click on the Content by Label macro below to edit it. Update the Label field by typing in the label of your interest. To refine the search results, select Add a filter > Label to add additional labels.    *[contentbylabel macro removed in this copy — resolves against the new space]* |
+<table class="relative-table wrapped" style="width: 96.0936%;"><colgroup><col style="width: 26.3459%;"/><col style="width: 73.7038%;"/></colgroup><tbody><tr><th>Audience</th><td><div class="content-wrapper"><p><ac:placeholder>Who is this article intended for? Select from System Admin, User, or Support Agent.</ac:placeholder></p><p></p></div></td></tr><tr><th>Document Type</th><td><div class="content-wrapper"><p><ac:placeholder>What type of document is this?  Select from How-to article, Troubleshooting article, Informational Article, or FAQ.</ac:placeholder></p><p></p></div></td></tr><tr><th colspan="1">Related tool or process</th><td colspan="1"><div class="content-wrapper"><p><ac:placeholder>Which tool or process is this article related to? Select from the list of options.</ac:placeholder></p><p></p></div></td></tr><tr><th colspan="1">UDE Function</th><td colspan="1"><div class="content-wrapper"><p><ac:placeholder>Which UDE Functional area does this relate to?</ac:placeholder></p></div></td></tr><tr><th><div class="content-wrapper"><p>Author</p></div></th><td><div class="content-wrapper"><p></p></div></td></tr><tr><th colspan="1">Contributors</th><td colspan="1"><div class="content-wrapper"><p></p><p><em>[contributors macro removed in this copy — reports on the copy, not the original]</em></p><p></p></div></td></tr><tr><th>Date updated</th><td><div class="content-wrapper"><p></p><p><em>[lastmodifieddate macro removed in this copy — reports on the copy, not the original]</em></p><p class="auto-cursor-target"><br/></p><h3>On this page</h3><h3></h3><p class="auto-cursor-target"><br/></p><h3>Related articles</h3><p><ac:placeholder>OPTIONAL: Use this section to list articles that are related to the current article based on the labels you select. Click on the Content by Label macro below to edit it. Update the Label field by typing in the label of your interest. To refine the search results, select Add a filter &gt; Label to add additional labels.</ac:placeholder></p><p></p><p><em>[contentbylabel macro removed in this copy — resolves against the new space]</em></p><p></p><p class="auto-cursor-target"><br/></p><p></p></div></td></tr></tbody></table>

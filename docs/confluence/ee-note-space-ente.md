@@ -1,6 +1,6 @@
 # .EE-Note Space - Enter Document Title Here v0.0
 
-!!! tip
+!!! tip "Welcome to your new documentation space!"
     This is the home page for your EE-Note space within Confluence. Please put your document on this home page. Do not create separate child pages.
 
 Analog Devices Engineer-to-Engineer notes (EE‑Notes), that are created in this Confluence space, will ultimately be output and shared with customers in a pdf format. As part of the editorial process, a template with ADI standard styles, branding, and formatting will be imposed on the contents of this space.
@@ -51,8 +51,6 @@ Use this section to record revision information. Keeping this data up to date he
 
 <span id="revision"></span><span id="description"></span>
 
-| Revision | Description |
-| --- | --- |
-| *Rev. Preliminary 0.1 - Month DD, YYYY*  *by '{metadata from | Name}'* | Initial Document |
+<table class="relative-table wrapped" style="width: 100.0%;"><colgroup><col style="width: 21.5961%;"/><col style="width: 78.39%;"/></colgroup><tbody><tr><th>Revision</th><th>Description</th></tr><tr><td><div class="content-wrapper"><p><em>Rev. Preliminary 0.1 - Month DD, YYYY </em> </p><p><em>by '{metadata from | Name}'</em></p></div></td><td>Initial Document</td></tr></tbody></table>
 
 The information below is used by technical publications. This information will not appear in your document's pdf output. Please do not alter this data.

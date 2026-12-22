@@ -1,23 +1,6 @@
-# FinOps Tool User Guide Support
+# FinOps Tool User Guide
 
-**Original:** [https://analog.atlassian.net/wiki/spaces/CLOUDINFRA/pages/163151924/FinOps+Tool+User+Guide+Support](finops-tool-user-g.md)
-
-<span id="source-system"></span><span id="confluence"></span>
-
-|  |  |
-| --- | --- |
-| Source system | Confluence |
-| Source page ID | 1359009313 |
-| Space | CLOUDINFRA |
-| Created | 2025-03-13T10:48:35.766-04:00 |
-| Created by | Anju KV |
-| Last updated | 2026-07-29T03:29:11.188-04:00 |
-| Last updated by | Anju KV |
-| Version | 7 |
-| Placed under | Cloud |
-| Copied at | 2026-10-07T11:43:02 |
-
-*This page is a read-only copy. Edits belong on the original.*
+<details class="confluence-expand"><summary>Source metadata</summary><p><strong>Original:</strong> <a href="finops-tool-user-g.md">https://analog.atlassian.net/wiki/spaces/CLOUDINFRA/pages/163151963/FinOps+Tool+User+Guide</a></p><span id="source-system"></span><span id="confluence"></span><table><tbody><tr><th>Source system</th><td>Confluence</td></tr><tr><th>Source page ID</th><td>1449348025</td></tr><tr><th>Space</th><td>CLOUDINFRA</td></tr><tr><th>Created</th><td>2025-06-30T08:13:21.241-04:00</td></tr><tr><th>Created by</th><td>Raghav Mohan</td></tr><tr><th>Last updated</th><td>2025-06-30T08:14:03.941-04:00</td></tr><tr><th>Last updated by</th><td>Raghav Mohan</td></tr><tr><th>Version</th><td>1</td></tr><tr><th>Placed under</th><td>Cloud</td></tr><tr><th>Copied at</th><td>2026-10-07T11:43:02</td></tr></tbody></table><p><em>This page is a read-only copy. Edits belong on the original.</em></p></details>
 
 User Guide for Account Modification and Audit Process
 
@@ -29,20 +12,20 @@ Follow the steps below to navigate the Account Modification page and perform nec
 
 1. Login to the FinOps Tool and Navigate to the Account Modification Page
    1. Log into FinOps Tool using the link [https://plutus.web.analog.com/](https://plutus-prod.web.analog.com/)
-   2. Navigate to your **Account Management** -> **Account Modification** section in the menu**.*****[attachment not copied: image-2025-3-14\_17-0-1-1.png]* [open the file](../../../assets/163151924/image-2025-3-14_17-0-1-1.png)**
+   2. Navigate to your **Account Management** -> **Account Modification** section in the menu**.****![image-2025-3-14_17-0-1-1.png](../../../assets/163151963/image-2025-3-14_17-0-1-1.png)**
 2. **View Account Details Owned by You**
    1. In the Account Modification page, you will see a list of accounts and resource groups that are owned by you.
    2. Review the accounts listed carefully. and if an account is not owned by you, make sure to allocate it to the right person.
    3. Update the **Account Owner
 
-      *[attachment not copied: image-2025-3-14\_17-1-3-1.png]* [open the file](../../../assets/163151924/image-2025-3-14_17-1-3-1.png)*****[attachment not copied: image-2025-3-14\_17-1-23-1.png]* [open the file](../../../assets/163151924/image-2025-3-14_17-1-23-1.png)**
+      ![image-2025-3-14_17-1-3-1.png](../../../assets/163151963/image-2025-3-14_17-1-3-1.png)****![image-2025-3-14_17-1-23-1.png](../../../assets/163151963/image-2025-3-14_17-1-23-1.png)**
    4. Use the filter option
 
-      *[attachment not copied: image-2025-3-14\_17-2-58.png]* [open the file](../../../assets/163151924/image-2025-3-14_17-2-58.png)
+      ![image-2025-3-14_17-2-58.png](../../../assets/163151963/image-2025-3-14_17-2-58.png)
 
       to search or filter data
 
-      *[attachment not copied: image-2025-3-14\_17-3-33-1.png]* [open the file](../../../assets/163151924/image-2025-3-14_17-3-33-1.png)
+      ![image-2025-3-14_17-3-33-1.png](../../../assets/163151963/image-2025-3-14_17-3-33-1.png)
 3. **Update Account Information**
    1. Make sure to update account details.
       1. **Account Name**: check Aws Account number / Azure Resource Group name
@@ -53,7 +36,7 @@ Follow the steps below to navigate the Account Modification page and perform nec
       6. **Cost Center**: Ensure the cost center is correct.
    2. After making necessary updates, click update Account to confirm the changes
 
-      *[attachment not copied: image-2025-3-14\_17-4-9-1.png]* [open the file](../../../assets/163151924/image-2025-3-14_17-4-9-1.png)
+      ![image-2025-3-14_17-4-9-1.png](../../../assets/163151963/image-2025-3-14_17-4-9-1.png)
 
 **Perform Audit**
 
@@ -80,10 +63,10 @@ Pre-requisite/ Notes:
    1. After validating the accounts and acknowledging that the information is correct (or after performing any necessary updates), proceed to submit the audit.
    2. Click the Submit Audit button to finalize the audit process.
 
-      *[attachment not copied: image-2025-3-14\_17-13-12-1.png]* [open the file](../../../assets/163151924/image-2025-3-14_17-13-12-1.png)
+      ![image-2025-3-14_17-13-12-1.png](../../../assets/163151963/image-2025-3-14_17-13-12-1.png)
    3. Once submitted, refresh page and the audit will be marked as “Audited”
 
-      *[attachment not copied: image-2025-3-14\_17-15-54-1.png]* [open the file](../../../assets/163151924/image-2025-3-14_17-15-54-1.png)
+      ![image-2025-3-14_17-15-54-1.png](../../../assets/163151963/image-2025-3-14_17-15-54-1.png)
 
 **Notes:**
 

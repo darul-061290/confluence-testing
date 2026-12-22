@@ -1,23 +1,6 @@
 # Claude Code Project Memory (CLAUDE.md and /init)
 
-**Original:** [https://analog.atlassian.net/wiki/spaces/CLOUDINFRA/pages/163152147/Claude+Code+Project+Memory+CLAUDE.md+and+init](claude-code-projec.md)
-
-<span id="source-system"></span><span id="confluence"></span>
-
-|  |  |
-| --- | --- |
-| Source system | Confluence |
-| Source page ID | 1571484568 |
-| Space | CLOUDINFRA |
-| Created | 2025-11-03T04:22:09.419-05:00 |
-| Created by | Unknown User (dsingh7) |
-| Last updated | 2025-11-03T06:18:14.193-05:00 |
-| Last updated by | Unknown User (dsingh7) |
-| Version | 2 |
-| Placed under | AI |
-| Copied at | 2026-10-07T11:43:02 |
-
-*This page is a read-only copy. Edits belong on the original.*
+<details class="confluence-expand"><summary>Source metadata</summary><p><strong>Original:</strong> <a href="claude-code-projec.md">https://analog.atlassian.net/wiki/spaces/CLOUDINFRA/pages/163152147/Claude+Code+Project+Memory+CLAUDE.md+and+init</a></p><span id="source-system"></span><span id="confluence"></span><table><tbody><tr><th>Source system</th><td>Confluence</td></tr><tr><th>Source page ID</th><td>1571484568</td></tr><tr><th>Space</th><td>CLOUDINFRA</td></tr><tr><th>Created</th><td>2025-11-03T04:22:09.419-05:00</td></tr><tr><th>Created by</th><td>Unknown User (dsingh7)</td></tr><tr><th>Last updated</th><td>2025-11-03T06:18:14.193-05:00</td></tr><tr><th>Last updated by</th><td>Unknown User (dsingh7)</td></tr><tr><th>Version</th><td>2</td></tr><tr><th>Placed under</th><td>AI</td></tr><tr><th>Copied at</th><td>2026-10-07T11:43:02</td></tr></tbody></table><p><em>This page is a read-only copy. Edits belong on the original.</em></p></details>
 
 ### **Why Token Efficiency Matters:**
 
@@ -31,8 +14,7 @@ Each interaction with Claude involves three interlinked cost drivers:
 
 <span id="impact-llm-calls-tokens-per-call-model-quality-impact-llm-calls-tokens-per-call-model-quality"></span>
 
-| Impact=(LLM Calls)×(Tokens per Call)×(Model Quality)Impact=(LLM Calls)×(Tokens per Call)×(Model Quality) |
-| --- |
+<table class="wrapped"><colgroup><col/></colgroup><tbody><tr><th scope="col">Impact=(LLM Calls)×(Tokens per Call)×(Model Quality)Impact=(LLM Calls)×(Tokens per Call)×(Model Quality)</th></tr></tbody></table>
 
 First, there's the number of calls you make. Every time Claude starts "thinking," it counts. Then there's how much it needs to think — which is directly tied to how many tokens your request consumes. Claude often needs to load thousands of lines of context to answer even seemingly simple questions, especially on larger codebases. Finally, there's the model you choose. Claude Opus, for instance, provides deeper, more nuanced answers than Sonnet — but it also costs significantly more per token.
 
@@ -143,8 +125,54 @@ The biggest waste in AI-assisted development isn't token consumption — it's kn
 
 <span id="update-claude-files-with-relevant-knowledge-from-this-session-fyi-you-claude-code-manage-persistent-memory-using-two-main-file-types-claude-md-for-shared-or-global-project-context-and-claude-local-md-for-private-developer-specific-notes-the-system-recursively-searches-upward-from-the-current-working-directory-to-load-all-relevant-claude-md-and-claude-local-md-files-ensuring-both-project-level-and-personal-context-are-available-subdirectory-claude-md-files-are-only-loaded-when-working-within-those-subfolders-keeping-the-active-context-focused-and-efficient-additionally-placing-a-claude-md-in-your-home-directory-e-g-claude-claude-md-provides-a-global-cross-project-memory-that-is-merged-into-every-session-under-your-home-directory-summary-of-memory-file-behavior-shared-project-memory-claude-md-located-in-the-repository-root-or-any-working-directory-checked-into-version-control-for-team-wide-context-sharing-loaded-recursively-from-the-current-directory-up-to-the-root-local-non-shared-memory-claude-local-md-placed-alongside-or-above-working-files-excluded-from-version-control-stores-private-developer-specific-notes-and-settings-loaded-recursively-like-claude-md-on-demand-subdirectory-loading-claude-md-files-in-child-folders-are-loaded-only-when-editing-files-in-those-subfolders-prevents-unnecessary-context-bloat-global-user-memory-claude-claude-md-acts-as-a-personal-cross-project-memory-automatically-merged-into-sessions-under-your-home-directory-instructions-if-during-your-session-you-learned-something-new-about-the-project-i-corrected-you-on-a-specific-implementation-detail-i-corrected-source-code-you-generated-you-struggled-to-find-specific-information-and-had-to-infer-details-about-the-project-you-lost-track-of-the-project-structure-and-had-to-look-up-information-in-the-source-code-that-is-relevant-was-not-known-initially-and-should-be-persisted-add-it-to-the-appropriate-claude-md-for-shared-context-or-claude-local-md-for-private-notes-file-if-the-information-is-relevant-for-a-subdirectory-only-place-or-update-it-in-the-claude-md-file-within-that-subdirectory-when-specific-information-belongs-to-a-particular-subcomponent-ensure-you-place-it-in-the-claude-file-for-that-component-for-example-information-a-belongs-exclusively-to-the-heatsense-ui-component-put-it-in-apps-heatsense-ui-claude-md-information-b-belongs-exclusively-to-the-heatsense-api-component-put-it-in-apps-heatsense-api-claude-md-information-c-is-infrastructure-as-code-related-put-it-in-cdk-claude-md-this-ensures-important-knowledge-is-retained-and-available-in-future-sessions"></span>
 
-| ``` # Update CLAUDE Files with Relevant Knowledge from This Session  FYI: You, Claude Code, manage persistent memory using two main file types: `CLAUDE.md` for shared or global project context,  and `CLAUDE.local.md` for private, developer-specific notes. The system recursively searches upward from the current  working directory to load all relevant `CLAUDE.md` and `CLAUDE.local.md` files, ensuring both project-level and personal  context are available. Subdirectory `CLAUDE.md` files are only loaded when working within those subfolders,  keeping the active context focused and efficient.  Additionally, placing a `CLAUDE.md` in your home directory (e.g., `~/.claude/CLAUDE.md`) provides a global,  cross-project memory that is merged into every session under your home directory.  **Summary of Memory File Behavior:** - **Shared Project Memory (`CLAUDE.md`):**   - Located in the repository root or any working directory   - Checked into version control for team-wide context sharing   - Loaded recursively from the current directory up to the root - **Local, Non-Shared Memory (`CLAUDE.local.md`):**   - Placed alongside or above working files, excluded from version control   - Stores private, developer-specific notes and settings   - Loaded recursively like `CLAUDE.md` - **On-Demand Subdirectory Loading:**   - `CLAUDE.md` files in child folders are loaded only when editing files in those subfolders   - Prevents unnecessary context bloat - **Global User Memory (`~/.claude/CLAUDE.md`):**   - Acts as a personal, cross-project memory   - Automatically merged into sessions under your home directory  ---  **Instructions:**   If during your session:  * You learned something new about the project * I corrected you on a specific implementation detail  * I corrected source code you generated * You struggled to find specific information and had to infer details about the project * You lost track of the project structure and had to look up information in the source code  ...that is relevant, was not known initially, and should be persisted, add it to the appropriate `CLAUDE.md` (for shared context) or  `CLAUDE.local.md` (for private notes) file. If the information is relevant for a subdirectory only,  place or update it in the `CLAUDE.md` file within that subdirectory.  When specific information belongs to a particular subcomponent, ensure you place it in the CLAUDE file for that component. For example:  * Information A belongs exclusively to the `heatsense-ui` component → put it in `apps/heatsense-ui/CLAUDE.md` * Information B belongs exclusively to the `heatsense-api` component → put it in `apps/heatsense-api/CLAUDE.md`   * Information C is infrastructure-as-code related → put it in `cdk/CLAUDE.md`  This ensures important knowledge is retained and available in future sessions. ``` |
-| --- |
+<table class="wrapped"><colgroup><col/></colgroup><tbody><tr><th scope="col"><pre><code># Update CLAUDE Files with Relevant Knowledge from This Session
+
+FYI: You, Claude Code, manage persistent memory using two main file types: `CLAUDE.md` for shared or global project context, 
+and `CLAUDE.local.md` for private, developer-specific notes. The system recursively searches upward from the current 
+working directory to load all relevant `CLAUDE.md` and `CLAUDE.local.md` files, ensuring both project-level and personal 
+context are available. Subdirectory `CLAUDE.md` files are only loaded when working within those subfolders, 
+keeping the active context focused and efficient. 
+Additionally, placing a `CLAUDE.md` in your home directory (e.g., `~/.claude/CLAUDE.md`) provides a global, 
+cross-project memory that is merged into every session under your home directory.
+
+**Summary of Memory File Behavior:**
+- **Shared Project Memory (`CLAUDE.md`):**
+  - Located in the repository root or any working directory
+  - Checked into version control for team-wide context sharing
+  - Loaded recursively from the current directory up to the root
+- **Local, Non-Shared Memory (`CLAUDE.local.md`):**
+  - Placed alongside or above working files, excluded from version control
+  - Stores private, developer-specific notes and settings
+  - Loaded recursively like `CLAUDE.md`
+- **On-Demand Subdirectory Loading:**
+  - `CLAUDE.md` files in child folders are loaded only when editing files in those subfolders
+  - Prevents unnecessary context bloat
+- **Global User Memory (`~/.claude/CLAUDE.md`):**
+  - Acts as a personal, cross-project memory
+  - Automatically merged into sessions under your home directory
+
+---
+
+**Instructions:**  
+If during your session:
+
+* You learned something new about the project
+* I corrected you on a specific implementation detail 
+* I corrected source code you generated
+* You struggled to find specific information and had to infer details about the project
+* You lost track of the project structure and had to look up information in the source code
+
+...that is relevant, was not known initially, and should be persisted, add it to the appropriate `CLAUDE.md` (for shared context) or 
+`CLAUDE.local.md` (for private notes) file. If the information is relevant for a subdirectory only, 
+place or update it in the `CLAUDE.md` file within that subdirectory.
+
+When specific information belongs to a particular subcomponent, ensure you place it in the CLAUDE file for that component.
+For example: 
+* Information A belongs exclusively to the `heatsense-ui` component → put it in `apps/heatsense-ui/CLAUDE.md`
+* Information B belongs exclusively to the `heatsense-api` component → put it in `apps/heatsense-api/CLAUDE.md`  
+* Information C is infrastructure-as-code related → put it in `cdk/CLAUDE.md`
+
+This ensures important knowledge is retained and available in future sessions.</code></pre></th></tr></tbody></table>
 
 Run this prompt at the end of productive sessions, especially after deep debugging or architectural discussions. It's like having Claude write its own notes for the next meeting — except the next meeting might be with a different developer on your team.
 
@@ -154,8 +182,23 @@ When starting work in a new area of the codebase, or when Claude seems to be mis
 
 <span id="investigate-and-document-directory-architecture-instructions-focus-on-the-specified-directory-arguments-or-the-current-working-directory-1-investigate-architecture-analyze-the-implementation-principles-and-architecture-of-the-code-in-this-directory-and-its-subdirectories-look-for-design-patterns-being-used-dependencies-and-their-purposes-key-abstractions-and-interfaces-naming-conventions-and-code-organization-2-create-or-update-documentation-create-a-claude-md-file-capturing-this-knowledge-if-one-already-exists-update-it-with-newly-discovered-information-include-purpose-and-responsibility-of-this-module-key-architectural-decisions-important-implementation-details-common-patterns-used-throughout-the-code-any-gotchas-or-non-obvious-behaviors"></span>
 
-| ``` # Investigate and Document Directory Architecture  **Instructions:**   Focus on the specified directory $ARGUMENTS or the current working directory:  1. **Investigate Architecture**: Analyze the implementation principles and architecture of the code in this directory and its subdirectories. Look for:    - Design patterns being used    - Dependencies and their purposes    - Key abstractions and interfaces    - Naming conventions and code organization     2. **Create or Update Documentation**: Create a CLAUDE.md file capturing this knowledge. If one already exists, update it with newly discovered information. Include:    - Purpose and responsibility of this module    - Key architectural decisions    - Important implementation details    - Common patterns used throughout the code    - Any gotchas or non-obvious behaviors ``` |
-| --- |
+<table class="wrapped"><colgroup><col/></colgroup><tbody><tr><th scope="col"><pre><code># Investigate and Document Directory Architecture
+
+**Instructions:**  
+Focus on the specified directory $ARGUMENTS or the current working directory:
+
+1. **Investigate Architecture**: Analyze the implementation principles and architecture of the code in this directory and its subdirectories. Look for:
+   - Design patterns being used
+   - Dependencies and their purposes
+   - Key abstractions and interfaces
+   - Naming conventions and code organization
+   
+2. **Create or Update Documentation**: Create a CLAUDE.md file capturing this knowledge. If one already exists, update it with newly discovered information. Include:
+   - Purpose and responsibility of this module
+   - Key architectural decisions
+   - Important implementation details
+   - Common patterns used throughout the code
+   - Any gotchas or non-obvious behaviors</code></pre></th></tr></tbody></table>
 
 Pro tip: You can enhance this prompt by adding the session learning context from the first prompt. This creates a more comprehensive documentation update that captures both the code analysis and any corrections or clarifications from your current session.
 
@@ -165,7 +208,31 @@ Memory files, like any documentation, can drift from reality. Code evolves, patt
 
 <span id="review-and-update-claude-memory-files-instructions-step-1-get-overview-list-all-claude-md-and-claude-local-md-files-in-the-project-hierarchy-step-2-iterative-review-process-each-file-systematically-starting-with-the-root-claude-md-file-load-the-current-content-compare-documented-patterns-against-actual-implementation-identify-outdated-incorrect-or-missing-information-step-3-update-and-refactor-for-each-memory-file-verify-all-technical-claims-against-the-current-codebase-remove-obsolete-information-consolidate-duplicate-entries-ensure-information-is-in-the-most-appropriate-file-when-information-belongs-to-a-specific-subcomponent-ensure-its-placed-correctly-ui-specific-patterns-apps-myproject-ui-claude-md-api-conventions-apps-myproject-api-claude-md-infrastructure-details-cdk-claude-md-or-infrastructure-claude-md-focus-on-clarity-accuracy-and-relevance-remove-any-information-that-no-longer-serves-the-project"></span>
 
-| ``` # Review and Update CLAUDE Memory Files  **Instructions:**    **Step 1: Get Overview**  List all CLAUDE.md and CLAUDE.local.md files in the project hierarchy.  **Step 2: Iterative Review**  Process each file systematically, starting with the root `CLAUDE.md` file: - Load the current content - Compare documented patterns against actual implementation - Identify outdated, incorrect, or missing information  **Step 3: Update and Refactor** For each memory file: - Verify all technical claims against the current codebase - Remove obsolete information - Consolidate duplicate entries - Ensure information is in the most appropriate file  When information belongs to a specific subcomponent, ensure it's placed correctly: * UI-specific patterns → `apps/myproject-ui/CLAUDE.md` * API conventions → `apps/myproject-api/CLAUDE.md` * Infrastructure details → `cdk/CLAUDE.md` or `infrastructure/CLAUDE.md`  Focus on clarity, accuracy, and relevance. Remove any information that no longer serves the project. ``` |
-| --- |
+<table class="wrapped"><colgroup><col/></colgroup><tbody><tr><th scope="col"><pre><code># Review and Update CLAUDE Memory Files
+
+**Instructions:**  
+
+**Step 1: Get Overview** 
+List all CLAUDE.md and CLAUDE.local.md files in the project hierarchy.
+
+**Step 2: Iterative Review** 
+Process each file systematically, starting with the root `CLAUDE.md` file:
+- Load the current content
+- Compare documented patterns against actual implementation
+- Identify outdated, incorrect, or missing information
+
+**Step 3: Update and Refactor**
+For each memory file:
+- Verify all technical claims against the current codebase
+- Remove obsolete information
+- Consolidate duplicate entries
+- Ensure information is in the most appropriate file
+
+When information belongs to a specific subcomponent, ensure it's placed correctly:
+* UI-specific patterns → `apps/myproject-ui/CLAUDE.md`
+* API conventions → `apps/myproject-api/CLAUDE.md`
+* Infrastructure details → `cdk/CLAUDE.md` or `infrastructure/CLAUDE.md`
+
+Focus on clarity, accuracy, and relevance. Remove any information that no longer serves the project.</code></pre></th></tr></tbody></table>
 
 This isn't just housekeeping — it's an investment in future productivity. Clean, accurate memory files mean Claude starts every session with the right context, reducing both token usage and frustration.

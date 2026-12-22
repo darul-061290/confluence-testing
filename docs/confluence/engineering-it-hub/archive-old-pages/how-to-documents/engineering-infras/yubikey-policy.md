@@ -1,24 +1,6 @@
 # Yubikey Policy
 
-**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109844686/Yubikey+Policy](yubikey-policy.md)
-
-<span id="source-system"></span><span id="confluence"></span>
-
-|  |  |
-| --- | --- |
-| Source system | Confluence |
-| Source page ID | 109844686 |
-| Space | EEKMS |
-| Created | 2024-05-08T10:06:04.277Z |
-| Created by | Poornauday Gurijala |
-| Last updated | 2026-05-30T13:06:38.056Z |
-| Last updated by | Nivaldo Junior |
-| Version | 11 |
-| Placed under | Engineering |
-| Copied at | 2026-10-07T11:43:02 |
-| Labels | technical-content, yubikey, eekms-kb-article |
-
-*This page is a read-only copy. Edits belong on the original.*
+<details class="confluence-expand"><summary>Source metadata</summary><p><strong>Original:</strong> <a href="yubikey-policy.md">https://analog-ee.atlassian.net/spaces/EEKMS/pages/109844686/Yubikey+Policy</a></p><span id="source-system"></span><span id="confluence"></span><table><tbody><tr><th>Source system</th><td>Confluence</td></tr><tr><th>Source page ID</th><td>109844686</td></tr><tr><th>Space</th><td>EEKMS</td></tr><tr><th>Created</th><td>2024-05-08T10:06:04.277Z</td></tr><tr><th>Created by</th><td>Poornauday Gurijala</td></tr><tr><th>Last updated</th><td>2026-05-30T13:06:38.056Z</td></tr><tr><th>Last updated by</th><td>Nivaldo Junior</td></tr><tr><th>Version</th><td>11</td></tr><tr><th>Placed under</th><td>Engineering</td></tr><tr><th>Copied at</th><td>2026-10-07T11:43:02</td></tr><tr><th>Labels</th><td>technical-content, yubikey, eekms-kb-article</td></tr></tbody></table><p><em>This page is a read-only copy. Edits belong on the original.</em></p></details>
 
 # Background
 

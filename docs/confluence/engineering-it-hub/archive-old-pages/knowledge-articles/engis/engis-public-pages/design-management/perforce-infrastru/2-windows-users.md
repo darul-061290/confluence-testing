@@ -1,23 +1,6 @@
 # 2 Windows Users
 
-**Original:** [https://analog.atlassian.net/wiki/spaces/ENGIS/pages/337019088/2+Windows+Users](2-windows-users.md)
-
-<span id="source-system"></span><span id="confluence"></span>
-
-|  |  |
-| --- | --- |
-| Source system | Confluence |
-| Source page ID | 1249559245 |
-| Space | ENGIS |
-| Created | 2024-11-05T19:02:33.809-05:00 |
-| Created by | Jeff Putsch |
-| Last updated | 2024-11-19T12:13:27.784-05:00 |
-| Last updated by | Jeff Putsch |
-| Version | 7 |
-| Placed under | Engineering |
-| Copied at | 2026-10-07T11:43:02 |
-
-*This page is a read-only copy. Edits belong on the original.*
+<details class="confluence-expand"><summary>Source metadata</summary><p><strong>Original:</strong> <a href="2-windows-users.md">https://analog.atlassian.net/wiki/spaces/ENGIS/pages/337019088/2+Windows+Users</a></p><span id="source-system"></span><span id="confluence"></span><table><tbody><tr><th>Source system</th><td>Confluence</td></tr><tr><th>Source page ID</th><td>1249559245</td></tr><tr><th>Space</th><td>ENGIS</td></tr><tr><th>Created</th><td>2024-11-05T19:02:33.809-05:00</td></tr><tr><th>Created by</th><td>Jeff Putsch</td></tr><tr><th>Last updated</th><td>2024-11-19T12:13:27.784-05:00</td></tr><tr><th>Last updated by</th><td>Jeff Putsch</td></tr><tr><th>Version</th><td>7</td></tr><tr><th>Placed under</th><td>Engineering</td></tr><tr><th>Copied at</th><td>2026-10-07T11:43:02</td></tr></tbody></table><p><em>This page is a read-only copy. Edits belong on the original.</em></p></details>
 
 !!! note
     This page will be updated if new issues are raised by Windows users.
@@ -30,19 +13,7 @@ If you have a P4PORT environment variable set in Windows, then please update you
 
 <span id="sdc-location"></span><span id="previous-setting"></span><span id="new-p4port-setting"></span><span id="region"></span>
 
-| SDC Location | Previous Setting | New P4PORT Setting | Region |
-| --- | --- | --- | --- |
-| Ashburn | ashp4edge1.engus1:1666 ashp4edge1.engus1.analog.com:1666 | [p4e.engus1.analog.com](http://p4e.engus1.analog.com):1666 | US |
-| Wilmington | wilmp4edge1.adsdesign:1666 wilmp4edge1.adsdesign.analog.com:1666 | [p4e.adsdesign.analog.com](http://p4e.adsdesign.analog.com):1666 | US |
-| Wilmington | wilmp4srv.adsdesign:1666 wilmp4srv.adsdesign.analog.com:1666 | [p4e.adsdesign.analog.com](http://p4e.adsdesign.analog.com):1666 NOTE: Clients will need to be migrated to the Wilmington edge by EE staff. | US |
-| US1 AWS Cloud | us1p4edge1.engawsus1:1666 us1p4edge1.engawsus1.analog.com:1666 | [p4e.egnawsus1.analog.com](http://p4e.egnawsus1.analog.com):1666 | US |
-| San Jose | sjp4edge1.adsiv:1666 sjp4edge1.adsiv.analog.com:1666 | [p4e.adsiv.analog.com](http://p4e.adsiv.analog.com):1666 | US |
-| Limerick | limkp4edge1.adbvdesign:1666 limkp4edge1.adbvdesign.analog.com:1666 | [p4e.adbvdesign.analog.com](http://p4e.adbvdesign.analog.com):1666 | EMEA |
-| Europe (Milan) | mlnp4edge1.engeu1:1666 mlnp4edge1.engeu1.analog.com:1666 | [p4e.engeu1.analog.com](http://p4e.engeu1.analog.com):1666 | EMEA |
-| Beijing | bdcp4edge1.bdcdesign:1666 bdcp4edge1.bdcdesign.analog.com:1666 | [p4e.bdcdesign.analog.com](http://p4e.bdcdesign.analog.com):1666 | APAC |
-| Philippines | adgtp4edge1.adgtdesign1666 adgtp4edge1.adgtdesign.analog.com:1666 | [p4e.adgtdesign.analog.com](http://p4e.adgtdesign.analog.com):1666 | APAC |
-| India | adblp4edge1.adbldesign:1666 adblp4edge1.adbldesign.analog.com:1666 | [p4e.adbldesign.analog.com](http://p4e.adbldesign.analog.com):1666 | APAC |
-| AP1 AWS Cloud | ap1p4edge1.engawsap1:1666 ap1p4edge1.engawsap1.analog.com:1666 | [p4e.engawsap1.analog.com](http://p4e.engawsap1.analog.com):1666 | APAC |
+<table class="wrapped"><colgroup><col/><col/><col/><col/></colgroup><tbody><tr><th style="text-align: left;vertical-align: top;">SDC Location</th><th style="text-align: left;vertical-align: top;">Previous Setting</th><th style="text-align: left;vertical-align: top;">New P4PORT Setting</th><th style="text-align: left;vertical-align: top;">Region</th></tr><tr><th style="text-align: left;vertical-align: top;">Ashburn</th><td style="text-align: left;vertical-align: top;"><p>ashp4edge1.engus1:1666<br/>ashp4edge1.engus1.analog.com:1666</p></td><td style="text-align: left;vertical-align: top;"><p><a href="http://p4e.engus1.analog.com">p4e.engus1.analog.com</a>:1666</p></td><td style="text-align: left;vertical-align: top;">US</td></tr><tr><th style="text-align: left;vertical-align: top;">Wilmington</th><td style="text-align: left;vertical-align: top;"><p>wilmp4edge1.adsdesign:1666<br/>wilmp4edge1.adsdesign.analog.com:1666</p></td><td style="text-align: left;vertical-align: top;"><a href="http://p4e.adsdesign.analog.com">p4e.adsdesign.analog.com</a>:1666</td><td style="text-align: left;vertical-align: top;">US</td></tr><tr><th style="text-align: left;vertical-align: top;">Wilmington</th><td style="text-align: left;vertical-align: top;"><p>wilmp4srv.adsdesign:1666<br/>wilmp4srv.adsdesign.analog.com:1666</p></td><td style="text-align: left;vertical-align: top;"><a href="http://p4e.adsdesign.analog.com">p4e.adsdesign.analog.com</a>:1666<br/>NOTE: Clients will need to be migrated to the Wilmington edge by EE staff.</td><td style="text-align: left;vertical-align: top;">US</td></tr><tr><th style="text-align: left;vertical-align: top;">US1 AWS Cloud</th><td style="text-align: left;vertical-align: top;"><p><span>us1p4edge1.engawsus1</span>:1666<br/><span>us1p4edge1.engawsus1.analog.com:1666</span></p></td><td style="text-align: left;vertical-align: top;"><p><a href="http://p4e.egnawsus1.analog.com">p4e.egnawsus1.analog.com</a>:1666</p></td><td style="text-align: left;vertical-align: top;"><p>US</p></td></tr><tr><th style="text-align: left;vertical-align: top;">San Jose</th><td style="text-align: left;vertical-align: top;"><p><span>sjp4edge1.adsiv</span>:1666<br/><span>sjp4edge1.adsiv.analog.com:1666</span></p></td><td style="text-align: left;vertical-align: top;"><a href="http://p4e.adsiv.analog.com">p4e.adsiv.analog.com</a>:1666</td><td style="text-align: left;vertical-align: top;">US</td></tr><tr><th style="text-align: left;vertical-align: top;">Limerick</th><td style="text-align: left;vertical-align: top;"><p><span>limkp4edge1.adbvdesign:1666<br/></span><span>limkp4edge1.adbvdesign.analog.com:1666</span></p></td><td style="text-align: left;vertical-align: top;"><a href="http://p4e.adbvdesign.analog.com">p4e.adbvdesign.analog.com</a>:1666</td><td style="text-align: left;vertical-align: top;">EMEA</td></tr><tr><th style="text-align: left;vertical-align: top;">Europe (Milan)</th><td style="text-align: left;vertical-align: top;"><p><span>mlnp4edge1.engeu1</span>:1666<br/><span style="letter-spacing: 0.0px;">mlnp4edge1.engeu1.analog.com:1666</span></p></td><td style="text-align: left;vertical-align: top;"><a href="http://p4e.engeu1.analog.com">p4e.engeu1.analog.com</a>:1666</td><td style="text-align: left;vertical-align: top;">EMEA</td></tr><tr><th style="text-align: left;vertical-align: top;"><p>Beijing</p></th><td style="text-align: left;vertical-align: top;"><p><span>bdcp4edge1.bdcdesign</span>:1666<br/><span style="letter-spacing: 0.0px;">bdcp4edge1.bdcdesign.analog.com:1666</span></p></td><td style="text-align: left;vertical-align: top;"><a href="http://p4e.bdcdesign.analog.com">p4e.bdcdesign.analog.com</a>:1666</td><td style="text-align: left;vertical-align: top;">APAC</td></tr><tr><th style="text-align: left;vertical-align: top;"><p>Philippines</p></th><td style="text-align: left;vertical-align: top;"><p><span>adgtp4edge1.adgtdesign1666<br/></span><span style="letter-spacing: 0.0px;">adgtp4edge1.adgtdesign.analog.com:1666</span></p></td><td style="text-align: left;vertical-align: top;"><a href="http://p4e.adgtdesign.analog.com">p4e.adgtdesign.analog.com</a>:1666</td><td style="text-align: left;vertical-align: top;">APAC</td></tr><tr><th style="text-align: left;vertical-align: top;">India</th><td style="text-align: left;vertical-align: top;"><p><span>adblp4edge1.adbldesign</span>:1666<br/><span style="letter-spacing: 0.0px;">adblp4edge1.adbldesign.analog.com:1666</span></p></td><td style="text-align: left;vertical-align: top;"><a href="http://p4e.adbldesign.analog.com">p4e.adbldesign.analog.com</a>:1666</td><td style="text-align: left;vertical-align: top;">APAC</td></tr><tr><th style="text-align: left;vertical-align: top;">AP1 AWS Cloud</th><td style="text-align: left;vertical-align: top;"><p><span>ap1p4edge1.engawsap1</span>:1666<br/><span style="letter-spacing: 0.0px;">ap1p4edge1.engawsap1.analog.com:1666</span></p></td><td style="text-align: left;vertical-align: top;"><a href="http://p4e.engawsap1.analog.com">p4e.engawsap1.analog.com</a>:1666</td><td style="text-align: left;vertical-align: top;">APAC</td></tr></tbody></table>
 
 ## .p4config file contents
 
@@ -52,4 +23,4 @@ If you have any .p4config files on your computer or in your Perforce workspaces,
 
 Update the hostname and port, as shown in the image below, from the old server to the  corresponding new server in the table above.
 
-*[attachment not copied: image-2023-4-28\_9-23-17.png]* [open the file](../../../../../../../assets/337019088/image-2023-4-28_9-23-17.png)
+![image-2023-4-28_9-23-17.png](../../../../../../../assets/337019088/image-2023-4-28_9-23-17.png)

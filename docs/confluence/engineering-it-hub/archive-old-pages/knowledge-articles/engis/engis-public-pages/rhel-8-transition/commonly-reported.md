@@ -1,23 +1,6 @@
 # Commonly reported K Desktop Environment (KDE) issues and solutions
 
-**Original:** [https://analog.atlassian.net/wiki/spaces/ENGIS/pages/337022805/Commonly+reported+K+Desktop+Environment+KDE+issues+and+solutions](commonly-reported.md)
-
-<span id="source-system"></span><span id="confluence"></span>
-
-|  |  |
-| --- | --- |
-| Source system | Confluence |
-| Source page ID | 1350653294 |
-| Space | ENGIS |
-| Created | 2025-03-04T15:13:17.361-05:00 |
-| Created by | James Brady |
-| Last updated | 2025-03-06T16:53:58.994-05:00 |
-| Last updated by | James Brady |
-| Version | 3 |
-| Placed under | Engineering |
-| Copied at | 2026-10-07T11:43:02 |
-
-*This page is a read-only copy. Edits belong on the original.*
+<details class="confluence-expand"><summary>Source metadata</summary><p><strong>Original:</strong> <a href="commonly-reported.md">https://analog.atlassian.net/wiki/spaces/ENGIS/pages/337022805/Commonly+reported+K+Desktop+Environment+KDE+issues+and+solutions</a></p><span id="source-system"></span><span id="confluence"></span><table><tbody><tr><th>Source system</th><td>Confluence</td></tr><tr><th>Source page ID</th><td>1350653294</td></tr><tr><th>Space</th><td>ENGIS</td></tr><tr><th>Created</th><td>2025-03-04T15:13:17.361-05:00</td></tr><tr><th>Created by</th><td>James Brady</td></tr><tr><th>Last updated</th><td>2025-03-06T16:53:58.994-05:00</td></tr><tr><th>Last updated by</th><td>James Brady</td></tr><tr><th>Version</th><td>3</td></tr><tr><th>Placed under</th><td>Engineering</td></tr><tr><th>Copied at</th><td>2026-10-07T11:43:02</td></tr></tbody></table><p><em>This page is a read-only copy. Edits belong on the original.</em></p></details>
 
 Since the rollout of RHEL8, there has been an increase in reported issues related to the K Desktop Environment (KDE). The issues are varied, and not all users experience them. This has hindered efforts to develop a systematic solution. Several root causes have been identified, and IT and EE are in the process of developing a flow to resolve the most common issues in one step.
 
@@ -46,13 +29,13 @@ Removing the `~/.cache` folder forces the applications to rebuild their cached f
 
 For example:
 
-*[attachment not copied: CIW\_missing\_menu.png]* [open the file](../../../../../../assets/337022805/CIW_missing_menu.png)
+![CIW_missing_menu.png](../../../../../../assets/337022805/CIW_missing_menu.png)
 
   
   
 In general, the menu bar options are controlled, and can be customized, through the Window Decorations settings page:  
 
-*[attachment not copied: image-2025-3-5\_13-13-7.png]* [open the file](../../../../../../assets/337022805/image-2025-3-5_13-13-7.png)
+![image-2025-3-5_13-13-7.png](../../../../../../assets/337022805/image-2025-3-5_13-13-7.png)
 
 ## Cause
 
@@ -66,7 +49,7 @@ The best way to consistently remove conflicts from CentOS7 is to remove the ~/.c
 
 Please note, that there are many causes of sluggish GUI performance. Each case should be logged with IT for investigation.
 
-*[attachment not copied: image-2025-3-5\_16-40-25.png]* [open the file](../../../../../../assets/337022805/image-2025-3-5_16-40-25.png)
+![image-2025-3-5_16-40-25.png](../../../../../../assets/337022805/image-2025-3-5_16-40-25.png)
 
 ## Cause
 
@@ -82,7 +65,7 @@ Removing the `~/.cache` folder forces the applications to rebuild their cached f
 
 Opening the Dolphin file browser locks up your system and floods your screen with endless "Filesystem is not responding" error messages. For example:
 
-*[attachment not copied: image-2025-3-5\_16-43-45.png]* [open the file](../../../../../../assets/337022805/image-2025-3-5_16-43-45.png)
+![image-2025-3-5_16-43-45.png](../../../../../../assets/337022805/image-2025-3-5_16-43-45.png)
 
 ## Cause
 

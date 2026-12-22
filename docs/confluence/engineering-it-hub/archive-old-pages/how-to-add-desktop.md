@@ -1,28 +1,10 @@
 # How to add Desktops/workspaces on VDI taskbar?
 
-**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109847808/How+to+add+Desktops+workspaces+on+VDI+taskbar](how-to-add-desktop.md)
-
-<span id="source-system"></span><span id="confluence"></span>
-
-|  |  |
-| --- | --- |
-| Source system | Confluence |
-| Source page ID | 109847808 |
-| Space | EEKMS |
-| Created | 2024-07-24T10:20:28.240Z |
-| Created by | Govardhan Mallangi |
-| Last updated | 2024-07-25T10:05:55.326Z |
-| Last updated by | Former user (Deleted) |
-| Version | 5 |
-| Placed under | Engineering |
-| Copied at | 2026-10-07T11:43:02 |
-| Labels | engineering-infrastructure, user, troubleshooting-article, vdi, eekms-kb-article |
-
-*This page is a read-only copy. Edits belong on the original.*
+<details class="confluence-expand"><summary>Source metadata</summary><p local-id="d36b5798-34ea-3e8d-9170-8044d41bb077"><strong>Original:</strong> <a href="how-to-add-desktop.md">https://analog-ee.atlassian.net/spaces/EEKMS/pages/109847808/How+to+add+Desktops+workspaces+on+VDI+taskbar</a></p><span id="source-system"></span><span id="confluence"></span><table ac:local-id="a8302d55-db84-3286-a6dd-b0f705768d87" data-layout="default"><tbody><tr ac:local-id="88a2712b-12e8-3d22-a776-b44ce8bad749"><th ac:local-id="41714f41-f641-30e5-af2c-332e598e4c70"><p local-id="d58890eb-3532-3699-b081-c8467b89c19a">Source system</p></th><td ac:local-id="e1d3d927-b1c2-3e00-8347-0db75b273df5"><p local-id="ec023a21-254d-384d-8806-e64d75438fd3">Confluence</p></td></tr><tr ac:local-id="827feded-9b40-3917-855b-6ed06f58e337"><th ac:local-id="23283ff2-83b7-385d-9046-7422ba6daade"><p local-id="daafe27a-d34a-3c46-ae19-35e64c7fe549">Source page ID</p></th><td ac:local-id="843495d6-25d1-3f59-844b-dc248130ec32"><p local-id="7aa53dfe-b89f-33a6-a9cf-faf5073261ff">109847808</p></td></tr><tr ac:local-id="0a45420d-4c7c-379d-8af2-37b9601151ff"><th ac:local-id="bdc35430-627c-3425-9e0c-68931b525c93"><p local-id="59542431-4560-3535-85cc-2f5fba40d737">Space</p></th><td ac:local-id="ca59783c-835d-335d-9afa-5431b5dda506"><p local-id="b1fdf696-288c-3edc-86d0-77acebf0bcaf">EEKMS</p></td></tr><tr ac:local-id="c59cefe6-9fd3-3db1-8aed-35fa9c0b5cc6"><th ac:local-id="038956b1-4781-3c09-85b8-7d79dbb6d942"><p local-id="1aac8a39-844b-349f-85c9-0e65992902b2">Created</p></th><td ac:local-id="4521aeab-ccfa-3d2d-99b7-e8ca0be78bc3"><p local-id="d18153bd-b068-3064-b9d7-20158f850cd3">2024-07-24T10:20:28.240Z</p></td></tr><tr ac:local-id="27b1f8a6-1362-3519-b91b-ab80a2b73d6a"><th ac:local-id="083a6efd-ff6f-30df-8459-3f34158e5bde"><p local-id="f1269b88-78d2-3906-8db2-56a16766aeec">Created by</p></th><td ac:local-id="29efebf7-e5d6-3781-a5f5-67fc171c9a09"><p local-id="695c9026-7d07-3c45-bba3-2ca9b7b7c397">Govardhan Mallangi</p></td></tr><tr ac:local-id="166dec6f-99ec-3551-b3d3-2998bcc3ed86"><th ac:local-id="85e9f217-f064-3db1-b00e-fd570cd5d8ff"><p local-id="ad53e881-1bc1-3801-a13d-c1cba6d705ca">Last updated</p></th><td ac:local-id="63cc6f88-4b4c-3009-80fe-0fe807a30cc1"><p local-id="7b02b710-dbd7-31f4-a7a0-25f7881cf86f">2024-07-25T10:05:55.326Z</p></td></tr><tr ac:local-id="4ba471b8-b168-3ce5-ad1e-258e370e7f86"><th ac:local-id="caa90026-4f16-3f66-bbe9-28c162d46ead"><p local-id="28a18992-361c-3933-a6f8-0d18a22b8e13">Last updated by</p></th><td ac:local-id="aef934ed-81f3-3ed4-a281-4ef9444ae29c"><p local-id="a0412529-7854-3279-a39a-19e0a6ca8feb">Former user (Deleted)</p></td></tr><tr ac:local-id="fd62dba2-afdb-38d7-87e9-7e54f0f5dfb4"><th ac:local-id="09a8f946-1512-3e2e-889e-665415306f13"><p local-id="e573dd9e-d5bb-3573-aa89-be206b08ba8b">Version</p></th><td ac:local-id="0f2ba953-5161-31f5-bd3f-c60a45578d47"><p local-id="0b6da777-642c-3b40-aac4-1f9077852500">5</p></td></tr><tr ac:local-id="3d481627-3300-3b2e-9d11-0fc949db5441"><th ac:local-id="fd95181f-e1fa-3070-a450-da7c65060a06"><p local-id="8460ad35-effa-3169-8c1f-f4fd35e9c7a3">Placed under</p></th><td ac:local-id="3788f002-1cbe-3ff8-bd24-3aafb95a9831"><p local-id="33c15504-2898-3f44-bdf6-54557bfbdf12">Engineering</p></td></tr><tr ac:local-id="dfc37de3-cfc2-3e4a-8f5d-168ddefa5087"><th ac:local-id="526e3b75-2c40-3c53-bbe3-9def83bf2edc"><p local-id="0cb3d371-9496-3c5f-a505-82744e27f6e4">Copied at</p></th><td ac:local-id="f9c897b1-8f5a-36cb-8f68-51d44e9859a0"><p local-id="a24187e7-650e-3c93-80cc-10c170f30454">2026-10-07T11:43:02</p></td></tr><tr ac:local-id="f4e4f39d-a71d-32ae-9742-8912926f006d"><th ac:local-id="1a676704-a648-3721-a8ce-2c7cfb2af2f4"><p local-id="c44d589e-a498-3ceb-a78b-cc57443d798e">Labels</p></th><td ac:local-id="c30dd233-e8de-3029-801d-0fa54be946e5"><p local-id="fe958495-3f0f-36aa-a036-0b327af80ee5">engineering-infrastructure, user, troubleshooting-article, vdi, eekms-kb-article</p></td></tr></tbody></table><p local-id="0e95a554-aca9-33d4-8dc4-d3798e628c01"><em>This page is a read-only copy. Edits belong on the original.</em></p></details>
 
 This template will help us in fix the issue, which were desktops/workspaces missing on the VDI taskbar? and also, to extend the number of desktops on the VDI's Taskbar.
 
-*[attachment not copied: image-2024-7-24\_15-55-13.png]* [open the file](../../assets/109847808/image-2024-7-24_15-55-13.png)
+![image-2024-7-24_15-55-13.png](../../assets/109847808/image-2024-7-24_15-55-13.png)
 
 # Issue
 
@@ -40,10 +22,10 @@ The solution was to add new or extend the desktops/workspaces on the VDI taskbar
 
 - To add desktops/workspaces to the VDI taskbar, click on "Kickstart Off."
 
-  *[attachment not copied: image-2024-7-24\_16-10-15-1.png]* [open the file](../../assets/109847808/image-2024-7-24_16-10-15-1.png)
+  ![image-2024-7-24_16-10-15-1.png](../../assets/109847808/image-2024-7-24_16-10-15-1.png)
 - Search for "desktops" and select "Virtual Desktops."
 
-  *[attachment not copied: image-2024-7-24\_16-16-49-1.png]* [open the file](../../assets/109847808/image-2024-7-24_16-16-49-1.png)
+  ![image-2024-7-24_16-16-49-1.png](../../assets/109847808/image-2024-7-24_16-16-49-1.png)
 
 - Enter the number of desktops needed:
 
@@ -51,20 +33,12 @@ The solution was to add new or extend the desktops/workspaces on the VDI taskbar
   - Number of Rows: Specify how many rows to arrange (e.g., if the value is 2, desktops will be arranged in a 3x3 format).
   - Desktop Names: Rename the desktops as desired.
 
-    *[attachment not copied: image-2024-7-24\_16-10-51-1.png]* [open the file](../../assets/109847808/image-2024-7-24_16-10-51-1.png)
+    ![image-2024-7-24_16-10-51-1.png](../../assets/109847808/image-2024-7-24_16-10-51-1.png)
 
 - Apply the settings and click "OK." Finally, it will display as follows:
 
-  *[attachment not copied: image-2024-7-24\_16-19-1.png]* [open the file](../../assets/109847808/image-2024-7-24_16-19-1.png)
+  ![image-2024-7-24_16-19-1.png](../../assets/109847808/image-2024-7-24_16-19-1.png)
 
 <span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1178293"></span>
 
-|  |  |
-| --- | --- |
-| Audience | Who is this article intended for? Select from System Admin, User, or Support Agent. |
-| Document Type | What type of document is this?  Select from How-to article, Troubleshooting article, Informational Article, or FAQ. |
-| Related tool or process | Which tool or process is this article related to? Select from the list of options. |
-| UDE Function | Which UDE Functional area does this relate to? |
-| Author |  |
-| Contributors | *[contributors macro removed in this copy — reports on the copy, not the original]* |
-| Date updated | *[lastmodifieddate macro removed in this copy — reports on the copy, not the original]* On this pageRelated articles OPTIONAL: Use this section to list articles that are related to the current article based on the labels you select. Click on the Content by Label macro below to edit it. Update the Label field by typing in the label of your interest. To refine the search results, select Add a filter > Label to add additional labels.    *[contentbylabel macro removed in this copy — resolves against the new space]* |
+<table ac:local-id="c43f81f8-5659-36b2-8d8f-1c4fda11cd1b" data-layout="full-width"><colgroup><col style="width: 324.05px;"/><col style="width: 906.56px;"/></colgroup><tbody><tr ac:local-id="c56833c6-95f0-3b73-aaed-32938977cebf"><th ac:local-id="7f328f2e-4ee5-3527-bb1f-a42503e44220"><p local-id="a85e2011-634b-362a-b600-2ebf72093e9e">Audience</p></th><td ac:local-id="8937503d-6498-320f-8cf8-cae393aea94d"><p local-id="fd765c5c-398f-38cf-925f-f1a7038db77b"><ac:placeholder>Who is this article intended for? Select from System Admin, User, or Support Agent.</ac:placeholder></p><p local-id="ee816a28-dcbb-328a-b5ee-5f756e559a23"></p></td></tr><tr ac:local-id="296e71fa-8135-3128-8c2a-2012336d3434"><th ac:local-id="e6524a75-fe6c-3f90-bda2-9c7ae4b17854"><p local-id="de8b1b31-8360-3f03-b72f-8ed4ca2442a5">Document Type</p></th><td ac:local-id="a3a03b54-e2bb-3119-a4c6-9096a2deb889"><p local-id="086d6688-6c5f-3390-b9c1-74fa9bce8fa1"><ac:placeholder>What type of document is this?  Select from How-to article, Troubleshooting article, Informational Article, or FAQ.</ac:placeholder></p><p local-id="f128f1da-eff2-3594-8aaf-7eb18fce4a73"></p></td></tr><tr ac:local-id="1372576a-b0b3-32dc-b2af-9a0aced99692"><th ac:local-id="376a0eff-3bbe-3819-8975-153adaa409c3"><p local-id="01c7cff2-e0e4-3fbb-a725-9069fa3d2c2d">Related tool or process</p></th><td ac:local-id="396d2b59-aa09-3da7-a147-a29597d07bd4"><p local-id="14a47784-8d12-308e-9778-7a5e7e2eb772"><ac:placeholder>Which tool or process is this article related to? Select from the list of options.</ac:placeholder></p><p local-id="969179e7-7113-3d26-b37d-b62aa27659ca"></p></td></tr><tr ac:local-id="6fca954d-3fb6-3496-b422-db7212c669d4"><th ac:local-id="d5c1847d-6b0a-3f89-841d-a3a2fff60b9d"><p local-id="ce3f86b4-e07f-3a05-8547-8b5d87507581">UDE Function</p></th><td ac:local-id="48998c0b-b957-3993-8bc2-a3d7169a8636"><p local-id="fb39c3ff-49bf-3169-8bd3-bae151433640"><ac:placeholder>Which UDE Functional area does this relate to?</ac:placeholder></p><p local-id="921c4c56-743f-3157-b8ca-7763b8d8ba19"></p></td></tr><tr ac:local-id="8f7dcf2e-5ffa-3230-9778-43011c7ccbc5"><th ac:local-id="4e427ad5-767c-316d-9c82-8c78af411454"><p local-id="ae14759a-09e1-3872-97e1-03b11f232b86">Author</p></th><td ac:local-id="c4d96a25-2068-3466-b21c-17f95a3362d3"><p local-id="42fdce18-a16e-357e-9e67-3812f7946a1c"></p></td></tr><tr ac:local-id="7d893107-e404-3679-b5b9-51cf51ca730d"><th ac:local-id="e2e2d570-162e-3e1d-b2db-53b3f41ec79a"><p local-id="d5ceb7df-30b5-382f-9398-b578c49c6ba4">Contributors</p></th><td ac:local-id="b45e98be-ddb5-37f0-9c72-0a545c6b58eb"><p local-id="466d49a6-4f04-3d73-9048-0875eec45f61"></p><p local-id="fdf788ee-2377-366c-88a7-b3ca4b7c42d0"><em>[contributors macro removed in this copy — reports on the copy, not the original]</em></p><p local-id="0799ef6b-f82f-3173-bda5-591e352ec24c"></p></td></tr><tr ac:local-id="cb15138c-efc1-305e-bfb7-e1099f2e19cb"><th ac:local-id="2184b156-53d8-3246-9ced-458c99589765"><p local-id="e5db711b-cb97-3af9-b816-6b65e04f991e">Date updated</p></th><td ac:local-id="b2e64a0c-72b6-310a-8cf2-8cfeba894546"><p local-id="a3127765-8fa7-318e-b407-2de2e77726d5"></p><p local-id="0478079a-1478-3d53-8e86-f6b861fb2ed0"><em>[lastmodifieddate macro removed in this copy — reports on the copy, not the original]</em></p><h3 local-id="163ae165-7768-3849-8b6d-15dae0a9af49">On this page</h3><h3 local-id="61bb00f1-4569-3611-8f34-801bc2e2204e">Related articles</h3><p local-id="931a28af-570d-356f-8aa1-b6e6f7203f2b"><ac:placeholder>OPTIONAL: Use this section to list articles that are related to the current article based on the labels you select. Click on the Content by Label macro below to edit it. Update the Label field by typing in the label of your interest. To refine the search results, select Add a filter &gt; Label to add additional labels.</ac:placeholder></p><p local-id="5e2e2caa-a1a0-341b-a1d3-c60d8100098a"></p><p local-id="aa2a3ec2-a1e0-365c-b865-35182cad784d"><em>[contentbylabel macro removed in this copy — resolves against the new space]</em></p><p local-id="677d70ba-223d-3e29-a804-ff80b0f59a48"></p><p local-id="91566ae7-f4cd-3c2f-9448-1415af44f12b"></p></td></tr></tbody></table>

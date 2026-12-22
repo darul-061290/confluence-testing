@@ -1,38 +1,32 @@
 # [svn] Digital Guardian in Linux
 
-**Original:** <https://analogdevicesprod.service-now.com/kb_view.do?sysparm_article=KB0011524>
-
-<span id="source-system"></span><span id="servicenow"></span>
-
-|  |  |
-| --- | --- |
-| Source system | ServiceNow |
-| KB number | KB0011524 |
-| Sys ID | 37d83406cf7e4790792eb2e34d851cf5 |
-| Knowledge base | Analog IT Knowledge |
-| ServiceNow category | Linux Digital Guardian |
-| Service | Engineering Infrastructure |
-| Service offering | Engineering Security/Digital Guardian |
-| Workflow state | Published |
-| Published | 2026-08-25T00:00:00 |
-| Valid to | 2027-08-20T00:00:00 |
-| Author | Pragul Rajendran |
-| Views / uses | 33.0 / 211.0 |
-| Placed under | Engineering |
-| Copied at | 2026-10-07T11:43:02 |
-| Labels | Analog IT Knowledge, Linux Digital Guardian, Engineering Infrastructure, Engineering Security/Digital Guardian, Published |
-
-*This page is a read-only copy. Edits belong on the original.*
+<details class="confluence-expand"><summary>Source metadata</summary><p><strong>Original:</strong> <a href="https://analogdevicesprod.service-now.com/kb_view.do?sysparm_article=KB0011524">https://analogdevicesprod.service-now.com/kb_view.do?sysparm_article=KB0011524</a></p><span id="source-system"></span><span id="servicenow"></span><table><tbody><tr><th>Source system</th><td>ServiceNow</td></tr><tr><th>KB number</th><td>KB0011524</td></tr><tr><th>Sys ID</th><td>37d83406cf7e4790792eb2e34d851cf5</td></tr><tr><th>Knowledge base</th><td>Analog IT Knowledge</td></tr><tr><th>ServiceNow category</th><td>Linux Digital Guardian</td></tr><tr><th>Service</th><td>Engineering Infrastructure</td></tr><tr><th>Service offering</th><td>Engineering Security/Digital Guardian</td></tr><tr><th>Workflow state</th><td>Published</td></tr><tr><th>Published</th><td>2026-08-25T00:00:00</td></tr><tr><th>Valid to</th><td>2027-08-20T00:00:00</td></tr><tr><th>Author</th><td>Pragul Rajendran</td></tr><tr><th>Views / uses</th><td>33.0 / 211.0</td></tr><tr><th>Placed under</th><td>Engineering</td></tr><tr><th>Copied at</th><td>2026-10-07T11:43:02</td></tr><tr><th>Labels</th><td>Analog IT Knowledge, Linux Digital Guardian, Engineering Infrastructure, Engineering Security/Digital Guardian, Published</td></tr></tbody></table><p><em>This page is a read-only copy. Edits belong on the original.</em></p></details>
 
 **Digital Guardian in Linux** 
 
 <span id="escalation"></span><span id="categorization"></span>
 
-|  |  |  |  |
-| --- | --- | --- | --- |
-| **Escalation** | | **Categorization** | |
-| **L1** | IT Service Desk | **Service** | Engineering Infrastructure |
-| **L2** | ENG IS Support | **Service Offering** | Engineering Security/Digital Guardian |
+<table border="1" cellpadding="0" cellspacing="0" class="MsoNormalTable" style="width: 98.0%;border-collapse: collapse;border-width: 1.0px;border-spacing: 0.0px;"><tbody><tr style="height: 16.8pt;"><td colspan="2" style="width: 37.88%;padding: 3.0pt 3.0pt 3.0pt 3.0pt;">
+<p style="text-align: center;margin: 0.0in 0.0in 8.0pt;line-height: 115.0%;font-size: 12.0pt;font-family: Aptos , sans-serif;"><strong><span style="font-size: 14.0pt;line-height: 115.0%;font-family: Verdana , sans-serif;">Escalation</span></strong></p>
+</td><td colspan="2" style="width: 62.1%;padding: 3.0pt 3.0pt 3.0pt 3.0pt;">
+<p style="text-align: center;margin: 0.0in 0.0in 8.0pt;line-height: 115.0%;font-size: 12.0pt;font-family: Aptos , sans-serif;"><strong><span style="font-size: 14.0pt;line-height: 115.0%;font-family: Verdana , sans-serif;">Categorization</span></strong></p>
+</td></tr><tr style="height: 16.8pt;"><td style="width: 14.98%;padding: 3.0pt 3.0pt 3.0pt 3.0pt;">
+<p style="text-align: center;margin: 0.0in 0.0in 8.0pt;line-height: 115.0%;font-size: 12.0pt;font-family: Aptos , sans-serif;"><strong><span style="font-size: 14.0pt;line-height: 115.0%;font-family: Verdana , sans-serif;">L1</span></strong></p>
+</td><td style="width: 22.9%;padding: 3.0pt 3.0pt 3.0pt 3.0pt;">
+<p style="text-align: center;margin: 0.0in 0.0in 8.0pt;line-height: 115.0%;font-size: 12.0pt;font-family: Aptos , sans-serif;"><span style="font-size: 14.0pt;line-height: 115.0%;font-family: Verdana , sans-serif;">IT Service Desk</span></p>
+</td><td style="width: 22.92%;padding: 3.0pt 3.0pt 3.0pt 3.0pt;">
+<p style="text-align: center;margin: 0.0in 0.0in 8.0pt;line-height: 115.0%;font-size: 12.0pt;font-family: Aptos , sans-serif;"><strong><span style="font-size: 14.0pt;line-height: 115.0%;font-family: Verdana , sans-serif;">Service</span></strong></p>
+</td><td style="width: 39.16%;padding: 3.0pt 3.0pt 3.0pt 3.0pt;">
+<p style="text-align: center;margin: 0.0in 0.0in 8.0pt;line-height: 115.0%;font-size: 12.0pt;font-family: Aptos , sans-serif;"><span style="font-size: 14.0pt;line-height: 115.0%;font-family: Verdana , sans-serif;">Engineering Infrastructure</span></p>
+</td></tr><tr style="height: 16.8pt;"><td style="width: 14.98%;padding: 3.0pt 3.0pt 3.0pt 3.0pt;">
+<p style="text-align: center;margin: 0.0in 0.0in 8.0pt;line-height: 115.0%;font-size: 12.0pt;font-family: Aptos , sans-serif;"><strong><span style="font-size: 14.0pt;line-height: 115.0%;font-family: Verdana , sans-serif;">L2</span></strong></p>
+</td><td style="width: 22.9%;padding: 3.0pt 3.0pt 3.0pt 3.0pt;">
+<p style="text-align: center;margin: 0.0in 0.0in 8.0pt;line-height: 115.0%;font-size: 12.0pt;font-family: Aptos , sans-serif;"><span style="font-size: 14.0pt;line-height: 115.0%;font-family: Verdana , sans-serif;">ENG IS Support</span></p>
+</td><td style="width: 22.92%;padding: 3.0pt 3.0pt 3.0pt 3.0pt;">
+<p style="text-align: center;margin: 0.0in 0.0in 8.0pt;line-height: 115.0%;font-size: 12.0pt;font-family: Aptos , sans-serif;"><strong><span style="font-size: 14.0pt;line-height: 115.0%;font-family: Verdana , sans-serif;">Service Offering</span></strong></p>
+</td><td style="width: 39.16%;padding: 3.0pt 3.0pt 3.0pt 3.0pt;">
+<p style="text-align: center;margin: 0.0in 0.0in 8.0pt;line-height: 115.0%;font-size: 12.0pt;font-family: Aptos , sans-serif;"><span style="font-size: 14.0pt;line-height: 115.0%;font-family: Verdana , sans-serif;">Engineering Security/Digital Guardian</span></p>
+</td></tr></tbody></table>
 
 ## Table of Contents
 
@@ -327,7 +321,9 @@ Assign Linux DG incidents when:
 
 <span id="related-kbs"></span>
 
-|  |
-| --- |
-| **Related KBs** |
-| - **[Global - High-Risk Application Restriction](https://analogdevicesprod.service-now.com/kb_view.do?sysparm_article=KB0012811)** |
+<table border="0" cellpadding="0" cellspacing="0" style="width: 1554.0px;height: 202.774px;"><tbody><tr style="height: 71.6406px;"><td style="width: 1551.48px;text-align: center;background-color: rgb(53,152,219);height: 71.6406px;" valign="top">
+<p><strong><span style="font-size: 12.0pt;font-family: verdana , geneva;">Related KBs</span></strong></p>
+</td></tr><tr style="height: 131.133px;"><td style="width: 1551.48px;height: 131.133px;" valign="top">
+<p> </p>
+<ul style="list-style-position: inside;"><li style="font-size: 12.0pt;"><strong><a href="https://analogdevicesprod.service-now.com/kb_view.do?sysparm_article=KB0012811" rel="nofollow">Global - High-Risk Application Restriction</a></strong></li></ul>
+</td></tr></tbody></table>

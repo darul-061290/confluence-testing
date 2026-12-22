@@ -1,35 +1,22 @@
 # [svn] Global - Tortoise SVN
 
-**Original:** <https://analogdevicesprod.service-now.com/kb_view.do?sysparm_article=KB0010305>
-
-<span id="source-system"></span><span id="servicenow"></span>
-
-|  |  |
-| --- | --- |
-| Source system | ServiceNow |
-| KB number | KB0010305 |
-| Sys ID | a71bdd462f02435021feb86e8ea4e36f |
-| Knowledge base | Analog IT Knowledge |
-| ServiceNow category | Engineering Development Environment |
-| Workflow state | Published |
-| Published | 2026-07-15T00:00:00 |
-| Valid to | 2027-07-14T00:00:00 |
-| Author | Rainier Dumalag |
-| Views / uses | 82.0 / 1554.0 |
-| Placed under | Engineering |
-| Copied at | 2026-10-07T11:43:02 |
-| Labels | Analog IT Knowledge, Engineering Development Environment, Published |
-
-*This page is a read-only copy. Edits belong on the original.*
+<details class="confluence-expand"><summary>Source metadata</summary><p><strong>Original:</strong> <a href="https://analogdevicesprod.service-now.com/kb_view.do?sysparm_article=KB0010305">https://analogdevicesprod.service-now.com/kb_view.do?sysparm_article=KB0010305</a></p><span id="source-system"></span><span id="servicenow"></span><table><tbody><tr><th>Source system</th><td>ServiceNow</td></tr><tr><th>KB number</th><td>KB0010305</td></tr><tr><th>Sys ID</th><td>a71bdd462f02435021feb86e8ea4e36f</td></tr><tr><th>Knowledge base</th><td>Analog IT Knowledge</td></tr><tr><th>ServiceNow category</th><td>Engineering Development Environment</td></tr><tr><th>Workflow state</th><td>Published</td></tr><tr><th>Published</th><td>2026-07-15T00:00:00</td></tr><tr><th>Valid to</th><td>2027-07-14T00:00:00</td></tr><tr><th>Author</th><td>Rainier Dumalag</td></tr><tr><th>Views / uses</th><td>82.0 / 1554.0</td></tr><tr><th>Placed under</th><td>Engineering</td></tr><tr><th>Copied at</th><td>2026-10-07T11:43:02</td></tr><tr><th>Labels</th><td>Analog IT Knowledge, Engineering Development Environment, Published</td></tr></tbody></table><p><em>This page is a read-only copy. Edits belong on the original.</em></p></details>
 
 **Global - Tortoise SVN**
 
 <span id="escalation"></span><span id="categorization"></span>
 
-| **Escalation** | | **Categorization** | |
-| --- | --- | --- | --- |
-| **L1** | **IT Service Desk**  **L1.5: ENG IS Support for other SVN related issues** | **Service** | **Engineering Design Infrastructure & HPC  Shared Services** (For Maxim SVN) |
-| **L2** | **Regional Computing Devices if device related**  **Manufacturing NA for Wilmington SVN issues only    IT\_BRC** (For Maxim SVN) | **Service Offering** | **Subversion (SVN)  Subversion - Maxim** (For Maxim SVN) |
+<table border="1" style="height: 458.703px;width: 100.0%;border-collapse: collapse;margin-left: auto;margin-right: auto;"><thead><tr style="text-align: center;height: 26.1406px;"><td colspan="2" style="background-color: rgb(255,255,255);height: 26.1406px;width: 46.6991%;"><span style="font-size: 14.0pt;font-family: verdana , geneva;"><strong>Escalation</strong><strong><br/></strong></span></td><td colspan="2" style="background-color: rgb(255,255,255);height: 26.1406px;width: 53.3231%;"><span style="font-size: 14.0pt;font-family: verdana , geneva;"><strong>Categorization</strong><strong><br/></strong></span></td></tr></thead><tbody><tr style="height: 115.562px;"><td style="width: 13.3584%;text-align: center;height: 115.562px;"><span style="font-size: 14.0pt;font-family: verdana , geneva;"><strong>L1</strong><strong><br/></strong></span></td><td style="width: 33.3407%;text-align: center;height: 115.562px;">
+<p><span style="font-size: 14.0pt;font-family: verdana , geneva;"><strong>IT Service Desk</strong></span></p>
+<p><span style="font-size: 14.0pt;font-family: verdana , geneva;"><strong> </strong><br/><strong>L1.5: ENG IS Support for other SVN related issues</strong></span></p>
+</td><td style="text-align: center;width: 19.9824%;height: 115.562px;"><span style="font-size: 14.0pt;font-family: verdana , geneva;"><strong>Service</strong><strong><br/></strong></span></td><td style="width: 33.3407%;text-align: center;height: 115.562px;">
+<p><span style="font-size: 14.0pt;font-family: verdana , geneva;"><strong>Engineering Design Infrastructure &amp; HPC<br/><br/>Shared Services </strong>(For Maxim SVN)<strong><br/></strong></span></p>
+</td></tr><tr style="height: 205.328px;text-align: center;"><td style="height: 205.328px;text-align: center;width: 13.3584%;"><span style="font-size: 14.0pt;font-family: verdana , geneva;"><strong>L2</strong><strong><br/></strong></span></td><td style="width: 33.3407%;height: 205.328px;">
+<p style="font-size: 14.0pt;"><span style="font-size: 14.0pt;font-family: verdana , geneva;"><strong>Regional Computing Devices if device related</strong></span></p>
+<p style="font-size: 14.0pt;"><span style="font-size: 14.0pt;font-family: verdana , geneva;"><strong>Manufacturing NA for Wilmington SVN issues only<br/><br/><br/> IT_BRC </strong>(For Maxim SVN)<strong><br/></strong></span></p>
+</td><td style="height: 205.328px;text-align: center;width: 19.9824%;"><span style="font-size: 14.0pt;font-family: verdana , geneva;"><strong>Service Offering</strong><strong><br/></strong></span></td><td style="width: 33.3407%;height: 205.328px;">
+<p><span style="font-size: 14.0pt;font-family: verdana , geneva;"><strong>Subversion (SVN)<br/><br/>Subversion - Maxim </strong>(For Maxim SVN)<strong><br/></strong></span></p>
+</td></tr></tbody></table>
 
 ## Table of Contents
 
@@ -166,18 +153,47 @@ Prior to escalation, verify:
 
 <span id="validation-item"></span><span id="required"></span>
 
-|  |  |
-| --- | --- |
-| **Validation Item** | **Required** |
-| Repository URL collected | Yes |
-| Repository name provided | Yes |
-| Error screenshot collected | Yes (for incidents) |
-| User identity verified | Yes |
-| VPN connected (remote users) | Yes |
-| Tortoise SVN version validated | Yes |
-| Manager approval attached (if required) | Yes |
-| Existing access checked | Yes |
-| SSH key configuration reviewed | Yes |
+<table border="0" cellpadding="0" cellspacing="3" class="MsoNormalTable"><tbody><tr><td style="border: solid rgb(230,230,230) 1.0pt;padding: 0.75pt 0.75pt 0.75pt 0.75pt;">
+<p style="margin: 0.0in 0.0in 8.0pt;line-height: 115.0%;font-size: 12.0pt;font-family: Aptos , sans-serif;"><span style="font-size: 14.0pt;font-family: verdana , geneva;"><strong><span style="color: black;">Validation Item</span></strong></span></p>
+</td><td style="border: solid rgb(230,230,230) 1.0pt;padding: 0.75pt 0.75pt 0.75pt 0.75pt;">
+<p style="margin: 0.0in 0.0in 8.0pt;line-height: 115.0%;font-size: 12.0pt;font-family: Aptos , sans-serif;"><span style="font-size: 14.0pt;font-family: verdana , geneva;"><strong><span style="color: black;">Required</span></strong></span></p>
+</td></tr><tr><td style="border: solid rgb(230,230,230) 1.0pt;padding: 0.75pt 0.75pt 0.75pt 0.75pt;">
+<p style="margin: 0.0in 0.0in 8.0pt;line-height: 115.0%;font-size: 12.0pt;font-family: Aptos , sans-serif;"><span style="font-size: 14.0pt;font-family: verdana , geneva;">Repository URL collected</span></p>
+</td><td style="border: solid rgb(230,230,230) 1.0pt;padding: 0.75pt 0.75pt 0.75pt 0.75pt;">
+<p style="margin: 0.0in 0.0in 8.0pt;line-height: 115.0%;font-size: 12.0pt;font-family: Aptos , sans-serif;"><span style="font-size: 14.0pt;font-family: verdana , geneva;">Yes</span></p>
+</td></tr><tr><td style="border: solid rgb(230,230,230) 1.0pt;padding: 0.75pt 0.75pt 0.75pt 0.75pt;">
+<p style="margin: 0.0in 0.0in 8.0pt;line-height: 115.0%;font-size: 12.0pt;font-family: Aptos , sans-serif;"><span style="font-size: 14.0pt;font-family: verdana , geneva;">Repository name provided</span></p>
+</td><td style="border: solid rgb(230,230,230) 1.0pt;padding: 0.75pt 0.75pt 0.75pt 0.75pt;">
+<p style="margin: 0.0in 0.0in 8.0pt;line-height: 115.0%;font-size: 12.0pt;font-family: Aptos , sans-serif;"><span style="font-size: 14.0pt;font-family: verdana , geneva;">Yes</span></p>
+</td></tr><tr><td style="border: solid rgb(230,230,230) 1.0pt;padding: 0.75pt 0.75pt 0.75pt 0.75pt;">
+<p style="margin: 0.0in 0.0in 8.0pt;line-height: 115.0%;font-size: 12.0pt;font-family: Aptos , sans-serif;"><span style="font-size: 14.0pt;font-family: verdana , geneva;">Error screenshot collected</span></p>
+</td><td style="border: solid rgb(230,230,230) 1.0pt;padding: 0.75pt 0.75pt 0.75pt 0.75pt;">
+<p style="margin: 0.0in 0.0in 8.0pt;line-height: 115.0%;font-size: 12.0pt;font-family: Aptos , sans-serif;"><span style="font-size: 14.0pt;font-family: verdana , geneva;">Yes (for incidents)</span></p>
+</td></tr><tr><td style="border: solid rgb(230,230,230) 1.0pt;padding: 0.75pt 0.75pt 0.75pt 0.75pt;">
+<p style="margin: 0.0in 0.0in 8.0pt;line-height: 115.0%;font-size: 12.0pt;font-family: Aptos , sans-serif;"><span style="font-size: 14.0pt;font-family: verdana , geneva;">User identity verified</span></p>
+</td><td style="border: solid rgb(230,230,230) 1.0pt;padding: 0.75pt 0.75pt 0.75pt 0.75pt;">
+<p style="margin: 0.0in 0.0in 8.0pt;line-height: 115.0%;font-size: 12.0pt;font-family: Aptos , sans-serif;"><span style="font-size: 14.0pt;font-family: verdana , geneva;">Yes</span></p>
+</td></tr><tr><td style="border: solid rgb(230,230,230) 1.0pt;padding: 0.75pt 0.75pt 0.75pt 0.75pt;">
+<p style="margin: 0.0in 0.0in 8.0pt;line-height: 115.0%;font-size: 12.0pt;font-family: Aptos , sans-serif;"><span style="font-size: 14.0pt;font-family: verdana , geneva;">VPN connected (remote users)</span></p>
+</td><td style="border: solid rgb(230,230,230) 1.0pt;padding: 0.75pt 0.75pt 0.75pt 0.75pt;">
+<p style="margin: 0.0in 0.0in 8.0pt;line-height: 115.0%;font-size: 12.0pt;font-family: Aptos , sans-serif;"><span style="font-size: 14.0pt;font-family: verdana , geneva;">Yes</span></p>
+</td></tr><tr><td style="border: solid rgb(230,230,230) 1.0pt;padding: 0.75pt 0.75pt 0.75pt 0.75pt;">
+<p style="margin: 0.0in 0.0in 8.0pt;line-height: 115.0%;font-size: 12.0pt;font-family: Aptos , sans-serif;"><span style="font-size: 14.0pt;font-family: verdana , geneva;">Tortoise SVN version validated</span></p>
+</td><td style="border: solid rgb(230,230,230) 1.0pt;padding: 0.75pt 0.75pt 0.75pt 0.75pt;">
+<p style="margin: 0.0in 0.0in 8.0pt;line-height: 115.0%;font-size: 12.0pt;font-family: Aptos , sans-serif;"><span style="font-size: 14.0pt;font-family: verdana , geneva;">Yes</span></p>
+</td></tr><tr><td style="border: solid rgb(230,230,230) 1.0pt;padding: 0.75pt 0.75pt 0.75pt 0.75pt;">
+<p style="margin: 0.0in 0.0in 8.0pt;line-height: 115.0%;font-size: 12.0pt;font-family: Aptos , sans-serif;"><span style="font-size: 14.0pt;font-family: verdana , geneva;">Manager approval attached (if required)</span></p>
+</td><td style="border: solid rgb(230,230,230) 1.0pt;padding: 0.75pt 0.75pt 0.75pt 0.75pt;">
+<p style="margin: 0.0in 0.0in 8.0pt;line-height: 115.0%;font-size: 12.0pt;font-family: Aptos , sans-serif;"><span style="font-size: 14.0pt;font-family: verdana , geneva;">Yes</span></p>
+</td></tr><tr><td style="border: solid rgb(230,230,230) 1.0pt;padding: 0.75pt 0.75pt 0.75pt 0.75pt;">
+<p style="margin: 0.0in 0.0in 8.0pt;line-height: 115.0%;font-size: 12.0pt;font-family: Aptos , sans-serif;"><span style="font-size: 14.0pt;font-family: verdana , geneva;">Existing access checked</span></p>
+</td><td style="border: solid rgb(230,230,230) 1.0pt;padding: 0.75pt 0.75pt 0.75pt 0.75pt;">
+<p style="margin: 0.0in 0.0in 8.0pt;line-height: 115.0%;font-size: 12.0pt;font-family: Aptos , sans-serif;"><span style="font-size: 14.0pt;font-family: verdana , geneva;">Yes</span></p>
+</td></tr><tr><td style="border: solid rgb(230,230,230) 1.0pt;padding: 0.75pt 0.75pt 0.75pt 0.75pt;">
+<p style="margin: 0.0in 0.0in 8.0pt;line-height: 115.0%;font-size: 12.0pt;font-family: Aptos , sans-serif;"><span style="font-size: 14.0pt;font-family: verdana , geneva;">SSH key configuration reviewed</span></p>
+</td><td style="border: solid rgb(230,230,230) 1.0pt;padding: 0.75pt 0.75pt 0.75pt 0.75pt;">
+<p style="margin: 0.0in 0.0in 8.0pt;line-height: 115.0%;font-size: 12.0pt;font-family: Aptos , sans-serif;"><span style="font-size: 14.0pt;font-family: verdana , geneva;">Yes</span></p>
+</td></tr></tbody></table>
 
 ---
 

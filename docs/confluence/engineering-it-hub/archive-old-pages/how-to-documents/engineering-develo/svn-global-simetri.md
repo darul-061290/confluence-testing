@@ -1,38 +1,42 @@
 # [svn] Global - SIMetrix-SIMPLIS Installation
 
-**Original:** <https://analogdevicesprod.service-now.com/kb_view.do?sysparm_article=KB0010486>
-
-<span id="source-system"></span><span id="servicenow"></span>
-
-|  |  |
-| --- | --- |
-| Source system | ServiceNow |
-| KB number | KB0010486 |
-| Sys ID | 1f28ce718339969402cb9ff16daad310 |
-| Knowledge base | Analog IT Knowledge |
-| ServiceNow category | Engineering Development Environment |
-| Service | Device Apps Store |
-| Service offering | Other-Device Apps Store |
-| Workflow state | Published |
-| Published | 2024-11-25T00:00:00 |
-| Valid to | 2025-11-11T00:00:00 |
-| Author | Rhys OMadigan |
-| Views / uses | 0.0 / 90.0 |
-| Placed under | Engineering |
-| Copied at | 2026-10-07T11:43:02 |
-| Labels | Analog IT Knowledge, Engineering Development Environment, Device Apps Store, Other-Device Apps Store, Published |
-
-*This page is a read-only copy. Edits belong on the original.*
+<details class="confluence-expand"><summary>Source metadata</summary><p><strong>Original:</strong> <a href="https://analogdevicesprod.service-now.com/kb_view.do?sysparm_article=KB0010486">https://analogdevicesprod.service-now.com/kb_view.do?sysparm_article=KB0010486</a></p><span id="source-system"></span><span id="servicenow"></span><table><tbody><tr><th>Source system</th><td>ServiceNow</td></tr><tr><th>KB number</th><td>KB0010486</td></tr><tr><th>Sys ID</th><td>1f28ce718339969402cb9ff16daad310</td></tr><tr><th>Knowledge base</th><td>Analog IT Knowledge</td></tr><tr><th>ServiceNow category</th><td>Engineering Development Environment</td></tr><tr><th>Service</th><td>Device Apps Store</td></tr><tr><th>Service offering</th><td>Other-Device Apps Store</td></tr><tr><th>Workflow state</th><td>Published</td></tr><tr><th>Published</th><td>2024-11-25T00:00:00</td></tr><tr><th>Valid to</th><td>2025-11-11T00:00:00</td></tr><tr><th>Author</th><td>Rhys OMadigan</td></tr><tr><th>Views / uses</th><td>0.0 / 90.0</td></tr><tr><th>Placed under</th><td>Engineering</td></tr><tr><th>Copied at</th><td>2026-10-07T11:43:02</td></tr><tr><th>Labels</th><td>Analog IT Knowledge, Engineering Development Environment, Device Apps Store, Other-Device Apps Store, Published</td></tr></tbody></table><p><em>This page is a read-only copy. Edits belong on the original.</em></p></details>
 
 **Global - SIMetrix-SIMPLIS Installation**
 
 <span id="escalation"></span><span id="categorization"></span>
 
-| **Escalation** | | **Categorization** | |
-| --- | --- | --- | --- |
-| **L1** | IT Service Desk | **Service** | Device Apps Store |
-| **L2** | Regional Endpoint Productivity Devices Support  - for windows installation | **Service Offering** | Other - Device Apps Store |
-| **L2** | EEHelp  - for application related |  |  |
+<table border="1" cellpadding="0" cellspacing="0" class="MsoNormalTable" style="width: 100.0%;border-collapse: collapse;"><thead><tr style="height: 18.75pt;"><td colspan="2" style="width: 29.96%;background: rgb(35,111,161);padding: 6.0pt;">
+<p style="margin: 0.0in;text-align: center;line-height: normal;font-size: 11.0pt;font-family: Calibri , sans-serif;"><span style="color: rgb(255,255,255);"><strong><span style="font-size: 18.0pt;font-family: Verdana , sans-serif;">Escalation</span></strong></span></p>
+</td><td colspan="2" style="width: 39.96%;background: rgb(35,111,161);padding: 6.0pt;">
+<p style="margin: 0.0in;text-align: center;line-height: normal;font-size: 11.0pt;font-family: Calibri , sans-serif;"><span style="color: rgb(255,255,255);"><strong><span style="font-size: 18.0pt;font-family: Verdana , sans-serif;">Categorization</span></strong></span></p>
+</td></tr></thead><tbody><tr style="height: 21.0pt;"><td style="width: 5.0%;padding: 6.0pt 6.0pt 6.0pt 6.0pt;">
+<p style="margin: 0.0in;text-align: center;line-height: normal;font-size: 11.0pt;font-family: Calibri , sans-serif;"><strong><span style="font-size: 14.0pt;font-family: Verdana , sans-serif;">L1</span></strong></p>
+</td><td style="width: 24.96%;padding: 6.0pt 6.0pt 6.0pt 6.0pt;">
+<p style="margin: 0.0in;line-height: normal;font-size: 11.0pt;font-family: Calibri , sans-serif;"><span style="font-size: 14.0pt;font-family: Verdana , sans-serif;">IT Service Desk</span></p>
+</td><td style="width: 15.0%;padding: 6.0pt 6.0pt 6.0pt 6.0pt;">
+<p style="margin: 0.0in;line-height: normal;font-size: 11.0pt;font-family: Calibri , sans-serif;"><strong><span style="font-size: 14.0pt;font-family: Verdana , sans-serif;">Service</span></strong></p>
+</td><td style="width: 24.96%;padding: 6.0pt 6.0pt 6.0pt 6.0pt;">
+<p style="margin: 0.0in;line-height: normal;font-size: 11.0pt;font-family: Calibri , sans-serif;"><span style="font-family: verdana , geneva;font-size: 14.0pt;">Device Apps Store</span></p>
+</td></tr><tr style="height: 14.25pt;"><td style="width: 5.0%;padding: 6.0pt 6.0pt 6.0pt 6.0pt;">
+<p style="margin: 0.0in;text-align: center;line-height: normal;font-size: 11.0pt;font-family: Calibri , sans-serif;"><strong><span style="font-size: 14.0pt;font-family: Verdana , sans-serif;">L2</span></strong></p>
+</td><td style="width: 24.96%;padding: 6.0pt 6.0pt 6.0pt 6.0pt;">
+<p style="margin: 0.0in;line-height: normal;font-size: 11.0pt;font-family: Calibri , sans-serif;"><span style="font-size: 14.0pt;font-family: Verdana , sans-serif;">Regional Endpoint Productivity Devices Support</span></p>
+<p style="margin: 0.0in;line-height: normal;font-size: 11.0pt;font-family: Calibri , sans-serif;"><span style="font-size: 14.0pt;font-family: Verdana , sans-serif;">- <span style="font-size: 12.0pt;font-family: verdana , geneva;">for windows installation</span></span></p>
+</td><td style="width: 15.0%;padding: 6.0pt 6.0pt 6.0pt 6.0pt;">
+<p style="margin: 0.0in;line-height: normal;font-size: 11.0pt;font-family: Calibri , sans-serif;"><strong><span style="font-size: 14.0pt;font-family: Verdana , sans-serif;">Service Offering</span></strong></p>
+</td><td style="width: 24.96%;padding: 6.0pt 6.0pt 6.0pt 6.0pt;">
+<p style="margin: 0.0in;line-height: normal;font-size: 11.0pt;font-family: Calibri , sans-serif;"><span style="font-size: 14.0pt;font-family: verdana , geneva;">Other - Device Apps Store</span></p>
+</td></tr><tr><td style="width: 5.0%;padding: 6.0pt;">
+<p style="margin: 0.0in;text-align: center;line-height: normal;font-size: 11.0pt;font-family: Calibri , sans-serif;"><strong><span style="font-size: 14.0pt;font-family: Verdana , sans-serif;"><span style="font-size: 14.0pt;font-family: Verdana , sans-serif;">L2</span></span></strong></p>
+</td><td style="width: 24.96%;padding: 6.0pt;">
+<p style="margin: 0.0in;line-height: normal;font-size: 11.0pt;font-family: Calibri , sans-serif;"><span style="font-size: 14.0pt;font-family: Verdana , sans-serif;"><span style="font-size: 12.0pt;font-family: verdana , geneva;"><span style="font-size: 14.0pt;">EEHelp</span> </span></span></p>
+<p style="margin: 0.0in;line-height: normal;font-size: 11.0pt;font-family: Calibri , sans-serif;"><span style="font-size: 14.0pt;font-family: Verdana , sans-serif;"><span style="font-size: 12.0pt;font-family: verdana , geneva;">- for application related</span></span></p>
+</td><td style="width: 15.0%;padding: 6.0pt;">
+<p style="margin: 0.0in;line-height: normal;font-size: 11.0pt;font-family: Calibri , sans-serif;"><strong><span style="font-size: 14.0pt;font-family: Verdana , sans-serif;"> </span></strong></p>
+</td><td style="width: 24.96%;padding: 6.0pt;">
+<p style="margin: 0.0in;line-height: normal;font-size: 11.0pt;font-family: Calibri , sans-serif;"><span style="font-size: 14.0pt;font-family: Verdana , sans-serif;"> </span></p>
+</td></tr></tbody></table>
 
 ## Table of Contents
 
@@ -125,7 +129,12 @@ You should then see the SIMPLIS program running on your PC
 
 <span id="relevant-kbs"></span><span id="version-history"></span>
 
-|  |  |
-| --- | --- |
-| **Relevant KBs** | **Version History** |
-| - N/AN/A | - *NEA 2/1/24 -* *Updated KB, standardized format* |
+<table border="1" cellpadding="0" cellspacing="0" class="MsoNormalTable" style="width: 100.0%;border-collapse: collapse;border: none;height: 78.5813px;"><tbody><tr style="height: 40.4438px;"><td style="width: 50.0%;background: rgb(35,111,161);padding: 0.75pt;height: 40.4438px;">
+<h1 style="text-align: center;line-height: normal;margin: 0.0in 0.0in 8.0pt;font-size: 11.0pt;font-family: Calibri , sans-serif;"><span style="color: rgb(255,255,255);"><strong><span style="font-size: 18.0pt;font-family: Verdana , sans-serif;">Relevant KBs</span></strong></span></h1>
+</td><td style="width: 50.0%;background: rgb(35,111,161);padding: 0.75pt;height: 40.4438px;">
+<h1 style="text-align: center;line-height: normal;margin: 0.0in 0.0in 8.0pt;font-size: 11.0pt;font-family: Calibri , sans-serif;"><span style="color: rgb(255,255,255);"><strong><span style="font-size: 18.0pt;font-family: Verdana , sans-serif;">Version History</span></strong></span></h1>
+</td></tr><tr style="height: 38.1375px;"><td style="width: 50.0%;padding: 0.75pt;height: 38.1375px;">
+<ul style="margin-bottom: 0.0in;margin-top: 0.0px;list-style-position: inside;"><li style="font-size: 14.0pt;font-family: Verdana , sans-serif;"><span style="color: rgb(255,255,255);">N/AN/A</span></li></ul>
+</td><td style="width: 50.0%;padding: 0.75pt;height: 38.1375px;">
+<ul style="margin-bottom: 0.0in;margin-top: 0.0px;list-style-position: inside;"><li style="font-size: 14.0pt;font-family: Verdana , sans-serif;"><em>NEA 2/1/24 - </em><em><span style="font-size: 14.0pt;font-family: Verdana , sans-serif;">Updated KB, standardized format</span></em></li></ul>
+</td></tr></tbody></table>

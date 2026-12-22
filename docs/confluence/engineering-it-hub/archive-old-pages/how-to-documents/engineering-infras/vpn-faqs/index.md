@@ -1,23 +1,5 @@
 # VPN FAQs
 
-**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109857194/VPN+FAQs](index.md)
-
-<span id="source-system"></span><span id="confluence"></span>
-
-|  |  |
-| --- | --- |
-| Source system | Confluence |
-| Source page ID | 109857194 |
-| Space | EEKMS |
-| Created | 2025-03-21T05:08:22.133Z |
-| Created by | Former user (Deleted) |
-| Last updated | 2025-03-21T05:08:34.896Z |
-| Last updated by | Former user (Deleted) |
-| Version | 1 |
-| Placed under | Engineering |
-| Copied at | 2026-10-07T11:43:02 |
-| Labels | eekms-parent-page, eekms-kb-article |
-
-*This page is a read-only copy. Edits belong on the original.*
+<details class="confluence-expand"><summary>Source metadata</summary><p><strong>Original:</strong> <a href="index.md">https://analog-ee.atlassian.net/spaces/EEKMS/pages/109857194/VPN+FAQs</a></p><span id="source-system"></span><span id="confluence"></span><table><tbody><tr><th>Source system</th><td>Confluence</td></tr><tr><th>Source page ID</th><td>109857194</td></tr><tr><th>Space</th><td>EEKMS</td></tr><tr><th>Created</th><td>2025-03-21T05:08:22.133Z</td></tr><tr><th>Created by</th><td>Former user (Deleted)</td></tr><tr><th>Last updated</th><td>2025-03-21T05:08:34.896Z</td></tr><tr><th>Last updated by</th><td>Former user (Deleted)</td></tr><tr><th>Version</th><td>1</td></tr><tr><th>Placed under</th><td>Engineering</td></tr><tr><th>Copied at</th><td>2026-10-07T11:43:02</td></tr><tr><th>Labels</th><td>eekms-parent-page, eekms-kb-article</td></tr></tbody></table><p><em>This page is a read-only copy. Edits belong on the original.</em></p></details>
 
 *The source page has no body content.*

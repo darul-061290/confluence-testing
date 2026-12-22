@@ -1,35 +1,16 @@
 # [svn] Reliasoft Weibull++ Installation Guide
 
-**Original:** <https://analogdevicesprod.service-now.com/kb_view.do?sysparm_article=KB0012981>
-
-<span id="source-system"></span><span id="servicenow"></span>
-
-|  |  |
-| --- | --- |
-| Source system | ServiceNow |
-| KB number | KB0012981 |
-| Sys ID | 5da5fe8447db2a101e561c34836d438e |
-| Knowledge base | Analog IT Knowledge |
-| ServiceNow category | Engineering IS |
-| Service | QA Group |
-| Workflow state | Published |
-| Published | 2025-08-07T00:00:00 |
-| Valid to | 2026-08-06T00:00:00 |
-| Author | Weison Chen |
-| Views / uses | 0.0 / 0.0 |
-| Placed under | Engineering |
-| Copied at | 2026-10-07T11:43:02 |
-| Labels | Analog IT Knowledge, Engineering IS, QA Group, Published |
-
-*This page is a read-only copy. Edits belong on the original.*
+<details class="confluence-expand"><summary>Source metadata</summary><p><strong>Original:</strong> <a href="https://analogdevicesprod.service-now.com/kb_view.do?sysparm_article=KB0012981">https://analogdevicesprod.service-now.com/kb_view.do?sysparm_article=KB0012981</a></p><span id="source-system"></span><span id="servicenow"></span><table><tbody><tr><th>Source system</th><td>ServiceNow</td></tr><tr><th>KB number</th><td>KB0012981</td></tr><tr><th>Sys ID</th><td>5da5fe8447db2a101e561c34836d438e</td></tr><tr><th>Knowledge base</th><td>Analog IT Knowledge</td></tr><tr><th>ServiceNow category</th><td>Engineering IS</td></tr><tr><th>Service</th><td>QA Group</td></tr><tr><th>Workflow state</th><td>Published</td></tr><tr><th>Published</th><td>2025-08-07T00:00:00</td></tr><tr><th>Valid to</th><td>2026-08-06T00:00:00</td></tr><tr><th>Author</th><td>Weison Chen</td></tr><tr><th>Views / uses</th><td>0.0 / 0.0</td></tr><tr><th>Placed under</th><td>Engineering</td></tr><tr><th>Copied at</th><td>2026-10-07T11:43:02</td></tr><tr><th>Labels</th><td>Analog IT Knowledge, Engineering IS, QA Group, Published</td></tr></tbody></table><p><em>This page is a read-only copy. Edits belong on the original.</em></p></details>
 
 <span id="escalation"></span><span id="categorization"></span>
 
-| **Escalation** | | **Categorization** | |
-| --- | --- | --- | --- |
-| **L1** | IT Service Desk | **Service** | Device Apps Software Licensing Support |
-| **L2** | Endpoint Productivity Devices Support | **Service Offering** | Device Apps Software Licensing Support |
-| **L3** | Vendor Support +1 520 886 0410  <https://support.hbmprenscia.com/> | **E-Mail / Phone / Vendor Support Ticket** | External Vendor Contact Account Manager - Doug Payne Douglas.Payne@hbkworld.com +1.520.901.9079 |
+<table border="1" style="height: 234.125px;width: 1497.0px;"><thead><tr style="height: 25.0px;"><td colspan="2" style="height: 25.0px;width: 50.0px;text-align: center;"><strong><span style="font-size: 12.0pt;">Escalation</span></strong></td><td colspan="2" style="height: 25.0px;width: 797.922px;text-align: center;"><strong><span style="font-size: 12.0pt;">Categorization</span></strong></td></tr></thead><tbody><tr style="height: 20.0px;"><td style="width: 199.625px;height: 20.0px;"><strong><span style="font-size: 12.0pt;">L1</span></strong></td><td style="width: 498.453px;height: 20.0px;"><span style="font-size: 12.0pt;">IT Service Desk</span></td><td style="width: 299.438px;height: 20.0px;"><strong><span style="font-size: 12.0pt;">Service</span></strong></td><td style="width: 498.484px;height: 20.0px;"><span style="font-size: 12.0pt;">Device Apps Software Licensing Support</span></td></tr><tr style="height: 90.1719px;"><td style="height: 90.1719px;width: 199.625px;"><strong><span style="font-size: 12.0pt;">L2</span></strong></td><td style="width: 498.453px;height: 90.1719px;">
+<p><span style="font-size: 12.0pt;">Endpoint Productivity Devices Support </span></p>
+</td><td style="height: 90.1719px;width: 299.438px;"><strong><span style="font-size: 12.0pt;">Service Offering</span></strong></td><td style="width: 498.484px;height: 90.1719px;"><span style="font-size: 12.0pt;">Device Apps Software Licensing Support</span></td></tr><tr style="height: 98.9531px;"><td style="width: 199.625px;height: 98.9531px;"><strong><span style="font-size: 12.0pt;">L3</span></strong></td><td style="width: 498.453px;height: 98.9531px;">
+<p><span style="font-size: 12.0pt;">Vendor Support</span><br/><span style="font-size: 12.0pt;">+1 520 886 0410 </span><br/><span style="font-size: 12.0pt;"><a href="https://support.hbmprenscia.com/" rel="nofollow">https://support.hbmprenscia.com/</a></span><br/><br/><br/><br/></p>
+</td><td style="width: 299.438px;height: 98.9531px;"><strong><span style="font-size: 12.0pt;">E-Mail / Phone / Vendor Support Ticket</span></strong></td><td style="width: 498.484px;height: 98.9531px;">
+<p><span style="font-size: 12.0pt;">External Vendor Contact</span><br/><span style="font-size: 12.0pt;">Account Manager - Doug Payne</span><br/><span style="font-size: 12.0pt;">Douglas.Payne@hbkworld.com</span><br/><span style="font-size: 12.0pt;">+1.520.901.9079 </span></p>
+</td></tr></tbody></table>
 
   
   

@@ -1,31 +1,10 @@
 # DevOps + CI/CD 101 - Overview and Getting Started
 
-**Original:** [https://analog.atlassian.net/wiki/spaces/ENGIS/pages/337022983/DevOps+CI+CD+101+-+Overview+and+Getting+Started](devops-ci-cd-101-o.md)
-
-<span id="source-system"></span><span id="confluence"></span>
-
-|  |  |
-| --- | --- |
-| Source system | Confluence |
-| Source page ID | 1880674249 |
-| Space | ENGIS |
-| Created | 2026-07-14T14:49:12.534-04:00 |
-| Created by | Jared Rathbun |
-| Last updated | 2026-08-05T10:08:29.557-04:00 |
-| Last updated by | Jared Rathbun |
-| Version | 7 |
-| Placed under | Engineering |
-| Copied at | 2026-10-07T11:43:02 |
-
-*This page is a read-only copy. Edits belong on the original.*
+<details class="confluence-expand"><summary>Source metadata</summary><p><strong>Original:</strong> <a href="devops-ci-cd-101-o.md">https://analog.atlassian.net/wiki/spaces/ENGIS/pages/337022983/DevOps+CI+CD+101+-+Overview+and+Getting+Started</a></p><span id="source-system"></span><span id="confluence"></span><table><tbody><tr><th>Source system</th><td>Confluence</td></tr><tr><th>Source page ID</th><td>1880674249</td></tr><tr><th>Space</th><td>ENGIS</td></tr><tr><th>Created</th><td>2026-07-14T14:49:12.534-04:00</td></tr><tr><th>Created by</th><td>Jared Rathbun</td></tr><tr><th>Last updated</th><td>2026-08-05T10:08:29.557-04:00</td></tr><tr><th>Last updated by</th><td>Jared Rathbun</td></tr><tr><th>Version</th><td>7</td></tr><tr><th>Placed under</th><td>Engineering</td></tr><tr><th>Copied at</th><td>2026-10-07T11:43:02</td></tr></tbody></table><p><em>This page is a read-only copy. Edits belong on the original.</em></p></details>
 
 <span id="author"></span><span id="jared-rathbun"></span>
 
-|  |  |
-| --- | --- |
-| **Author** | Jared Rathbun |
-| **Target audience** | Engineers, Sys Admins, and contributors new to Git, GitHub, or our DevOps/CI-CD workflow — from complete beginners to those who know the basics. |
-| **Objective** | Give readers a clear, practical understanding of how to use DevOps/CI-CD practices and integrate into your daily development flow. |
+<table class="wrapped"><tbody><tr><th><strong>Author</strong></th><td><div class="content-wrapper"><span class="copied-mention">Jared Rathbun</span></div></td></tr><tr><th><strong>Target audience</strong></th><td>Engineers, Sys Admins, and contributors new to Git, GitHub, or our DevOps/CI-CD workflow — from complete beginners to those who know the basics.</td></tr><tr><th><strong>Objective</strong></th><td>Give readers a clear, practical understanding of how to use DevOps/CI-CD practices and integrate into your daily development flow.</td></tr></tbody></table>
 
 ## 
 
@@ -41,10 +20,7 @@ CI/CD is the automated pipeline at the center of DevOps. It has two halves:
 
 <span id="term"></span><span id="stands-for"></span><span id="what-it-does"></span>
 
-| Term | Stands for | What it does |
-| --- | --- | --- |
-| **CI** | **Continuous Integration** | Automatically builds and **tests** every change as it's merged, so bugs are caught immediately — not weeks later. |
-| **CD** | **Continuous Delivery / Deployment** | Automatically **packages and releases** validated code to environments (test → staging → production). |
+<table class="wrapped"><thead><tr><th>Term</th><th>Stands for</th><th>What it does</th></tr></thead><tbody><tr><td><strong>CI</strong></td><td><strong>Continuous Integration</strong></td><td>Automatically builds and <strong>tests</strong> every change as it's merged, so bugs are caught immediately — not weeks later.</td></tr><tr><td><strong>CD</strong></td><td><strong>Continuous Delivery / Deployment</strong></td><td>Automatically <strong>packages and releases</strong> validated code to environments (test → staging → production).</td></tr></tbody></table>
 
 > **INFO** **Continuous Delivery** = code is always *ready* to deploy with a human approving the final push. **Continuous Deployment** = every passing change deploys automatically, no manual step. Teams pick based on how much control they need over releases.
 
@@ -79,7 +55,7 @@ Code typically flows through staged environments so problems surface before cust
 - **Staging** — a production-like rehearsal environment for final checks.
 - **Production** — the live environment real users interact with.
 
-*[attachment not copied: image-2026-8-5\_10-8-24.png]* [open the file](../../../../assets/337022983/image-2026-8-5_10-8-24.png)
+![image-2026-8-5_10-8-24.png](../../../../assets/337022983/image-2026-8-5_10-8-24.png)
 
 ## Why this matters
 
@@ -91,13 +67,7 @@ CI/CD is the engine, but a few surrounding practices are what make it dependable
 
 <span id="practice"></span><span id="what-it-means"></span><span id="why-it-matters"></span>
 
-| Practice | What it means | Why it matters |
-| --- | --- | --- |
-| **Infrastructure as Code (IaC)** | Servers, networks, and cloud resources are defined in version-controlled files (e.g. Terraform, CloudFormation) instead of clicked together by hand. | Environments become reproducible, reviewable, and easy to rebuild — no "works on that one server" mystery. |
-| **Automated testing** | Unit, integration, and end-to-end tests run on every change in CI. | Confidence that new code didn't break existing behavior. |
-| **Monitoring & observability** | Metrics, logs, and traces (e.g. Prometheus, Grafana, Datadog) show how the system behaves in production. | You detect problems from data, not from angry users. |
-| **Configuration management** | App settings and secrets are managed centrally and per-environment, kept out of source code. | The same artifact runs everywhere; only config changes. |
-| **Containerization** | Apps are packaged with their dependencies (e.g. Docker) and often orchestrated (e.g. Kubernetes). | Consistent behavior from a laptop to production. |
+<table class="wrapped"><thead><tr><th>Practice</th><th>What it means</th><th>Why it matters</th></tr></thead><tbody><tr><td><strong>Infrastructure as Code (IaC)</strong></td><td>Servers, networks, and cloud resources are defined in version-controlled files (e.g. Terraform, CloudFormation) instead of clicked together by hand.</td><td>Environments become reproducible, reviewable, and easy to rebuild — no "works on that one server" mystery.</td></tr><tr><td><strong>Automated testing</strong></td><td>Unit, integration, and end-to-end tests run on every change in CI.</td><td>Confidence that new code didn't break existing behavior.</td></tr><tr><td><strong>Monitoring &amp; observability</strong></td><td>Metrics, logs, and traces (e.g. Prometheus, Grafana, Datadog) show how the system behaves in production.</td><td>You detect problems from data, not from angry users.</td></tr><tr><td><strong>Configuration management</strong></td><td>App settings and secrets are managed centrally and per-environment, kept out of source code.</td><td>The same artifact runs everywhere; only config changes.</td></tr><tr><td><strong>Containerization</strong></td><td>Apps are packaged with their dependencies (e.g. Docker) and often orchestrated (e.g. Kubernetes).</td><td>Consistent behavior from a laptop to production.</td></tr></tbody></table>
 
 ## Common CI/CD tools
 
@@ -105,13 +75,7 @@ You don't need to know all of these, but you'll hear them referenced constantly:
 
 <span id="category"></span><span id="examples"></span>
 
-| Category | Examples |
-| --- | --- |
-| Pipeline / CI runners | GitHub Actions, GitLab CI, Jenkins, CircleCI, Azure DevOps |
-| Containers & orchestration | Docker, Kubernetes, Helm |
-| Infrastructure as Code | Terraform, Pulumi, AWS CloudFormation, Ansible |
-| Artifact / package registries | GitHub Packages, Artifactory, Cloudsmith, Docker Hub, npm, PyPI |
-| Monitoring & alerting | Prometheus, Grafana, Datadog, PagerDuty |
+<table class="wrapped"><thead><tr><th>Category</th><th>Examples</th></tr></thead><tbody><tr><td>Pipeline / CI runners</td><td>GitHub Actions, GitLab CI, Jenkins, CircleCI, Azure DevOps</td></tr><tr><td>Containers &amp; orchestration</td><td>Docker, Kubernetes, Helm</td></tr><tr><td>Infrastructure as Code</td><td>Terraform, Pulumi, AWS CloudFormation, Ansible</td></tr><tr><td>Artifact / package registries</td><td>GitHub Packages, Artifactory, Cloudsmith, Docker Hub, npm, PyPI</td></tr><tr><td>Monitoring &amp; alerting</td><td>Prometheus, Grafana, Datadog, PagerDuty</td></tr></tbody></table>
 
 ## Pipeline as code: a minimal example
 
@@ -159,9 +123,7 @@ The simplest branching model is GitHub Flow. Apply it consistently across your r
 
 <span id="model"></span><span id="how-it-works"></span><span id="best-for"></span>
 
-| Model | How it works | Best for |
-| --- | --- | --- |
-| **GitHub Flow** | A branch per feature/fix, merged via PR after review and green CI. | Most teams — simple and PR-centric. |
+<table class="wrapped"><thead><tr><th>Model</th><th>How it works</th><th>Best for</th></tr></thead><tbody><tr><td><strong>GitHub Flow</strong></td><td>A branch per feature/fix, merged via PR after review and green CI.</td><td>Most teams — simple and PR-centric.</td></tr></tbody></table>
 
 > **TIP** Protect `main` with branch rules: require PR reviews, passing CI checks, and up-to-date branches before merging. This stops broken or unreviewed code from ever reaching your primary branch.
 

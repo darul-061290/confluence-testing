@@ -1,23 +1,6 @@
 # ETX Icon Not Visible on Windows Taskbar - Multimonitor Profile
 
-**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/387940388/ETX+Icon+Not+Visible+on+Windows+Taskbar+-+Multimonitor+Profile](etx-icon-not-visib.md)
-
-<span id="source-system"></span><span id="confluence"></span>
-
-|  |  |
-| --- | --- |
-| Source system | Confluence |
-| Source page ID | 387940388 |
-| Space | EEKMS |
-| Created | 2026-08-19T17:02:49.543Z |
-| Created by | Nandha Kannan |
-| Last updated | 2026-08-19T17:14:29.990Z |
-| Last updated by | Nandha Kannan |
-| Version | 2 |
-| Placed under | Engineering |
-| Copied at | 2026-10-07T11:43:02 |
-
-*This page is a read-only copy. Edits belong on the original.*
+<details class="confluence-expand"><summary>Source metadata</summary><p><strong>Original:</strong> <a href="etx-icon-not-visib.md">https://analog-ee.atlassian.net/spaces/EEKMS/pages/387940388/ETX+Icon+Not+Visible+on+Windows+Taskbar+-+Multimonitor+Profile</a></p><span id="source-system"></span><span id="confluence"></span><table><tbody><tr><th>Source system</th><td>Confluence</td></tr><tr><th>Source page ID</th><td>387940388</td></tr><tr><th>Space</th><td>EEKMS</td></tr><tr><th>Created</th><td>2026-08-19T17:02:49.543Z</td></tr><tr><th>Created by</th><td>Nandha Kannan</td></tr><tr><th>Last updated</th><td>2026-08-19T17:14:29.990Z</td></tr><tr><th>Last updated by</th><td>Nandha Kannan</td></tr><tr><th>Version</th><td>2</td></tr><tr><th>Placed under</th><td>Engineering</td></tr><tr><th>Copied at</th><td>2026-10-07T11:43:02</td></tr></tbody></table><p><em>This page is a read-only copy. Edits belong on the original.</em></p></details>
 
 This article explains why the ETX icon may not appear on the Windows Taskbar when a session is launched with the Multimonitor profile, and how to restore it.
 
@@ -58,11 +41,7 @@ Follow these steps to make the ETX icon appear on the Windows Taskbar.
 
 <span id="before-resolution"></span><span id="after-resolution"></span>
 
-| Before Resolution | After Resolution |
-| --- | --- |
-| ETX icon visible in System Tray | ETX icon visible on Taskbar |
-| ETX icon missing from Taskbar | ETX icon available on Taskbar |
-| **Show Icon in the Notification Area** enabled | **Show Icon in the Notification Area** disabled |
+<table data-layout="default" data-table-width="760"><tbody><tr><th><p>Before Resolution</p></th><th><p>After Resolution</p></th></tr><tr><td><p>ETX icon visible in System Tray</p></td><td><p>ETX icon visible on Taskbar</p></td></tr><tr><td><p>ETX icon missing from Taskbar</p></td><td><p>ETX icon available on Taskbar</p></td></tr><tr><td><p><strong>Show Icon in the Notification Area</strong> enabled</p></td><td><p><strong>Show Icon in the Notification Area</strong> disabled</p></td></tr></tbody></table>
 
 # Troubleshooting
 
@@ -90,7 +69,7 @@ wide760
 
 # Image Reference
 
-*[attachment not copied: Screenshot 2026-08-19 214218.png]* [open the file](../../../assets/387940388/Screenshot%202026-08-19%20214218.png)
+![Screenshot 2026-08-19 214218.png](../../../assets/387940388/Screenshot%202026-08-19%20214218.png)
 
 # Ticket Reference
 

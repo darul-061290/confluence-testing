@@ -1,23 +1,6 @@
 # Personas View - Cloud Admin
 
-**Original:** [https://analog.atlassian.net/wiki/spaces/CLOUDINFRA/pages/163151896/Personas+View+-+Cloud+Admin](personas-view-clou.md)
-
-<span id="source-system"></span><span id="confluence"></span>
-
-|  |  |
-| --- | --- |
-| Source system | Confluence |
-| Source page ID | 1551310540 |
-| Space | CLOUDINFRA |
-| Created | 2025-10-08T02:40:40.421-04:00 |
-| Created by | Anju KV |
-| Last updated | 2025-11-21T00:46:03.505-05:00 |
-| Last updated by | Anju KV |
-| Version | 51 |
-| Placed under | Cloud |
-| Copied at | 2026-10-07T11:43:02 |
-
-*This page is a read-only copy. Edits belong on the original.*
+<details class="confluence-expand"><summary>Source metadata</summary><p><strong>Original:</strong> <a href="personas-view-clou.md">https://analog.atlassian.net/wiki/spaces/CLOUDINFRA/pages/163151896/Personas+View+-+Cloud+Admin</a></p><span id="source-system"></span><span id="confluence"></span><table><tbody><tr><th>Source system</th><td>Confluence</td></tr><tr><th>Source page ID</th><td>1551310540</td></tr><tr><th>Space</th><td>CLOUDINFRA</td></tr><tr><th>Created</th><td>2025-10-08T02:40:40.421-04:00</td></tr><tr><th>Created by</th><td>Anju KV</td></tr><tr><th>Last updated</th><td>2025-11-21T00:46:03.505-05:00</td></tr><tr><th>Last updated by</th><td>Anju KV</td></tr><tr><th>Version</th><td>51</td></tr><tr><th>Placed under</th><td>Cloud</td></tr><tr><th>Copied at</th><td>2026-10-07T11:43:02</td></tr></tbody></table><p><em>This page is a read-only copy. Edits belong on the original.</em></p></details>
 
 UI/UX View
 
@@ -29,7 +12,7 @@ UI/UX View
     - **Cloud Cost Distribution for last 6 Months** across all cloud providers
     - **Account Ownership validation Summary** across all cloud providers
 
-*[attachment not copied: image-2025-11-19\_14-50-43.png]* [open the file](../../../../assets/163151896/image-2025-11-19_14-50-43.png)
+![image-2025-11-19_14-50-43.png](../../../../assets/163151896/image-2025-11-19_14-50-43.png)
 
 - - - Select the graphs to explore granular spend or validation summary by account/ cloud providers.
 
@@ -37,7 +20,7 @@ UI/UX View
 
 - - The below view displays **AWS Cost Spend.**
 
-*[attachment not copied: image-2025-11-19\_14-53-13.png]* [open the file](../../../../assets/163151896/image-2025-11-19_14-53-13.png)
+![image-2025-11-19_14-53-13.png](../../../../assets/163151896/image-2025-11-19_14-53-13.png)
 
 - - The top section of the screen provides options to choose a **time period**— 7 days, 1 month (last month), 3 months, 6 months, or 1 year.
   - The **top section** of the screen shows the **total AWS cost** for the selected time period.
@@ -46,41 +29,41 @@ UI/UX View
     - Color code represents specific section of the hierarchy.
     - The hierarchy begins at the center of the graph, drill down to explore more.
 
-*[attachment not copied: image-2025-11-19\_14-56-53.png]* [open the file](../../../../assets/163151896/image-2025-11-19_14-56-53.png)
+![image-2025-11-19_14-56-53.png](../../../../assets/163151896/image-2025-11-19_14-56-53.png)
 
 - - - Select any tenant, for ex:  "**ACT"**, Visualizes the next two levels — **L1 Organization** and **L2 Organization**.
 
-*[attachment not copied: image-2025-11-19\_14-57-48.png]* [open the file](../../../../assets/163151896/image-2025-11-19_14-57-48.png)
+![image-2025-11-19_14-57-48.png](../../../../assets/163151896/image-2025-11-19_14-57-48.png)
 
 - - - Select any **L1 org**for ex. : "Software and Digital Platforms Group (Rob Oshana)(L1org)", Visualizes the next two levels —  **L2 Organization and Project**.
-    - *[attachment not copied: image-2025-11-19\_14-58-46.png]* [open the file](../../../../assets/163151896/image-2025-11-19_14-58-46.png)
+    - ![image-2025-11-19_14-58-46.png](../../../../assets/163151896/image-2025-11-19_14-58-46.png)
     - Select any **L2 org**for ex. : "Digital (Matt Watson)(L2org)", Visualizes the next one levels — **Project**.
-    - *[attachment not copied: image-2025-11-19\_15-2-42.png]* [open the file](../../../../assets/163151896/image-2025-11-19_15-2-42.png)
+    - ![image-2025-11-19_15-2-42.png](../../../../assets/163151896/image-2025-11-19_15-2-42.png)
 
 - - Filter Tenant/ Org/ Project/ Account/ Region
     - Filter options to analyze spend distribution in detail.
       - At the top of the screen, the following filter options are available: "Tenant", "L1", "L2", "Project", and "Account."
-      - *[attachment not copied: image-2025-11-19\_15-12-58.png]* [open the file](../../../../assets/163151896/image-2025-11-19_15-12-58.png)
+      - ![image-2025-11-19_15-12-58.png](../../../../assets/163151896/image-2025-11-19_15-12-58.png)
     - For example, selecting 'ACT' from the Tenant drop-down list.
-    - *[attachment not copied: image-2025-11-21\_11-5-35.png]* [open the file](../../../../assets/163151896/image-2025-11-21_11-5-35.png)
+    - ![image-2025-11-21_11-5-35.png](../../../../assets/163151896/image-2025-11-21_11-5-35.png)
     - This displays the spend distribution at the L1 level.
     - Below view display L2-level spend distribution and trends.
-    - *[attachment not copied: image-2025-11-21\_11-6-39.png]* [open the file](../../../../assets/163151896/image-2025-11-21_11-6-39.png)
+    - ![image-2025-11-21_11-6-39.png](../../../../assets/163151896/image-2025-11-21_11-6-39.png)
     - Below view display project spend distribution and trends.
-    - *[attachment not copied: image-2025-11-21\_11-7-26.png]* [open the file](../../../../assets/163151896/image-2025-11-21_11-7-26.png)
+    - ![image-2025-11-21_11-7-26.png](../../../../assets/163151896/image-2025-11-21_11-7-26.png)
     - Below view display account spend distribution and trends.
-    - *[attachment not copied: image-2025-11-21\_11-9-32.png]* [open the file](../../../../assets/163151896/image-2025-11-21_11-9-32.png)
+    - ![image-2025-11-21_11-9-32.png](../../../../assets/163151896/image-2025-11-21_11-9-32.png)
 
 - - Search for a project/account/org
     - "Search" is available to explore specific organization, account, or project
     - For example, if you want to view the cost distribution for the Mead project, search for the keyword 'Mead' and it will list the matching entities
-    - *[attachment not copied: image-2025-11-21\_11-11-10.png]* [open the file](../../../../assets/163151896/image-2025-11-21_11-11-10.png)
-    - *[attachment not copied: image-2025-11-21\_11-15-46.png]* [open the file](../../../../assets/163151896/image-2025-11-21_11-15-46.png)
+    - ![image-2025-11-21_11-11-10.png](../../../../assets/163151896/image-2025-11-21_11-11-10.png)
+    - ![image-2025-11-21_11-15-46.png](../../../../assets/163151896/image-2025-11-21_11-15-46.png)
 
 - - Cost Usage - Azure Cost Spend View  
     - - Azure Cost Utilization also provides similar features as mentioned above for AWS.
 
-*[attachment not copied: image-2025-11-19\_15-6-38.png]* [open the file](../../../../assets/163151896/image-2025-11-19_15-6-38.png)
+![image-2025-11-19_15-6-38.png](../../../../assets/163151896/image-2025-11-19_15-6-38.png)
 
 ### 3. Administration
 
@@ -89,7 +72,7 @@ UI/UX View
 
 - - - - The Account validation Summary is available under Administration → Account Management → Account Validation, or it can be directly opened by selecting on 'Account Ownership Validation' on the landing page.
 
-*[attachment not copied: image-2025-11-19\_15-24-25.png]* [open the file](../../../../assets/163151896/image-2025-11-19_15-24-25.png)
+![image-2025-11-19_15-24-25.png](../../../../assets/163151896/image-2025-11-19_15-24-25.png)
 
 - - - - Selecting a cloud service provider displays the Account Validation summary for accounts under that provider.
       - The account validation status is displayed as a percentage, with validated accounts shown in green and non-validated accounts in red. Additionally, the section shows the last five account validation activities.
@@ -99,7 +82,7 @@ UI/UX View
 
 - - - - This feature provides account addition functionality. To add an account:
 
-*[attachment not copied: image-2025-11-19\_15-25-30.png]* [open the file](../../../../assets/163151896/image-2025-11-19_15-25-30.png)
+![image-2025-11-19_15-25-30.png](../../../../assets/163151896/image-2025-11-19_15-25-30.png)
 
 1. 1. - 1. 1. Select the cloud provider (AWS, Azure, or GCP).
            2. Enter the account identifier:  
@@ -120,7 +103,7 @@ UI/UX View
         - The Account Modification feature enables updating account information, including changing details or deactivating accounts.
         - The Edit icon allows modification of the account name, L2 org, tenant, project, account owner, project admins, and cost center, while keeping the account ID unchanged.
 
-*[attachment not copied: image-2025-11-19\_15-26-50.png]* [open the file](../../../../assets/163151896/image-2025-11-19_15-26-50.png)
+![image-2025-11-19_15-26-50.png](../../../../assets/163151896/image-2025-11-19_15-26-50.png)
 
 ### 4.Report
 
@@ -128,13 +111,13 @@ UI/UX View
   - The Search Account option enables retrieval of account information. Any account (AWS account, Azure resource group, or GCP project) can be searched by entering a keyword.
   - The search box displays a list of matching account names, allowing selection from the dropdown to view complete account details.
 
-*[attachment not copied: image-2025-11-19\_15-27-53.png]* [open the file](../../../../assets/163151896/image-2025-11-19_15-27-53.png)
+![image-2025-11-19_15-27-53.png](../../../../assets/163151896/image-2025-11-19_15-27-53.png)
 
-*[attachment not copied: image-2025-11-19\_15-28-43.png]* [open the file](../../../../assets/163151896/image-2025-11-19_15-28-43.png)
+![image-2025-11-19_15-28-43.png](../../../../assets/163151896/image-2025-11-19_15-28-43.png)
 
-*[attachment not copied: image-2025-11-19\_15-29-26.png]* [open the file](../../../../assets/163151896/image-2025-11-19_15-29-26.png)
+![image-2025-11-19_15-29-26.png](../../../../assets/163151896/image-2025-11-19_15-29-26.png)
 
-*[attachment not copied: image-2025-11-19\_15-29-57.png]* [open the file](../../../../assets/163151896/image-2025-11-19_15-29-57.png)
+![image-2025-11-19_15-29-57.png](../../../../assets/163151896/image-2025-11-19_15-29-57.png)
 
 - - The info (i) icon displays complete account information.
   - The report can be downloaded using the export option located at the top-right above the table.

@@ -1,24 +1,6 @@
 # *F,NOLICN: Unable to checkout license for the simulation
 
-**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109838341/F+NOLICN+Unable+to+checkout+license+for+the+simulation](f-nolicn-unable-to.md)
-
-<span id="source-system"></span><span id="confluence"></span>
-
-|  |  |
-| --- | --- |
-| Source system | Confluence |
-| Source page ID | 109838341 |
-| Space | EEKMS |
-| Created | 2019-08-26T12:49:38.388Z |
-| Created by | Anonymous |
-| Last updated | 2026-02-13T15:50:51.803Z |
-| Last updated by | Jerry Hershkowitz |
-| Version | 12 |
-| Placed under | Engineering |
-| Copied at | 2026-10-07T11:43:02 |
-| Labels | xcelium, user, engineering-infrastructure, troubleshooting-article, eekms-kb-article |
-
-*This page is a read-only copy. Edits belong on the original.*
+<details class="confluence-expand"><summary>Source metadata</summary><p><strong>Original:</strong> <a href="f-nolicn-unable-to.md">https://analog-ee.atlassian.net/spaces/EEKMS/pages/109838341/F+NOLICN+Unable+to+checkout+license+for+the+simulation</a></p><span id="source-system"></span><span id="confluence"></span><table><tbody><tr><th>Source system</th><td>Confluence</td></tr><tr><th>Source page ID</th><td>109838341</td></tr><tr><th>Space</th><td>EEKMS</td></tr><tr><th>Created</th><td>2019-08-26T12:49:38.388Z</td></tr><tr><th>Created by</th><td>Anonymous</td></tr><tr><th>Last updated</th><td>2026-02-13T15:50:51.803Z</td></tr><tr><th>Last updated by</th><td>Jerry Hershkowitz</td></tr><tr><th>Version</th><td>12</td></tr><tr><th>Placed under</th><td>Engineering</td></tr><tr><th>Copied at</th><td>2026-10-07T11:43:02</td></tr><tr><th>Labels</th><td>xcelium, user, engineering-infrastructure, troubleshooting-article, eekms-kb-article</td></tr></tbody></table><p><em>This page is a read-only copy. Edits belong on the original.</em></p></details>
 
 # Issue
 

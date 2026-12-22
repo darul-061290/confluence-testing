@@ -1,28 +1,6 @@
 # [svn] 500 Internal Error - Quota Manager
 
-**Original:** <https://analogdevicesprod.service-now.com/kb_view.do?sysparm_article=KB0011829>
-
-<span id="source-system"></span><span id="servicenow"></span>
-
-|  |  |
-| --- | --- |
-| Source system | ServiceNow |
-| KB number | KB0011829 |
-| Sys ID | fbe4db6f83a6b25002cb9ff16daad3d9 |
-| Knowledge base | Analog IT Knowledge |
-| ServiceNow category | Quota Manager |
-| Service | Automation Environment & Services |
-| Service offering | Quota Manager |
-| Workflow state | Published |
-| Published | 2026-01-30T00:00:00 |
-| Valid to | 2027-01-26T00:00:00 |
-| Author | Pragul Rajendran |
-| Views / uses | 0.0 / 27.0 |
-| Placed under | Engineering |
-| Copied at | 2026-10-07T11:43:02 |
-| Labels | Analog IT Knowledge, Quota Manager, Automation Environment & Services, Quota Manager, Published |
-
-*This page is a read-only copy. Edits belong on the original.*
+<details class="confluence-expand"><summary>Source metadata</summary><p><strong>Original:</strong> <a href="https://analogdevicesprod.service-now.com/kb_view.do?sysparm_article=KB0011829">https://analogdevicesprod.service-now.com/kb_view.do?sysparm_article=KB0011829</a></p><span id="source-system"></span><span id="servicenow"></span><table><tbody><tr><th>Source system</th><td>ServiceNow</td></tr><tr><th>KB number</th><td>KB0011829</td></tr><tr><th>Sys ID</th><td>fbe4db6f83a6b25002cb9ff16daad3d9</td></tr><tr><th>Knowledge base</th><td>Analog IT Knowledge</td></tr><tr><th>ServiceNow category</th><td>Quota Manager</td></tr><tr><th>Service</th><td>Automation Environment &amp; Services</td></tr><tr><th>Service offering</th><td>Quota Manager</td></tr><tr><th>Workflow state</th><td>Published</td></tr><tr><th>Published</th><td>2026-01-30T00:00:00</td></tr><tr><th>Valid to</th><td>2027-01-26T00:00:00</td></tr><tr><th>Author</th><td>Pragul Rajendran</td></tr><tr><th>Views / uses</th><td>0.0 / 27.0</td></tr><tr><th>Placed under</th><td>Engineering</td></tr><tr><th>Copied at</th><td>2026-10-07T11:43:02</td></tr><tr><th>Labels</th><td>Analog IT Knowledge, Quota Manager, Automation Environment &amp; Services, Quota Manager, Published</td></tr></tbody></table><p><em>This page is a read-only copy. Edits belong on the original.</em></p></details>
 
 **500 Internal Error - Quota Manager**
 

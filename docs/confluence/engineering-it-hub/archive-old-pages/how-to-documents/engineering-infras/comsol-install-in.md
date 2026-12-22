@@ -1,33 +1,12 @@
 # Comsol Install in Windows
 
-**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109851791/Comsol+Install+in+Windows](comsol-install-in.md)
-
-<span id="source-system"></span><span id="confluence"></span>
-
-|  |  |
-| --- | --- |
-| Source system | Confluence |
-| Source page ID | 109851791 |
-| Space | EEKMS |
-| Created | 2025-05-29T21:24:20.429Z |
-| Created by | Eduard Raines |
-| Last updated | 2026-02-11T13:52:32.677Z |
-| Last updated by | Colm Odoherty |
-| Version | 13 |
-| Placed under | Engineering |
-| Copied at | 2026-10-07T11:43:02 |
-| Labels | none, how-to-article, support-agent, eekms-kb-article |
-
-*This page is a read-only copy. Edits belong on the original.*
+<details class="confluence-expand"><summary>Source metadata</summary><p><strong>Original:</strong> <a href="comsol-install-in.md">https://analog-ee.atlassian.net/spaces/EEKMS/pages/109851791/Comsol+Install+in+Windows</a></p><span id="source-system"></span><span id="confluence"></span><table><tbody><tr><th>Source system</th><td>Confluence</td></tr><tr><th>Source page ID</th><td>109851791</td></tr><tr><th>Space</th><td>EEKMS</td></tr><tr><th>Created</th><td>2025-05-29T21:24:20.429Z</td></tr><tr><th>Created by</th><td>Eduard Raines</td></tr><tr><th>Last updated</th><td>2026-02-11T13:52:32.677Z</td></tr><tr><th>Last updated by</th><td>Colm Odoherty</td></tr><tr><th>Version</th><td>13</td></tr><tr><th>Placed under</th><td>Engineering</td></tr><tr><th>Copied at</th><td>2026-10-07T11:43:02</td></tr><tr><th>Labels</th><td>none, how-to-article, support-agent, eekms-kb-article</td></tr></tbody></table><p><em>This page is a read-only copy. Edits belong on the original.</em></p></details>
 
 # Comsol licenses are restricted by region:
 
 <span id="region"></span><span id="port"></span><span id="host"></span>
 
-| Region | Port | Host |
-| --- | --- | --- |
-| US continent (USA+Canada+Mexico) | 1718 | [ashsvcrh7licsrv5.engsvc.analog.com](http://ashsvcrh7licsrv5.engsvc.analog.com) |
-| Ireland (+some other EMEA individuals added case by case) | 1718 | [limklicsrv4.adbvdesign.analog.com](http://limklicsrv4.adbvdesign.analog.com) |
+<table><colgroup><col/><col/><col/></colgroup><tbody><tr><th scope="col">Region</th><th scope="col">Port</th><th scope="col">Host</th></tr><tr><td><span style="color:var(--ds-text,#172b4d);">US continent (USA+Canada+Mexico)</span></td><td>1718</td><td><a href="http://ashsvcrh7licsrv5.engsvc.analog.com">ashsvcrh7licsrv5.engsvc.analog.com</a></td></tr><tr><td>Ireland (+some other EMEA individuals added case by case)</td><td>1718</td><td><a href="http://limklicsrv4.adbvdesign.analog.com">limklicsrv4.adbvdesign.analog.com</a></td></tr></tbody></table>
 
 ## For any Comsol related questions please submit EEHelp Desk ticket.
 
@@ -56,12 +35,4 @@
 
 OPTIONAL: Use this visual panel to communicate important information, tips or information that users must be aware of. <span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-support-agent-1461014"></span>
 
-|  |  |
-| --- | --- |
-| Audience | Who is this article intended for? Select from System Admin, User, or Support Agent. |
-| Document Type | What type of document is this?  Select from How-to article, Troubleshooting article, Informational Article, or FAQ. |
-| Related tool or process | Which tool or process is this article related to? Select from the list of options. |
-| UDE Function | Which UDE Functional area does this relate to? |
-| Author |  |
-| Contributors | *[contributors macro removed in this copy — reports on the copy, not the original]* |
-| Date updated | *[lastmodifieddate macro removed in this copy — reports on the copy, not the original]* On this pageRelated articles OPTIONAL: Use this section to list articles that are related to the current article based on the labels you select. Click on the Content by Label macro below to edit it. Update the Label field by typing in the label of your interest. To refine the search results, select Add a filter > Label to add additional labels.    *[contentbylabel macro removed in this copy — resolves against the new space]* |
+<table class="relative-table wrapped" style="width: 96.0936%;"><colgroup><col style="width: 26.3459%;"/><col style="width: 73.7038%;"/></colgroup><tbody><tr><th>Audience</th><td><div class="content-wrapper"><p><ac:placeholder>Who is this article intended for? Select from System Admin, User, or Support Agent.</ac:placeholder></p><p></p></div></td></tr><tr><th>Document Type</th><td><div class="content-wrapper"><p><ac:placeholder>What type of document is this?  Select from How-to article, Troubleshooting article, Informational Article, or FAQ.</ac:placeholder></p><p></p></div></td></tr><tr><th colspan="1">Related tool or process</th><td colspan="1"><div class="content-wrapper"><p><ac:placeholder>Which tool or process is this article related to? Select from the list of options.</ac:placeholder></p><p></p></div></td></tr><tr><th colspan="1">UDE Function</th><td colspan="1"><div class="content-wrapper"><p><ac:placeholder>Which UDE Functional area does this relate to?</ac:placeholder></p></div></td></tr><tr><th><div class="content-wrapper"><p>Author</p></div></th><td><div class="content-wrapper"><p></p></div></td></tr><tr><th colspan="1">Contributors</th><td colspan="1"><div class="content-wrapper"><p></p><p><em>[contributors macro removed in this copy — reports on the copy, not the original]</em></p><p></p></div></td></tr><tr><th>Date updated</th><td><div class="content-wrapper"><p></p><p><em>[lastmodifieddate macro removed in this copy — reports on the copy, not the original]</em></p><h3>On this page</h3><h3></h3><h3>Related articles</h3><p><ac:placeholder>OPTIONAL: Use this section to list articles that are related to the current article based on the labels you select. Click on the Content by Label macro below to edit it. Update the Label field by typing in the label of your interest. To refine the search results, select Add a filter &gt; Label to add additional labels.</ac:placeholder></p><p></p><p><em>[contentbylabel macro removed in this copy — resolves against the new space]</em></p><p></p><p></p></div></td></tr></tbody></table>

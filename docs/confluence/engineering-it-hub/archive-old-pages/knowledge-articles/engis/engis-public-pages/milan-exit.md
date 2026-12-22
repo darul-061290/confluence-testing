@@ -1,37 +1,11 @@
 # Milan Exit
 
-**Original:** [https://analog.atlassian.net/wiki/spaces/ENGIS/pages/337018965/Milan+Exit](milan-exit.md)
-
-<span id="source-system"></span><span id="confluence"></span>
-
-|  |  |
-| --- | --- |
-| Source system | Confluence |
-| Source page ID | 1594531219 |
-| Space | ENGIS |
-| Created | 2025-11-17T11:43:24.968-05:00 |
-| Created by | Patrick Leung |
-| Last updated | 2025-12-19T16:09:30.787-05:00 |
-| Last updated by | Patrick Leung |
-| Version | 25 |
-| Placed under | Engineering |
-| Copied at | 2026-10-07T11:43:02 |
-
-*This page is a read-only copy. Edits belong on the original.*
+<details class="confluence-expand"><summary>Source metadata</summary><p><strong>Original:</strong> <a href="milan-exit.md">https://analog.atlassian.net/wiki/spaces/ENGIS/pages/337018965/Milan+Exit</a></p><span id="source-system"></span><span id="confluence"></span><table><tbody><tr><th>Source system</th><td>Confluence</td></tr><tr><th>Source page ID</th><td>1594531219</td></tr><tr><th>Space</th><td>ENGIS</td></tr><tr><th>Created</th><td>2025-11-17T11:43:24.968-05:00</td></tr><tr><th>Created by</th><td>Patrick Leung</td></tr><tr><th>Last updated</th><td>2025-12-19T16:09:30.787-05:00</td></tr><tr><th>Last updated by</th><td>Patrick Leung</td></tr><tr><th>Version</th><td>25</td></tr><tr><th>Placed under</th><td>Engineering</td></tr><tr><th>Copied at</th><td>2026-10-07T11:43:02</td></tr></tbody></table><p><em>This page is a read-only copy. Edits belong on the original.</em></p></details>
 
 # Support Team
 
 <span id="us-east"></span><span id="us-west"></span><span id="emea"></span>
 
-|  | US East | US West | EMEA |
-| --- | --- | --- | --- |
-| AWS Spain |  |  | Bob Lansley  Filippo Frazzetta |
-| Storage | David Sword  Unknown User (mbauldry) |  |  |
-| DM SOS | Glenn Templeman |  |  |
-| DM ADDM/IPLM/P4 |  | Jeff Putsch |  |
-| EE | Naveen Lokam | Rick Stawicki | Giorgio Marinelli |
-| Physical Hardware | Unknown User (jdunn) |  | Denis Cheval Mauro Donadello |
-| Planning |  | Patrick Leung |  |
-| Management | Richard Adams |  |  |
+<table class="wrapped"><colgroup><col/><col/><col/><col/></colgroup><tbody><tr><th scope="col"><br/></th><th scope="col">US East</th><th scope="col">US West</th><th scope="col">EMEA</th></tr><tr><td>AWS Spain</td><td><div class="content-wrapper"><p><br/></p></div></td><td><div class="content-wrapper"><p><br/></p></div></td><td><div class="content-wrapper"><p><span class="copied-mention">Bob Lansley</span> </p><p><span class="copied-mention">Filippo Frazzetta</span></p></div></td></tr><tr><td>Storage</td><td><div class="content-wrapper"><p><span class="copied-mention">David Sword</span> </p><p><span class="copied-mention">Unknown User (mbauldry)</span> </p></div></td><td><div class="content-wrapper"><p><br/></p></div></td><td><div class="content-wrapper"><p><br/></p></div></td></tr><tr><td>DM SOS</td><td><div class="content-wrapper"><p><span class="copied-mention">Glenn Templeman</span></p></div></td><td><div class="content-wrapper"><p><br/></p></div></td><td><div class="content-wrapper"><p><br/></p></div></td></tr><tr><td>DM ADDM/IPLM/P4</td><td><div class="content-wrapper"><p><br/></p></div></td><td><div class="content-wrapper"><p><span class="copied-mention">Jeff Putsch</span> </p></div></td><td><div class="content-wrapper"><p><br/></p></div></td></tr><tr><td>EE</td><td><div class="content-wrapper"><p><span class="copied-mention">Naveen Lokam</span></p></div></td><td><div class="content-wrapper"><p><span class="copied-mention">Rick Stawicki</span> </p><p><br/></p></div></td><td><div class="content-wrapper"><p><span class="copied-mention">Giorgio Marinelli</span> </p></div></td></tr><tr><td>Physical Hardware</td><td><div class="content-wrapper"><p><span class="copied-mention">Unknown User (jdunn)</span> </p></div></td><td><div class="content-wrapper"><p><br/></p></div></td><td><div class="content-wrapper"><p><span class="copied-mention">Denis Cheval</span></p><span class="copied-mention">Mauro Donadello</span> </div></td></tr><tr><td>Planning</td><td><div class="content-wrapper"><p><br/></p></div></td><td><div class="content-wrapper"><p><span class="copied-mention">Patrick Leung</span> </p></div></td><td><div class="content-wrapper"><p><br/></p></div></td></tr><tr><td>Management</td><td><div class="content-wrapper"><p><span class="copied-mention">Richard Adams</span> </p></div></td><td><div class="content-wrapper"><p><br/></p></div></td><td><div class="content-wrapper"><p><br/></p></div></td></tr></tbody></table>
 
 # Roadmap

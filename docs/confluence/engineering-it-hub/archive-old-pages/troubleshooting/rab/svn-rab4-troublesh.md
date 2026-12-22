@@ -1,26 +1,6 @@
 # [svn] RAB4 Troubleshooting Doc
 
-**Original:** <https://analogdevicesprod.service-now.com/kb_view.do?sysparm_article=KB0011327>
-
-<span id="source-system"></span><span id="servicenow"></span>
-
-|  |  |
-| --- | --- |
-| Source system | ServiceNow |
-| KB number | KB0011327 |
-| Sys ID | bfda324e93865a10f669377efaba1016 |
-| Knowledge base | Analog IT Knowledge |
-| ServiceNow category | RAB |
-| Workflow state | Published |
-| Published | 2024-11-25T00:00:00 |
-| Valid to | 2025-11-25T00:00:00 |
-| Author | Pragul Rajendran |
-| Views / uses | 0.0 / 36.0 |
-| Placed under | Engineering |
-| Copied at | 2026-10-07T11:43:02 |
-| Labels | Analog IT Knowledge, RAB, Published |
-
-*This page is a read-only copy. Edits belong on the original.*
+<details class="confluence-expand"><summary>Source metadata</summary><p><strong>Original:</strong> <a href="https://analogdevicesprod.service-now.com/kb_view.do?sysparm_article=KB0011327">https://analogdevicesprod.service-now.com/kb_view.do?sysparm_article=KB0011327</a></p><span id="source-system"></span><span id="servicenow"></span><table><tbody><tr><th>Source system</th><td>ServiceNow</td></tr><tr><th>KB number</th><td>KB0011327</td></tr><tr><th>Sys ID</th><td>bfda324e93865a10f669377efaba1016</td></tr><tr><th>Knowledge base</th><td>Analog IT Knowledge</td></tr><tr><th>ServiceNow category</th><td>RAB</td></tr><tr><th>Workflow state</th><td>Published</td></tr><tr><th>Published</th><td>2024-11-25T00:00:00</td></tr><tr><th>Valid to</th><td>2025-11-25T00:00:00</td></tr><tr><th>Author</th><td>Pragul Rajendran</td></tr><tr><th>Views / uses</th><td>0.0 / 36.0</td></tr><tr><th>Placed under</th><td>Engineering</td></tr><tr><th>Copied at</th><td>2026-10-07T11:43:02</td></tr><tr><th>Labels</th><td>Analog IT Knowledge, RAB, Published</td></tr></tbody></table><p><em>This page is a read-only copy. Edits belong on the original.</em></p></details>
 
 **RAB4 Troubleshooting Doc**
 
@@ -46,10 +26,7 @@ Note that if the alert condition exists but you mark it as 'Resolved' in PagerDu
 
 <span id="alert-title"></span><span id="contains-rab-has-reservations-stuck-starting-cflxxxxx"></span>
 
-|  |  |
-| --- | --- |
-| Alert title | contains "rab has reservations stuck starting cflxxxxx" |
-| It means | a reservation is stuck starting for at least 1 hour |
+<table><colgroup><col/><col/></colgroup><tbody><tr><td><span style="font-family: verdana , geneva;font-size: 14.0pt;">Alert title</span></td><td><span style="font-family: verdana , geneva;font-size: 14.0pt;">contains "rab has reservations stuck starting cflxxxxx"</span></td></tr><tr><td><span style="font-family: verdana , geneva;font-size: 14.0pt;">It means</span></td><td><span style="font-family: verdana , geneva;font-size: 14.0pt;">a reservation is stuck starting for at least 1 hour</span></td></tr></tbody></table>
 
 #### **Troubleshooting Steps for Helpdesk and/or Hosting Operations:**
 
@@ -89,10 +66,7 @@ Note that if the alert condition exists but you mark it as 'Resolved' in PagerDu
 
 <span id="alert-title"></span><span id="contains-rab-has-reservations-stuck-ending-cflxxxxx"></span>
 
-|  |  |
-| --- | --- |
-| Alert title | contains "rab has reservations stuck ending cflxxxxx" |
-| It means | a reservation is stuck ending for at least 1 hour |
+<table><colgroup><col/><col/></colgroup><tbody><tr><td><span style="font-family: verdana , geneva;font-size: 14.0pt;">Alert title</span></td><td><span style="font-family: verdana , geneva;font-size: 14.0pt;">contains "rab has reservations stuck ending cflxxxxx"</span></td></tr><tr><td><span style="font-family: verdana , geneva;font-size: 14.0pt;">It means</span></td><td><span style="font-family: verdana , geneva;font-size: 14.0pt;">a reservation is stuck ending for at least 1 hour</span></td></tr></tbody></table>
 
 #### **Troubleshooting Steps for Helpdesk and/or Hosting Operations:**
 
@@ -117,10 +91,7 @@ Note that if the alert condition exists but you mark it as 'Resolved' in PagerDu
 
 <span id="alert-title"></span><span id="contains-rab-daily-scheduler-is-stuck"></span>
 
-|  |  |
-| --- | --- |
-| Alert title | contains "rab daily scheduler is stuck" |
-| It means | a daily scheduler is stuck |
+<table><colgroup><col/><col/></colgroup><tbody><tr><td><span style="font-family: verdana , geneva;font-size: 14.0pt;">Alert title</span></td><td><span style="font-family: verdana , geneva;font-size: 14.0pt;">contains "rab daily scheduler is stuck"</span></td></tr><tr><td><span style="font-family: verdana , geneva;font-size: 14.0pt;">It means</span></td><td><span style="font-family: verdana , geneva;font-size: 14.0pt;">a daily scheduler is stuck</span></td></tr></tbody></table>
 
 #### **Troubleshooting Steps for Helpdesk and/or Hosting Operations:**
 
@@ -147,10 +118,7 @@ Note that if the alert condition exists but you mark it as 'Resolved' in PagerDu
 
 <span id="alert-title"></span><span id="contains-rab-reservation-scheduler-is-stuck"></span>
 
-|  |  |
-| --- | --- |
-| Alert title | contains "rab reservation scheduler is stuck" |
-| It means | a site reservation scheduler is stuck |
+<table><colgroup><col/><col/></colgroup><tbody><tr><td><span style="font-family: verdana , geneva;font-size: 14.0pt;">Alert title</span></td><td><span style="font-family: verdana , geneva;font-size: 14.0pt;">contains "rab reservation scheduler is stuck"</span></td></tr><tr><td><span style="font-family: verdana , geneva;font-size: 14.0pt;">It means</span></td><td><span style="font-family: verdana , geneva;font-size: 14.0pt;">a site reservation scheduler is stuck</span></td></tr></tbody></table>
 
 #### **Troubleshooting Steps for Helpdesk and/or Hosting Operations:**
 

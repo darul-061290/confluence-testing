@@ -1,24 +1,6 @@
 # Permission denied - TSMC 28NM for Warthog project
 
-**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109840484/Permission+denied+-+TSMC+28NM+for+Warthog+project](permission-denied.md)
-
-<span id="source-system"></span><span id="confluence"></span>
-
-|  |  |
-| --- | --- |
-| **Source system** | Confluence |
-| **Source page ID** | 109840484 |
-| **Space** | EEKMS |
-| **Created** | 2019-05-22T13:29:05.192Z |
-| **Created by** | Former user (Deleted) |
-| **Last updated** | 2025-02-27T07:18:33.671Z |
-| **Last updated by** | Former user (Deleted) |
-| **Version** | 8 |
-| **Placed under** | Engineering |
-| **Copied at** | 2026-10-07T11:43:02 |
-| **Labels** | user, infrastructure, troubleshooting-article, engineering-infrastructure, eekms-kb-article |
-
-*This page is a read-only copy. Edits belong on the original.*
+<details class="confluence-expand"><summary>Source metadata</summary><p local-id="ef7456b08421"><strong>Original:</strong> <a href="permission-denied.md">https://analog-ee.atlassian.net/spaces/EEKMS/pages/109840484/Permission+denied+-+TSMC+28NM+for+Warthog+project</a></p><span id="source-system"></span><span id="confluence"></span><table ac:local-id="f5bcd791d780" data-layout="align-start"><tbody><tr ac:local-id="e554856c4d8c"><th ac:local-id="674476a7fce3"><p local-id="35d1cd78f0e0"><strong>Source system</strong></p></th><td ac:local-id="f2ba87704bd1"><p local-id="9934324fce7d">Confluence</p></td></tr><tr ac:local-id="1006c5f1eeb1"><th ac:local-id="f82f3d85d845"><p local-id="4181d19fc035"><strong>Source page ID</strong></p></th><td ac:local-id="9bf4ba122aea"><p local-id="663a581ccd0e">109840484</p></td></tr><tr ac:local-id="b2baa9cfc00d"><th ac:local-id="438cbe0882ad"><p local-id="7bdfb11d97a6"><strong>Space</strong></p></th><td ac:local-id="647ca779fb92"><p local-id="e1b42c3059b0">EEKMS</p></td></tr><tr ac:local-id="fee7257d0866"><th ac:local-id="bf05bd9e4caf"><p local-id="c3c8a48d7725"><strong>Created</strong></p></th><td ac:local-id="8a30684a99a1"><p local-id="97eac55faa82">2019-05-22T13:29:05.192Z</p></td></tr><tr ac:local-id="aa4705826490"><th ac:local-id="3d5914d2a2da"><p local-id="85c03b8aa9e6"><strong>Created by</strong></p></th><td ac:local-id="da334738302f"><p local-id="a1d8e816adaf">Former user (Deleted)</p></td></tr><tr ac:local-id="a3b1fc166171"><th ac:local-id="f564cfbcfdd7"><p local-id="ee0a8a48d342"><strong>Last updated</strong></p></th><td ac:local-id="5b2375fcfd74"><p local-id="344b50cc4b27">2025-02-27T07:18:33.671Z</p></td></tr><tr ac:local-id="58a52b0ca7fd"><th ac:local-id="57513a28296f"><p local-id="9fce60cd8b79"><strong>Last updated by</strong></p></th><td ac:local-id="d21f639b5602"><p local-id="b5bf24ca1017">Former user (Deleted)</p></td></tr><tr ac:local-id="4f728dfd9b45"><th ac:local-id="57fee9b49765"><p local-id="539c4d376705"><strong>Version</strong></p></th><td ac:local-id="b93816d16cc8"><p local-id="27c887bfb991">8</p></td></tr><tr ac:local-id="5efbab9ca36c"><th ac:local-id="84760e1b2e34"><p local-id="42c094d8f313"><strong>Placed under</strong></p></th><td ac:local-id="65abc46b5f82"><p local-id="b8e43d0febd0">Engineering</p></td></tr><tr ac:local-id="8851a3f76898"><th ac:local-id="58da022275ce"><p local-id="db3752425b8e"><strong>Copied at</strong></p></th><td ac:local-id="7ac55e0be736"><p local-id="a2199119818d">2026-10-07T11:43:02</p></td></tr><tr ac:local-id="ce20046a3245"><th ac:local-id="58ce7f790da5"><p local-id="2cabb453e458"><strong>Labels</strong></p></th><td ac:local-id="03748167dfdb"><p local-id="b986f696d349">user, infrastructure, troubleshooting-article, engineering-infrastructure, eekms-kb-article</p></td></tr></tbody></table><p local-id="36bfbe614ddc"><em>This page is a read-only copy. Edits belong on the original.</em></p></details>
 
 # Issue
 
@@ -43,12 +25,4 @@ Digital Guardian controls access to the TSMC 28nm library. The notification may 
 5. Provide the error message and affected file path when reporting the issue.
 <span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1047028"></span>
 
-|  |  |
-| --- | --- |
-| **Audience** | Who is this article intended for? Select from System Admin, User, or Support Agent. |
-| **Document Type** | What type of document is this?  Select from How-to article, Troubleshooting article, Informational Article, or FAQ. |
-| **Related tool or process** | Which tool or process is this article related to? Select from the list of options. |
-| **UDE Function** | Which UDE Functional area does this relate to? |
-| **Author** |  |
-| **Contributors** | *[contributors macro removed in this copy — reports on the copy, not the original]* |
-| **Date updated** | *[lastmodifieddate macro removed in this copy — reports on the copy, not the original]* |
+<table ac:local-id="37dc51a4445d" data-layout="align-start" data-table-width="3843.7439999999997"><colgroup><col style="width: 163.0px;"/><col style="width: 455.0px;"/></colgroup><tbody><tr ac:local-id="fdc3730c16eb"><th ac:local-id="b2362860068a"><p local-id="5fe634959c6e"><strong>Audience</strong></p></th><td ac:local-id="cba689194ef2"><p local-id="d2144830d867"><ac:placeholder ac:local-id="1da3efd91b77">Who is this article intended for? Select from System Admin, User, or Support Agent.</ac:placeholder></p><p local-id="ede069a47832"></p></td></tr><tr ac:local-id="b20e76582f14"><th ac:local-id="cc58654e4189"><p local-id="9f5bb7861975"><strong>Document Type</strong></p></th><td ac:local-id="a7ec68bf6573"><p local-id="d612f704dc43"><ac:placeholder ac:local-id="2b47e644065a">What type of document is this?  Select from How-to article, Troubleshooting article, Informational Article, or FAQ.</ac:placeholder></p><p local-id="6adf071e0cc7"></p></td></tr><tr ac:local-id="88ec2147f088"><th ac:local-id="e268d5f884e8"><p local-id="5ed1bfdd6f7b"><strong>Related tool or process</strong></p></th><td ac:local-id="d65cf55ce50a"><p local-id="24a50479ffa0"><ac:placeholder ac:local-id="643692bb2d1f">Which tool or process is this article related to? Select from the list of options.</ac:placeholder></p><p local-id="87ca2ac3af88"></p></td></tr><tr ac:local-id="5c967110e6c7"><th ac:local-id="dd558c3900eb"><p local-id="7b1dfdb1934e"><strong>UDE Function</strong></p></th><td ac:local-id="b4f1ec46110f"><p local-id="fa5f2f4554a3"><ac:placeholder ac:local-id="240d47d4fbeb">Which UDE Functional area does this relate to? </ac:placeholder></p><p local-id="add0de18fa08"></p></td></tr><tr ac:local-id="f2000eb7769c"><th ac:local-id="c62b11859eb2"><p local-id="4f87427e3a19"><strong>Author</strong></p></th><td ac:local-id="4f3a3228af92"><p local-id="c39d725d0907"></p></td></tr><tr ac:local-id="2cc600799208"><th ac:local-id="e5faa51393eb"><p local-id="753e7e79f84d"><strong>Contributors</strong></p></th><td ac:local-id="8dd4767822e8"><p local-id="c8c4055cdb7f"></p><p local-id="b5a41e8b30b2"><em>[contributors macro removed in this copy — reports on the copy, not the original]</em></p><p local-id="aaaa6a278462"></p></td></tr><tr ac:local-id="02a7f3b43e88"><th ac:local-id="d6a2dcdb5371"><p local-id="401b4d0ab15b"><strong>Date updated</strong></p></th><td ac:local-id="54a6374cc03d"><p local-id="fb3c13f54000"></p><p local-id="5787d7ec13c2"><em>[lastmodifieddate macro removed in this copy — reports on the copy, not the original]</em></p><p local-id="09f1d17b6d7f"></p></td></tr></tbody></table>

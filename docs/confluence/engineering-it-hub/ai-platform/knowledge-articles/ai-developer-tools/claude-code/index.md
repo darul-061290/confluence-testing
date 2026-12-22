@@ -1,23 +1,6 @@
 # Claude Code
 
-**Original:** [https://analog.atlassian.net/wiki/spaces/CLOUDINFRA/pages/163152331/Claude+Code](index.md)
-
-<span id="source-system"></span><span id="confluence"></span>
-
-|  |  |
-| --- | --- |
-| Source system | Confluence |
-| Source page ID | 1496629360 |
-| Space | CLOUDINFRA |
-| Created | 2025-08-19T06:25:09.108-04:00 |
-| Created by | Conor Hayes |
-| Last updated | 2025-10-31T06:30:00.807-04:00 |
-| Last updated by | Unknown User (dsingh7) |
-| Version | 7 |
-| Placed under | AI |
-| Copied at | 2026-10-07T11:43:02 |
-
-*This page is a read-only copy. Edits belong on the original.*
+<details class="confluence-expand"><summary>Source metadata</summary><p><strong>Original:</strong> <a href="index.md">https://analog.atlassian.net/wiki/spaces/CLOUDINFRA/pages/163152331/Claude+Code</a></p><span id="source-system"></span><span id="confluence"></span><table><tbody><tr><th>Source system</th><td>Confluence</td></tr><tr><th>Source page ID</th><td>1496629360</td></tr><tr><th>Space</th><td>CLOUDINFRA</td></tr><tr><th>Created</th><td>2025-08-19T06:25:09.108-04:00</td></tr><tr><th>Created by</th><td>Conor Hayes</td></tr><tr><th>Last updated</th><td>2025-10-31T06:30:00.807-04:00</td></tr><tr><th>Last updated by</th><td>Unknown User (dsingh7)</td></tr><tr><th>Version</th><td>7</td></tr><tr><th>Placed under</th><td>AI</td></tr><tr><th>Copied at</th><td>2026-10-07T11:43:02</td></tr></tbody></table><p><em>This page is a read-only copy. Edits belong on the original.</em></p></details>
 
 [Claude Code](https://docs.anthropic.com/en/docs/claude-code/overview) is Anthropic’s agentic coding tool that lives in your terminal and helps you turn ideas into code faster than ever before.
 
@@ -30,7 +13,7 @@
 
 ### Requirements
 
-Before starting to use Claude Code please [request an API key for Portkey](../../../portkey/index.md), our AI gateway tool.
+Before starting to use Claude Code please [request an API key for Portkey](https://hub.analog.com/@/tools/portkey/), our AI gateway tool.
 
 ### Installation:
 

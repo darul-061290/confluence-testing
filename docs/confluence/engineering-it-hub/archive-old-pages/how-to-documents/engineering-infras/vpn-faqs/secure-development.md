@@ -1,24 +1,6 @@
 # Secure Development Cloud VPN
 
-**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109853551/Secure+Development+Cloud+VPN](secure-development.md)
-
-<span id="source-system"></span><span id="confluence"></span>
-
-|  |  |
-| --- | --- |
-| Source system | Confluence |
-| Source page ID | 109853551 |
-| Space | EEKMS |
-| Created | 2024-05-06T05:00:33.187Z |
-| Created by | Poornauday Gurijala |
-| Last updated | 2026-05-30T13:17:46.306Z |
-| Last updated by | Nivaldo Junior |
-| Version | 11 |
-| Placed under | Engineering |
-| Copied at | 2026-10-07T11:43:02 |
-| Labels | ude-tools, user, informational-article, vpn, engineering-infrastructure, eekms-kb-article |
-
-*This page is a read-only copy. Edits belong on the original.*
+<details class="confluence-expand"><summary>Source metadata</summary><p><strong>Original:</strong> <a href="secure-development.md">https://analog-ee.atlassian.net/spaces/EEKMS/pages/109853551/Secure+Development+Cloud+VPN</a></p><span id="source-system"></span><span id="confluence"></span><table><tbody><tr><th>Source system</th><td>Confluence</td></tr><tr><th>Source page ID</th><td>109853551</td></tr><tr><th>Space</th><td>EEKMS</td></tr><tr><th>Created</th><td>2024-05-06T05:00:33.187Z</td></tr><tr><th>Created by</th><td>Poornauday Gurijala</td></tr><tr><th>Last updated</th><td>2026-05-30T13:17:46.306Z</td></tr><tr><th>Last updated by</th><td>Nivaldo Junior</td></tr><tr><th>Version</th><td>11</td></tr><tr><th>Placed under</th><td>Engineering</td></tr><tr><th>Copied at</th><td>2026-10-07T11:43:02</td></tr><tr><th>Labels</th><td>ude-tools, user, informational-article, vpn, engineering-infrastructure, eekms-kb-article</td></tr></tbody></table><p><em>This page is a read-only copy. Edits belong on the original.</em></p></details>
 
 The SonicWall VPN service is scheduled to retire on November 30, 2025.
 
@@ -32,7 +14,7 @@ In order for us to be able to support the VPN client on PCs, you must be using a
 
 # VPN Access to Datacenters
 
-We have VPN servers at each centralized datacenter.  Having a VPN connection to these datacenters will enable users to use [ETX](../../../../engineering-infras/etx-faqs/etx-quick-start-gu.md) (A remote graphical tool, better than VNC) to connect to their VDI.
+We have VPN servers at each centralized datacenter.  Having a VPN connection to these datacenters will enable users to use [ETX](https://cad.analog.com/etx-quick-start-guide) (A remote graphical tool, better than VNC) to connect to their VDI.
 
 The VPN Client installers are available to download from the URL mentioned on the below table for respective datacenter.
 
@@ -78,36 +60,7 @@ Each datacenter will require a different configuration.  Based on the map and t
 
 <span id="north-america"></span><span id="emea"></span>
 
-|  |  |  |  |  |
-| --- | --- | --- | --- | --- |
-| **North America** | |  | **EMEA** | |
-| **Your Site** | **Datacenter** | **Your Site** | **Datacenter** |
-| Ottawa, Canada | Wilmington       [https://download.analog.com/entsectools/SDC\_VPN\_Client/Wilmington.zip](https://download.analog.com/entsectools/SDC_VPN_Client/Wilmington.zip "Wilmintington_installer_URL ") | Limerick, Ireland | Limerick  [https://download.analog.com/entsectools/SDC\_VPN\_Client/Limerick.zip](https://download.analog.com/entsectools/SDC_VPN_Client/Limerick.zip "Limerick_installer_vpn") |
-| Toronto, Canada | Cork, Ireland |
-| Chelmsford, MA | Newbury, UK |
-| Wilmington, MA | Glasgow, Scotland |
-| Boston, MA | Edinburgh, Scotland |
-| Norwood, MA | Valencia, Spain | Valencia  [https://download.analog.com/entsectools/SDC\_VPN\_Client/Valencia.zip](https://download.analog.com/entsectools/SDC_VPN_Client/Valencia.zip "Valencia_installer _vpn") |
-| Cairo, Egypt | Cairo  [https://download.analog.com/entsectools/SDC\_VPN\_Client/Cairo.zip](https://download.analog.com/entsectools/SDC_VPN_Client/Cairo.zip "https://download.analog.com/entsectools/SDC_VPN_Client/Cairo.zip") |
-| Greensboro, NC | Ashburn  <https://download.analog.com/entsectools/SDC_VPN_Client/Ashburn.zip> | Munich, Germany | Milan  [https://download.analog.com/entsectools/SDC\_VPN\_Client/Milan.zip](https://download.analog.com/entsectools/SDC_VPN_Client/Milan.zip "Milan_vpn_installer") |
-| Raleigh, NC | Istanbul, Turkey |
-| Cary, NC |
-| Milan, Italy |
-| Somerset, NJ | Bangalore, India | Bangalore  [https://download.analog.com/entsectools/SDC\_VPN\_Client/Bangalore.zip](https://download.analog.com/entsectools/SDC_VPN_Client/Bangalore.zip "Banaglore_installer_vpn") |
-| Longmont, CO | Colorado  [https://download.analog.com/entsectools/SDC\_VPN\_Client/Colorado.zip](https://download.analog.com/entsectools/SDC_VPN_Client/Colorado.zip "Colorado_installer_url") | **APAC** | |
-| Colorado Springs, CO | Cavite, Philippines | Cavite [https://download.analog.com/entsectools/SDC\_VPN\_Client/Cavite.zip](https://download.analog.com/entsectools/SDC_VPN_Client/Cavite.zip "Cavite_vpn_installer") |
-| Albuquerque, NM | Singapore, Asia |
-| Dallas, TX | Melbourne, Australia |
-| Salt Lake City, UT | San Jose   [https://download.analog.com/entsectools/SDC\_VPN\_Client/SanJose.zip](https://download.analog.com/entsectools/SDC_VPN_Client/SanJose.zip "San_Jose_installer_url") | Beijing, China | Beijing  [https://download.analog.com/entsectools/SDC\_VPN\_Client/Beijing.zip](https://download.analog.com/entsectools/SDC_VPN_Client/Beijing.zip "Beijing") |
-| Portland, OR | Shanghai, China |
-| Grass Valley, CA | Hangzhou, China |
-| Santa Rosa, CA |
-| Union City, CA |
-| Milpitas, CA |
-| San Jose, CA |
-| Santa Barbara, CA |
-| Phoenix, AZ |
-| San Diego, CA |
+<table class="wrapped"><tbody><tr><td colspan="2" style="text-align: center;"><strong> North America </strong> <strong> </strong></td><td rowspan="28"><strong> <br/></strong><strong> </strong></td><td colspan="2" style="text-align: center;"><strong> EMEA </strong> <strong> </strong></td></tr><tr><td><strong> Your Site </strong></td><td><strong> Datacenter </strong></td><td><strong> Your Site </strong></td><td><strong> Datacenter </strong></td></tr><tr><td><p><span> Ottawa, Canada </span></p></td><td rowspan="7"><p>Wilmington</p><span> </span> <span> </span> <span> </span><p> <a href="https://download.analog.com/entsectools/SDC_VPN_Client/Wilmington.zip" title="Wilmintington_installer_URL ">https://download.analog.com/entsectools/SDC_VPN_Client/Wilmington.zip</a> </p><span> </span> <span> </span> <span> </span></td><td><p>Limerick, Ireland</p></td><td rowspan="5"><p>Limerick</p><p> <a href="https://download.analog.com/entsectools/SDC_VPN_Client/Limerick.zip" title="Limerick_installer_vpn">https://download.analog.com/entsectools/SDC_VPN_Client/Limerick.zip</a> </p></td></tr><tr><td><span> Toronto, Canada </span></td><td>Cork, Ireland</td></tr><tr><td><span> Chelmsford, MA </span></td><td>Newbury, UK</td></tr><tr><td>Wilmington, MA</td><td>Glasgow, Scotland</td></tr><tr><td>Boston, MA</td><td>Edinburgh, Scotland</td></tr><tr><td rowspan="2">Norwood, MA</td><td>Valencia, Spain</td><td><p>Valencia</p><p> <a href="https://download.analog.com/entsectools/SDC_VPN_Client/Valencia.zip" title="Valencia_installer _vpn">https://download.analog.com/entsectools/SDC_VPN_Client/Valencia.zip</a> </p></td></tr><tr><td>Cairo, Egypt</td><td><p>Cairo</p><p> <a href="https://download.analog.com/entsectools/SDC_VPN_Client/Cairo.zip" title="https://download.analog.com/entsectools/SDC_VPN_Client/Cairo.zip">https://download.analog.com/entsectools/SDC_VPN_Client/Cairo.zip</a> </p></td></tr><tr><td>Greensboro, NC</td><td rowspan="5"><p>Ashburn</p><p> <a href="https://download.analog.com/entsectools/SDC_VPN_Client/Ashburn.zip">https://download.analog.com/entsectools/SDC_VPN_Client/Ashburn.zip</a> </p></td><td><p>Munich, Germany</p></td><td rowspan="4"><p>Milan</p><p> <a href="https://download.analog.com/entsectools/SDC_VPN_Client/Milan.zip" title="Milan_vpn_installer">https://download.analog.com/entsectools/SDC_VPN_Client/Milan.zip</a> </p></td></tr><tr><td>Raleigh, NC</td><td rowspan="2">Istanbul, Turkey</td></tr><tr><td rowspan="2"><span> Cary, NC </span></td></tr><tr><td>Milan, Italy</td></tr><tr><td><span> Somerset, NJ </span></td><td>Bangalore, India</td><td><p>Bangalore</p><p> <a href="https://download.analog.com/entsectools/SDC_VPN_Client/Bangalore.zip" title="Banaglore_installer_vpn">https://download.analog.com/entsectools/SDC_VPN_Client/Bangalore.zip</a> </p></td></tr><tr><td>Longmont, CO</td><td rowspan="4"><p>Colorado</p><p> <a href="https://download.analog.com/entsectools/SDC_VPN_Client/Colorado.zip" title="Colorado_installer_url">https://download.analog.com/entsectools/SDC_VPN_Client/Colorado.zip</a> </p></td><td colspan="2"><p style="text-align: center;"><strong> APAC </strong></p></td></tr><tr><td>Colorado Springs, CO</td><td>Cavite, Philippines</td><td rowspan="3">Cavite<p> <a href="https://download.analog.com/entsectools/SDC_VPN_Client/Cavite.zip" title="Cavite_vpn_installer">https://download.analog.com/entsectools/SDC_VPN_Client/Cavite.zip</a> </p></td></tr><tr><td>Albuquerque, NM</td><td>Singapore, Asia</td></tr><tr><td>Dallas, TX</td><td>Melbourne, Australia</td></tr><tr><td><p>Salt Lake City, UT</p></td><td rowspan="10"><p><span> San Jose </span></p><span> </span><p> <a href="https://download.analog.com/entsectools/SDC_VPN_Client/SanJose.zip" title="San_Jose_installer_url">https://download.analog.com/entsectools/SDC_VPN_Client/SanJose.zip</a> </p><span> </span> <span> </span> <span> </span> <span> </span> <span> </span> <span> </span></td><td><p><span> Beijing, China </span></p></td><td rowspan="10"><span> Beijing </span><p> <a href="https://download.analog.com/entsectools/SDC_VPN_Client/Beijing.zip" title="Beijing">https://download.analog.com/entsectools/SDC_VPN_Client/Beijing.zip</a> </p><span> </span><span> </span></td></tr><tr><td><p>Portland, OR</p></td><td><p><span> Shanghai, China </span></p></td></tr><tr><td><span> Grass Valley, CA </span></td><td rowspan="8"><span> Hangzhou, China </span></td></tr><tr><td><p><span> Santa Rosa, CA </span></p></td></tr><tr><td><span> Union City, CA </span></td></tr><tr><td><span> Milpitas, CA </span></td></tr><tr><td><span> San Jose, CA </span></td></tr><tr><td><span> Santa Barbara, CA </span></td></tr><tr><td><span> Phoenix, AZ </span></td></tr><tr><td><span> San Diego, CA </span></td></tr></tbody></table>
 
 If you have trouble accessing the ftp site from Chrome or Edge, the following may help.   You may need to enable this option in Chrome or Edge. Please follow the below steps.
 
@@ -204,36 +157,10 @@ In the password field, enter your Windows password, follow by a comma, then ente
     - The following table defines which addresses correlate to which site
       - <span id="ip-address"></span><span id="site"></span>
 
-        |  |  |
-        | --- | --- |
-        | **IP Address** | **Site** |
-        | 10.66.x.y | Wilmington |
-        | 10.65.x.y | Ashburn VA |
-        | 10.94.x.y | Colorado Springs |
-        | 10.84.x.y | Santa Clara Square |
-        | 10.99.x.y | Beijing |
-        | 10.116.x.y | Cavite |
-        | 10.121.x.y | Bangalore |
-        | 10.132.x.y | Limerick |
-        | 10.43.x.y | Valencia |
-        | 10.104.x.y | Milan |
-        | 10.123.x.y | Cairo |
+        <table class="wrapped"><tbody><tr><td><strong> IP Address </strong></td><td><strong> Site </strong></td></tr><tr><td>10.66.x.y</td><td>Wilmington</td></tr><tr><td>10.65.x.y</td><td>Ashburn VA</td></tr><tr><td>10.94.x.y</td><td>Colorado Springs</td></tr><tr><td>10.84.x.y</td><td>Santa Clara Square</td></tr><tr><td>10.99.x.y</td><td>Beijing</td></tr><tr><td>10.116.x.y</td><td>Cavite</td></tr><tr><td>10.121.x.y</td><td>Bangalore</td></tr><tr><td>10.132.x.y</td><td>Limerick</td></tr><tr><td>10.43.x.y</td><td>Valencia</td></tr><tr><td>10.104.x.y</td><td>Milan</td></tr><tr><td>10.123.x.y</td><td>Cairo</td></tr></tbody></table>
     - If your IP matches a site that you are not expecting, then you may be able to use the following information to force your VPN to connect to your intended site<span id="site"></span><span id="local-vpn-server"></span>
 
-      |  |  |
-      | --- | --- |
-      | **Site** | **Local VPN Server** |
-      | WIlmington | [wilm.sdcr.analog.com](http://wilm.sdcr.analog.com) |
-      | Ashburn VA | [ashb.sdcr.analog.com](http://ashb.sdcr.analog.com) |
-      | Colorado Springs | [colo.sdcr.analog.com](http://colo.sdcr.analog.com) |
-      | Santa Clara Square | [scsq.sdcr.analog.com](http://scsq.sdcr.analog.com) |
-      | Beijing | [beij.sdcr.analog.com](http://beij.sdcr.analog.com) |
-      | Cavite | [adgt.sdcr.analog.com](http://adgt.sdcr.analog.com) |
-      | Bangalore | [bang.sdcr.analog.com](http://bang.sdcr.analog.com) |
-      | Limerick | [limk.sdcr.analog.com](http://limk.sdcr.analog.com) |
-      | Valencia | [val.sdcr.analog.com](http://val.sdcr.analog.com) |
-      | Milan | [mln.sdcr.analog.com](http://mln.sdcr.analog.com) |
-      | Cairo | [cai.sdcr.analog.com](http://cai.sdcr.analog.com) |
+      <table class="wrapped"><tbody><tr><td><strong> Site </strong></td><td><strong> Local VPN Server </strong></td></tr><tr><td>WIlmington</td><td><a href="http://wilm.sdcr.analog.com">wilm.sdcr.analog.com</a></td></tr><tr><td>Ashburn VA</td><td><a href="http://ashb.sdcr.analog.com">ashb.sdcr.analog.com</a></td></tr><tr><td>Colorado Springs</td><td><a href="http://colo.sdcr.analog.com">colo.sdcr.analog.com</a></td></tr><tr><td>Santa Clara Square</td><td><a href="http://scsq.sdcr.analog.com">scsq.sdcr.analog.com</a></td></tr><tr><td>Beijing</td><td><a href="http://beij.sdcr.analog.com">beij.sdcr.analog.com</a></td></tr><tr><td>Cavite</td><td><a href="http://adgt.sdcr.analog.com">adgt.sdcr.analog.com</a></td></tr><tr><td>Bangalore</td><td><a href="http://bang.sdcr.analog.com">bang.sdcr.analog.com</a></td></tr><tr><td>Limerick</td><td><a href="http://limk.sdcr.analog.com">limk.sdcr.analog.com</a></td></tr><tr><td>Valencia</td><td><a href="http://val.sdcr.analog.com">val.sdcr.analog.com</a></td></tr><tr><td>Milan</td><td><a href="http://mln.sdcr.analog.com">mln.sdcr.analog.com</a></td></tr><tr><td>Cairo</td><td><a href="http://cai.sdcr.analog.com">cai.sdcr.analog.com</a></td></tr></tbody></table>
     - If you are connected to the VPN, disconnect first.
     - Open your SDC Remote Access VPN client and choose Properties![](../../../../../assets/109853551/edit_config.png)
     - In the next window, enter the Local VPN Server for the site you want to connect to![](../../../../../assets/109853551/sdc_vpn_config.png)
@@ -246,12 +173,4 @@ In the password field, enter your Windows password, follow by a comma, then ente
 
 <span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1421126"></span>
 
-|  |  |
-| --- | --- |
-| Audience | Who is this article intended for? Select from System Admin, User, or Support Agent. |
-| Document Type | What type of document is this?  Select from How-to article, Troubleshooting article, Informational Article, or FAQ. |
-| Related tool or process | Which tool or process is this article related to? Select from the list of options. |
-| UDE Function | Which UDE functional area does this relate to? |
-| Author |  |
-| Contributors | *[contributors macro removed in this copy — reports on the copy, not the original]* |
-| Date updated | *[lastmodifieddate macro removed in this copy — reports on the copy, not the original]* On this pageRelated articles OPTIONAL: Use this section to list articles that are related to the current article based on the labels you select. Click on the Content by Label macro below to edit it. Update the Label field by typing in the label of your interest. To refine the search results, select Add a filter > Label to add additional labels.    *[contentbylabel macro removed in this copy — resolves against the new space]* |
+<table class="relative-table wrapped" style="width: 96.0936%;"><colgroup><col style="width: 26.3459%;"/><col style="width: 73.7038%;"/></colgroup><tbody><tr><th>Audience</th><td><div class="content-wrapper"><p><ac:placeholder>Who is this article intended for? Select from System Admin, User, or Support Agent.</ac:placeholder></p><p></p></div></td></tr><tr><th>Document Type</th><td><div class="content-wrapper"><p><ac:placeholder>What type of document is this?  Select from How-to article, Troubleshooting article, Informational Article, or FAQ.</ac:placeholder></p><p></p></div></td></tr><tr><th colspan="1">Related tool or process</th><td colspan="1"><div class="content-wrapper"><p><ac:placeholder>Which tool or process is this article related to? Select from the list of options. </ac:placeholder></p><p></p></div></td></tr><tr><th colspan="1">UDE Function</th><td colspan="1"><div class="content-wrapper"><p><ac:placeholder>Which UDE functional area does this relate to? </ac:placeholder></p><p></p></div></td></tr><tr><th>Author</th><td><div class="content-wrapper"><p></p></div></td></tr><tr><th colspan="1">Contributors</th><td colspan="1"><div class="content-wrapper"><p></p><p><em>[contributors macro removed in this copy — reports on the copy, not the original]</em></p><p></p></div></td></tr><tr><th>Date updated</th><td><div class="content-wrapper"><p></p><p><em>[lastmodifieddate macro removed in this copy — reports on the copy, not the original]</em></p><h3>On this page</h3><h3></h3><h3>Related articles</h3><p><ac:placeholder>OPTIONAL: Use this section to list articles that are related to the current article based on the labels you select. Click on the Content by Label macro below to edit it. Update the Label field by typing in the label of your interest. To refine the search results, select Add a filter &gt; Label to add additional labels.</ac:placeholder></p><p></p><p><em>[contentbylabel macro removed in this copy — resolves against the new space]</em></p><p></p><p></p></div></td></tr></tbody></table>

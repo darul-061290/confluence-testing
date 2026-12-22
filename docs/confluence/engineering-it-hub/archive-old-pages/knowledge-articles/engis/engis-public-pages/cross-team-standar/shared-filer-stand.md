@@ -1,23 +1,6 @@
 # Shared Filer standards
 
-**Original:** [https://analog.atlassian.net/wiki/spaces/ENGIS/pages/337020443/Shared+Filer+standards](shared-filer-stand.md)
-
-<span id="source-system"></span><span id="confluence"></span>
-
-|  |  |
-| --- | --- |
-| Source system | Confluence |
-| Source page ID | 834802050 |
-| Space | ENGIS |
-| Created | 2023-08-08T10:23:47.119-04:00 |
-| Created by | Unknown User (mbauldry) |
-| Last updated | 2023-08-08T11:53:10.172-04:00 |
-| Last updated by | Unknown User (mbauldry) |
-| Version | 8 |
-| Placed under | Engineering |
-| Copied at | 2026-10-07T11:43:02 |
-
-*This page is a read-only copy. Edits belong on the original.*
+<details class="confluence-expand"><summary>Source metadata</summary><p><strong>Original:</strong> <a href="shared-filer-stand.md">https://analog.atlassian.net/wiki/spaces/ENGIS/pages/337020443/Shared+Filer+standards</a></p><span id="source-system"></span><span id="confluence"></span><table><tbody><tr><th>Source system</th><td>Confluence</td></tr><tr><th>Source page ID</th><td>834802050</td></tr><tr><th>Space</th><td>ENGIS</td></tr><tr><th>Created</th><td>2023-08-08T10:23:47.119-04:00</td></tr><tr><th>Created by</th><td>Unknown User (mbauldry)</td></tr><tr><th>Last updated</th><td>2023-08-08T11:53:10.172-04:00</td></tr><tr><th>Last updated by</th><td>Unknown User (mbauldry)</td></tr><tr><th>Version</th><td>8</td></tr><tr><th>Placed under</th><td>Engineering</td></tr><tr><th>Copied at</th><td>2026-10-07T11:43:02</td></tr></tbody></table><p><em>This page is a read-only copy. Edits belong on the original.</em></p></details>
 
 Standard conventions for managing NetApp storage
 
@@ -25,41 +8,16 @@ Standard conventions for managing NetApp storage
 
 <span id="catagory"></span><span id="standard"></span><span id="example"></span>
 
-| Catagory | Standard | example |
-| --- | --- | --- |
-| Cluster name | <site prefix>ntapclst for primary  <site prefix>buntapclst for backup | csntapclst  ashbuntapclst |
-| Node name | <site prefix>ntap<number of ha pair><member of pair> | ashntap1a  ashbuntap2b |
-| Service processor | <nodename>-sp | ashntap1a-sp  ashbuntap1a-sp |
-| Cluster switch | <site prefix>ntap-sw<number> | ashntap-sw1 |
-| Vserver name | <site prefix>ntap-<protocol> | adsntap-nas (adsntap)  ashntap-san |
-| lif name | <protocol/role><node identifier>  (nfs DNS entry - <site prefix>ntap) (cifs DNS - cifs)  (san DNS entry - <site prefix>ntap-san) - This is for ISCSI  management - mgmt<node> or cluster\_mgmt | san1a  nfs2b cifs3a  mgmt3b cluster\_mgmt |
-| aggregate name | <type of disk><node identifier>-<disk size>  root<node identifier> | sata5b\_4tb\_1  ssd2a-1tb  root1a |
-| volume name | <site identifier>\_<purpose>  NOTE: we're not renaming legacy volumes | sv\_adv1  limk\_home |
-| destination volume | <same as orig>  if orig doesn't follow the standard - <source site prefix>\_<orig> | sv\_adv1 → sv\_adv1  sean → wilm\_sean |
+<table class="relative-table wrapped" style="width: 34.9172%;"><colgroup><col style="width: 20.8678%;"/><col style="width: 53.719%;"/><col style="width: 25.4132%;"/></colgroup><tbody><tr><th>Catagory</th><th><p>Standard</p></th><th colspan="1">example</th></tr><tr><td>Cluster name</td><td><p>&lt;site prefix&gt;ntapclst for primary</p><p>&lt;site prefix&gt;buntapclst for backup</p></td><td colspan="1"><p>csntapclst</p><p>ashbuntapclst</p></td></tr><tr><td colspan="1">Node name</td><td colspan="1">&lt;site prefix&gt;ntap&lt;number of ha pair&gt;&lt;member of pair&gt;</td><td colspan="1"><p>ashntap1a</p><p>ashbuntap2b</p></td></tr><tr><td colspan="1">Service processor</td><td colspan="1">&lt;nodename&gt;-sp</td><td colspan="1"><p>ashntap1a-sp</p><p>ashbuntap1a-sp</p></td></tr><tr><td colspan="1">Cluster switch</td><td colspan="1">&lt;site prefix&gt;ntap-sw&lt;number&gt;</td><td colspan="1">ashntap-sw1</td></tr><tr><td>Vserver name</td><td>&lt;site prefix&gt;ntap-&lt;protocol&gt; </td><td colspan="1"><p>adsntap-nas (adsntap)</p><p>ashntap-san</p></td></tr><tr><td>lif name</td><td><p>&lt;protocol/role&gt;&lt;node identifier&gt;</p><p>(nfs DNS entry - &lt;site prefix&gt;ntap)<br/><span style="letter-spacing: 0.0px;">(cifs DNS - cifs) <br/>(san DNS entry - &lt;site prefix&gt;ntap-san) - This is for ISCSI<br/></span></p><p><span style="letter-spacing: 0.0px;">management - mgmt&lt;node&gt; or cluster_mgmt</span></p></td><td colspan="1"><p>san1a</p><p>nfs2b<br/>cifs3a</p><p>mgmt3b<br/><span style="letter-spacing: 0.0px;">cluster_mgmt</span></p></td></tr><tr><td>aggregate name</td><td><p>&lt;type of disk&gt;&lt;node identifier&gt;-&lt;disk size&gt;</p><p>root&lt;node identifier&gt;</p></td><td colspan="1"><p>sata5b_4tb_1</p><p>ssd2a-1tb</p><p>root1a</p></td></tr><tr><td>volume name</td><td><p>&lt;site identifier&gt;_&lt;purpose&gt;</p><p>NOTE: we're not renaming legacy volumes</p></td><td colspan="1"><p>sv_adv1</p><p>limk_home</p></td></tr><tr><td colspan="1">destination volume</td><td colspan="1"><p>&lt;same as orig&gt;</p><p>if orig doesn't follow the standard - &lt;source site prefix&gt;_&lt;orig&gt;</p></td><td colspan="1"><p>sv_adv1 → sv_adv1</p><p>sean → wilm_sean</p></td></tr></tbody></table>
 
 ## Snapshot standards - these are basics, and more can be used
 
 <span id="catagory"></span><span id="snapshots"></span><span id="labels"></span>
 
-| Catagory | snapshots | labels |
-| --- | --- | --- |
-| default | 14 daily, 24 hourly | daily |
-| vm | 7 daily, 8 hourly during the day |  |
-| nobackup/scratch | 2 daily |  |
-| backup (on backup filers) | 60 daily | daily |
+<table class="relative-table wrapped" style="width: 17.0543%;"><colgroup><col style="width: 24.9734%;"/><col style="width: 42.6064%;"/><col style="width: 32.386%;"/></colgroup><tbody><tr><th>Catagory</th><th>snapshots</th><th colspan="1">labels</th></tr><tr><td>default</td><td>14 daily, 24 hourly</td><td colspan="1">daily</td></tr><tr><td>vm</td><td>7 daily, 8 hourly during the day</td><td colspan="1"><br/></td></tr><tr><td>nobackup/scratch</td><td>2 daily</td><td colspan="1"><br/></td></tr><tr><td colspan="1">backup (on backup filers)</td><td colspan="1">60 daily</td><td colspan="1">daily</td></tr></tbody></table>
 
 ## Configurations
 
 <span id="category"></span><span id="standard"></span>
 
-| Category | Standard |  |
-| --- | --- | --- |
-| broadcast domain | <subnet>/<subnet mask> | 10.84.160.0/23  10.66.13.0/22 |
-| ipspace | leave at default |  |
-| port groups | combine minimum 2 x 10gb interfaces into single port group, and use VLAN tagging to separate traffic type. This can be expanded to as many ports as available on a node |  |
-| junction path | /<volume name> |  |
-| export policy | named for the purpose/security zone, use dns entries for the individual clients - exceptions for clients that might need access while dns is down |  |
-| storage efficiency | thin provisioned, deduplicated - ON SSD only compressed and compacted |  |
-| snapmirror | use MirrorAndVault for backups, and MirrorLatest for software distribution |  |
-| Group expiration | nfs modify -vserver ashbuntap-nas -access true -cached-cred-positive-ttl 60000 -cached-cred-negative-ttl 60000  vserver services name-service cache group-membership settings  modify -vserver ashbuntap-nas  -grplist-ttl 2m |  |
-| OS Standard | Keep your filer patched quarterly to the latest under the minor version. |  |
+<table class="wrapped"><colgroup><col/><col/><col/></colgroup><tbody><tr><th>Category</th><th>Standard</th><th><br/></th></tr><tr><td>broadcast domain</td><td>&lt;subnet&gt;/&lt;subnet mask&gt;</td><td><p>10.84.160.0/23</p><p>10.66.13.0/22</p></td></tr><tr><td>ipspace</td><td>leave at default</td><td><br/></td></tr><tr><td colspan="1">port groups</td><td colspan="1">combine minimum 2 x 10gb interfaces into single port group, and use VLAN tagging to separate traffic type. This can be expanded to as many ports as available on a node</td><td colspan="1"><br/></td></tr><tr><td colspan="1">junction path</td><td colspan="1">/&lt;volume name&gt;</td><td colspan="1"><br/></td></tr><tr><td colspan="1">export policy</td><td colspan="1">named for the purpose/security zone, use dns entries for the individual clients - exceptions for clients that might need access while dns is down</td><td colspan="1"><br/></td></tr><tr><td colspan="1">storage efficiency</td><td colspan="1">thin provisioned, deduplicated - ON SSD only compressed and compacted</td><td colspan="1"><br/></td></tr><tr><td colspan="1">snapmirror</td><td colspan="1">use MirrorAndVault for backups, and MirrorLatest for software distribution</td><td colspan="1"><br/></td></tr><tr><td colspan="1"><p>Group expiration</p></td><td colspan="1"><p>nfs modify -vserver ashbuntap-nas -access true -cached-cred-positive-ttl 60000 -cached-cred-negative-ttl 60000</p><p>vserver services name-service cache group-membership settings  modify -vserver ashbuntap-nas  -grplist-ttl 2m</p></td><td colspan="1"><br/></td></tr><tr><td colspan="1">OS Standard</td><td colspan="1">Keep your filer patched quarterly to the latest under the minor version.</td><td colspan="1"><br/></td></tr></tbody></table>

@@ -1,23 +1,6 @@
 # Workaround for Print Screen Key Not Working in ETX Linux VDI Sessions
 
-**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/471629925/Workaround+for+Print+Screen+Key+Not+Working+in+ETX+Linux+VDI+Sessions](workaround-for-pri.md)
-
-<span id="source-system"></span><span id="confluence"></span>
-
-|  |  |
-| --- | --- |
-| Source system | Confluence |
-| Source page ID | 471629925 |
-| Space | EEKMS |
-| Created | 2026-09-07T16:40:24.011Z |
-| Created by | Nandha Kannan |
-| Last updated | 2026-09-07T16:57:42.942Z |
-| Last updated by | Nandha Kannan |
-| Version | 4 |
-| Placed under | Engineering |
-| Copied at | 2026-10-07T11:43:02 |
-
-*This page is a read-only copy. Edits belong on the original.*
+<details class="confluence-expand"><summary>Source metadata</summary><p><strong>Original:</strong> <a href="workaround-for-pri.md">https://analog-ee.atlassian.net/spaces/EEKMS/pages/471629925/Workaround+for+Print+Screen+Key+Not+Working+in+ETX+Linux+VDI+Sessions</a></p><span id="source-system"></span><span id="confluence"></span><table><tbody><tr><th>Source system</th><td>Confluence</td></tr><tr><th>Source page ID</th><td>471629925</td></tr><tr><th>Space</th><td>EEKMS</td></tr><tr><th>Created</th><td>2026-09-07T16:40:24.011Z</td></tr><tr><th>Created by</th><td>Nandha Kannan</td></tr><tr><th>Last updated</th><td>2026-09-07T16:57:42.942Z</td></tr><tr><th>Last updated by</th><td>Nandha Kannan</td></tr><tr><th>Version</th><td>4</td></tr><tr><th>Placed under</th><td>Engineering</td></tr><tr><th>Copied at</th><td>2026-10-07T11:43:02</td></tr></tbody></table><p><em>This page is a read-only copy. Edits belong on the original.</em></p></details>
 
 **Issue / Summary:**  
 If `Print Screen` or `Win + Print Screen` does not work inside an Exceed TurboX (ETX) Linux VDI session, the most reliable workaround is to assign a new keyboard shortcut to KDE Spectacle using a key combination that is not intercepted by the local Windows machine.
@@ -65,11 +48,7 @@ Create a custom shortcut for Spectacle, such as `Ctrl + Shift + P`, and use that
 
 <span id="linux-kde-term"></span><span id="physical-windows-keyboard-key"></span><span id="notes"></span>
 
-| Linux/KDE term | Physical Windows keyboard key | Notes |
-| --- | --- | --- |
-| `Meta` | `⊞ Windows` key | Often intercepted by the local Windows operating system. Avoid using it in ETX shortcuts. |
-| `Print` | `PrtScn` | Often captured locally by Windows screenshot or snipping functions. |
-| `Ctrl + Shift + P` | `Ctrl + Shift + P` | Recommended conflict-free alternative for launching Spectacle. |
+<table data-layout="default" data-table-width="760"><tbody><tr><th><p>Linux/KDE term</p></th><th><p>Physical Windows keyboard key</p></th><th><p>Notes</p></th></tr><tr><td><p><code>Meta</code></p></td><td><p><code>⊞ Windows</code> key</p></td><td><p>Often intercepted by the local Windows operating system. Avoid using it in ETX shortcuts.</p></td></tr><tr><td><p><code>Print</code></p></td><td><p><code>PrtScn</code></p></td><td><p>Often captured locally by Windows screenshot or snipping functions.</p></td></tr><tr><td><p><code>Ctrl + Shift + P</code></p></td><td><p><code>Ctrl + Shift + P</code></p></td><td><p>Recommended conflict-free alternative for launching Spectacle.</p></td></tr></tbody></table>
 
 # Additional notes
 
@@ -79,4 +58,4 @@ Create a custom shortcut for Spectacle, such as `Ctrl + Shift + P`, and use that
 
 # Image Reference
 
-*[attachment not copied: Screenshot 2026-09-07 214245.png]* [open the file](../../../assets/471629925/Screenshot%202026-09-07%20214245.png)
+![Screenshot 2026-09-07 214245.png](../../../assets/471629925/Screenshot%202026-09-07%20214245.png)

@@ -1,29 +1,12 @@
 # CentOS7 Testing Information
 
-**Original:** [https://analog.atlassian.net/wiki/spaces/ENGIS/pages/337019502/CentOS7+Testing+Information](centos7-testing-in.md)
-
-<span id="source-system"></span><span id="confluence"></span>
-
-|  |  |
-| --- | --- |
-| Source system | Confluence |
-| Source page ID | 121173212 |
-| Space | ENGIS |
-| Created | 2020-01-14T13:14:34.036-05:00 |
-| Created by | Unknown User (jdunn) |
-| Last updated | 2020-02-05T15:50:02.456-05:00 |
-| Last updated by | Naveen Lokam |
-| Version | 8 |
-| Placed under | Engineering |
-| Copied at | 2026-10-07T11:43:02 |
-
-*This page is a read-only copy. Edits belong on the original.*
+<details class="confluence-expand"><summary>Source metadata</summary><p><strong>Original:</strong> <a href="centos7-testing-in.md">https://analog.atlassian.net/wiki/spaces/ENGIS/pages/337019502/CentOS7+Testing+Information</a></p><span id="source-system"></span><span id="confluence"></span><table><tbody><tr><th>Source system</th><td>Confluence</td></tr><tr><th>Source page ID</th><td>121173212</td></tr><tr><th>Space</th><td>ENGIS</td></tr><tr><th>Created</th><td>2020-01-14T13:14:34.036-05:00</td></tr><tr><th>Created by</th><td>Unknown User (jdunn)</td></tr><tr><th>Last updated</th><td>2020-02-05T15:50:02.456-05:00</td></tr><tr><th>Last updated by</th><td>Naveen Lokam</td></tr><tr><th>Version</th><td>8</td></tr><tr><th>Placed under</th><td>Engineering</td></tr><tr><th>Copied at</th><td>2026-10-07T11:43:02</td></tr></tbody></table><p><em>This page is a read-only copy. Edits belong on the original.</em></p></details>
 
 *(See also main**[CentOS7 Workstation Upgrade](index.md) page)*
 
 ## Testing Resources
 
-Anyone in EE wanting to test CentOS7 should log into [https://etxqa.adsdesign.analog.com/et](../../../../troubleshooting/etx/index.md)x and choose the appropriate profile for their site.  The appropriate profiles would be:
+Anyone in EE wanting to test CentOS7 should log into [https://etxqa.adsdesign.analog.com/et](https://etxqa.adsdesign.analog.com/etx/)x and choose the appropriate profile for their site.  The appropriate profiles would be:
 
 - CentOS7 Wilmington Guests
 - CentOS7 Greensboro Guests
@@ -42,7 +25,7 @@ Installing/building applications can be done on caddevc7.adsdesign.analog.com, j
 
 If appropriate, guest CentOS7 workstations may also be logged into with "ssh" or with VNC.  Guest CentOS7 workstations at various may have names following similar patterns to:  wilmc7guest2.adsdesign .
 
-**RHEL7 -**If you think your application is having an issue due to the OS, and would like to try it on a RHEL7 workstation, we have setup RHEL7 workstation accessible through ETX similar to the CentOS7 machines.  Log into [https://etxqa.adsdesign.analog.com/et](../../../../troubleshooting/etx/index.md)x and look for the following profiles:
+**RHEL7 -**If you think your application is having an issue due to the OS, and would like to try it on a RHEL7 workstation, we have setup RHEL7 workstation accessible through ETX similar to the CentOS7 machines.  Log into [https://etxqa.adsdesign.analog.com/et](https://etxqa.adsdesign.analog.com/etx/)x and look for the following profiles:
 
 ***(Please do not start your testing here, only use this to debug applications issues on CentOS7)***
 

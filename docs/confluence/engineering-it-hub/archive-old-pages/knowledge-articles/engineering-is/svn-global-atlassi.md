@@ -1,37 +1,23 @@
 # [svn] Global - Atlassian Tools and DevOps Tools Support
 
-**Original:** <https://analogdevicesprod.service-now.com/kb_view.do?sysparm_article=KB0011580>
-
-<span id="source-system"></span><span id="servicenow"></span>
-
-|  |  |
-| --- | --- |
-| Source system | ServiceNow |
-| KB number | KB0011580 |
-| Sys ID | 438d51d293b2f690f669377efaba10af |
-| Knowledge base | Analog IT Knowledge |
-| ServiceNow category | Engineering IS |
-| Service | DevOps Tools & Platform |
-| Service offering | Other - DevOps Tools & Platform |
-| Workflow state | Published |
-| Published | 2026-02-12T00:00:00 |
-| Valid to | 2027-02-03T00:00:00 |
-| Author | Rachel Clayton |
-| Views / uses | 102.0 / 4435.0 |
-| Placed under | Engineering |
-| Copied at | 2026-10-07T11:43:02 |
-| Labels | Analog IT Knowledge, Engineering IS, DevOps Tools & Platform, Other - DevOps Tools & Platform, Published |
-
-*This page is a read-only copy. Edits belong on the original.*
+<details class="confluence-expand"><summary>Source metadata</summary><p><strong>Original:</strong> <a href="https://analogdevicesprod.service-now.com/kb_view.do?sysparm_article=KB0011580">https://analogdevicesprod.service-now.com/kb_view.do?sysparm_article=KB0011580</a></p><span id="source-system"></span><span id="servicenow"></span><table><tbody><tr><th>Source system</th><td>ServiceNow</td></tr><tr><th>KB number</th><td>KB0011580</td></tr><tr><th>Sys ID</th><td>438d51d293b2f690f669377efaba10af</td></tr><tr><th>Knowledge base</th><td>Analog IT Knowledge</td></tr><tr><th>ServiceNow category</th><td>Engineering IS</td></tr><tr><th>Service</th><td>DevOps Tools &amp; Platform</td></tr><tr><th>Service offering</th><td>Other - DevOps Tools &amp; Platform</td></tr><tr><th>Workflow state</th><td>Published</td></tr><tr><th>Published</th><td>2026-02-12T00:00:00</td></tr><tr><th>Valid to</th><td>2027-02-03T00:00:00</td></tr><tr><th>Author</th><td>Rachel Clayton</td></tr><tr><th>Views / uses</th><td>102.0 / 4435.0</td></tr><tr><th>Placed under</th><td>Engineering</td></tr><tr><th>Copied at</th><td>2026-10-07T11:43:02</td></tr><tr><th>Labels</th><td>Analog IT Knowledge, Engineering IS, DevOps Tools &amp; Platform, Other - DevOps Tools &amp; Platform, Published</td></tr></tbody></table><p><em>This page is a read-only copy. Edits belong on the original.</em></p></details>
 
 **Global - Atlassian Tools and DevOps Tools Support**
 
 <span id="escalation"></span><span id="categorization"></span>
 
-| **Escalation** | | **Categorization** | |
-| --- | --- | --- | --- |
-| **L1** | IT Service Desk | **Service** | DevOps Tools & Platform |
-| **L2** | EEhelp - follow instructions below | **Service Offerings** | Artifactory  BitBucket  Confluence  FishEye  Gitlab  Jama  Jenkins  Jira |
+<table border="1" style="height: 266.577px;width: 100.0%;border-collapse: collapse;margin-left: auto;margin-right: auto;"><thead><tr style="text-align: center;height: 26.1222px;"><td colspan="2" style="background-color: rgb(35,111,161);height: 26.1222px;width: 46.6991%;border-style: solid;border-width: 1.0px;"><span style="font-size: 14.0pt;"><strong>Escalation</strong></span><strong><span style="font-size: 12.0pt;"><br/></span></strong></td><td colspan="2" style="background-color: rgb(35,111,161);height: 26.1222px;width: 53.3231%;border-style: solid;border-width: 1.0px;"><span style="font-size: 14.0pt;"><strong>Categorization</strong></span><strong><span style="font-size: 12.0pt;"><br/></span></strong></td></tr></thead><tbody><tr style="height: 27.9688px;"><td style="width: 13.3584%;text-align: center;height: 27.9688px;border-style: solid;border-width: 1.0px;"><span style="font-size: 12.0pt;"><span style="font-size: 14.0pt;"><strong>L1</strong></span><strong><br/></strong></span></td><td style="width: 33.3407%;text-align: center;height: 27.9688px;border-style: solid;border-width: 1.0px;"><span style="font-size: 12.0pt;"><span style="font-family: Verdana , sans-serif;">IT Service Desk</span> </span></td><td style="text-align: center;width: 19.9824%;height: 27.9688px;border-style: solid;border-width: 1.0px;"><span style="font-size: 12.0pt;"><span style="font-size: 14.0pt;"><strong>Service</strong></span><strong><br/></strong></span></td><td style="width: 33.3407%;text-align: center;height: 27.9688px;border-style: solid;border-width: 1.0px;"><span style="font-size: 14.0pt;"><span style="font-family: Verdana , sans-serif;">DevOps Tools &amp; Platform</span> </span></td></tr><tr style="height: 212.486px;text-align: center;"><td style="height: 212.486px;text-align: center;width: 13.3584%;border-style: solid;border-width: 1.0px;"><span style="font-size: 12.0pt;"><span style="font-size: 14.0pt;"><strong>L2</strong></span><strong><br/></strong></span></td><td style="width: 33.3407%;height: 212.486px;border-style: solid;border-width: 1.0px;">
+<p><span style="font-size: 14.0pt;"><span style="font-family: Verdana , sans-serif;">EEhelp - follow instructions below</span> </span></p>
+</td><td style="height: 212.486px;text-align: center;width: 19.9824%;border-style: solid;border-width: 1.0px;"><span style="font-size: 12.0pt;"><span style="font-size: 14.0pt;"><strong>Service Offerings</strong></span><strong><br/></strong></span></td><td style="width: 33.3407%;height: 212.486px;border-style: solid;border-width: 1.0px;">
+<p style='margin: 0.0in;font-size: 12.0pt;font-family: "Times New Roman" , serif;'><span style="font-family: Verdana , sans-serif;">Artifactory</span></p>
+<p style='margin: 0.0in;font-size: 12.0pt;font-family: "Times New Roman" , serif;'><span style="font-family: Verdana , sans-serif;">BitBucket</span></p>
+<p style='margin: 0.0in;font-size: 12.0pt;font-family: "Times New Roman" , serif;'><span style="font-family: Verdana , sans-serif;">Confluence</span></p>
+<p style='margin: 0.0in;font-size: 12.0pt;font-family: "Times New Roman" , serif;'><span style="font-family: Verdana , sans-serif;">FishEye</span></p>
+<p style='margin: 0.0in;font-size: 12.0pt;font-family: "Times New Roman" , serif;'><span style="font-family: Verdana , sans-serif;">Gitlab</span></p>
+<p style='margin: 0.0in;font-size: 12.0pt;font-family: "Times New Roman" , serif;'><span style="font-family: Verdana , sans-serif;">Jama</span></p>
+<p style='margin: 0.0in;font-size: 12.0pt;font-family: "Times New Roman" , serif;'><span style="font-family: Verdana , sans-serif;">Jenkins</span></p>
+<p style='margin: 0.0in;font-size: 12.0pt;font-family: "Times New Roman" , serif;'><span style="font-family: Verdana , sans-serif;">Jira</span></p>
+<span style="font-size: 18.6667px;"> </span></td></tr></tbody></table>
 
 ## Table of Contents
 

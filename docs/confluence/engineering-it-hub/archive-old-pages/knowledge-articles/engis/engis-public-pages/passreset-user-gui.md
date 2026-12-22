@@ -1,28 +1,11 @@
 # passreset user guide
 
-**Original:** [https://analog.atlassian.net/wiki/spaces/ENGIS/pages/337019098/passreset+user+guide](passreset-user-gui.md)
+<details class="confluence-expand"><summary>Source metadata</summary><p><strong>Original:</strong> <a href="passreset-user-gui.md">https://analog.atlassian.net/wiki/spaces/ENGIS/pages/337019098/passreset+user+guide</a></p><span id="source-system"></span><span id="confluence"></span><table><tbody><tr><th>Source system</th><td>Confluence</td></tr><tr><th>Source page ID</th><td>1885835539</td></tr><tr><th>Space</th><td>ENGIS</td></tr><tr><th>Created</th><td>2026-07-15T04:07:03.570-04:00</td></tr><tr><th>Created by</th><td>Bob Lansley</td></tr><tr><th>Last updated</th><td>2026-07-15T04:07:56.324-04:00</td></tr><tr><th>Last updated by</th><td>Bob Lansley</td></tr><tr><th>Version</th><td>1</td></tr><tr><th>Placed under</th><td>Engineering</td></tr><tr><th>Copied at</th><td>2026-10-07T11:43:02</td></tr></tbody></table><p><em>This page is a read-only copy. Edits belong on the original.</em></p></details>
 
-<span id="source-system"></span><span id="confluence"></span>
+![image-2026-7-15_9-7-23-1.png](../../../../../assets/337019098/image-2026-7-15_9-7-23-1.png)
 
-|  |  |
-| --- | --- |
-| Source system | Confluence |
-| Source page ID | 1885835539 |
-| Space | ENGIS |
-| Created | 2026-07-15T04:07:03.570-04:00 |
-| Created by | Bob Lansley |
-| Last updated | 2026-07-15T04:07:56.324-04:00 |
-| Last updated by | Bob Lansley |
-| Version | 1 |
-| Placed under | Engineering |
-| Copied at | 2026-10-07T11:43:02 |
+![image-2026-7-15_9-7-31-1.png](../../../../../assets/337019098/image-2026-7-15_9-7-31-1.png)
 
-*This page is a read-only copy. Edits belong on the original.*
+![image-2026-7-15_9-7-40-1.png](../../../../../assets/337019098/image-2026-7-15_9-7-40-1.png)
 
-*[attachment not copied: image-2026-7-15\_9-7-23-1.png]* [open the file](../../../../../assets/337019098/image-2026-7-15_9-7-23-1.png)
-
-*[attachment not copied: image-2026-7-15\_9-7-31-1.png]* [open the file](../../../../../assets/337019098/image-2026-7-15_9-7-31-1.png)
-
-*[attachment not copied: image-2026-7-15\_9-7-40-1.png]* [open the file](../../../../../assets/337019098/image-2026-7-15_9-7-40-1.png)
-
-*[attachment not copied: image-2026-7-15\_9-7-53-1.png]* [open the file](../../../../../assets/337019098/image-2026-7-15_9-7-53-1.png)
+![image-2026-7-15_9-7-53-1.png](../../../../../assets/337019098/image-2026-7-15_9-7-53-1.png)

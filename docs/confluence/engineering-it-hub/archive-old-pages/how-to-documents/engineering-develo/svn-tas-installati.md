@@ -1,26 +1,6 @@
 # [svn] TAS Installation
 
-**Original:** <https://analogdevicesprod.service-now.com/kb_view.do?sysparm_article=KB0010298>
-
-<span id="source-system"></span><span id="servicenow"></span>
-
-|  |  |
-| --- | --- |
-| Source system | ServiceNow |
-| KB number | KB0010298 |
-| Sys ID | 7b190d6d872f09106cae8b9acebb358a |
-| Knowledge base | Analog IT Knowledge |
-| ServiceNow category | Engineering Development Environment |
-| Workflow state | Published |
-| Published | 2022-09-08T00:00:00 |
-| Valid to | 2023-05-18T00:00:00 |
-| Author | Rainier Dumalag |
-| Views / uses | 0.0 / 4.0 |
-| Placed under | Engineering |
-| Copied at | 2026-10-07T11:43:02 |
-| Labels | Analog IT Knowledge, Engineering Development Environment, Published |
-
-*This page is a read-only copy. Edits belong on the original.*
+<details class="confluence-expand"><summary>Source metadata</summary><p><strong>Original:</strong> <a href="https://analogdevicesprod.service-now.com/kb_view.do?sysparm_article=KB0010298">https://analogdevicesprod.service-now.com/kb_view.do?sysparm_article=KB0010298</a></p><span id="source-system"></span><span id="servicenow"></span><table><tbody><tr><th>Source system</th><td>ServiceNow</td></tr><tr><th>KB number</th><td>KB0010298</td></tr><tr><th>Sys ID</th><td>7b190d6d872f09106cae8b9acebb358a</td></tr><tr><th>Knowledge base</th><td>Analog IT Knowledge</td></tr><tr><th>ServiceNow category</th><td>Engineering Development Environment</td></tr><tr><th>Workflow state</th><td>Published</td></tr><tr><th>Published</th><td>2022-09-08T00:00:00</td></tr><tr><th>Valid to</th><td>2023-05-18T00:00:00</td></tr><tr><th>Author</th><td>Rainier Dumalag</td></tr><tr><th>Views / uses</th><td>0.0 / 4.0</td></tr><tr><th>Placed under</th><td>Engineering</td></tr><tr><th>Copied at</th><td>2026-10-07T11:43:02</td></tr><tr><th>Labels</th><td>Analog IT Knowledge, Engineering Development Environment, Published</td></tr></tbody></table><p><em>This page is a read-only copy. Edits belong on the original.</em></p></details>
 
 # TAS Installation
 

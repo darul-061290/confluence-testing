@@ -1,23 +1,6 @@
 # Claude Code Metrics
 
-**Original:** [https://analog.atlassian.net/wiki/spaces/CLOUDINFRA/pages/163152711/Claude+Code+Metrics](index.md)
-
-<span id="source-system"></span><span id="confluence"></span>
-
-|  |  |
-| --- | --- |
-| Source system | Confluence |
-| Source page ID | 1545580248 |
-| Space | CLOUDINFRA |
-| Created | 2025-10-01T12:46:25.571-04:00 |
-| Created by | Denis Looby |
-| Last updated | 2025-11-12T09:58:29.395-05:00 |
-| Last updated by | Denis Looby |
-| Version | 6 |
-| Placed under | AI |
-| Copied at | 2026-10-07T11:43:02 |
-
-*This page is a read-only copy. Edits belong on the original.*
+<details class="confluence-expand"><summary>Source metadata</summary><p><strong>Original:</strong> <a href="index.md">https://analog.atlassian.net/wiki/spaces/CLOUDINFRA/pages/163152711/Claude+Code+Metrics</a></p><span id="source-system"></span><span id="confluence"></span><table><tbody><tr><th>Source system</th><td>Confluence</td></tr><tr><th>Source page ID</th><td>1545580248</td></tr><tr><th>Space</th><td>CLOUDINFRA</td></tr><tr><th>Created</th><td>2025-10-01T12:46:25.571-04:00</td></tr><tr><th>Created by</th><td>Denis Looby</td></tr><tr><th>Last updated</th><td>2025-11-12T09:58:29.395-05:00</td></tr><tr><th>Last updated by</th><td>Denis Looby</td></tr><tr><th>Version</th><td>6</td></tr><tr><th>Placed under</th><td>AI</td></tr><tr><th>Copied at</th><td>2026-10-07T11:43:02</td></tr></tbody></table><p><em>This page is a read-only copy. Edits belong on the original.</em></p></details>
 
 # Metrics overview
 
@@ -33,16 +16,7 @@ The main metrics then are
 
 <span id="metric-name"></span><span id="description"></span><span id="unit"></span>
 
-| Metric Name | Description | Unit |
-| --- | --- | --- |
-| `claude_code.session.count` | Count of CLI sessions started | count |
-| `claude_code.lines_of_code.count` | Count of lines of code modified | count |
-| `claude_code.pull_request.count` | Number of pull requests created | count |
-| `claude_code.commit.count` | Number of git commits created | count |
-| `claude_code.cost.usage` | Cost of the Claude Code session | USD |
-| `claude_code.token.usage` | Number of tokens used | tokens |
-| `claude_code.code_edit_tool.decision` | Count of code editing tool permission decisions | count |
-| `claude_code.active_time.total` | Total active time in seconds | s |
+<table class="wrapped"><thead><tr><th style="vertical-align: bottom;">Metric Name</th><th style="vertical-align: bottom;">Description</th><th style="vertical-align: bottom;">Unit</th></tr></thead><tbody><tr><td><code>claude_code.session.count</code></td><td>Count of CLI sessions started</td><td>count</td></tr><tr><td><code>claude_code.lines_of_code.count</code></td><td>Count of lines of code modified</td><td>count</td></tr><tr><td><code>claude_code.pull_request.count</code></td><td>Number of pull requests created</td><td>count</td></tr><tr><td><code>claude_code.commit.count</code></td><td>Number of git commits created</td><td>count</td></tr><tr><td><code>claude_code.cost.usage</code></td><td>Cost of the Claude Code session</td><td>USD</td></tr><tr><td><code>claude_code.token.usage</code></td><td>Number of tokens used</td><td>tokens</td></tr><tr><td><code>claude_code.code_edit_tool.decision</code></td><td>Count of code editing tool permission decisions</td><td>count</td></tr><tr><td><code>claude_code.active_time.total</code></td><td>Total active time in seconds</td><td>s</td></tr></tbody></table>
 
 Some of these have some extra details, for example the lines\_of\_code.count has a type to show added and removed lines of code.
 
@@ -76,13 +50,7 @@ All metrics and events share these standard attributes:
 
 <span id="attribute"></span><span id="description"></span><span id="controlled-by"></span>
 
-| Attribute | Description | Controlled By |
-| --- | --- | --- |
-| `session.id` | Unique session identifier | `OTEL_METRICS_INCLUDE_SESSION_ID` (default: true) |
-| `app.version` | Current Claude Code version | `OTEL_METRICS_INCLUDE_VERSION` (default: false) |
-| `organization.id` | Organization UUID (when authenticated) | Always included when available |
-| `user.account_uuid` | Account UUID (when authenticated) | `OTEL_METRICS_INCLUDE_ACCOUNT_UUID` (default: true) |
-| `terminal.type` | Terminal type (e.g., `iTerm.app`, `vscode`, `cursor`, `tmux`) | Always included when detected |
+<table class="wrapped"><thead><tr><th style="vertical-align: bottom;">Attribute</th><th style="vertical-align: bottom;">Description</th><th style="vertical-align: bottom;">Controlled By</th></tr></thead><tbody><tr><td><code><a href="http://session.id">session.id</a></code></td><td>Unique session identifier</td><td><code>OTEL_METRICS_INCLUDE_SESSION_ID</code><span> </span>(default: true)</td></tr><tr><td><code>app.version</code></td><td>Current Claude Code version</td><td><code>OTEL_METRICS_INCLUDE_VERSION</code><span> </span>(default: false)</td></tr><tr><td><code><a href="http://organization.id">organization.id</a></code></td><td>Organization UUID (when authenticated)</td><td>Always included when available</td></tr><tr><td><code>user.account_uuid</code></td><td>Account UUID (when authenticated)</td><td><code>OTEL_METRICS_INCLUDE_ACCOUNT_UUID</code><span> </span>(default: true)</td></tr><tr><td><code>terminal.type</code></td><td>Terminal type (e.g.,<span> </span><code>iTerm.app</code>,<span> </span><code>vscode</code>,<span> </span><code>cursor</code>,<span> </span><code>tmux</code>)</td><td><span style="color: rgb(62,62,62);">Always included when detected</span></td></tr></tbody></table>
 
 And some standard service information
 
@@ -104,14 +72,13 @@ This could be used to filter metrics by user or department. The caveat is that t
 
 # Sample dashboards
 
-*[attachment not copied: image-2025-10-2\_17-46-1.png]* [open the file](../../../../../../assets/163152711/image-2025-10-2_17-46-1.png)
+![image-2025-10-2_17-46-1.png](../../../../../../assets/163152711/image-2025-10-2_17-46-1.png)
 
-# *[attachment not copied: image-2025-10-2\_18-43-39.png]* [open the file](../../../../../../assets/163152711/image-2025-10-2_18-43-39.png)
+# ![image-2025-10-2_18-43-39.png](../../../../../../assets/163152711/image-2025-10-2_18-43-39.png)
 
 # Raw metrics in prometheus format
 
-```
-# HELP claude_code_active_time_seconds_total Total active time in seconds
+<details class="confluence-expand"><summary>Raw metrics</summary><pre># HELP claude_code_active_time_seconds_total Total active time in seconds
 # TYPE claude_code_active_time_seconds_total counter
 claude_code_active_time_seconds_total{host_arch="amd64",job="claude/claude-code",os_type="linux",os_version="6.6.87.2-microsoft-standard-WSL2",otel_scope_name="com.anthropic.claude_code",otel_scope_schema_url="",otel_scope_version="2.0.1",service_name="claude-code",service_namespace="claude",service_version="dev",session_id="a40953be-2c6f-41e2-99b8-df8c316055bc",terminal_type="windows-terminal",type="cli",user_email="denis.looby@analog.com",user_id="7285b35e66401c056e9bcb9cca21b18517312340da4a00b628792ae0ae95bc72",wsl_version="2"} 45.301 1759424490764
 claude_code_active_time_seconds_total{host_arch="amd64",job="claude/claude-code",os_type="linux",os_version="6.6.87.2-microsoft-standard-WSL2",otel_scope_name="com.anthropic.claude_code",otel_scope_schema_url="",otel_scope_version="2.0.1",service_name="claude-code",service_namespace="claude",service_version="dev",session_id="a40953be-2c6f-41e2-99b8-df8c316055bc",terminal_type="windows-terminal",type="user",user_email="denis.looby@analog.com",user_id="7285b35e66401c056e9bcb9cca21b18517312340da4a00b628792ae0ae95bc72",wsl_version="2"} 42.80200000000001 1759424434342
@@ -130,5 +97,4 @@ claude_code_lines_of_code_count_total{host_arch="amd64",job="claude/claude-code"
 claude_code_token_usage_tokens_total{host_arch="amd64",job="claude/claude-code",model="@vertexai-global/anthropic.claude-sonnet-4@20250514",os_type="linux",os_version="6.6.87.2-microsoft-standard-WSL2",otel_scope_name="com.anthropic.claude_code",otel_scope_schema_url="",otel_scope_version="2.0.1",service_name="claude-code",service_namespace="claude",service_version="dev",session_id="a40953be-2c6f-41e2-99b8-df8c316055bc",terminal_type="windows-terminal",type="cacheCreation",user_email="denis.looby@analog.com",user_id="7285b35e66401c056e9bcb9cca21b18517312340da4a00b628792ae0ae95bc72",wsl_version="2"} 61325 1759424490764
 claude_code_token_usage_tokens_total{host_arch="amd64",job="claude/claude-code",model="@vertexai-global/anthropic.claude-sonnet-4@20250514",os_type="linux",os_version="6.6.87.2-microsoft-standard-WSL2",otel_scope_name="com.anthropic.claude_code",otel_scope_schema_url="",otel_scope_version="2.0.1",service_name="claude-code",service_namespace="claude",service_version="dev",session_id="a40953be-2c6f-41e2-99b8-df8c316055bc",terminal_type="windows-terminal",type="cacheRead",user_email="denis.looby@analog.com",user_id="7285b35e66401c056e9bcb9cca21b18517312340da4a00b628792ae0ae95bc72",wsl_version="2"} 60953 1759424490764
 claude_code_token_usage_tokens_total{host_arch="amd64",job="claude/claude-code",model="@vertexai-global/anthropic.claude-sonnet-4@20250514",os_type="linux",os_version="6.6.87.2-microsoft-standard-WSL2",otel_scope_name="com.anthropic.claude_code",otel_scope_schema_url="",otel_scope_version="2.0.1",service_name="claude-code",service_namespace="claude",service_version="dev",session_id="a40953be-2c6f-41e2-99b8-df8c316055bc",terminal_type="windows-terminal",type="input",user_email="denis.looby@analog.com",user_id="7285b35e66401c056e9bcb9cca21b18517312340da4a00b628792ae0ae95bc72",wsl_version="2"} 2 1759424490764
-claude_code_token_usage_tokens_total{host_arch="amd64",job="claude/claude-code",model="@vertexai-global/anthropic.claude-sonnet-4@20250514",os_type="linux",os_version="6.6.87.2-microsoft-standard-WSL2",otel_scope_name="com.anthropic.claude_code",otel_scope_schema_url="",otel_scope_version="2.0.1",service_name="claude-code",service_namespace="claude",service_version="dev",session_id="a40953be-2c6f-41e2-99b8-df8c316055bc",terminal_type="windows-terminal",type="output",user_email="denis.looby@analog.com",user_id="7285b35e66401c056e9bcb9cca21b18517312340da4a00b628792ae0ae95bc72",wsl_version="2"} 2574 1759424490764
-```
+claude_code_token_usage_tokens_total{host_arch="amd64",job="claude/claude-code",model="@vertexai-global/anthropic.claude-sonnet-4@20250514",os_type="linux",os_version="6.6.87.2-microsoft-standard-WSL2",otel_scope_name="com.anthropic.claude_code",otel_scope_schema_url="",otel_scope_version="2.0.1",service_name="claude-code",service_namespace="claude",service_version="dev",session_id="a40953be-2c6f-41e2-99b8-df8c316055bc",terminal_type="windows-terminal",type="output",user_email="denis.looby@analog.com",user_id="7285b35e66401c056e9bcb9cca21b18517312340da4a00b628792ae0ae95bc72",wsl_version="2"} 2574 1759424490764</pre></details>

@@ -1,36 +1,9 @@
 # CentOS7 post deployment issues
 
-**Original:** [https://analog.atlassian.net/wiki/spaces/ENGIS/pages/337022633/CentOS7+post+deployment+issues](centos7-post-deplo.md)
-
-<span id="source-system"></span><span id="confluence"></span>
-
-|  |  |
-| --- | --- |
-| Source system | Confluence |
-| Source page ID | 189007224 |
-| Space | ENGIS |
-| Created | 2020-08-14T03:33:45.159-04:00 |
-| Created by | Bob Lansley |
-| Last updated | 2020-09-04T09:28:51.245-04:00 |
-| Last updated by | Bob Lansley |
-| Version | 3 |
-| Placed under | Engineering |
-| Copied at | 2026-10-07T11:43:02 |
-
-*This page is a read-only copy. Edits belong on the original.*
+<details class="confluence-expand"><summary>Source metadata</summary><p><strong>Original:</strong> <a href="centos7-post-deplo.md">https://analog.atlassian.net/wiki/spaces/ENGIS/pages/337022633/CentOS7+post+deployment+issues</a></p><span id="source-system"></span><span id="confluence"></span><table><tbody><tr><th>Source system</th><td>Confluence</td></tr><tr><th>Source page ID</th><td>189007224</td></tr><tr><th>Space</th><td>ENGIS</td></tr><tr><th>Created</th><td>2020-08-14T03:33:45.159-04:00</td></tr><tr><th>Created by</th><td>Bob Lansley</td></tr><tr><th>Last updated</th><td>2020-09-04T09:28:51.245-04:00</td></tr><tr><th>Last updated by</th><td>Bob Lansley</td></tr><tr><th>Version</th><td>3</td></tr><tr><th>Placed under</th><td>Engineering</td></tr><tr><th>Copied at</th><td>2026-10-07T11:43:02</td></tr></tbody></table><p><em>This page is a read-only copy. Edits belong on the original.</em></p></details>
 
 This area to be used to log issues following deployment.
 
 <span id="problem-description"></span><span id="reporter"></span><span id="assignee"></span><span id="resolved"></span><span id="fix"></span><span id="additional-notes"></span>
 
-| Problem Description | Reporter | Assignee | Resolved | Fix | Additional Notes |
-| --- | --- | --- | --- | --- | --- |
-| User credential cache being removed after 10 days inactivity | Bob Lansley | Bob Lansley | Deployed via puppet 4th Sept 2020 | Replicate tmp.conf in /etc/tmpfiles.d/tmp.conf with 30d expiry | Manifests as returning users getting permission issues on KRB mounts, resolved by running kinit   - tmpwatch cron no longer exists in RH7/CentOS7 instead it is serviced by:    - /usr/lib/systemd/system/systemd-tmpfiles-clean.timer   - /usr/lib/systemd/system/systemd-tmpfiles-clean.service - Conf files in order of precedence   - /etc/tmpfiles.d/\*.conf   - /run/tmpfiles.d/\*.conf   - /usr/lib/tmpfiles.d/tmp.conf - systemd-tmpfiles --clean tmp.conf  (useful for testing) |
-| Automount issues with global\_auto.home, auto.rhome and /net | Bob Lansley |  |  |  | Manifests as:   - Multiple mounts on /tmp/.glbl\_home.XXX (EMEA only, as not using the qtree creation) - Multiple /rhome mounts to non-existent locations - File ownership issues with /net (often appearing as nobody:nobody) |
-| Mail config issues | Unknown User (jdunn) |  |  |  | Possibly only an issue at U.S. locations.  EMEA using null client mail config for postfix to resolve email reply-to appearing as username@FQDN of sending host client.   - /cad/adi/admin/puppet/files/postfix/[null\_client.cf](http://null_client.cf/) |
-| Time issues reported in CS | Unknown User (jdunn) |  |  |  |  |
-|  |  |  |  |  |  |
-|  |  |  |  |  |  |
-|  |  |  |  |  |  |
-|  |  |  |  |  |  |
-|  |  |  |  |  |  |
+<table class="relative-table wrapped" style="width: 99.8975%;"><colgroup><col style="width: 23.5729%;"/><col style="width: 6.61191%;"/><col style="width: 6.20123%;"/><col style="width: 8.13142%;"/><col style="width: 21.0267%;"/><col style="width: 34.2505%;"/></colgroup><tbody><tr><th>Problem Description</th><th>Reporter</th><th>Assignee</th><th>Resolved</th><th>Fix</th><th>Additional Notes</th></tr><tr><td>User credential cache being removed after 10 days inactivity</td><td><span class="copied-mention">Bob Lansley</span></td><td><div class="content-wrapper"><p><span class="copied-mention">Bob Lansley</span> </p></div></td><td>Deployed via puppet 4th Sept 2020</td><td>Replicate tmp.conf in /etc/tmpfiles.d/tmp.conf with 30d expiry</td><td><p>Manifests as returning users getting permission issues on KRB mounts, resolved by running kinit</p><ul style="text-align: left;"><li><span>tmpwatch cron no longer exists in RH7/CentOS7 instead it is serviced by:</span><span> </span><ul><li><span>/usr/lib/systemd/system/systemd-tmpfiles-clean.timer</span><span> </span></li><li><span>/usr/lib/systemd/system/systemd-tmpfiles-clean.service</span><span> </span></li></ul></li><li><span>Conf files in order of precedence</span><ul><li><span>/etc/tmpfiles.d/*.conf</span></li><li><span>/run/tmpfiles.d/*.conf</span></li><li><span>/usr/lib/tmpfiles.d/tmp.conf</span><span> </span></li></ul></li><li><span>systemd-tmpfiles --clean tmp.conf  (useful for testing)</span></li></ul></td></tr><tr><td><p>Automount issues with global_auto.home, auto.rhome and /net</p></td><td><div class="content-wrapper"><p><span class="copied-mention">Bob Lansley</span></p></div></td><td><br/></td><td><br/></td><td><br/></td><td><p>Manifests as:</p><ul><li>Multiple mounts on /tmp/.glbl_home.XXX (EMEA only, as not using the qtree creation)</li><li>Multiple /rhome mounts to non-existent locations</li><li>File ownership issues with /net (often appearing as nobody:nobody)</li></ul></td></tr><tr><td>Mail config issues</td><td><span class="copied-mention">Unknown User (jdunn)</span></td><td><br/></td><td><br/></td><td><br/></td><td><p>Possibly only an issue at U.S. locations. </p><p><span style="color: rgb(23,43,77);">EMEA using null client mail config for postfix to resolve email reply-to appearing as username@FQDN of sending host client.</span></p><ul><li><span style="color: rgb(23,43,77);">/cad/adi/admin/puppet/files/postfix/<a class="external-link" href="http://null_client.cf/" rel="nofollow" style="text-decoration: none;text-align: left;">null_client.cf</a></span></li></ul><p><br/></p></td></tr><tr><td>Time issues reported in CS</td><td><div class="content-wrapper"><p><span class="copied-mention">Unknown User (jdunn)</span></p></div></td><td><br/></td><td><br/></td><td><br/></td><td><br/></td></tr><tr><td><br/></td><td><br/></td><td><br/></td><td><br/></td><td><br/></td><td><br/></td></tr><tr><td><br/></td><td><br/></td><td><br/></td><td><br/></td><td><br/></td><td><br/></td></tr><tr><td><br/></td><td><br/></td><td><br/></td><td><br/></td><td><br/></td><td><br/></td></tr><tr><td><br/></td><td><br/></td><td><br/></td><td><br/></td><td><br/></td><td><br/></td></tr><tr><td><br/></td><td><br/></td><td><br/></td><td><br/></td><td><br/></td><td><br/></td></tr></tbody></table>

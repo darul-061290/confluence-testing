@@ -1,39 +1,14 @@
 # Access to CentOS 7
 
-**Original:** [https://analog.atlassian.net/wiki/spaces/ENGIS/pages/337024877/Access+to+CentOS+7](access-to-centos-7.md)
-
-<span id="source-system"></span><span id="confluence"></span>
-
-|  |  |
-| --- | --- |
-| Source system | Confluence |
-| Source page ID | 998533914 |
-| Space | ENGIS |
-| Created | 2024-02-22T07:44:59.037-05:00 |
-| Created by | James Brady |
-| Last updated | 2024-11-26T15:44:13.135-05:00 |
-| Last updated by | James Brady |
-| Version | 2 |
-| Placed under | Engineering |
-| Copied at | 2026-10-07T11:43:02 |
-
-*This page is a read-only copy. Edits belong on the original.*
+<details class="confluence-expand"><summary>Source metadata</summary><p><strong>Original:</strong> <a href="access-to-centos-7.md">https://analog.atlassian.net/wiki/spaces/ENGIS/pages/337024877/Access+to+CentOS+7</a></p><span id="source-system"></span><span id="confluence"></span><table><tbody><tr><th>Source system</th><td>Confluence</td></tr><tr><th>Source page ID</th><td>998533914</td></tr><tr><th>Space</th><td>ENGIS</td></tr><tr><th>Created</th><td>2024-02-22T07:44:59.037-05:00</td></tr><tr><th>Created by</th><td>James Brady</td></tr><tr><th>Last updated</th><td>2024-11-26T15:44:13.135-05:00</td></tr><tr><th>Last updated by</th><td>James Brady</td></tr><tr><th>Version</th><td>2</td></tr><tr><th>Placed under</th><td>Engineering</td></tr><tr><th>Copied at</th><td>2026-10-07T11:43:02</td></tr></tbody></table><p><em>This page is a read-only copy. Edits belong on the original.</em></p></details>
 
 CentOS 7 ETX Guest profiles are available at each site. Here is an example from Ashburn:
 
-*[attachment not copied: image-2024-11-26\_20-22-9.png]* [open the file](../../../../../../assets/337024877/image-2024-11-26_20-22-9.png)
+![image-2024-11-26_20-22-9.png](../../../../../../assets/337024877/image-2024-11-26_20-22-9.png)
 
 You can also ssh to specific CentOS 7 guest machines which are available at each site. Example ssh -X ashc7guest.engus1.analog.com
 
-|  |  |
-| --- | --- |
-| Cavite | [adgtc7guest.adgtdesign.analog.com](http://adgtc7guest.adgtdesign.analog.com)  [adgtc7guest1.adgtdesign.analog.com](http://adgtc7guest1.adgtdesign.analog.com) |
-| Beijing | [bdcc7guest.bdcdesign.analog.com](http://bdcc7guest.bdcdesign.analog.com) |
-| Ashburn | [ashc7guest.engus1.analog.com](http://ashc7guest.engus1.analog.com) |
-| San Jose | [svc7guest.adsiv.analog.com](http://svc7guest.adsiv.analog.com) [svc7guest1.adsiv.analog.com](http://svc7guest1.adsiv.analog.com) [svc7guest2.adsiv.analog.com](http://svc7guest2.adsiv.analog.com) |
-| Bangalore | [adblc7guest1.adbldesign.analog.com](http://adblc7guest1.adbldesign.analog.com)  [adblc7guest2.adbldesign.analog.com](http://adblc7guest2.adbldesign.analog.com) |
-| Milan | [mlnc7guest.engeu1.analog.com](http://mlnc7guest.engeu1.analog.com) |
-| Limerick | [limkc7guest.adbvdesign.analog.com](http://limkc7guest.adbvdesign.analog.com) |
+<table class="relative-table" style="width: 15.5313%;"><colgroup><col style="width: 24.3164%;"/><col style="width: 75.5859%;"/></colgroup><thead><tr><th style="text-align: left;vertical-align: top;"><p></p></th><th style="text-align: left;vertical-align: top;"><p></p></th></tr></thead><tbody><tr><td style="text-align: left;vertical-align: top;">Cavite</td><td style="text-align: left;vertical-align: top;"><span><a href="http://adgtc7guest.adgtdesign.analog.com">adgtc7guest.adgtdesign.analog.com</a> <br/><a href="http://adgtc7guest1.adgtdesign.analog.com">adgtc7guest1.adgtdesign.analog.com</a> <br/></span></td></tr><tr><td style="text-align: left;vertical-align: top;">Beijing</td><td style="text-align: left;vertical-align: top;"><span><a href="http://bdcc7guest.bdcdesign.analog.com">bdcc7guest.bdcdesign.analog.com</a></span></td></tr><tr><td style="text-align: left;vertical-align: top;">Ashburn</td><td style="text-align: left;vertical-align: top;"><a href="http://ashc7guest.engus1.analog.com">ashc7guest.engus1.analog.com</a></td></tr><tr><td style="text-align: left;vertical-align: top;">San Jose</td><td style="text-align: left;vertical-align: top;"><a href="http://svc7guest.adsiv.analog.com">svc7guest.adsiv.analog.com</a><br/><a href="http://svc7guest1.adsiv.analog.com">svc7guest1.adsiv.analog.com</a><br/><a href="http://svc7guest2.adsiv.analog.com">svc7guest2.adsiv.analog.com</a></td></tr><tr><td style="text-align: left;vertical-align: top;">Bangalore</td><td style="text-align: left;vertical-align: top;"><a href="http://adblc7guest1.adbldesign.analog.com">adblc7guest1.adbldesign.analog.com</a> <br/><a href="http://adblc7guest2.adbldesign.analog.com">adblc7guest2.adbldesign.analog.com</a> </td></tr><tr><td style="text-align: left;vertical-align: top;">Milan</td><td style="text-align: left;vertical-align: top;"><a href="http://mlnc7guest.engeu1.analog.com">mlnc7guest.engeu1.analog.com</a></td></tr><tr><td style="text-align: left;vertical-align: top;">Limerick</td><td style="text-align: left;vertical-align: top;"><a href="http://limkc7guest.adbvdesign.analog.com">limkc7guest.adbvdesign.analog.com</a></td></tr></tbody></table>
 
 ## RS/HyperScheduler Compute Farm
 

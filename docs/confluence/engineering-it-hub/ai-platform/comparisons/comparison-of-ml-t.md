@@ -1,23 +1,6 @@
 # comparison of ML Training options
 
-**Original:** [https://analog.atlassian.net/wiki/spaces/CLOUDINFRA/pages/163154813/comparison+of+ML+Training+options](comparison-of-ml-t.md)
-
-<span id="source-system"></span><span id="confluence"></span>
-
-|  |  |
-| --- | --- |
-| Source system | Confluence |
-| Source page ID | 1799050499 |
-| Space | CLOUDINFRA |
-| Created | 2026-05-07T05:33:55.126-04:00 |
-| Created by | Sharath Shankarananda |
-| Last updated | 2026-05-07T05:43:50.694-04:00 |
-| Last updated by | Sharath Shankarananda |
-| Version | 1 |
-| Placed under | AI |
-| Copied at | 2026-10-07T11:43:02 |
-
-*This page is a read-only copy. Edits belong on the original.*
+<details class="confluence-expand"><summary>Source metadata</summary><p><strong>Original:</strong> <a href="comparison-of-ml-t.md">https://analog.atlassian.net/wiki/spaces/CLOUDINFRA/pages/163154813/comparison+of+ML+Training+options</a></p><span id="source-system"></span><span id="confluence"></span><table><tbody><tr><th>Source system</th><td>Confluence</td></tr><tr><th>Source page ID</th><td>1799050499</td></tr><tr><th>Space</th><td>CLOUDINFRA</td></tr><tr><th>Created</th><td>2026-05-07T05:33:55.126-04:00</td></tr><tr><th>Created by</th><td>Sharath Shankarananda</td></tr><tr><th>Last updated</th><td>2026-05-07T05:43:50.694-04:00</td></tr><tr><th>Last updated by</th><td>Sharath Shankarananda</td></tr><tr><th>Version</th><td>1</td></tr><tr><th>Placed under</th><td>AI</td></tr><tr><th>Copied at</th><td>2026-10-07T11:43:02</td></tr></tbody></table><p><em>This page is a read-only copy. Edits belong on the original.</em></p></details>
 
 # This document covers the comparison of ML training options provided by Azure Machine Learning, AWS Sagemaker and GCP Vertex AI
 
@@ -53,16 +36,7 @@ However:
 
 <span id="area"></span><span id="azure-machine-learning"></span><span id="aws-sagemaker"></span><span id="google-vertex-ai"></span>
 
-| Area | Azure Machine Learning | AWS SageMaker | Google Vertex AI |
-| --- | --- | --- | --- |
-| Best fit | Microsoft-centric enterprises, regulated workloads, hybrid ML, governance-heavy MLOps | AWS-native enterprises, large-scale production ML, mature MLOps, deep AWS ecosystem | GCP data/AI-first organizations, BigQuery-heavy analytics, Gemini/TPU-centric workloads |
-| Identity integration | Native Microsoft Entra ID, Azure RBAC, managed identities, Conditional Access, MFA | Native AWS IAM/IAM Identity Center; can federate with Microsoft Entra ID using SAML/SCIM | Native Google IAM/Cloud Identity; can federate Google Cloud with Microsoft Entra ID |
-| On-prem GPU training | **Yes, strongest support** through Azure Arc-enabled Kubernetes compute target | **Not natively through SageMaker managed training**; SageMaker jobs run on AWS-managed compute, though Kubernetes can orchestrate SageMaker jobs | **Not natively through Vertex AI managed training**; Anthos/GKE can manage hybrid Kubernetes, but Vertex AI training is primarily Google Cloud managed |
-| MLOps maturity | Strong pipelines, registry, managed endpoints, MLflow, Responsible AI, Azure DevOps/GitHub integration | Very mature end-to-end platform: Studio, Pipelines, Registry, Model Monitor, Experiments, Feature Store, distributed training | Strong unified AI platform, pipelines, feature store, model registry, endpoints, AutoML, BigQuery integration |
-| Enterprise governance | Very strong for Microsoft estates; integrates well with Azure Policy, Defender, Purview/Fabric, Entra | Very strong for AWS estates; IAM, VPC, CloudTrail, CloudWatch, KMS, Organizations | Strong for GCP estates; IAM, VPC-SC, Cloud Audit Logs, Cloud KMS, BigQuery governance |
-| GenAI ecosystem alignment | Azure AI Foundry, Azure OpenAI, Microsoft model catalog, enterprise Copilot alignment | Bedrock + SageMaker for model build/fine-tune/deploy; strong open/model provider ecosystem | Vertex AI + Gemini + Model Garden + BigQuery + TPUs |
-| Learning curve | Easier if already Azure/Microsoft; can feel heavy/complex for some users | Powerful but often perceived as complex and pricing-sensitive | Generally praised for clean UI and data-to-AI integration, but GCP skills are required |
-| GPU capacity experience | Quota and region dependent; quota is not a capacity guarantee | Quota/capacity planning required; AWS introduced training plans to reserve GPU capacity | Quota and actual zone availability can be challenging; users report difficulty finding available GPU zones |
+<table><thead><tr><th>Area</th><th>Azure Machine Learning</th><th>AWS SageMaker</th><th>Google Vertex AI</th></tr></thead><tbody><tr><td>Best fit</td><td>Microsoft-centric enterprises, regulated workloads, hybrid ML, governance-heavy MLOps</td><td>AWS-native enterprises, large-scale production ML, mature MLOps, deep AWS ecosystem</td><td>GCP data/AI-first organizations, BigQuery-heavy analytics, Gemini/TPU-centric workloads</td></tr><tr><td>Identity integration</td><td>Native Microsoft Entra ID, Azure RBAC, managed identities, Conditional Access, MFA</td><td>Native AWS IAM/IAM Identity Center; can federate with Microsoft Entra ID using SAML/SCIM</td><td>Native Google IAM/Cloud Identity; can federate Google Cloud with Microsoft Entra ID</td></tr><tr><td>On-prem GPU training</td><td><strong>Yes, strongest support</strong> through Azure Arc-enabled Kubernetes compute target</td><td><strong>Not natively through SageMaker managed training</strong>; SageMaker jobs run on AWS-managed compute, though Kubernetes can orchestrate SageMaker jobs</td><td><strong>Not natively through Vertex AI managed training</strong>; Anthos/GKE can manage hybrid Kubernetes, but Vertex AI training is primarily Google Cloud managed</td></tr><tr><td>MLOps maturity</td><td>Strong pipelines, registry, managed endpoints, MLflow, Responsible AI, Azure DevOps/GitHub integration</td><td>Very mature end-to-end platform: Studio, Pipelines, Registry, Model Monitor, Experiments, Feature Store, distributed training</td><td>Strong unified AI platform, pipelines, feature store, model registry, endpoints, AutoML, BigQuery integration</td></tr><tr><td>Enterprise governance</td><td>Very strong for Microsoft estates; integrates well with Azure Policy, Defender, Purview/Fabric, Entra</td><td>Very strong for AWS estates; IAM, VPC, CloudTrail, CloudWatch, KMS, Organizations</td><td>Strong for GCP estates; IAM, VPC-SC, Cloud Audit Logs, Cloud KMS, BigQuery governance</td></tr><tr><td>GenAI ecosystem alignment</td><td>Azure AI Foundry, Azure OpenAI, Microsoft model catalog, enterprise Copilot alignment</td><td>Bedrock + SageMaker for model build/fine-tune/deploy; strong open/model provider ecosystem</td><td>Vertex AI + Gemini + Model Garden + BigQuery + TPUs</td></tr><tr><td>Learning curve</td><td>Easier if already Azure/Microsoft; can feel heavy/complex for some users</td><td>Powerful but often perceived as complex and pricing-sensitive</td><td>Generally praised for clean UI and data-to-AI integration, but GCP skills are required</td></tr><tr><td>GPU capacity experience</td><td>Quota and region dependent; quota is not a capacity guarantee</td><td>Quota/capacity planning required; AWS introduced training plans to reserve GPU capacity</td><td>Quota and actual zone availability can be challenging; users report difficulty finding available GPU zones</td></tr></tbody></table>
 
 ---
 
@@ -97,11 +71,7 @@ But Vertex AI managed custom training is primarily a Google Cloud managed servic
 
 <span id="rank"></span><span id="provider"></span><span id="assessment"></span>
 
-| Rank | Provider | Assessment |
-| --- | --- | --- |
-| 1 | **Azure ML** | Best native hybrid/on-prem GPU story through Azure Arc-enabled Kubernetes |
-| 2 | Google Vertex AI | Good hybrid Kubernetes story via Anthos, but not native Vertex AI managed training on on-prem GPUs |
-| 3 | AWS SageMaker | Kubernetes can orchestrate SageMaker, but SageMaker training compute is AWS-managed rather than on-prem GPU-backed |
+<table><thead><tr><th>Rank</th><th>Provider</th><th>Assessment</th></tr></thead><tbody><tr><td>1</td><td><strong>Azure ML</strong></td><td>Best native hybrid/on-prem GPU story through Azure Arc-enabled Kubernetes</td></tr><tr><td>2</td><td>Google Vertex AI</td><td>Good hybrid Kubernetes story via Anthos, but not native Vertex AI managed training on on-prem GPUs</td></tr><tr><td>3</td><td>AWS SageMaker</td><td>Kubernetes can orchestrate SageMaker, but SageMaker training compute is AWS-managed rather than on-prem GPU-backed</td></tr></tbody></table>
 
 ---
 
@@ -143,11 +113,7 @@ User feedback on Google Developer forums shows real-world frustration with Verte
 
 <span id="provider"></span><span id="gpu-availability-assessment"></span>
 
-| Provider | GPU availability assessment |
-| --- | --- |
-| Azure ML | Good enterprise path, but quota is not capacity guarantee; best if you work through enterprise support and select GPU regions carefully |
-| SageMaker | Mature GPU ecosystem; AWS acknowledges unpredictable on-demand GPU availability and offers reservation-style mechanisms |
-| Vertex AI | Strong AI hardware ecosystem including GPUs/TPUs, but users report practical challenges finding available GPUs in some zones |
+<table><thead><tr><th>Provider</th><th>GPU availability assessment</th></tr></thead><tbody><tr><td>Azure ML</td><td>Good enterprise path, but quota is not capacity guarantee; best if you work through enterprise support and select GPU regions carefully</td></tr><tr><td>SageMaker</td><td>Mature GPU ecosystem; AWS acknowledges unpredictable on-demand GPU availability and offers reservation-style mechanisms</td></tr><tr><td>Vertex AI</td><td>Strong AI hardware ecosystem including GPUs/TPUs, but users report practical challenges finding available GPUs in some zones</td></tr></tbody></table>
 
 ---
 
@@ -223,12 +189,7 @@ This suggests Vertex AI has stronger G2 review presence, while SageMaker has str
 
 <span id="popularity-lens"></span><span id="winner"></span><span id="evidence"></span>
 
-| Popularity lens | Winner | Evidence |
-| --- | --- | --- |
-| Overall cloud market | **AWS** | AWS 28%, Microsoft 21%, Google 14% in Q4 2025 cloud infrastructure share |
-| Enterprise ML peer reviews on Gartner | **AWS SageMaker** | 866 Gartner ratings, 4.4 score |
-| G2 product review volume | **Google Vertex AI** | 654 G2 reviews, 4.3 score |
-| Microsoft enterprise fit | **Azure ML** | Native Entra ID, RBAC, managed identity, governance, hybrid Azure Arc support |
+<table><thead><tr><th>Popularity lens</th><th>Winner</th><th>Evidence</th></tr></thead><tbody><tr><td>Overall cloud market</td><td><strong>AWS</strong></td><td>AWS 28%, Microsoft 21%, Google 14% in Q4 2025 cloud infrastructure share</td></tr><tr><td>Enterprise ML peer reviews on Gartner</td><td><strong>AWS SageMaker</strong></td><td>866 Gartner ratings, 4.4 score</td></tr><tr><td>G2 product review volume</td><td><strong>Google Vertex AI</strong></td><td>654 G2 reviews, 4.3 score</td></tr><tr><td>Microsoft enterprise fit</td><td><strong>Azure ML</strong></td><td>Native Entra ID, RBAC, managed identity, governance, hybrid Azure Arc support</td></tr></tbody></table>
 
 ---
 
@@ -238,18 +199,7 @@ Given your enterprise already has Microsoft tools and plugs into Azure AD / Entr
 
 <span id="evaluation-criterion"></span><span id="azure-ml"></span><span id="aws-sagemaker"></span><span id="google-vertex-ai"></span>
 
-| Evaluation Criterion | Azure ML | AWS SageMaker | Google Vertex AI |
-| --- | --- | --- | --- |
-| Microsoft Entra ID fit | **5/5** | 3/5 | 3/5 |
-| Enterprise governance | **5/5** | 5/5 | 4/5 |
-| Hybrid/on-prem GPU training | **5/5** | 2/5 | 2/5 |
-| Cloud GPU scale | 4/5 | **5/5** | 4/5 |
-| MLOps maturity | 4/5 | **5/5** | 4/5 |
-| Ease for Microsoft enterprise users | **5/5** | 3/5 | 3/5 |
-| BigQuery/data-to-AI strength | 2/5 | 3/5 | **5/5** |
-| AWS data lake integration | 2/5 | **5/5** | 3/5 |
-| GenAI ecosystem | **5/5** | 5/5 | 5/5 |
-| Cost predictability | 3/5 | 3/5 | 3/5 |
+<table><thead><tr><th>Evaluation Criterion</th><th>Azure ML</th><th>AWS SageMaker</th><th>Google Vertex AI</th></tr></thead><tbody><tr><td>Microsoft Entra ID fit</td><td><strong>5/5</strong></td><td>3/5</td><td>3/5</td></tr><tr><td>Enterprise governance</td><td><strong>5/5</strong></td><td>5/5</td><td>4/5</td></tr><tr><td>Hybrid/on-prem GPU training</td><td><strong>5/5</strong></td><td>2/5</td><td>2/5</td></tr><tr><td>Cloud GPU scale</td><td>4/5</td><td><strong>5/5</strong></td><td>4/5</td></tr><tr><td>MLOps maturity</td><td>4/5</td><td><strong>5/5</strong></td><td>4/5</td></tr><tr><td>Ease for Microsoft enterprise users</td><td><strong>5/5</strong></td><td>3/5</td><td>3/5</td></tr><tr><td>BigQuery/data-to-AI strength</td><td>2/5</td><td>3/5</td><td><strong>5/5</strong></td></tr><tr><td>AWS data lake integration</td><td>2/5</td><td><strong>5/5</strong></td><td>3/5</td></tr><tr><td>GenAI ecosystem</td><td><strong>5/5</strong></td><td>5/5</td><td>5/5</td></tr><tr><td>Cost predictability</td><td>3/5</td><td>3/5</td><td>3/5</td></tr></tbody></table>
 
 ---
 
@@ -271,13 +221,7 @@ Use this split:
 
 <span id="workload-type"></span><span id="recommended-platform"></span>
 
-| Workload type | Recommended platform |
-| --- | --- |
-| Enterprise governed ML, regulated workloads, hybrid GPU | **Azure ML** |
-| AWS-native data lake / production ML on S3 | **SageMaker** |
-| BigQuery-native ML, Gemini/TPU-heavy use cases | **Vertex AI** |
-| On-prem GPU reuse | **Azure ML with Arc-enabled Kubernetes** |
-| GenAI model app development | Azure AI Foundry / Bedrock / Vertex depending on model and data location |
+<table><thead><tr><th>Workload type</th><th>Recommended platform</th></tr></thead><tbody><tr><td>Enterprise governed ML, regulated workloads, hybrid GPU</td><td><strong>Azure ML</strong></td></tr><tr><td>AWS-native data lake / production ML on S3</td><td><strong>SageMaker</strong></td></tr><tr><td>BigQuery-native ML, Gemini/TPU-heavy use cases</td><td><strong>Vertex AI</strong></td></tr><tr><td>On-prem GPU reuse</td><td><strong>Azure ML with Arc-enabled Kubernetes</strong></td></tr><tr><td>GenAI model app development</td><td>Azure AI Foundry / Bedrock / Vertex depending on model and data location</td></tr></tbody></table>
 
 ---
 
@@ -345,19 +289,7 @@ Yes — from a **classical ML training lifecycle** perspective, all three are en
 
 <span id="lifecycle-area"></span><span id="strongest-provider"></span><span id="why"></span>
 
-| Lifecycle Area | Strongest Provider | Why |
-| --- | --- | --- |
-| Dataset/versioning | **Azure ML / Vertex AI** | Azure has explicit data asset/dataset versioning; Vertex ties datasets, metadata, lineage, and model versions well through Vertex Metadata/Experiments. [[learn.microsoft.com]](https://learn.microsoft.com/en-us/azure/machine-learning/how-to-version-track-datasets?view=azureml-api-1), [[docs.cloud...google.com]](https://docs.cloud.google.com/vertex-ai/docs/experiments/intro-vertex-ai-experiments) |
-| EDA/notebook experience | **SageMaker / Vertex AI** | SageMaker Studio/Data Wrangler is very broad for AWS data sources; Vertex AI Workbench is clean and integrates well with BigQuery. [[docs.aws.amazon.com]](https://docs.aws.amazon.com/sagemaker/latest/dg/data-wrangler.html), [[docs.cloud...google.com]](https://docs.cloud.google.com/vertex-ai/docs/experiments/intro-vertex-ai-experiments) |
-| Environment management | **Azure ML / SageMaker** | Azure ML has reusable environments for training/deployment; SageMaker has mature container-based training/deployment and managed images. [[microsoft.github.io]](https://microsoft.github.io/azureml-ops-accelerator/2-Design/2-ModelManagement.html), [[docs.aws.amazon.com]](https://docs.aws.amazon.com/sagemaker/latest/dg/model-registry.html) |
-| Experiment tracking | **Vertex AI / Azure ML** | Vertex Experiments has strong tracking of steps, inputs, outputs, metrics, artifacts, and lineage; Azure ML integrates deeply with MLflow. [[docs.cloud...google.com]](https://docs.cloud.google.com/vertex-ai/docs/experiments/intro-vertex-ai-experiments), [[azureml-ex...thedocs.io]](https://azureml-examples.readthedocs.io/en/latest/using_mlflow_with_azure_machine_learning.html) |
-| Model evaluation | **Vertex AI / SageMaker** | Vertex Experiments explicitly supports model performance analysis and comparison; SageMaker has strong evaluation/monitoring/model cards around registry and lifecycle. [[docs.cloud...google.com]](https://docs.cloud.google.com/vertex-ai/docs/experiments/intro-vertex-ai-experiments), [[docs.aws.amazon.com]](https://docs.aws.amazon.com/sagemaker/latest/dg/model-registry.html) |
-| Model registry | **SageMaker / Vertex AI / Azure ML** | All three are strong. SageMaker has approval workflows, model groups, collections, model cards, CI/CD deployment; Vertex has native model versioning; Azure has MLflow-backed registry. [[docs.aws.amazon.com]](https://docs.aws.amazon.com/sagemaker/latest/dg/model-registry.html), [[docs.cloud...google.com]](https://docs.cloud.google.com/vertex-ai/docs/model-registry/versioning), [[learn.microsoft.com]](https://learn.microsoft.com/en-us/azure/machine-learning/how-to-manage-models-mlflow?view=azureml-api-2) |
-| Endpoint/deployment | **SageMaker / Azure ML** | SageMaker is very mature for production endpoints and CI/CD; Azure ML is strong for managed endpoints and Kubernetes/hybrid deployments. [[docs.aws.amazon.com]](https://docs.aws.amazon.com/sagemaker/latest/dg/model-registry.html), [[microsoft.github.io]](https://microsoft.github.io/azureml-ops-accelerator/2-Design/2-ModelManagement.html) |
-| Monitoring | **SageMaker** | SageMaker Model Monitor is the most complete out-of-the-box for data quality, model quality, bias drift, and feature attribution drift. [[docs.aws.amazon.com]](https://docs.aws.amazon.com/sagemaker/latest/dg/model-monitor.html), [[sagemaker....thedocs.io]](https://sagemaker.readthedocs.io/en/v2.232.2/amazon_sagemaker_model_monitoring.html) |
-| Overall lifecycle breadth | **SageMaker** | SageMaker offers the broadest number of purpose-built services across data prep, feature store, experiments, pipelines, registry, deployment, and monitoring. [[docs.aws.amazon.com]](https://docs.aws.amazon.com/sagemaker/latest/dg/data-wrangler.html), [[docs.aws.amazon.com]](https://docs.aws.amazon.com/sagemaker/latest/dg/model-registry.html), [[docs.aws.amazon.com]](https://docs.aws.amazon.com/sagemaker/latest/dg/model-monitor.html) |
-| Best enterprise UX for Microsoft estate | **Azure ML** | Azure ML aligns better with Entra ID, Azure RBAC, MLflow, Azure DevOps/GitHub, managed identities, and hybrid compute. [[microsoft.github.io]](https://microsoft.github.io/azureml-ops-accelerator/2-Design/2-ModelManagement.html), [[learn.microsoft.com]](https://learn.microsoft.com/en-us/azure/machine-learning/how-to-manage-models-mlflow?view=azureml-api-2) |
-| Best data-to-AI UX | **Vertex AI** | Vertex AI provides a clean integrated experience for experiments, model versioning, BigQuery-centric workflows, lineage, and endpoints. [[docs.cloud...google.com]](https://docs.cloud.google.com/vertex-ai/docs/model-registry/versioning), [[docs.cloud...google.com]](https://docs.cloud.google.com/vertex-ai/docs/experiments/intro-vertex-ai-experiments) |
+<table><thead><tr><th>Lifecycle Area</th><th>Strongest Provider</th><th>Why</th></tr></thead><tbody><tr><td>Dataset/versioning</td><td><strong>Azure ML / Vertex AI</strong></td><td>Azure has explicit data asset/dataset versioning; Vertex ties datasets, metadata, lineage, and model versions well through Vertex Metadata/Experiments. <a href="https://learn.microsoft.com/en-us/azure/machine-learning/how-to-version-track-datasets?view=azureml-api-1">[learn.microsoft.com]</a>, <a href="https://docs.cloud.google.com/vertex-ai/docs/experiments/intro-vertex-ai-experiments">[docs.cloud...google.com]</a></td></tr><tr><td>EDA/notebook experience</td><td><strong>SageMaker / Vertex AI</strong></td><td>SageMaker Studio/Data Wrangler is very broad for AWS data sources; Vertex AI Workbench is clean and integrates well with BigQuery. <a href="https://docs.aws.amazon.com/sagemaker/latest/dg/data-wrangler.html">[docs.aws.amazon.com]</a>, <a href="https://docs.cloud.google.com/vertex-ai/docs/experiments/intro-vertex-ai-experiments">[docs.cloud...google.com]</a></td></tr><tr><td>Environment management</td><td><strong>Azure ML / SageMaker</strong></td><td>Azure ML has reusable environments for training/deployment; SageMaker has mature container-based training/deployment and managed images. <a href="https://microsoft.github.io/azureml-ops-accelerator/2-Design/2-ModelManagement.html">[microsoft.github.io]</a>, <a href="https://docs.aws.amazon.com/sagemaker/latest/dg/model-registry.html">[docs.aws.amazon.com]</a></td></tr><tr><td>Experiment tracking</td><td><strong>Vertex AI / Azure ML</strong></td><td>Vertex Experiments has strong tracking of steps, inputs, outputs, metrics, artifacts, and lineage; Azure ML integrates deeply with MLflow. <a href="https://docs.cloud.google.com/vertex-ai/docs/experiments/intro-vertex-ai-experiments">[docs.cloud...google.com]</a>, <a href="https://azureml-examples.readthedocs.io/en/latest/using_mlflow_with_azure_machine_learning.html">[azureml-ex...thedocs.io]</a></td></tr><tr><td>Model evaluation</td><td><strong>Vertex AI / SageMaker</strong></td><td>Vertex Experiments explicitly supports model performance analysis and comparison; SageMaker has strong evaluation/monitoring/model cards around registry and lifecycle. <a href="https://docs.cloud.google.com/vertex-ai/docs/experiments/intro-vertex-ai-experiments">[docs.cloud...google.com]</a>, <a href="https://docs.aws.amazon.com/sagemaker/latest/dg/model-registry.html">[docs.aws.amazon.com]</a></td></tr><tr><td>Model registry</td><td><strong>SageMaker / Vertex AI / Azure ML</strong></td><td>All three are strong. SageMaker has approval workflows, model groups, collections, model cards, CI/CD deployment; Vertex has native model versioning; Azure has MLflow-backed registry. <a href="https://docs.aws.amazon.com/sagemaker/latest/dg/model-registry.html">[docs.aws.amazon.com]</a>, <a href="https://docs.cloud.google.com/vertex-ai/docs/model-registry/versioning">[docs.cloud...google.com]</a>, <a href="https://learn.microsoft.com/en-us/azure/machine-learning/how-to-manage-models-mlflow?view=azureml-api-2">[learn.microsoft.com]</a></td></tr><tr><td>Endpoint/deployment</td><td><strong>SageMaker / Azure ML</strong></td><td>SageMaker is very mature for production endpoints and CI/CD; Azure ML is strong for managed endpoints and Kubernetes/hybrid deployments. <a href="https://docs.aws.amazon.com/sagemaker/latest/dg/model-registry.html">[docs.aws.amazon.com]</a>, <a href="https://microsoft.github.io/azureml-ops-accelerator/2-Design/2-ModelManagement.html">[microsoft.github.io]</a></td></tr><tr><td>Monitoring</td><td><strong>SageMaker</strong></td><td>SageMaker Model Monitor is the most complete out-of-the-box for data quality, model quality, bias drift, and feature attribution drift. <a href="https://docs.aws.amazon.com/sagemaker/latest/dg/model-monitor.html">[docs.aws.amazon.com]</a>, <a href="https://sagemaker.readthedocs.io/en/v2.232.2/amazon_sagemaker_model_monitoring.html">[sagemaker....thedocs.io]</a></td></tr><tr><td>Overall lifecycle breadth</td><td><strong>SageMaker</strong></td><td>SageMaker offers the broadest number of purpose-built services across data prep, feature store, experiments, pipelines, registry, deployment, and monitoring. <a href="https://docs.aws.amazon.com/sagemaker/latest/dg/data-wrangler.html">[docs.aws.amazon.com]</a>, <a href="https://docs.aws.amazon.com/sagemaker/latest/dg/model-registry.html">[docs.aws.amazon.com]</a>, <a href="https://docs.aws.amazon.com/sagemaker/latest/dg/model-monitor.html">[docs.aws.amazon.com]</a></td></tr><tr><td>Best enterprise UX for Microsoft estate</td><td><strong>Azure ML</strong></td><td>Azure ML aligns better with Entra ID, Azure RBAC, MLflow, Azure DevOps/GitHub, managed identities, and hybrid compute. <a href="https://microsoft.github.io/azureml-ops-accelerator/2-Design/2-ModelManagement.html">[microsoft.github.io]</a>, <a href="https://learn.microsoft.com/en-us/azure/machine-learning/how-to-manage-models-mlflow?view=azureml-api-2">[learn.microsoft.com]</a></td></tr><tr><td>Best data-to-AI UX</td><td><strong>Vertex AI</strong></td><td>Vertex AI provides a clean integrated experience for experiments, model versioning, BigQuery-centric workflows, lineage, and endpoints. <a href="https://docs.cloud.google.com/vertex-ai/docs/model-registry/versioning">[docs.cloud...google.com]</a>, <a href="https://docs.cloud.google.com/vertex-ai/docs/experiments/intro-vertex-ai-experiments">[docs.cloud...google.com]</a></td></tr></tbody></table>
 
 ---
 
@@ -421,11 +353,7 @@ Vertex is particularly strong when datasets are in BigQuery or Cloud Storage and
 
 <span id="provider"></span><span id="dataset-versioning-ux"></span>
 
-| Provider | Dataset/versioning UX |
-| --- | --- |
-| **Azure ML** | Best explicit data asset versioning and enterprise reproducibility |
-| **SageMaker** | Strong data preparation and AWS data source integration, but dataset versioning is more architecture-driven |
-| **Vertex AI** | Strong metadata/lineage experience, especially with BigQuery and Vertex Pipelines |
+<table><thead><tr><th>Provider</th><th>Dataset/versioning UX</th></tr></thead><tbody><tr><td><strong>Azure ML</strong></td><td>Best explicit data asset versioning and enterprise reproducibility</td></tr><tr><td><strong>SageMaker</strong></td><td>Strong data preparation and AWS data source integration, but dataset versioning is more architecture-driven</td></tr><tr><td><strong>Vertex AI</strong></td><td>Strong metadata/lineage experience, especially with BigQuery and Vertex Pipelines</td></tr></tbody></table>
 
 ---
 
@@ -456,11 +384,7 @@ Generally clean and data-scientist friendly, especially for BigQuery-heavy workf
 
 <span id="provider"></span><span id="notebook-eda-ux"></span>
 
-| Provider | Notebook/EDA UX |
-| --- | --- |
-| **SageMaker** | Most feature-rich EDA/data prep experience through Studio + Data Wrangler |
-| **Vertex AI** | Cleanest notebook experience for BigQuery/Google-centric teams |
-| **Azure ML** | Strong enterprise notebook experience, but less polished for visual data wrangling than SageMaker |
+<table><thead><tr><th>Provider</th><th>Notebook/EDA UX</th></tr></thead><tbody><tr><td><strong>SageMaker</strong></td><td>Most feature-rich EDA/data prep experience through Studio + Data Wrangler</td></tr><tr><td><strong>Vertex AI</strong></td><td>Cleanest notebook experience for BigQuery/Google-centric teams</td></tr><tr><td><strong>Azure ML</strong></td><td>Strong enterprise notebook experience, but less polished for visual data wrangling than SageMaker</td></tr></tbody></table>
 
 ---
 
@@ -491,11 +415,7 @@ Good, but less “environment registry” oriented than Azure ML. More container
 
 <span id="provider"></span><span id="environment-management-ux"></span>
 
-| Provider | Environment management UX |
-| --- | --- |
-| **Azure ML** | Best managed environment abstraction for reproducibility |
-| **SageMaker** | Most flexible and mature for containerized ML engineering |
-| **Vertex AI** | Good container-based flow, especially with Artifact Registry and Cloud Storage |
+<table><thead><tr><th>Provider</th><th>Environment management UX</th></tr></thead><tbody><tr><td><strong>Azure ML</strong></td><td>Best managed environment abstraction for reproducibility</td></tr><tr><td><strong>SageMaker</strong></td><td>Most flexible and mature for containerized ML engineering</td></tr><tr><td><strong>Vertex AI</strong></td><td>Good container-based flow, especially with Artifact Registry and Cloud Storage</td></tr></tbody></table>
 
 ---
 
@@ -526,11 +446,7 @@ Very clean for experiment comparison and lineage, especially if workflows are bu
 
 <span id="provider"></span><span id="experiment-tracking-ux"></span>
 
-| Provider | Experiment tracking UX |
-| --- | --- |
-| **Vertex AI** | Best native experiment/lineage tracking experience |
-| **Azure ML** | Best MLflow-aligned experience |
-| **SageMaker** | Strong, but AWS-specific unless MLflow is adopted |
+<table><thead><tr><th>Provider</th><th>Experiment tracking UX</th></tr></thead><tbody><tr><td><strong>Vertex AI</strong></td><td>Best native experiment/lineage tracking experience</td></tr><tr><td><strong>Azure ML</strong></td><td>Best MLflow-aligned experience</td></tr><tr><td><strong>SageMaker</strong></td><td>Strong, but AWS-specific unless MLflow is adopted</td></tr></tbody></table>
 
 ---
 
@@ -561,11 +477,7 @@ Probably the cleanest for interactive model comparison.
 
 <span id="provider"></span><span id="evaluation-ux"></span>
 
-| Provider | Evaluation UX |
-| --- | --- |
-| **Vertex AI** | Best interactive comparison of experiments and model performance |
-| **SageMaker** | Best production governance evaluation flow |
-| **Azure ML** | Strong when using MLflow + Responsible AI + formal pipelines |
+<table><thead><tr><th>Provider</th><th>Evaluation UX</th></tr></thead><tbody><tr><td><strong>Vertex AI</strong></td><td>Best interactive comparison of experiments and model performance</td></tr><tr><td><strong>SageMaker</strong></td><td>Best production governance evaluation flow</td></tr><tr><td><strong>Azure ML</strong></td><td>Strong when using MLflow + Responsible AI + formal pipelines</td></tr></tbody></table>
 
 ---
 
@@ -596,11 +508,7 @@ Clean and intuitive, especially for versioning and endpoint deployment.
 
 <span id="provider"></span><span id="model-registry-ux"></span>
 
-| Provider | Model registry UX |
-| --- | --- |
-| **SageMaker** | Most mature production registry with approvals, model cards, CI/CD hooks |
-| **Vertex AI** | Cleanest native versioning UX |
-| **Azure ML** | Best if MLflow is the enterprise standard |
+<table><thead><tr><th>Provider</th><th>Model registry UX</th></tr></thead><tbody><tr><td><strong>SageMaker</strong></td><td>Most mature production registry with approvals, model cards, CI/CD hooks</td></tr><tr><td><strong>Vertex AI</strong></td><td>Cleanest native versioning UX</td></tr><tr><td><strong>Azure ML</strong></td><td>Best if MLflow is the enterprise standard</td></tr></tbody></table>
 
 ---
 
@@ -631,11 +539,7 @@ Simple and polished for standard online/batch prediction workflows.
 
 <span id="provider"></span><span id="deployment-ux"></span>
 
-| Provider | Deployment UX |
-| --- | --- |
-| **SageMaker** | Most mature and configurable for large-scale production |
-| **Azure ML** | Strongest for Microsoft enterprise and hybrid deployment |
-| **Vertex AI** | Cleanest for standard GCP-native endpoint deployments |
+<table><thead><tr><th>Provider</th><th>Deployment UX</th></tr></thead><tbody><tr><td><strong>SageMaker</strong></td><td>Most mature and configurable for large-scale production</td></tr><tr><td><strong>Azure ML</strong></td><td>Strongest for Microsoft enterprise and hybrid deployment</td></tr><tr><td><strong>Vertex AI</strong></td><td>Cleanest for standard GCP-native endpoint deployments</td></tr></tbody></table>
 
 ---
 
@@ -670,11 +574,7 @@ Good directionally and flexible for BigQuery-centric monitoring, but less mature
 
 <span id="provider"></span><span id="monitoring-ux"></span>
 
-| Provider | Monitoring UX |
-| --- | --- |
-| **SageMaker** | Best out-of-the-box model/data/bias/feature attribution drift monitoring |
-| **Azure ML** | Strong enterprise monitoring integration; may require more implementation |
-| **Vertex AI** | Good BigQuery/Vertex-integrated monitoring, but some limitations/pre-GA areas |
+<table><thead><tr><th>Provider</th><th>Monitoring UX</th></tr></thead><tbody><tr><td><strong>SageMaker</strong></td><td>Best out-of-the-box model/data/bias/feature attribution drift monitoring</td></tr><tr><td><strong>Azure ML</strong></td><td>Strong enterprise monitoring integration; may require more implementation</td></tr><tr><td><strong>Vertex AI</strong></td><td>Good BigQuery/Vertex-integrated monitoring, but some limitations/pre-GA areas</td></tr></tbody></table>
 
 ---
 
@@ -682,20 +582,7 @@ Good directionally and flexible for BigQuery-centric monitoring, but less mature
 
 <span id="lifecycle-stage"></span><span id="azure-ml"></span><span id="aws-sagemaker"></span><span id="google-vertex-ai"></span>
 
-| Lifecycle Stage | Azure ML | AWS SageMaker | Google Vertex AI |
-| --- | --- | --- | --- |
-| Dataset registration/versioning | Strong explicit versioned data assets/datasets | Strong S3/data source integration, versioning more architecture-driven | Strong metadata/lineage, good dataset and artifact tracking |
-| EDA/notebooks | Good enterprise notebook experience | Excellent Studio + Data Wrangler | Excellent Workbench/Colab + BigQuery |
-| Visual data prep | Moderate | **Strongest** Data Wrangler/Canvas | Moderate; BigQuery/Dataflow often used |
-| Feature store | Available | Strong SageMaker Feature Store | Strong Vertex Feature Store |
-| Environment management | **Strong reusable environments** | Strong containers/images | Good custom/prebuilt containers |
-| Training jobs | Strong managed compute, Kubernetes/hybrid options | **Very mature managed training** | Strong custom training, AutoML, TPU options |
-| Experiment tracking | Strong MLflow integration | Strong SageMaker Experiments / MLflow options | **Very strong native Experiments + Metadata** |
-| Evaluation | Good with MLflow/RAI/pipelines | Strong governance and model cards | **Strong native comparison/evaluation UX** |
-| Model registry | Strong MLflow registry | **Most production-governed registry** | Strong clean model versioning |
-| Deployment | Strong managed/Kubernetes endpoints | **Most mature production endpoint options** | Clean managed endpoints |
-| Monitoring | Good enterprise monitoring | **Strongest Model Monitor** | Good, but some monitoring v2 limitations |
-| CI/CD/MLOps | Strong with Azure DevOps/GitHub | Strong with CodePipeline/Pipelines | Strong with Cloud Build/Pipelines |
+<table><thead><tr><th>Lifecycle Stage</th><th>Azure ML</th><th>AWS SageMaker</th><th>Google Vertex AI</th></tr></thead><tbody><tr><td>Dataset registration/versioning</td><td>Strong explicit versioned data assets/datasets</td><td>Strong S3/data source integration, versioning more architecture-driven</td><td>Strong metadata/lineage, good dataset and artifact tracking</td></tr><tr><td>EDA/notebooks</td><td>Good enterprise notebook experience</td><td>Excellent Studio + Data Wrangler</td><td>Excellent Workbench/Colab + BigQuery</td></tr><tr><td>Visual data prep</td><td>Moderate</td><td><strong>Strongest</strong> Data Wrangler/Canvas</td><td>Moderate; BigQuery/Dataflow often used</td></tr><tr><td>Feature store</td><td>Available</td><td>Strong SageMaker Feature Store</td><td>Strong Vertex Feature Store</td></tr><tr><td>Environment management</td><td><strong>Strong reusable environments</strong></td><td>Strong containers/images</td><td>Good custom/prebuilt containers</td></tr><tr><td>Training jobs</td><td>Strong managed compute, Kubernetes/hybrid options</td><td><strong>Very mature managed training</strong></td><td>Strong custom training, AutoML, TPU options</td></tr><tr><td>Experiment tracking</td><td>Strong MLflow integration</td><td>Strong SageMaker Experiments / MLflow options</td><td><strong>Very strong native Experiments + Metadata</strong></td></tr><tr><td>Evaluation</td><td>Good with MLflow/RAI/pipelines</td><td>Strong governance and model cards</td><td><strong>Strong native comparison/evaluation UX</strong></td></tr><tr><td>Model registry</td><td>Strong MLflow registry</td><td><strong>Most production-governed registry</strong></td><td>Strong clean model versioning</td></tr><tr><td>Deployment</td><td>Strong managed/Kubernetes endpoints</td><td><strong>Most mature production endpoint options</strong></td><td>Clean managed endpoints</td></tr><tr><td>Monitoring</td><td>Good enterprise monitoring</td><td><strong>Strongest Model Monitor</strong></td><td>Good, but some monitoring v2 limitations</td></tr><tr><td>CI/CD/MLOps</td><td>Strong with Azure DevOps/GitHub</td><td>Strong with CodePipeline/Pipelines</td><td>Strong with Cloud Build/Pipelines</td></tr></tbody></table>
 
 ---
 

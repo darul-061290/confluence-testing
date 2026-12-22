@@ -1,38 +1,32 @@
 # [svn] Global - VNC - Connection Setup and Support Guide
 
-**Original:** <https://analogdevicesprod.service-now.com/kb_view.do?sysparm_article=KB0010299>
-
-<span id="source-system"></span><span id="servicenow"></span>
-
-|  |  |
-| --- | --- |
-| Source system | ServiceNow |
-| KB number | KB0010299 |
-| Sys ID | 170501880f8187d8f6e733d300d1b29b |
-| Knowledge base | Analog IT Knowledge |
-| ServiceNow category | Engineering Development Environment |
-| Service | Endpoint Engineering Dev Env |
-| Service offering | Other-Endpoint Engineering Dev Env |
-| Workflow state | Published |
-| Published | 2026-05-19T00:00:00 |
-| Valid to | 2027-05-19T00:00:00 |
-| Author | Rainier Dumalag |
-| Views / uses | 20.0 / 398.0 |
-| Placed under | Engineering |
-| Copied at | 2026-10-07T11:43:02 |
-| Labels | Analog IT Knowledge, Engineering Development Environment, Endpoint Engineering Dev Env, Other-Endpoint Engineering Dev Env, Published |
-
-*This page is a read-only copy. Edits belong on the original.*
+<details class="confluence-expand"><summary>Source metadata</summary><p><strong>Original:</strong> <a href="https://analogdevicesprod.service-now.com/kb_view.do?sysparm_article=KB0010299">https://analogdevicesprod.service-now.com/kb_view.do?sysparm_article=KB0010299</a></p><span id="source-system"></span><span id="servicenow"></span><table><tbody><tr><th>Source system</th><td>ServiceNow</td></tr><tr><th>KB number</th><td>KB0010299</td></tr><tr><th>Sys ID</th><td>170501880f8187d8f6e733d300d1b29b</td></tr><tr><th>Knowledge base</th><td>Analog IT Knowledge</td></tr><tr><th>ServiceNow category</th><td>Engineering Development Environment</td></tr><tr><th>Service</th><td>Endpoint Engineering Dev Env</td></tr><tr><th>Service offering</th><td>Other-Endpoint Engineering Dev Env</td></tr><tr><th>Workflow state</th><td>Published</td></tr><tr><th>Published</th><td>2026-05-19T00:00:00</td></tr><tr><th>Valid to</th><td>2027-05-19T00:00:00</td></tr><tr><th>Author</th><td>Rainier Dumalag</td></tr><tr><th>Views / uses</th><td>20.0 / 398.0</td></tr><tr><th>Placed under</th><td>Engineering</td></tr><tr><th>Copied at</th><td>2026-10-07T11:43:02</td></tr><tr><th>Labels</th><td>Analog IT Knowledge, Engineering Development Environment, Endpoint Engineering Dev Env, Other-Endpoint Engineering Dev Env, Published</td></tr></tbody></table><p><em>This page is a read-only copy. Edits belong on the original.</em></p></details>
 
 **VNC Connection Setup and Support Guide**
 
 <span id="escalation"></span><span id="categorization"></span>
 
-|  |  |  |  |
-| --- | --- | --- | --- |
-| **Escalation** | | **Categorization** | |
-| **L1** | **IT Service Desk** | **Service** | **Endpoint Engineering Dev Env** |
-| **L2** | **ENG IS Support** | **Service Offering** | **Other-Endpoint Engineering Dev Env** |
+<table border="0" cellpadding="0" cellspacing="0" class="MsoNormalTable" style="width: 99.24%;border-collapse: collapse;height: 126.639px;"><tbody><tr style="height: 37.0417px;"><td colspan="2" style="width: 44.64%;border: 1.0px solid rgb(0,0,0);padding: 0.75pt;height: 37.0417px;">
+<p style="text-align: center;margin: 0.0in;font-size: 11.0pt;font-family: Calibri , sans-serif;"><span style="color: rgb(0,0,0);"><strong><span style="font-size: 12.0pt;font-family: Verdana , sans-serif;">Escalation</span></strong></span></p>
+</td><td colspan="2" style="width: 55.26%;border: 1.0px solid rgb(0,0,0);padding: 0.75pt;height: 37.0417px;">
+<p style="text-align: center;margin: 0.0in;font-size: 11.0pt;font-family: Calibri , sans-serif;"><span style="color: rgb(0,0,0);"><strong><span style="font-size: 12.0pt;font-family: Verdana , sans-serif;">Categorization</span></strong></span></p>
+</td></tr><tr style="height: 42.5px;"><td style="width: 9.84%;border: 1.0px solid rgb(0,0,0);padding: 0.75pt;height: 42.5px;">
+<p style="text-align: center;margin: 0.0in;font-size: 11.0pt;font-family: Calibri , sans-serif;"><span style="color: rgb(0,0,0);"><strong><span style="font-size: 12.0pt;font-family: Verdana , sans-serif;">L1</span></strong></span></p>
+</td><td style="width: 34.8%;padding: 0.75pt;height: 42.5px;border: 1.0px solid rgb(0,0,0);">
+<p style="text-align: center;margin: 0.0in;font-size: 11.0pt;font-family: Calibri , sans-serif;"><span style="color: rgb(0,0,0);"><strong><span style="font-size: 12.0pt;font-family: Verdana , sans-serif;">IT Service Desk</span></strong></span></p>
+</td><td style="width: 18.46%;padding: 0.75pt;height: 42.5px;border: 1.0px solid rgb(0,0,0);">
+<p style="text-align: center;margin: 0.0in;font-size: 11.0pt;font-family: Calibri , sans-serif;"><span style="color: rgb(0,0,0);"><strong><span style="font-size: 12.0pt;font-family: Verdana , sans-serif;">Service</span></strong></span></p>
+</td><td style="width: 36.78%;padding: 0.75pt;height: 42.5px;border: 1.0px solid rgb(0,0,0);">
+<p style="text-align: center;margin: 0.0in;font-size: 11.0pt;font-family: Calibri , sans-serif;"><span style="color: rgb(0,0,0);"><strong><span style="font-size: 12.0pt;font-family: Verdana , sans-serif;">Endpoint Engineering Dev Env</span></strong></span></p>
+</td></tr><tr style="height: 47.0972px;"><td style="width: 9.84%;border: 1.0px solid rgb(0,0,0);padding: 0.75pt;height: 47.0972px;">
+<p style="text-align: center;margin: 0.0in;font-size: 11.0pt;font-family: Calibri , sans-serif;"><span style="color: rgb(0,0,0);"><strong><span style="font-size: 12.0pt;font-family: Verdana , sans-serif;">L2</span></strong></span></p>
+</td><td style="width: 34.8%;padding: 0.75pt;height: 47.0972px;border: 1.0px solid rgb(0,0,0);">
+<p style="text-align: center;margin: 0.0in;font-size: 11.0pt;font-family: Calibri , sans-serif;"><span style="color: rgb(0,0,0);"><strong><span style="font-size: 12.0pt;font-family: Verdana , sans-serif;">ENG IS Support</span></strong></span></p>
+</td><td style="width: 18.46%;padding: 0.75pt;height: 47.0972px;border: 1.0px solid rgb(0,0,0);">
+<p style="text-align: center;margin: 0.0in;font-size: 11.0pt;font-family: Calibri , sans-serif;"><span style="color: rgb(0,0,0);"><strong><span style="font-size: 12.0pt;font-family: Verdana , sans-serif;">Service Offering</span></strong></span></p>
+</td><td style="width: 36.78%;padding: 0.75pt;height: 47.0972px;border: 1.0px solid rgb(0,0,0);">
+<p style="text-align: center;margin: 0.0in;font-size: 11.0pt;font-family: Calibri , sans-serif;"><strong><span style="font-size: 12.0pt;font-family: Verdana , sans-serif;"><span style="color: rgb(0,0,0);">Other-Endpoint Engineerin</span>g Dev Env </span></strong></p>
+</td></tr></tbody></table>
 
 ## Table of Contents
 

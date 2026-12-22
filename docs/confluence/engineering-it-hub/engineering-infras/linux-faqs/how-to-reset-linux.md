@@ -1,24 +1,6 @@
 # How to Reset Linux Password
 
-**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109840467/How+to+Reset+Linux+Password](how-to-reset-linux.md)
-
-<span id="source-system"></span><span id="confluence"></span>
-
-|  |  |
-| --- | --- |
-| Source system | Confluence |
-| Source page ID | 109840467 |
-| Space | EEKMS |
-| Created | 2018-11-07T06:56:35.958Z |
-| Created by | Former user (Deleted) |
-| Last updated | 2026-08-05T10:15:22.423Z |
-| Last updated by | Vishwanatha Kamashettysharanappa |
-| Version | 17 |
-| Placed under | Engineering |
-| Copied at | 2026-10-07T11:43:02 |
-| Labels | user, how-to-article, engineering-infrastructure, linux, eekms-kb-article |
-
-*This page is a read-only copy. Edits belong on the original.*
+<details class="confluence-expand"><summary>Source metadata</summary><p><strong>Original:</strong> <a href="how-to-reset-linux.md">https://analog-ee.atlassian.net/spaces/EEKMS/pages/109840467/How+to+Reset+Linux+Password</a></p><span id="source-system"></span><span id="confluence"></span><table><tbody><tr><th>Source system</th><td>Confluence</td></tr><tr><th>Source page ID</th><td>109840467</td></tr><tr><th>Space</th><td>EEKMS</td></tr><tr><th>Created</th><td>2018-11-07T06:56:35.958Z</td></tr><tr><th>Created by</th><td>Former user (Deleted)</td></tr><tr><th>Last updated</th><td>2026-08-05T10:15:22.423Z</td></tr><tr><th>Last updated by</th><td>Vishwanatha Kamashettysharanappa</td></tr><tr><th>Version</th><td>17</td></tr><tr><th>Placed under</th><td>Engineering</td></tr><tr><th>Copied at</th><td>2026-10-07T11:43:02</td></tr><tr><th>Labels</th><td>user, how-to-article, engineering-infrastructure, linux, eekms-kb-article</td></tr></tbody></table><p><em>This page is a read-only copy. Edits belong on the original.</em></p></details>
 
 # Summary
 
@@ -51,10 +33,7 @@ You can update your ADI Linux password by either using the [**Engineering Passwo
 
 <span id="method"></span><span id="works-on"></span><span id="notes"></span>
 
-| Method | Works On | Notes |
-| --- | --- | --- |
-| Web Portal (recommended) | Any device with a browser | Uses Microsoft Authenticator for MFA |
-| `passwd` command | CentOS 7 guest machines only | Does **not** work on RHEL 8 VDIs |
+<table data-layout="default"><tbody><tr><th><p>Method</p></th><th><p>Works On</p></th><th><p>Notes</p></th></tr><tr><td><p>Web Portal (recommended)</p></td><td><p>Any device with a browser</p></td><td><p>Uses Microsoft Authenticator for MFA</p></td></tr><tr><td><p><code>passwd</code> command</p></td><td><p>CentOS 7 guest machines only</p></td><td><p>Does <strong>not</strong> work on RHEL 8 VDIs</p></td></tr></tbody></table>
 
 ## Option 1: Via the Web Portal (Recommended)
 
@@ -65,7 +44,7 @@ You can update your ADI Linux password by either using the [**Engineering Passwo
 5. **Approve** the sign-in request by entering the number displayed on computer screen into your **Microsoft Authenticator** app on your mobile device.
 6. Once authenticated, select your **Linux username** from the list.
 
-   *[attachment not copied: image2022-5-19\_10-2-44.png]* [open the file](../../../assets/109840467/image2022-5-19_10-2-44.png)
+   ![image2022-5-19_10-2-44.png](../../../assets/109840467/image2022-5-19_10-2-44.png)
 7. Enter and confirm your new Linux password (must comply with the Linux password policy above).
 8. Click **Submit**.
 
@@ -91,12 +70,4 @@ For any difficulties while using the password reset portal, raise an [Engineerin
 
 <span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1046978"></span>
 
-|  |  |
-| --- | --- |
-| **Audience** | Who is this article intended for? Select from System Admin, User, or Support Agent. |
-| **Document Type** | What type of document is this?  Select from How-to article, Troubleshooting article, Informational Article, or FAQ. |
-| **Related tool or process** | Which tool or process is this article related to? Select from the list of options. |
-| **UDE Function** | Which UDE functional area does this relate to? |
-| **Author** |  |
-| **Contributors** | *[contributors macro removed in this copy — reports on the copy, not the original]* |
-| **Date updated** | *[lastmodifieddate macro removed in this copy — reports on the copy, not the original]* |
+<table data-layout="align-start" data-table-width="3843.7439999999997"><colgroup><col style="width: 158.0px;"/><col style="width: 437.0px;"/></colgroup><tbody><tr><th><p><strong>Audience</strong></p></th><td><p><ac:placeholder>Who is this article intended for? Select from System Admin, User, or Support Agent.</ac:placeholder></p><p></p></td></tr><tr><th><p><strong>Document Type</strong></p></th><td><p><ac:placeholder>What type of document is this?  Select from How-to article, Troubleshooting article, Informational Article, or FAQ.</ac:placeholder></p><p></p></td></tr><tr><th><p><strong>Related tool or process</strong></p></th><td><p><ac:placeholder>Which tool or process is this article related to? Select from the list of options.</ac:placeholder></p><p></p></td></tr><tr><th><p><strong>UDE Function</strong></p></th><td><p><ac:placeholder>Which UDE functional area does this relate to? </ac:placeholder></p><p></p></td></tr><tr><th><p><strong>Author</strong></p></th><td><p></p></td></tr><tr><th><p><strong>Contributors</strong></p></th><td><p><em>[contributors macro removed in this copy — reports on the copy, not the original]</em></p></td></tr><tr><th><p><strong>Date updated</strong></p></th><td><p></p><p><em>[lastmodifieddate macro removed in this copy — reports on the copy, not the original]</em></p><p></p></td></tr></tbody></table>

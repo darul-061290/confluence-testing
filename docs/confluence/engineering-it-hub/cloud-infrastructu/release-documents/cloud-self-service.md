@@ -1,22 +1,5 @@
 # Cloud Self Service Portal - Release Doc- Version 1
 
-**Original:** [https://analog.atlassian.net/wiki/spaces/CLOUDINFRA/pages/163152679/Cloud+Self+Service+Portal+-+Release+Doc-+Version+1](cloud-self-service.md)
-
-<span id="source-system"></span><span id="confluence"></span>
-
-|  |  |
-| --- | --- |
-| Source system | Confluence |
-| Source page ID | 1488499310 |
-| Space | CLOUDINFRA |
-| Created | 2025-08-07T03:17:03.353-04:00 |
-| Created by | Balasubramanyam Lakshman |
-| Last updated | 2025-08-07T03:17:59.723-04:00 |
-| Last updated by | Balasubramanyam Lakshman |
-| Version | 1 |
-| Placed under | Cloud |
-| Copied at | 2026-10-07T11:43:02 |
-
-*This page is a read-only copy. Edits belong on the original.*
+<details class="confluence-expand"><summary>Source metadata</summary><p><strong>Original:</strong> <a href="cloud-self-service.md">https://analog.atlassian.net/wiki/spaces/CLOUDINFRA/pages/163152679/Cloud+Self+Service+Portal+-+Release+Doc-+Version+1</a></p><span id="source-system"></span><span id="confluence"></span><table><tbody><tr><th>Source system</th><td>Confluence</td></tr><tr><th>Source page ID</th><td>1488499310</td></tr><tr><th>Space</th><td>CLOUDINFRA</td></tr><tr><th>Created</th><td>2025-08-07T03:17:03.353-04:00</td></tr><tr><th>Created by</th><td>Balasubramanyam Lakshman</td></tr><tr><th>Last updated</th><td>2025-08-07T03:17:59.723-04:00</td></tr><tr><th>Last updated by</th><td>Balasubramanyam Lakshman</td></tr><tr><th>Version</th><td>1</td></tr><tr><th>Placed under</th><td>Cloud</td></tr><tr><th>Copied at</th><td>2026-10-07T11:43:02</td></tr></tbody></table><p><em>This page is a read-only copy. Edits belong on the original.</em></p></details>
 
 *The source page has no body content.*

@@ -1,24 +1,6 @@
 # PuTTY
 
-**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109857162/PuTTY](putty.md)
-
-<span id="source-system"></span><span id="confluence"></span>
-
-|  |  |
-| --- | --- |
-| Source system | Confluence |
-| Source page ID | 109857162 |
-| Space | EEKMS |
-| Created | 2024-05-08T06:36:54.300Z |
-| Created by | Poornauday Gurijala |
-| Last updated | 2026-05-30T13:19:12.010Z |
-| Last updated by | Nivaldo Junior |
-| Version | 8 |
-| Placed under | Engineering |
-| Copied at | 2026-10-07T11:43:02 |
-| Labels | kkghrkgthrhjngngfgfutbdf, eekms-kb-article, user, informational-article, engineering-infrastructure, vendor-tools |
-
-*This page is a read-only copy. Edits belong on the original.*
+<details class="confluence-expand"><summary>Source metadata</summary><p><strong>Original:</strong> <a href="putty.md">https://analog-ee.atlassian.net/spaces/EEKMS/pages/109857162/PuTTY</a></p><span id="source-system"></span><span id="confluence"></span><table><tbody><tr><th>Source system</th><td>Confluence</td></tr><tr><th>Source page ID</th><td>109857162</td></tr><tr><th>Space</th><td>EEKMS</td></tr><tr><th>Created</th><td>2024-05-08T06:36:54.300Z</td></tr><tr><th>Created by</th><td>Poornauday Gurijala</td></tr><tr><th>Last updated</th><td>2026-05-30T13:19:12.010Z</td></tr><tr><th>Last updated by</th><td>Nivaldo Junior</td></tr><tr><th>Version</th><td>8</td></tr><tr><th>Placed under</th><td>Engineering</td></tr><tr><th>Copied at</th><td>2026-10-07T11:43:02</td></tr><tr><th>Labels</th><td>kkghrkgthrhjngngfgfutbdf, eekms-kb-article, user, informational-article, engineering-infrastructure, vendor-tools</td></tr></tbody></table><p><em>This page is a read-only copy. Edits belong on the original.</em></p></details>
 
 PuTTY is an SSH and telnet client, developed originally by Simon Tatham for the Windows platform. PuTTY is open-source software that is available with source code and is developed and supported by a group of volunteers. Please note that port 22 (SSH) is blocked when using VPN, you will need to use telnet instead.
 
@@ -58,7 +40,7 @@ PuTTY is an SSH and telnet client, developed originally by Simon Tatham for the 
 4. If your password has expired, you will be prompted to reset it. Otherwise, enter the command **passwd.**
 5. It will request for you to enter your current password. Press enters afterwards.
 6. It will then ask you for a new password.   
-   Here is the Linux password policy: [https://cad.analog.com/linux-ldap-password-policy](../../linux-ldap-passwor.md)
+   Here is the Linux password policy: [https://cad.analog.com/linux-ldap-password-policy](https://confluence.analog.com/linux+ldap+password+policy)
 7. Enter it twice to confirm the password.
 8. Now try and access the share again.
 9. If it doesn’t work, and if you have it mapped, disconnect and remap it again.
@@ -71,12 +53,4 @@ PuTTY is an SSH and telnet client, developed originally by Simon Tatham for the 
   
 <span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1576299"></span>
 
-|  |  |
-| --- | --- |
-| Audience | Who is this article intended for? Select from System Admin, User, or Support Agent. |
-| Document Type | What type of document is this?  Select from How-to article, Troubleshooting article, Informational Article, or FAQ. |
-| Related tool or process | Which tool or process is this article related to? Select from the list of options. |
-| UDE Function | Which UDE Functional area does this relate to? |
-| Author |  |
-| Contributors | *[contributors macro removed in this copy — reports on the copy, not the original]* |
-| Date updated | *[lastmodifieddate macro removed in this copy — reports on the copy, not the original]* On this pageRelated articles |
+<table class="relative-table wrapped" style="width: 96.0936%;"><colgroup><col style="width: 26.3459%;"/><col style="width: 73.7038%;"/></colgroup><tbody><tr><th>Audience</th><td><div class="content-wrapper"><p><ac:placeholder>Who is this article intended for? Select from System Admin, User, or Support Agent.</ac:placeholder></p><p></p></div></td></tr><tr><th>Document Type</th><td><div class="content-wrapper"><p><ac:placeholder>What type of document is this?  Select from How-to article, Troubleshooting article, Informational Article, or FAQ.</ac:placeholder></p><p></p></div></td></tr><tr><th colspan="1">Related tool or process</th><td colspan="1"><div class="content-wrapper"><p><ac:placeholder>Which tool or process is this article related to? Select from the list of options.</ac:placeholder></p><p></p></div></td></tr><tr><th colspan="1">UDE Function</th><td colspan="1"><div class="content-wrapper"><p><ac:placeholder>Which UDE Functional area does this relate to?</ac:placeholder></p></div></td></tr><tr><th><div class="content-wrapper"><p>Author</p></div></th><td><div class="content-wrapper"><p></p></div></td></tr><tr><th colspan="1">Contributors</th><td colspan="1"><div class="content-wrapper"><p></p><p><em>[contributors macro removed in this copy — reports on the copy, not the original]</em></p><p></p></div></td></tr><tr><th>Date updated</th><td><div class="content-wrapper"><p></p><p><em>[lastmodifieddate macro removed in this copy — reports on the copy, not the original]</em></p><h3>On this page</h3><h3></h3><h3>Related articles</h3><p><br/></p><p></p></div></td></tr></tbody></table>

@@ -1,23 +1,6 @@
 # CICPI/SOS Users
 
-**Original:** [https://analog.atlassian.net/wiki/spaces/ENGIS/pages/337018903/CICPI+SOS+Users](cicpi-sos-users.md)
-
-<span id="source-system"></span><span id="confluence"></span>
-
-|  |  |
-| --- | --- |
-| Source system | Confluence |
-| Source page ID | 1253700527 |
-| Space | ENGIS |
-| Created | 2024-11-12T09:59:57.054-05:00 |
-| Created by | Richard Adams |
-| Last updated | 2025-03-25T15:31:25.739-04:00 |
-| Last updated by | Glenn Templeman |
-| Version | 26 |
-| Placed under | Engineering |
-| Copied at | 2026-10-07T11:43:02 |
-
-*This page is a read-only copy. Edits belong on the original.*
+<details class="confluence-expand"><summary>Source metadata</summary><p><strong>Original:</strong> <a href="cicpi-sos-users.md">https://analog.atlassian.net/wiki/spaces/ENGIS/pages/337018903/CICPI+SOS+Users</a></p><span id="source-system"></span><span id="confluence"></span><table><tbody><tr><th>Source system</th><td>Confluence</td></tr><tr><th>Source page ID</th><td>1253700527</td></tr><tr><th>Space</th><td>ENGIS</td></tr><tr><th>Created</th><td>2024-11-12T09:59:57.054-05:00</td></tr><tr><th>Created by</th><td>Richard Adams</td></tr><tr><th>Last updated</th><td>2025-03-25T15:31:25.739-04:00</td></tr><tr><th>Last updated by</th><td>Glenn Templeman</td></tr><tr><th>Version</th><td>26</td></tr><tr><th>Placed under</th><td>Engineering</td></tr><tr><th>Copied at</th><td>2026-10-07T11:43:02</td></tr></tbody></table><p><em>This page is a read-only copy. Edits belong on the original.</em></p></details>
 
 !!! warning
     **The CICPI/SOS platform is end of life and has been frozen and off support for over 3 years.  The Cliosoft SOS Client binaries will not run on Redhat Enterprise Linux 8.  If you are still using CICPI/SOS for project work, you will need to take action.**
@@ -51,7 +34,7 @@ $self->{$type} ||= DBI->connect("DBI:mysql:database=$db;host=$host","$user","$pa
 
 The SOS CentOS7 guest machines also have an ETX session profile titled **SOS Guests,** available to SOS users. Example from the Ashburn ETX dashboard:
 
-*[attachment not copied: engus1\_etx2.PNG]* [open the file](../../../../../../assets/337018903/engus1_etx2.PNG)
+![engus1_etx2.PNG](../../../../../../assets/337018903/engus1_etx2.PNG)
 
 If you do not see the ETX SOS guest profile, please submit a [ServiceNow](https://getit.corpnt.analog.com/sc/catalog.product.aspx?product%5Fid=new_service_request) ticket. The existing CentOS7 and RHEL6 guest machines can also be used to run SOS6.
 
@@ -66,15 +49,7 @@ For example:
 
 <span id="site"></span><span id="machine-names"></span><span id="etx-dashboard"></span>
 
-| Site | Machine Names | ETX Dashboard |
-| --- | --- | --- |
-| Cavite | adgtsosguest1.adgtdesign.analog.com | <https://etx.adgtdesign.analog.com/> |
-| Beijing | bdcsosguest1.bdcdesign.analog.com | <https://etx.bdcdesign.analog.com/> |
-| Ashburn | ashsosguest1.engus1.analog.com, ashsosguest2.engus1.analog.com | [https://etx.engus1.analog.com/etx/](../../../../troubleshooting/etx/index.md) |
-| San Jose | svsosguest1.adsiv.analog.com, svsosguest2.adsiv.analog.com | [https://etx.adsiv.analog.com](https://etx.adsiv.analog.com/)/ |
-| Bangalore | adblsosguest1.adbldesign.analog.com, adblsosguest2.adbldesign.analog.com | <https://adbletx.adbldesign.analog.com/> |
-| Milan | mlnsosguest1.engeu1.analog.com | <https://etx.engeu1.analog.com/> |
-| Limerick | limksosguest1.adbvdesign.analog.com, [limksosguest2.adbvdesign.analog.com](http://limksosguest1.adbvdesign.analog.com) | <https://etx.adbvdesign.analog.com/> |
+<table class="wrapped"><colgroup><col/><col/><col/></colgroup><tbody><tr><th scope="col">Site</th><th scope="col">Machine Names</th><th scope="col">ETX Dashboard</th></tr><tr><td>Cavite</td><td><span><span class="ui-provider a b c d e f g h i j k l m n o p q r s t u v w x y z ab ac ae af ag ah ai aj ak">adgtsosguest1.adgtdesign.analog.com</span></span></td><td><span><span class="ui-provider a b c d e f g h i j k l m n o p q r s t u v w x y z ab ac ae af ag ah ai aj ak"><a href="https://etx.adgtdesign.analog.com/">https://etx.adgtdesign.analog.com/</a> </span></span></td></tr><tr><td>Beijing</td><td><span><span class="ui-provider a b c d e f g h i j k l m n o p q r s t u v w x y z ab ac ae af ag ah ai aj ak">bdcsosguest1.bdcdesign.analog.com</span></span></td><td><span><span class="ui-provider a b c d e f g h i j k l m n o p q r s t u v w x y z ab ac ae af ag ah ai aj ak"><a href="https://etx.bdcdesign.analog.com/">https://etx.bdcdesign.analog.com/</a></span></span></td></tr><tr><td>Ashburn</td><td>ashsosguest1.engus1.analog.com, ashsosguest2.engus1.analog.com</td><td><a href="https://etx.engus1.analog.com/etx/">https://etx.engus1.analog.com/etx/</a></td></tr><tr><td>San Jose</td><td>svsosguest1.adsiv.analog.com, svsosguest2.adsiv.analog.com</td><td><a href="https://etx.adsiv.analog.com/" style="text-decoration: underline;">https://etx.adsiv.analog.com</a>/</td></tr><tr><td>Bangalore</td><td>adblsosguest1.adbldesign.analog.com, adblsosguest2.adbldesign.analog.com</td><td><a href="https://adbletx.adbldesign.analog.com/">https://adbletx.adbldesign.analog.com/</a></td></tr><tr><td>Milan</td><td>mlnsosguest1.engeu1.analog.com</td><td><a href="https://etx.engeu1.analog.com/">https://etx.engeu1.analog.com/</a></td></tr><tr><td>Limerick</td><td>limksosguest1.adbvdesign.analog.com, <a href="http://limksosguest1.adbvdesign.analog.com">limksosguest2.adbvdesign.analog.com</a></td><td><a href="https://etx.adbvdesign.analog.com/">https://etx.adbvdesign.analog.com/</a></td></tr></tbody></table>
 
 ## RS/HS simulation
 

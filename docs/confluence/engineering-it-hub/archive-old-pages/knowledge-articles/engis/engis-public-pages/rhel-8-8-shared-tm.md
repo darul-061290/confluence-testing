@@ -1,23 +1,6 @@
 # RHEL 8.8 Shared TMUX Systems User Guide
 
-**Original:** [https://analog.atlassian.net/wiki/spaces/ENGIS/pages/337019082/RHEL+8.8+Shared+TMUX+Systems+User+Guide](rhel-8-8-shared-tm.md)
-
-<span id="source-system"></span><span id="confluence"></span>
-
-|  |  |
-| --- | --- |
-| Source system | Confluence |
-| Source page ID | 1893109921 |
-| Space | ENGIS |
-| Created | 2026-07-21T16:54:21.493-04:00 |
-| Created by | Dionis Espaillat |
-| Last updated | 2026-07-21T17:06:20.181-04:00 |
-| Last updated by | Dionis Espaillat |
-| Version | 1 |
-| Placed under | Engineering |
-| Copied at | 2026-10-07T11:43:02 |
-
-*This page is a read-only copy. Edits belong on the original.*
+<details class="confluence-expand"><summary>Source metadata</summary><p><strong>Original:</strong> <a href="rhel-8-8-shared-tm.md">https://analog.atlassian.net/wiki/spaces/ENGIS/pages/337019082/RHEL+8.8+Shared+TMUX+Systems+User+Guide</a></p><span id="source-system"></span><span id="confluence"></span><table><tbody><tr><th>Source system</th><td>Confluence</td></tr><tr><th>Source page ID</th><td>1893109921</td></tr><tr><th>Space</th><td>ENGIS</td></tr><tr><th>Created</th><td>2026-07-21T16:54:21.493-04:00</td></tr><tr><th>Created by</th><td>Dionis Espaillat</td></tr><tr><th>Last updated</th><td>2026-07-21T17:06:20.181-04:00</td></tr><tr><th>Last updated by</th><td>Dionis Espaillat</td></tr><tr><th>Version</th><td>1</td></tr><tr><th>Placed under</th><td>Engineering</td></tr><tr><th>Copied at</th><td>2026-10-07T11:43:02</td></tr></tbody></table><p><em>This page is a read-only copy. Edits belong on the original.</em></p></details>
 
 ashrh8tmux1 and wilmrh8tmux1
 
@@ -671,23 +654,7 @@ Resume exactly where you left off.
 
 <span id="task"></span><span id="command"></span>
 
-| Task | Command |
-| --- | --- |
-| New Session | `tmux new -s NAME` |
-| List Sessions | `tmux ls` |
-| Attach Session | `tmux a -t NAME` |
-| Detach Session | `Ctrl-b d` |
-| New Window | `Ctrl-b c` |
-| Next Window | `Ctrl-b n` |
-| Previous Window | `Ctrl-b p` |
-| Window List | `Ctrl-b w` |
-| Vertical Split | `Ctrl-b %` |
-| Horizontal Split | `Ctrl-b "` |
-| Move Between Panes | `Ctrl-b` + Arrow |
-| Copy Mode | `Ctrl-b [` |
-| Reload Config | `tmux source-file ~/.tmux.conf` |
-| Kill Session | `tmux kill-session -t NAME` |
-| Show Sessions | `tmux ls` |
+<table><thead><tr><th>Task</th><th>Command</th></tr></thead><tbody><tr><td>New Session</td><td><code>tmux new -s NAME</code></td></tr><tr><td>List Sessions</td><td><code>tmux ls</code></td></tr><tr><td>Attach Session</td><td><code>tmux a -t NAME</code></td></tr><tr><td>Detach Session</td><td><code>Ctrl-b d</code></td></tr><tr><td>New Window</td><td><code>Ctrl-b c</code></td></tr><tr><td>Next Window</td><td><code>Ctrl-b n</code></td></tr><tr><td>Previous Window</td><td><code>Ctrl-b p</code></td></tr><tr><td>Window List</td><td><code>Ctrl-b w</code></td></tr><tr><td>Vertical Split</td><td><code>Ctrl-b %</code></td></tr><tr><td>Horizontal Split</td><td><code>Ctrl-b "</code></td></tr><tr><td>Move Between Panes</td><td><code>Ctrl-b</code> + Arrow</td></tr><tr><td>Copy Mode</td><td><code>Ctrl-b [</code></td></tr><tr><td>Reload Config</td><td><code>tmux source-file ~/.tmux.conf</code></td></tr><tr><td>Kill Session</td><td><code>tmux kill-session -t NAME</code></td></tr><tr><td>Show Sessions</td><td><code>tmux ls</code></td></tr></tbody></table>
 
 ---
 

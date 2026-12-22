@@ -1,23 +1,6 @@
 # Integrate Portkey with Claude Code using settings.json file method in VS Code.
 
-**Original:** [https://analog.atlassian.net/wiki/spaces/CLOUDINFRA/pages/163152275/Integrate+Portkey+with+Claude+Code+using+settings.json+file+method+in+VS+Code.](integrate-portkey.md)
-
-<span id="source-system"></span><span id="confluence"></span>
-
-|  |  |
-| --- | --- |
-| Source system | Confluence |
-| Source page ID | 1571481598 |
-| Space | CLOUDINFRA |
-| Created | 2025-10-31T06:30:08.303-04:00 |
-| Created by | Unknown User (dsingh7) |
-| Last updated | 2025-11-17T09:46:55.173-05:00 |
-| Last updated by | Unknown User (dsingh7) |
-| Version | 12 |
-| Placed under | AI |
-| Copied at | 2026-10-07T11:43:02 |
-
-*This page is a read-only copy. Edits belong on the original.*
+<details class="confluence-expand"><summary>Source metadata</summary><p><strong>Original:</strong> <a href="integrate-portkey.md">https://analog.atlassian.net/wiki/spaces/CLOUDINFRA/pages/163152275/Integrate+Portkey+with+Claude+Code+using+settings.json+file+method+in+VS+Code.</a></p><span id="source-system"></span><span id="confluence"></span><table><tbody><tr><th>Source system</th><td>Confluence</td></tr><tr><th>Source page ID</th><td>1571481598</td></tr><tr><th>Space</th><td>CLOUDINFRA</td></tr><tr><th>Created</th><td>2025-10-31T06:30:08.303-04:00</td></tr><tr><th>Created by</th><td>Unknown User (dsingh7)</td></tr><tr><th>Last updated</th><td>2025-11-17T09:46:55.173-05:00</td></tr><tr><th>Last updated by</th><td>Unknown User (dsingh7)</td></tr><tr><th>Version</th><td>12</td></tr><tr><th>Placed under</th><td>AI</td></tr><tr><th>Copied at</th><td>2026-10-07T11:43:02</td></tr></tbody></table><p><em>This page is a read-only copy. Edits belong on the original.</em></p></details>
 
 Claude Code can be configured using a settings.json file instead of environment variables.
 
@@ -182,8 +165,7 @@ You should see Claude Code start without any errors. Try a simple query:
 
 <span id="hello-can-you-confirm-youre-working-through-portkey"></span>
 
-| > Hello, can you confirm you're working through Portkey? |
-| --- |
+<table class="wrapped"><colgroup><col/></colgroup><tbody><tr><th scope="col"><p>&gt; Hello, can you confirm you're working through Portkey?</p></th></tr></tbody></table>
 
 ### Step 8: Configure VS Code to Use Claude Code:
 

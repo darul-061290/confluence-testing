@@ -1,38 +1,32 @@
 # [svn] Global - Linux Password Reset
 
-**Original:** <https://analogdevicesprod.service-now.com/kb_view.do?sysparm_article=KB0011595>
-
-<span id="source-system"></span><span id="servicenow"></span>
-
-|  |  |
-| --- | --- |
-| Source system | ServiceNow |
-| KB number | KB0011595 |
-| Sys ID | b10e77bfcf82cf10792eb2e34d851c3a |
-| Knowledge base | Analog IT Knowledge |
-| ServiceNow category | Engineering IS |
-| Service | Engineering Infrastructure |
-| Service offering | Engineering Linux Password |
-| Workflow state | Published |
-| Published | 2026-07-24T00:00:00 |
-| Valid to | 2027-07-20T00:00:00 |
-| Author | Rachel Clayton |
-| Views / uses | 52.0 / 1598.0 |
-| Placed under | Engineering |
-| Copied at | 2026-10-07T11:43:02 |
-| Labels | Analog IT Knowledge, Engineering IS, Engineering Infrastructure, Engineering Linux Password, Published |
-
-*This page is a read-only copy. Edits belong on the original.*
+<details class="confluence-expand"><summary>Source metadata</summary><p><strong>Original:</strong> <a href="https://analogdevicesprod.service-now.com/kb_view.do?sysparm_article=KB0011595">https://analogdevicesprod.service-now.com/kb_view.do?sysparm_article=KB0011595</a></p><span id="source-system"></span><span id="servicenow"></span><table><tbody><tr><th>Source system</th><td>ServiceNow</td></tr><tr><th>KB number</th><td>KB0011595</td></tr><tr><th>Sys ID</th><td>b10e77bfcf82cf10792eb2e34d851c3a</td></tr><tr><th>Knowledge base</th><td>Analog IT Knowledge</td></tr><tr><th>ServiceNow category</th><td>Engineering IS</td></tr><tr><th>Service</th><td>Engineering Infrastructure</td></tr><tr><th>Service offering</th><td>Engineering Linux Password</td></tr><tr><th>Workflow state</th><td>Published</td></tr><tr><th>Published</th><td>2026-07-24T00:00:00</td></tr><tr><th>Valid to</th><td>2027-07-20T00:00:00</td></tr><tr><th>Author</th><td>Rachel Clayton</td></tr><tr><th>Views / uses</th><td>52.0 / 1598.0</td></tr><tr><th>Placed under</th><td>Engineering</td></tr><tr><th>Copied at</th><td>2026-10-07T11:43:02</td></tr><tr><th>Labels</th><td>Analog IT Knowledge, Engineering IS, Engineering Infrastructure, Engineering Linux Password, Published</td></tr></tbody></table><p><em>This page is a read-only copy. Edits belong on the original.</em></p></details>
 
 # **Global - Linux Password Reset**
 
 <span id="escalation"></span><span id="categorization"></span>
 
-|  |  |  |  |
-| --- | --- | --- | --- |
-| **Escalation** | | **Categorization** | |
-| **L1** | **IT Service Desk** | **Service** | **Engineering Development Environment** |
-| **L2** | - **ENG IS Support** for Linux account issues - **Microsoft Authenticator registration fails follow escalation path of [KB0010415](https://analogdevicesprod.service-now.com/kb_view.do?sysparm_article=KB0010415)** | **Service Offering** | **Engineering Linux Password** |
+<table border="1" cellpadding="0" cellspacing="0" class="MsoNormalTable" style="width: 99.24%;border-collapse: collapse;height: 126.925px;border-width: 0.0px;border-spacing: 0.0px;border-style: solid;"><tbody><tr style="height: 37.125px;"><td colspan="2" style="width: 44.64%;border-width: 1.0px;border-style: solid;padding: 0.75pt;height: 37.125px;">
+<p style="text-align: center;margin: 0.0in;font-size: 11.0pt;font-family: Calibri , sans-serif;"><span style="font-size: 14.0pt;font-family: verdana , geneva;"><strong>Escalation</strong></span></p>
+</td><td colspan="2" style="width: 55.26%;border-width: 1.0px;border-style: solid;padding: 0.75pt;height: 37.125px;">
+<p style="text-align: center;margin: 0.0in;font-size: 11.0pt;font-family: Calibri , sans-serif;"><span style="font-size: 14.0pt;font-family: verdana , geneva;"><strong>Categorization</strong></span></p>
+</td></tr><tr style="height: 42.6px;"><td style="width: 9.84%;border-width: 1.0px;border-style: solid;padding: 0.75pt;height: 42.6px;">
+<p style="text-align: center;margin: 0.0in;font-size: 11.0pt;font-family: Calibri , sans-serif;"><span style="font-size: 14.0pt;font-family: verdana , geneva;"><strong>L1</strong></span></p>
+</td><td style="width: 34.8%;padding: 0.75pt;height: 42.6px;border-width: 1.0px;border-style: solid;">
+<p style="text-align: center;margin: 0.0in;font-size: 11.0pt;font-family: Calibri , sans-serif;"><span style="font-size: 14.0pt;font-family: verdana , geneva;"><strong>IT Service Desk</strong></span></p>
+</td><td style="width: 18.46%;padding: 0.75pt;height: 42.6px;border-width: 1.0px;border-style: solid;">
+<p style="text-align: center;margin: 0.0in;font-size: 11.0pt;font-family: Calibri , sans-serif;"><span style="font-size: 14.0pt;font-family: verdana , geneva;"><strong>Service</strong></span></p>
+</td><td style="width: 36.78%;padding: 0.75pt;height: 42.6px;border-width: 1.0px;border-style: solid;">
+<p style="text-align: center;margin: 0.0in;font-size: 11.0pt;font-family: Calibri , sans-serif;"><span style="font-size: 14.0pt;font-family: verdana , geneva;"><strong> Engineering Development Environment </strong></span></p>
+</td></tr><tr style="height: 47.2px;"><td style="width: 9.84%;border-width: 1.0px;border-style: solid;padding: 0.75pt;height: 47.2px;">
+<p style="text-align: center;margin: 0.0in;font-size: 11.0pt;font-family: Calibri , sans-serif;"><span style="font-size: 14.0pt;font-family: verdana , geneva;"><strong>L2</strong></span></p>
+</td><td style="width: 34.8%;padding: 0.75pt;height: 47.2px;border-width: 1.0px;border-style: solid;">
+<ul style="list-style-position: inside;"><li style="font-size: 14.0pt;font-family: Calibri , sans-serif;text-align: left;"><span style="font-size: 14.0pt;font-family: verdana , geneva;"><strong>ENG IS Support </strong>for Linux account issues</span></li><li style="font-size: 14.0pt;font-family: Calibri , sans-serif;text-align: left;"><span style="font-size: 14.0pt;font-family: verdana , geneva;"><strong>Microsoft Authenticator registration fails follow escalation path of <a href="https://analogdevicesprod.service-now.com/kb_view.do?sysparm_article=KB0010415" rel="nofollow">KB0010415</a>   </strong></span></li></ul>
+</td><td style="width: 18.46%;padding: 0.75pt;height: 47.2px;border-width: 1.0px;border-style: solid;">
+<p style="text-align: center;margin: 0.0in;font-size: 11.0pt;font-family: Calibri , sans-serif;"><span style="font-size: 14.0pt;font-family: verdana , geneva;"><strong>Service Offering</strong></span></p>
+</td><td style="width: 36.78%;padding: 0.75pt;height: 47.2px;border-width: 1.0px;border-style: solid;">
+<p style="text-align: center;margin: 0.0in;font-size: 11.0pt;font-family: Calibri , sans-serif;"><span style="font-size: 14.0pt;font-family: verdana , geneva;"><strong>Engineering Linux Password</strong></span></p>
+</td></tr></tbody></table>
 
 ## Purpose
 

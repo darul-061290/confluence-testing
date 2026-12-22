@@ -1,23 +1,6 @@
 # CentOS7 site cutover activities
 
-**Original:** [https://analog.atlassian.net/wiki/spaces/ENGIS/pages/337023366/CentOS7+site+cutover+activities](centos7-site-cutov.md)
-
-<span id="source-system"></span><span id="confluence"></span>
-
-|  |  |
-| --- | --- |
-| Source system | Confluence |
-| Source page ID | 165282022 |
-| Space | ENGIS |
-| Created | 2020-05-26T05:09:39.789-04:00 |
-| Created by | Bob Lansley |
-| Last updated | 2020-06-15T09:23:18.008-04:00 |
-| Last updated by | Unknown User (jdunn) |
-| Version | 5 |
-| Placed under | Engineering |
-| Copied at | 2026-10-07T11:43:02 |
-
-*This page is a read-only copy. Edits belong on the original.*
+<details class="confluence-expand"><summary>Source metadata</summary><p><strong>Original:</strong> <a href="centos7-site-cutov.md">https://analog.atlassian.net/wiki/spaces/ENGIS/pages/337023366/CentOS7+site+cutover+activities</a></p><span id="source-system"></span><span id="confluence"></span><table><tbody><tr><th>Source system</th><td>Confluence</td></tr><tr><th>Source page ID</th><td>165282022</td></tr><tr><th>Space</th><td>ENGIS</td></tr><tr><th>Created</th><td>2020-05-26T05:09:39.789-04:00</td></tr><tr><th>Created by</th><td>Bob Lansley</td></tr><tr><th>Last updated</th><td>2020-06-15T09:23:18.008-04:00</td></tr><tr><th>Last updated by</th><td>Unknown User (jdunn)</td></tr><tr><th>Version</th><td>5</td></tr><tr><th>Placed under</th><td>Engineering</td></tr><tr><th>Copied at</th><td>2026-10-07T11:43:02</td></tr></tbody></table><p><em>This page is a read-only copy. Edits belong on the original.</em></p></details>
 
 ## Overview
 

@@ -1,41 +1,16 @@
 # [svn] GLOBAL - MATLAB Software Support Process
 
-**Original:** <https://analogdevicesprod.service-now.com/kb_view.do?sysparm_article=KB0010194>
-
-<span id="source-system"></span><span id="servicenow"></span>
-
-|  |  |
-| --- | --- |
-| Source system | ServiceNow |
-| KB number | KB0010194 |
-| Sys ID | d03c492f2f54cf5021feb86e8ea4e3a1 |
-| Knowledge base | Analog IT Knowledge |
-| ServiceNow category | Engineering Development Environment |
-| Service | Device Apps Store |
-| Service offering | Matlab |
-| Workflow state | Published |
-| Published | 2026-04-23T00:00:00 |
-| Valid to | 2027-04-23T00:00:00 |
-| Author | Elsha Papa |
-| Views / uses | 76.0 / 1124.0 |
-| Placed under | Engineering |
-| Copied at | 2026-10-07T11:43:02 |
-| Labels | Analog IT Knowledge, Engineering Development Environment, Device Apps Store, Matlab, Published |
-
-*This page is a read-only copy. Edits belong on the original.*
+<details class="confluence-expand"><summary>Source metadata</summary><p><strong>Original:</strong> <a href="https://analogdevicesprod.service-now.com/kb_view.do?sysparm_article=KB0010194">https://analogdevicesprod.service-now.com/kb_view.do?sysparm_article=KB0010194</a></p><span id="source-system"></span><span id="servicenow"></span><table><tbody><tr><th>Source system</th><td>ServiceNow</td></tr><tr><th>KB number</th><td>KB0010194</td></tr><tr><th>Sys ID</th><td>d03c492f2f54cf5021feb86e8ea4e3a1</td></tr><tr><th>Knowledge base</th><td>Analog IT Knowledge</td></tr><tr><th>ServiceNow category</th><td>Engineering Development Environment</td></tr><tr><th>Service</th><td>Device Apps Store</td></tr><tr><th>Service offering</th><td>Matlab</td></tr><tr><th>Workflow state</th><td>Published</td></tr><tr><th>Published</th><td>2026-04-23T00:00:00</td></tr><tr><th>Valid to</th><td>2027-04-23T00:00:00</td></tr><tr><th>Author</th><td>Elsha Papa</td></tr><tr><th>Views / uses</th><td>76.0 / 1124.0</td></tr><tr><th>Placed under</th><td>Engineering</td></tr><tr><th>Copied at</th><td>2026-10-07T11:43:02</td></tr><tr><th>Labels</th><td>Analog IT Knowledge, Engineering Development Environment, Device Apps Store, Matlab, Published</td></tr></tbody></table><p><em>This page is a read-only copy. Edits belong on the original.</em></p></details>
 
 **GLOBAL - MATLAB Software Support Process**
 
 <span id="escalation"></span><span id="categorization"></span>
 
-<span id="mcetoc_1gsh36ar04h"></span>
-
 <span id="mcetoc_1gsh36ar04i"></span>
 
-| **Escalation** | | **Categorization** | |
-| --- | --- | --- | --- |
-| **L1** | IT Service Desk | **Service** | Device Apps Store |
-| **L2/L3** | [See Here](#mcetoc_1gsh36ar04h) | **Service Offering** | Matlab |
+<table border="1" style="height: 106.354px;width: 100.0%;border-collapse: collapse;margin-left: auto;margin-right: auto;"><thead><tr style="text-align: center;height: 26.1285px;"><td colspan="2" style="background-color: rgb(35,111,161);height: 26.1285px;width: 46.6991%;"><span style="font-size: 14.0pt;"><strong>Escalation</strong></span><strong><span style="font-size: 12.0pt;"><br/></span></strong></td><td colspan="2" style="background-color: rgb(35,111,161);height: 26.1285px;width: 53.3231%;"><span style="font-size: 14.0pt;"><strong>Categorization</strong></span><strong><span style="font-size: 12.0pt;"><br/></span></strong></td></tr></thead><tbody><tr style="height: 27.9688px;"><td style="width: 13.3584%;text-align: center;height: 27.9688px;"><span style="font-size: 12.0pt;"><span style="font-size: 14.0pt;"><strong>L1</strong></span><strong><br/></strong></span></td><td style="width: 33.3407%;text-align: center;height: 27.9688px;"><span style="font-size: 12.0pt;"> IT Service Desk </span></td><td style="text-align: center;width: 19.9824%;height: 27.9688px;"><span style="font-size: 12.0pt;"><span style="font-size: 14.0pt;"><strong>Service</strong></span><strong><br/></strong></span></td><td style="width: 33.3407%;text-align: center;height: 27.9688px;"><span style="font-size: 14.0pt;">Device Apps Store <br/></span></td></tr><tr style="height: 52.2569px;text-align: center;"><td style="height: 52.2569px;text-align: center;width: 13.3584%;"><span style="font-size: 12.0pt;"><span style="font-size: 14.0pt;"><strong>L2/L3</strong></span><strong><br/></strong></span></td><td style="width: 33.3407%;height: 52.2569px;">
+<p><span style="font-size: 14.0pt;"><a href="#mcetoc_1gsh36ar04h" rel="nofollow">See Here</a> </span></p>
+</td><td style="height: 52.2569px;text-align: center;width: 19.9824%;"><span style="font-size: 12.0pt;"><span style="font-size: 14.0pt;"><strong>Service Offering</strong></span><strong><br/></strong></span></td><td style="width: 33.3407%;height: 52.2569px;"><span style="font-size: 18.6667px;">Matlab <br/></span></td></tr></tbody></table>
 
 MATLAB (matrix laboratory) is a multi-paradigm numerical computing environment and fourth-generation programming language. A proprietary programming language developed by MathWorks, MATLAB allows matrix manipulations, plotting of functions and data, implementation of algorithms, creation of user interfaces, and interfacing with programs written in other languages, including C, C++, Java, Fortran and Python. Although MATLAB is intended primarily for numerical computing, an optional toolbox uses the MuPAD symbolic engine, allowing access to symbolic computing abilities. An additional package, Simulink, adds graphical multi-domain simulation and model-based design for dynamic and embedded systems. Since November 2021, ADI has access to MATLAB, Simulink, and the toolboxes you need to complete your work via an Enterprise License.
 
@@ -127,6 +102,12 @@ MATLAB (matrix laboratory) is a multi-paradigm numerical computing environment a
 
 <span id="relevant-kbs"></span><span id="version-history"></span>
 
-| **Relevant KBs** | **Version History** |
-| --- | --- |
-| - [Requesting MatLab Software](https://analogdevicesprod.service-now.com/kb_view.do?sysparm_article=KB0012326) | - *KAR - 2024-04-03 updated formatting and meta tags* - *3/27/2023 WL - Revised the KB and separate Matlab and Mathcad* - *JA - 4/8/2025 - Updated CAD links.* |
+<table border="1" style="height: 51.0px;width: 100.0%;border-collapse: collapse;margin-left: auto;margin-right: auto;"><thead><tr style="text-align: center;"><td scope="rowgroup" style="width: 50.0%;background-color: rgb(35,111,161);height: 25.0px;text-align: center;vertical-align: middle;">
+<h1><span style="font-size: 14.0pt;"><strong>Relevant KBs</strong></span></h1>
+</td><td scope="rowgroup" style="width: 50.0%;height: 25.0px;background-color: rgb(35,111,161);text-align: center;vertical-align: middle;">
+<h1><strong><span style="font-size: 12.0pt;">Version History</span></strong></h1>
+</td></tr></thead><tbody><tr style="text-align: left;"><td scope="rowgroup" style="width: 50.0%;text-align: left;vertical-align: top;height: 19.0px;">
+<ul style="list-style-position: inside;"><li style="font-size: 14.0pt;"><a href="https://analogdevicesprod.service-now.com/kb_view.do?sysparm_article=KB0012326"> Requesting MatLab Software</a></li></ul>
+</td><td scope="rowgroup" style="width: 50.0%;text-align: left;vertical-align: top;height: 19.0px;">
+<ul style="list-style-position: inside;"><li style="font-size: 8.0pt;"><span style="font-size: 8.0pt;"><em>KAR - 2024-04-03 updated formatting and meta tags</em></span></li><li style="font-size: 8.0pt;"><span style="font-size: 8.0pt;"><em>3/27/2023 WL - Revised the KB and separate Matlab and Mathcad</em></span></li><li style="font-size: 8.0pt;"><em>JA - 4/8/2025 - Updated CAD links.</em></li></ul>
+</td></tr></tbody></table>

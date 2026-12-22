@@ -1,24 +1,6 @@
 # VNC6 User Documentation
 
-**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109853193/VNC6+User+Documentation](vnc6-user-document.md)
-
-<span id="source-system"></span><span id="confluence"></span>
-
-|  |  |
-| --- | --- |
-| Source system | Confluence |
-| Source page ID | 109853193 |
-| Space | EEKMS |
-| Created | 2024-05-08T09:47:36.293Z |
-| Created by | Poornauday Gurijala |
-| Last updated | 2026-05-30T13:17:25.852Z |
-| Last updated by | Nivaldo Junior |
-| Version | 7 |
-| Placed under | Engineering |
-| Copied at | 2026-10-07T11:43:02 |
-| Labels | user, informational-article, infrastructure, engineering-infrastructure, eekms-kb-article |
-
-*This page is a read-only copy. Edits belong on the original.*
+<details class="confluence-expand"><summary>Source metadata</summary><p><strong>Original:</strong> <a href="vnc6-user-document.md">https://analog-ee.atlassian.net/spaces/EEKMS/pages/109853193/VNC6+User+Documentation</a></p><span id="source-system"></span><span id="confluence"></span><table><tbody><tr><th>Source system</th><td>Confluence</td></tr><tr><th>Source page ID</th><td>109853193</td></tr><tr><th>Space</th><td>EEKMS</td></tr><tr><th>Created</th><td>2024-05-08T09:47:36.293Z</td></tr><tr><th>Created by</th><td>Poornauday Gurijala</td></tr><tr><th>Last updated</th><td>2026-05-30T13:17:25.852Z</td></tr><tr><th>Last updated by</th><td>Nivaldo Junior</td></tr><tr><th>Version</th><td>7</td></tr><tr><th>Placed under</th><td>Engineering</td></tr><tr><th>Copied at</th><td>2026-10-07T11:43:02</td></tr><tr><th>Labels</th><td>user, informational-article, infrastructure, engineering-infrastructure, eekms-kb-article</td></tr></tbody></table><p><em>This page is a read-only copy. Edits belong on the original.</em></p></details>
 
 Target audience of this document
 
@@ -43,8 +25,8 @@ Engineering users of Linux workstations who access their workstations via PCs or
 If you're new to VNC, then here are a few steps to get you going:
 
 1. Identify the linux workstation you want to connect to, usually your current workstation. You can log on to [AutoVM](https://autovm.eng.analog.com/) and verify.
-2. [Download the new VNC6](vnc6-user-document.md) viewer to your laptop or machine you want to connect from.
-3. Follow the information under the [Dynamic VNC Sessions](vnc6-user-document.md).
+2. [Download the new VNC6](https://cad.analog.com/vnc6-user-documentation#Downloading_the_new_VNC6) viewer to your laptop or machine you want to connect from.
+3. Follow the information under the [Dynamic VNC Sessions](https://cad.analog.com/vnc6-user-documentation#Dynamic_VNC_Sessions).
 
 # Downloading the new VNC6
 
@@ -98,7 +80,7 @@ Note there's  **no need to sign in**  to RealVNC account. If you forgot the host
 
 ## Starting VNC server manually
 
-Just as the older versions of VNC, you can start a VNC session by logging into a machine and running the command vncserver . Arguments to this command such as resolution and color depth can be specified in the user's ~/.vnc/config.d/Xvnc file (You may need to create this file). You can view the defaults for all users in /etc/vnc/config.d/Xvnc . See the [VNC Tips & Tricks](vnc6-user-document.md) for details on some useful options.
+Just as the older versions of VNC, you can start a VNC session by logging into a machine and running the command vncserver . Arguments to this command such as resolution and color depth can be specified in the user's ~/.vnc/config.d/Xvnc file (You may need to create this file). You can view the defaults for all users in /etc/vnc/config.d/Xvnc . See the [VNC Tips & Tricks](https://cad.analog.com/vnc6-user-documentation#VNC_tips_and_tricks) for details on some useful options.
 
 When you run the command vncserver , it will display the X server that you have just created (:1, :2, etc). Start your vncviewer application and connect to the fully qualified hostname and the display number.For example:
 
@@ -223,12 +205,4 @@ Attachments:
 
 <span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1403981"></span>
 
-|  |  |
-| --- | --- |
-| Audience | Who is this article intended for? Select from System Admin, User, or Support Agent. |
-| Document Type | What type of document is this?  Select from How-to article, Troubleshooting article, Informational Article, or FAQ. |
-| Related tool or process | Which tool or process is this article related to? Select from the list of options. |
-| UDE Function | Which UDE Functional area does this relate to? |
-| Author |  |
-| Contributors | *[contributors macro removed in this copy — reports on the copy, not the original]* |
-| Date updated | *[lastmodifieddate macro removed in this copy — reports on the copy, not the original]* |
+<table class="relative-table" style="width: 96.0936%;"><colgroup><col style="width: 26.3459%;"/><col style="width: 73.7038%;"/></colgroup><tbody><tr><th>Audience</th><td><div class="content-wrapper"><p><ac:placeholder>Who is this article intended for? Select from System Admin, User, or Support Agent.</ac:placeholder></p><p></p></div></td></tr><tr><th>Document Type</th><td><div class="content-wrapper"><p><ac:placeholder>What type of document is this?  Select from How-to article, Troubleshooting article, Informational Article, or FAQ.</ac:placeholder></p><p></p></div></td></tr><tr><th colspan="1">Related tool or process</th><td colspan="1"><div class="content-wrapper"><p><ac:placeholder>Which tool or process is this article related to? Select from the list of options.</ac:placeholder></p><p></p></div></td></tr><tr><th colspan="1">UDE Function</th><td colspan="1"><div class="content-wrapper"><p><ac:placeholder>Which UDE Functional area does this relate to?</ac:placeholder></p></div></td></tr><tr><th><div class="content-wrapper"><p>Author</p></div></th><td><div class="content-wrapper"><p></p></div></td></tr><tr><th colspan="1">Contributors</th><td colspan="1"><div class="content-wrapper"><p></p><p><em>[contributors macro removed in this copy — reports on the copy, not the original]</em></p><p></p></div></td></tr><tr><th>Date updated</th><td><div class="content-wrapper"><p></p><p><em>[lastmodifieddate macro removed in this copy — reports on the copy, not the original]</em></p><p class="auto-cursor-target"><br/></p><p></p></div></td></tr></tbody></table>
