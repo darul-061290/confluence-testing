@@ -15,6 +15,7 @@ Output: docs/confluence/**/*.md, docs/confluence/assets/<pageid>/*, and nav writ
 from __future__ import annotations
 
 import argparse
+import hashlib
 import html
 import os
 import re
@@ -29,6 +30,11 @@ from bs4 import BeautifulSoup
 from markdownify import MarkdownConverter
 
 ADMONITIONS = {"info": "info", "note": "note", "warning": "warning", "tip": "tip"}
+WINDOWS_RESERVED_NAMES = {
+    "CON", "PRN", "AUX", "NUL",
+    *(f"COM{i}" for i in range(1, 10)),
+    *(f"LPT{i}" for i in range(1, 10)),
+}
 
 
 def slugify(text: str) -> str:
@@ -44,19 +50,34 @@ def heading_key(text: str) -> str:
     return re.sub(r"[^a-z0-9]+", " ", unquote(text).casefold()).strip()
 
 
+def safe_attachment_filename(filename: str) -> str:
+    filename = unquote(filename).replace("\\", "/").rsplit("/", 1)[-1]
+    filename = re.sub(r'[<>:"/\\|?*\x00-\x1f]', "_", filename).strip(" .")
+    if not filename:
+        filename = "attachment"
+    if filename.split(".", 1)[0].upper() in WINDOWS_RESERVED_NAMES:
+        filename = f"_{filename}"
+    if len(filename) > 180:
+        suffix = Path(filename).suffix
+        digest = hashlib.sha256(filename.encode("utf-8")).hexdigest()[:10]
+        filename = f"{filename[: 165 - len(suffix)]}-{digest}{suffix}"
+    return filename
+
+
 class Confluence:
     def __init__(self, base: str, email: str, token: str):
         self.base = base.rstrip("/")
-        self.gateway_base: str | None = None
+        self.gateway_bases: dict[str, str] = {}
         self.s = requests.Session()
         self.s.auth = (email, token)
         self.s.headers["Accept"] = "application/json"
 
-    def _gateway_base(self) -> str:
-        if self.gateway_base:
-            return self.gateway_base
+    def _gateway_base(self, site_base: str | None = None) -> str:
+        site_base = (site_base or self.base).rstrip("/")
+        if site_base in self.gateway_bases:
+            return self.gateway_bases[site_base]
 
-        site = self.base[:-5] if self.base.endswith("/wiki") else self.base
+        site = site_base[:-5] if site_base.endswith("/wiki") else site_base
         response = requests.get(
             f"{site}/_edge/tenant_info",
             headers={"Accept": "application/json"},
@@ -67,15 +88,30 @@ class Confluence:
         if not cloud_id:
             raise RuntimeError("Could not determine the Confluence cloud ID")
 
-        self.gateway_base = f"https://api.atlassian.com/ex/confluence/{cloud_id}"
-        return self.gateway_base
+        gateway_base = f"https://api.atlassian.com/ex/confluence/{cloud_id}"
+        self.gateway_bases[site_base] = gateway_base
+        return gateway_base
 
     def _request(self, path: str, **kwargs):
         absolute = path.startswith("http")
         url = path if absolute else f"{self.base}{path}"
         r = self.s.get(url, **kwargs)
-        if r.status_code == 401 and not absolute:
-            r = self.s.get(f"{self._gateway_base()}{path}", **kwargs)
+        if r.status_code == 401:
+            if absolute:
+                parts = urlsplit(url)
+                if not (parts.hostname and parts.hostname.endswith(".atlassian.net")):
+                    r.raise_for_status()
+                site_base = f"{parts.scheme}://{parts.netloc}/wiki"
+                gateway_path = parts.path
+                if gateway_path.startswith("/wiki/"):
+                    gateway_path = gateway_path[5:]
+            else:
+                site_base = self.base
+                gateway_path = path
+            r = self.s.get(
+                f"{self._gateway_base(site_base)}{gateway_path}",
+                **kwargs,
+            )
         if r.status_code == 401:
             raise requests.HTTPError(
                 "Confluence returned 401 Unauthorized. Verify the Atlassian "
@@ -121,19 +157,25 @@ class Confluence:
                 return out
             start += len(results)
 
-    def attachments(self, pid: str) -> dict[str, str]:
+    def attachments(self, pid: str, site_base: str | None = None) -> dict[str, str]:
         out, start = {}, 0
         while True:
-            d = self.get(
-                f"/rest/api/content/{pid}/child/attachment", limit=100, start=start
-            ).json()
+            path = f"/rest/api/content/{pid}/child/attachment"
+            if site_base:
+                path = f"{site_base.rstrip('/')}{path}"
+            d = self.get(path, limit=100, start=start).json()
             for a in d["results"]:
                 out[a["title"]] = a["_links"]["download"]
             if len(d["results"]) < 100:
                 return out
             start += 100
 
-    def download(self, rel: str, dest: Path):
+    def download(self, rel: str, dest: Path, site_base: str | None = None):
+        if site_base and not rel.startswith("http"):
+            relative = rel.lstrip("/")
+            if site_base.rstrip("/").endswith("/wiki") and relative.startswith("wiki/"):
+                relative = relative[5:]
+            rel = f"{site_base.rstrip('/')}/{relative}"
         r = self._request(rel, timeout=120, stream=True)
         dest.parent.mkdir(parents=True, exist_ok=True)
         with open(dest, "wb") as f:
@@ -146,11 +188,25 @@ def preprocess(
     atts: dict[str, str],
     page_paths: dict[str, str],
     page_ids: dict[str, str] | None = None,
+    attachment_refs: dict[tuple[str, str, str], str] | None = None,
+    confluence_base: str | None = None,
 ):
     """Rewrite Confluence storage-format XML into plain HTML. Returns (soup, files)."""
     soup = BeautifulSoup(html, "html.parser")
     files: dict[str, str] = {}  # filename -> download link
     page_ids = page_ids or {}
+    attachment_refs = attachment_refs if attachment_refs is not None else {}
+
+    def matching_attachment(filename: str) -> str | None:
+        filename_key = unquote(filename).casefold()
+        for title in atts:
+            if title.casefold() == filename_key:
+                return title
+        for title in atts:
+            title_without_query = unquote(title).split("?", 1)[0]
+            if Path(title_without_query).name.casefold() == filename_key:
+                return title
+        return None
     heading_slugs = {
         heading_key(h.get_text(" ", strip=True)): heading_slug(
             h.get_text(" ", strip=True)
@@ -198,22 +254,45 @@ def preprocess(
 
     def local_attachment_url(url: str) -> str | None:
         parts = urlsplit(url)
+        if parts.path.startswith("../assets/") or parts.path.startswith("assets/"):
+            return None
         filename = unquote(Path(parts.path).name)
-        if filename in atts:
-            files[filename] = atts[filename]
-            return f"../assets/{pid}/{quote(filename, safe='')}"
         attachment_match = re.search(
-            r"/download/attachments/(\d+)/([^/?#]+)",
+            r"/download/attachments/(\d+)/(.+)$",
             parts.path,
             re.I,
         )
         if attachment_match:
             attachment_page_id = attachment_match.group(1)
-            attachment_filename = unquote(attachment_match.group(2))
-            files[attachment_filename] = atts.get(attachment_filename, "")
+            attachment_filename = unquote(
+                attachment_match.group(2).rstrip("/").rsplit("/", 1)[-1]
+            )
+            if attachment_page_id == pid:
+                title = matching_attachment(attachment_filename)
+                if title:
+                    files[title] = atts[title]
+                    return (
+                        f"../assets/{pid}/"
+                        f"{quote(safe_attachment_filename(title), safe='')}"
+                    )
+            site_base = (
+                f"{parts.scheme}://{parts.netloc}/wiki"
+                if parts.hostname and parts.hostname.endswith(".atlassian.net")
+                else (confluence_base or "")
+            )
+            safe_name = safe_attachment_filename(attachment_filename)
+            attachment_refs[(site_base, attachment_page_id, safe_name)] = url
             return (
                 f"../assets/{attachment_page_id}/"
-                f"{quote(attachment_filename, safe='')}"
+                f"{quote(safe_name, safe='')}"
+            )
+
+        title = matching_attachment(filename)
+        if title:
+            files[title] = atts[title]
+            return (
+                f"../assets/{pid}/"
+                f"{quote(safe_attachment_filename(title), safe='')}"
             )
 
         sys_id = parse_qs(parts.query).get("sys_id", [None])[0]
@@ -312,10 +391,11 @@ def preprocess(
         img = soup.new_tag("img")
         if att:
             fn = att.get("ri:filename")
+            safe_fn = safe_attachment_filename(fn or "attachment")
             if fn:
                 files[fn] = atts.get(fn, "")
-            img["src"] = f"../assets/{pid}/{quote(fn, safe='')}"
-            img["alt"] = fn
+            img["src"] = f"../assets/{pid}/{quote(safe_fn, safe='')}"
+            img["alt"] = fn or safe_fn
         elif url:
             image_url = url.get("ri:value", "")
             img["src"] = (
@@ -342,9 +422,11 @@ def preprocess(
             a.string = label or title
         elif att:
             fn = att.get("ri:filename")
-            files[fn] = atts.get(fn, "")
-            a["href"] = f"../assets/{pid}/{quote(fn, safe='')}"
-            a.string = label or fn
+            safe_fn = safe_attachment_filename(fn or "attachment")
+            if fn:
+                files[fn] = atts.get(fn, "")
+            a["href"] = f"../assets/{pid}/{quote(safe_fn, safe='')}"
+            a.string = label or fn or safe_fn
         else:
             link.decompose()
             continue
@@ -436,7 +518,7 @@ class MD(MarkdownConverter):
 def to_markdown(soup) -> str:
     md = MD(heading_style="ATX", bullets="-").convert_soup(soup)
     md = re.sub(r"\n{3,}", "\n\n", md).strip() + "\n"
-    return preserve_toc_anchors(md)
+    return ensure_fragment_targets(preserve_toc_anchors(md))
 
 
 def normalize_markdown_heading_links(markdown: str) -> str:
@@ -554,6 +636,36 @@ def preserve_toc_anchors(markdown: str) -> str:
                 "",
             ))
     return "\n".join(output).strip() + "\n"
+
+
+def ensure_fragment_targets(markdown: str) -> str:
+    lines = markdown.splitlines()
+    targets = set(
+        re.findall(r'<(?:span|a)\s+(?:id|name)=["\']([^"\']+)', markdown, re.I)
+    )
+    heading_counts: dict[str, int] = {}
+    for line in lines:
+        match = re.match(r"^\s*#{1,6}\s+(.+?)\s*#*\s*$", line)
+        if match:
+            title = re.sub(r"\[([^\]]+)\]\([^)]*\)", r"\1", match.group(1))
+            slug = heading_slug(re.sub(r"[*`_~]", "", title).strip())
+            count = heading_counts.get(slug, 0)
+            targets.add(f"{slug}-{count}" if count else slug)
+            heading_counts[slug] = count + 1
+
+    missing = []
+    for fragment in re.findall(r"\]\(#([^)]+)\)", markdown):
+        decoded = unquote(fragment)
+        if decoded not in targets and decoded not in missing:
+            missing.append(decoded)
+    if not missing:
+        return markdown
+
+    anchors = [
+        f'<span id="{html.escape(fragment, quote=True)}"></span>'
+        for fragment in missing
+    ]
+    return "\n".join([*anchors, "", *lines]).strip() + "\n"
 
 
 def collect(cf: Confluence, pid: str, depth=0, parent=None, out=None) -> list[dict]:
@@ -677,6 +789,7 @@ def main():
         shutil.rmtree(docs / "confluence", ignore_errors=True)
 
     title_to_path = {n["title"]: n["path"] for n in nodes}
+    downloaded_refs: set[tuple[str, str, str]] = set()
     for n in nodes:
         atts = cf.attachments(n["id"])
         links = {t: relpath(n["path"], p) for t, p in title_to_path.items()}
@@ -684,12 +797,45 @@ def main():
             target["id"]: relpath(n["path"], target["path"])
             for target in nodes
         }
-        soup, files = preprocess(n["html"], n["id"], atts, links, page_links)
+        attachment_refs: dict[tuple[str, str, str], str] = {}
+        soup, _ = preprocess(
+            n["html"],
+            n["id"],
+            atts,
+            links,
+            page_links,
+            attachment_refs,
+            cf.base,
+        )
         # Download every attachment for the page, not only files explicitly
         # referenced in rendered storage HTML.
         for fn, dl in atts.items():
-            if dl:
-                cf.download(dl, docs / "confluence" / "assets" / n["id"] / fn)
+            if not dl:
+                raise RuntimeError(
+                    f"Confluence attachment {fn!r} on page {n['id']} "
+                    "has no download URL"
+                )
+            cf.download(
+                dl,
+                docs / "confluence" / "assets" / n["id"]
+                / safe_attachment_filename(fn),
+            )
+        for (site_base, attachment_page_id, filename), url in attachment_refs.items():
+            site_base = site_base or cf.base
+            source_host = urlsplit(url).hostname
+            if source_host and not source_host.endswith(".atlassian.net"):
+                raise RuntimeError(
+                    f"Refusing to fetch Confluence attachment from {source_host}"
+                )
+            ref_key = (site_base, attachment_page_id, filename)
+            if ref_key in downloaded_refs:
+                continue
+            cf.download(
+                url,
+                docs / "confluence" / "assets" / attachment_page_id / filename,
+                site_base,
+            )
+            downloaded_refs.add(ref_key)
         # assets are referenced as ../assets from page dir; fix depth
         md = to_markdown(soup)
         depth = n["path"].count("/") - 1
