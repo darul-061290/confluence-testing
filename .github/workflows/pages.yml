@@ -75,6 +75,8 @@ jobs:
       - run: mkdocs build --strict --site-dir site
         env:
           NO_MKDOCS_2_WARNING: "1"
+      - name: Audit migrated links and assets
+        run: python scripts/audit_migration.py
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:

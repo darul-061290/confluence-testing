@@ -140,16 +140,44 @@ class Confluence:
             shutil.copyfileobj(r.raw, f)
 
 
-def preprocess(html: str, pid: str, atts: dict[str, str], page_paths: dict[str, str]):
+def preprocess(
+    html: str,
+    pid: str,
+    atts: dict[str, str],
+    page_paths: dict[str, str],
+    page_ids: dict[str, str] | None = None,
+):
     """Rewrite Confluence storage-format XML into plain HTML. Returns (soup, files)."""
     soup = BeautifulSoup(html, "html.parser")
     files: dict[str, str] = {}  # filename -> download link
+    page_ids = page_ids or {}
     heading_slugs = {
         heading_key(h.get_text(" ", strip=True)): heading_slug(
             h.get_text(" ", strip=True)
         )
         for h in soup.find_all(re.compile(r"^h[1-6]$"))
     }
+    table_slugs = {}
+    for table in soup.find_all("table"):
+        first_row = table.find("tr")
+        if not first_row:
+            continue
+        for header in first_row.find_all(["th", "td"], recursive=False):
+            text = header.get_text(" ", strip=True)
+            if text:
+                table_slugs.setdefault(heading_key(text), heading_slug(text))
+        for header in table.find_all(["th", "td"]):
+            text = header.get_text(" ", strip=True)
+            if text:
+                table_slugs.setdefault(heading_key(text), heading_slug(text))
+        for text in dict.fromkeys(
+            header.get_text(" ", strip=True)
+            for header in first_row.find_all(["th", "td"])
+        ):
+            if text:
+                table.insert_before(
+                    soup.new_tag("span", id=table_slugs[heading_key(text)])
+                )
     service_now_origin = next(
         (
             f"{parts.scheme}://{parts.netloc}"
@@ -247,7 +275,8 @@ def preprocess(html: str, pid: str, atts: dict[str, str], page_paths: dict[str, 
         img = soup.new_tag("img")
         if att:
             fn = att.get("ri:filename")
-            files[fn] = atts.get(fn, "")
+            if fn:
+                files[fn] = atts.get(fn, "")
             img["src"] = f"../assets/{pid}/{quote(fn, safe='')}"
             img["alt"] = fn
         elif url:
@@ -267,7 +296,12 @@ def preprocess(html: str, pid: str, atts: dict[str, str], page_paths: dict[str, 
         a = soup.new_tag("a")
         if ref:
             title = ref.get("ri:content-title", "")
-            a["href"] = page_paths.get(title, "#")
+            page_id = ref.get("ri:content-id", "")
+            a["href"] = (
+                page_ids.get(page_id)
+                or page_paths.get(title)
+                or "#"
+            )
             a.string = label or title
         elif att:
             fn = att.get("ri:filename")
@@ -279,15 +313,47 @@ def preprocess(html: str, pid: str, atts: dict[str, str], page_paths: dict[str, 
             continue
         link.replace_with(a)
 
+    # Plain HTML images used by some Confluence exports are not ac:image elements.
+    for img in soup.find_all("img", src=True):
+        image_url = img["src"]
+        local_url = local_attachment_url(image_url)
+        if local_url:
+            img["src"] = local_url
+
     for link in soup.find_all("a", href=True):
         href = link.get("href", "")
-        resolved_url = local_attachment_url(href) or resolve_service_now_url(href)
+        resolved_url = local_attachment_url(href)
+        if resolved_url is None:
+            parts = urlsplit(href)
+            page_id = parse_qs(parts.query).get("pageId", [None])[0]
+            if not page_id:
+                match = re.search(r"/pages/(?:[^/]+/)?(\d+)(?:[/?]|$)", parts.path)
+                if match:
+                    page_id = match.group(1)
+            if page_id:
+                resolved_url = page_ids.get(page_id)
+
+        if resolved_url is None:
+            resolved_url = resolve_service_now_url(href)
         if resolved_url != href:
             link["href"] = resolved_url
         elif href.startswith("#"):
+            if href[1:].casefold().startswith("mcetoc_"):
+                target = heading_slugs.get(
+                    heading_key(link.get_text(" ", strip=True))
+                )
+                if target:
+                    link["href"] = f"#{quote(target, safe='-')}"
+                continue
             target = heading_slugs.get(heading_key(href[1:]))
             if not target:
                 target = heading_slugs.get(
+                    heading_key(link.get_text(" ", strip=True))
+                )
+            if not target:
+                target = table_slugs.get(heading_key(href[1:]))
+            if not target:
+                target = table_slugs.get(
                     heading_key(link.get_text(" ", strip=True))
                 )
             if target:
@@ -565,8 +631,14 @@ def main():
     for n in nodes:
         atts = cf.attachments(n["id"])
         links = {t: relpath(n["path"], p) for t, p in title_to_path.items()}
-        soup, files = preprocess(n["html"], n["id"], atts, links)
-        for fn, dl in files.items():
+        page_links = {
+            target["id"]: relpath(n["path"], target["path"])
+            for target in nodes
+        }
+        soup, files = preprocess(n["html"], n["id"], atts, links, page_links)
+        # Download every attachment for the page, not only files explicitly
+        # referenced in rendered storage HTML.
+        for fn, dl in atts.items():
             if dl:
                 cf.download(dl, docs / "confluence" / "assets" / n["id"] / fn)
         # assets are referenced as ../assets from page dir; fix depth

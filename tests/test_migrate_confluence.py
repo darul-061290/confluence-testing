@@ -75,6 +75,21 @@ class ConfluenceMigrationTests(unittest.TestCase):
         related_table = markdown.index("| Related KBs |")
         self.assertLess(related_anchor, related_table)
 
+    def test_table_links_resolve_to_table_header_anchors(self):
+        storage = """
+        <p><a href="#related-kbs">Related KBs</a></p>
+        <table>
+          <tr><th>Related KBs</th><th>Version History</th></tr>
+          <tr><td>None</td><td>Updated</td></tr>
+        </table>
+        """
+
+        soup, _ = preprocess(storage, "1", {}, {})
+        markdown = to_markdown(soup)
+
+        self.assertIn("[Related KBs](#related-kbs)", markdown)
+        self.assertIn('<span id="related-kbs"></span>', markdown)
+
     def test_long_titles_keep_generated_paths_within_safe_length(self):
         nodes = []
         parent = None
@@ -145,6 +160,57 @@ class ConfluenceMigrationTests(unittest.TestCase):
         self.assertEqual(soup.find("img")["src"], "../assets/1/capture.png")
         self.assertEqual(soup.find("a", string="Image")["href"], "../assets/1/capture.png")
         self.assertIn("capture.png", files)
+
+    def test_plain_html_images_use_matching_page_attachments(self):
+        storage = """
+        <img src="/wiki/download/attachments/2/diagram.png" alt="Diagram" />
+        """
+
+        soup, files = preprocess(
+            storage,
+            "1",
+            {"diagram.png": "/rest/api/content/1/child/attachment/2/download"},
+            {},
+        )
+
+        self.assertEqual(soup.find("img")["src"], "../assets/1/diagram.png")
+        self.assertIn("diagram.png", files)
+
+    def test_confluence_page_urls_use_page_ids(self):
+        storage = """
+        <p><a href="/wiki/pages/viewpage.action?pageId=2">Page by ID</a></p>
+        <p><a href="/wiki/spaces/ENGITKB/pages/3/Related+Page">Page by path</a></p>
+        """
+
+        soup, _ = preprocess(
+            storage,
+            "1",
+            {},
+            {},
+            {"2": "../engineering/page-2.md", "3": "../engineering/page-3.md"},
+        )
+
+        links = {link.get_text(): link["href"] for link in soup.find_all("a")}
+        self.assertEqual(links["Page by ID"], "../engineering/page-2.md")
+        self.assertEqual(links["Page by path"], "../engineering/page-3.md")
+
+    def test_ac_link_page_id_is_preserved(self):
+        storage = """
+        <ac:link>
+          <ri:page ri:content-id="2" ri:content-title="Fallback title" />
+          <ac:plain-text-link-body>Related page</ac:plain-text-link-body>
+        </ac:link>
+        """
+
+        soup, _ = preprocess(
+            storage,
+            "1",
+            {},
+            {"Fallback title": "../wrong-title.md"},
+            {"2": "../page-2.md"},
+        )
+
+        self.assertEqual(soup.find("a")["href"], "../page-2.md")
 
     def test_service_now_images_match_uploaded_attachment_by_sys_id(self):
         storage = """
