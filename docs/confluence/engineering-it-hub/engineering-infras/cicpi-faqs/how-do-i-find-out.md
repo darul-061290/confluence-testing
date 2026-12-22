@@ -1,6 +1,8 @@
 # How do I find out information about a project? (Project Management)
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109848907/How+do+I+find+out+information+about+a+project+Project+Management>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109848907/How+do+I+find+out+information+about+a+project+Project+Management](how-do-i-find-out.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -20,7 +22,7 @@
 
 An Information Page for a Project exists for each project created via CICPI.
 
-*[attachment not copied: information-project-page (1).png]* [open the file](https://confluence.analog.com/download/attachments/109848907/information-project-page%20%281%29.png)
+*[attachment not copied: information-project-page (1).png]* [open the file](../../../assets/109848907/information-project-page%20%281%29.png)
 
 To find out information on a project:
 
@@ -29,6 +31,8 @@ To find out information on a project:
 3. Select *More Information* at top right corner of the screen.
 
 The page will change to the project information page for that project.
+
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1216755"></span>
 
 |  |  |
 | --- | --- |

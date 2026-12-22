@@ -32,6 +32,8 @@ Select **Edit** on the copied profile, then choose **Advance mode**.
 !!! info
     **Settings summary**
 
+    <span id="where"></span><span id="setting"></span><span id="value"></span>
+
     | Where | Setting | Value |
     | --- | --- | --- |
     | ETX profile list | Copy of the profile (Windows Mode or Multi Monitor Mode) | Created |
@@ -55,6 +57,8 @@ Select **Edit** on the copied profile, then choose **Advance mode**.
 ## Escalation
 
 If the issue persists, contact [Engineering IT](https://getit.corpnt.analog.com/sc/catalog.product.aspx?parent_category_id=&category_id=Tools&product_id=IT%5FSupport%5FTicket) and include the name of the ETX profile you are using.
+
+<span id="audience"></span><span id="user"></span>
 
 |  |  |
 | --- | --- |

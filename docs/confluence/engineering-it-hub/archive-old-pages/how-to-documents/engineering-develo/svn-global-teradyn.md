@@ -2,6 +2,8 @@
 
 **Original:** <https://analogdevicesprod.service-now.com/kb_view.do?sysparm_article=KB0010281>
 
+<span id="source-system"></span><span id="servicenow"></span>
+
 |  |  |
 | --- | --- |
 | Source system | ServiceNow |
@@ -23,6 +25,8 @@
 *This page is a read-only copy. Edits belong on the original.*
 
 Global - IGXL Installation
+
+<span id="escalation"></span><span id="categorization"></span>
 
 | **Escalation** | | **Categorization** | |
 | --- | --- | --- | --- |
@@ -56,6 +60,8 @@ Users needs IG-XL5 VDI for MicroFlex or IG-XL8 VDI for UltraFlex
 **Reference:** [https://teportal.adbvdesign.analog.com/teradyne-flex-ultraflex/ig-xl-offline-installation](https://teportal.adbvdesign.analog.com/teradyne-flex-ultraflex/ig-xl-offline-installation "https://teportal.adbvdesign.analog.com/teradyne-flex-ultraflex/ig-xl-offline-installation")
 
 <https://www.secad.analog.com/tek/testers/flex/igxl_installation>
+
+<span id="relevant-kbs"></span><span id="version-history"></span>
 
 |  |  |
 | --- | --- |

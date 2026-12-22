@@ -1,6 +1,8 @@
 # What are the SOS Tutorial and Useful SOS commands?
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109845116/What+are+the+SOS+Tutorial+and+Useful+SOS+commands>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109845116/What+are+the+SOS+Tutorial+and+Useful+SOS+commands](what-are-the-sos-t.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -27,6 +29,8 @@ To checkout a file: soscmd co
 To check in a File: soscmd ci Use pman to edit cad.paths, pman checks paths during process.
 
 Edit cad.paths : soscmd co cad.paths ; pman ; soscmd ci cad.paths
+
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1216897"></span>
 
 |  |  |
 | --- | --- |

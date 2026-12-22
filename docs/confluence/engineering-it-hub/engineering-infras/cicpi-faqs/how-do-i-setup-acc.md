@@ -1,6 +1,8 @@
 # How do I setup access controls on the project?
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109848944/How+do+I+setup+access+controls+on+the+project>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109848944/How+do+I+setup+access+controls+on+the+project](how-do-i-setup-acc.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -28,6 +30,8 @@ You can then edit the sosd.cfg file to reflect the permissions you desire. This 
 `sosadmin putcfg "project_name" "project_name" unix server sosd.cfg`
 
 **Note:**if you choose to use a custom sosd.cfg file by selecting the checkbox and pressing submit on the Member Management page, any further permissions changes you make on the Member Management page will be ignored. Any changes you make to the custom sosd.cfg file will also not be reflected on the Member Management page. If you would like to convert back to using CICPI's Member Management page, select the Use a custom sosd.cfg file checkbox and press submit.
+
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1216786"></span>
 
 |  |  |
 | --- | --- |

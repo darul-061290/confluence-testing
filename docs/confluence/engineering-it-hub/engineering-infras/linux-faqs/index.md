@@ -1,6 +1,8 @@
 # LINUX FAQs
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109857192/LINUX+FAQs>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109857192/LINUX+FAQs](index.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |

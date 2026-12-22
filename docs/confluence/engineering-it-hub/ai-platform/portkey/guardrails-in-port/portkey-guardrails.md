@@ -1,6 +1,8 @@
 # Portkey Guardrails: Azure Content Safety + PII vs AWS Bedrock Guardrails
 
-**Original:** <https://analog.atlassian.net/wiki/spaces/CLOUDINFRA/pages/163156888/Portkey+Guardrails+Azure+Content+Safety+PII+vs+AWS+Bedrock+Guardrails>
+**Original:** [https://analog.atlassian.net/wiki/spaces/CLOUDINFRA/pages/163156888/Portkey+Guardrails+Azure+Content+Safety+PII+vs+AWS+Bedrock+Guardrails](portkey-guardrails.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |

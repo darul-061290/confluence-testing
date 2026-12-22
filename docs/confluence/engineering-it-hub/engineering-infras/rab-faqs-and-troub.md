@@ -6,6 +6,8 @@ The **Resource Allocation Booking (RAB)** tool lets you reserve compute boxes fr
 
 ## Quick Troubleshooting
 
+<span id="what-you-see"></span><span id="what-to-do"></span>
+
 | What you see | What to do |
 | --- | --- |
 | Error: could not connect to -1 | See . Submit a ticket to fix your location. |
@@ -70,6 +72,8 @@ Each site has limited compute resources, and RAB pulls reserved boxes out of the
 
 !!! info
     **Improper utilization** means less than **20%** of the system's resources are in use: either under 20% of CPU, or under 20% of memory consumed by all user jobs. An example is reserving a server for several days just to view a large layout.
+
+<span id="when"></span><span id="what-happens"></span>
 
 | When | What happens |
 | --- | --- |
@@ -166,6 +170,8 @@ rsh and rlogin are disabled because they are not secure. Use `ssh` instead.
 ## Support
 
 If you cannot resolve a RAB issue with this guide, submit a ticket to [Engineering IT](https://getit.corpnt.analog.com/sc/catalog.product.aspx?parent_category_id=&category_id=Tools&product_id=IT%5FSupport%5FTicket). Include the exact error message, your site, your Unix ID, and the box name if there is one.
+
+<span id="audience"></span><span id="user"></span>
 
 |  |  |
 | --- | --- |

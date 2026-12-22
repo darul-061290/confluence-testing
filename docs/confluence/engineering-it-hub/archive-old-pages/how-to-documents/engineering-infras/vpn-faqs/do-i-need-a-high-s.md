@@ -1,6 +1,8 @@
 # Do I need a high-speed connection, like Cable or DSL, to access ADI from home?
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109849879/Do+I+need+a+high-speed+connection+like+Cable+or+DSL+to+access+ADI+from+home>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109849879/Do+I+need+a+high-speed+connection+like+Cable+or+DSL+to+access+ADI+from+home](do-i-need-a-high-s.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -21,6 +23,7 @@
 A high-speed connection is not mandatory but will be more reliable and faster. If you have dial-up then, after connection, you can telnet to your machine and run command line jobs.  
   
   
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1352503"></span>
 
 |  |  |
 | --- | --- |

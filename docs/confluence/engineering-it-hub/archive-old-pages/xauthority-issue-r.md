@@ -1,6 +1,8 @@
 # Xauthority Issue Resolution – GUI Application Access (X11 / Allegro)
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109860022/Xauthority+Issue+Resolution+GUI+Application+Access+X11+Allegro>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109860022/Xauthority+Issue+Resolution+GUI+Application+Access+X11+Allegro](xauthority-issue-r.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -101,13 +103,15 @@ The issue occurs when the `.Xauthority` file is missing, corrupted, or has inco
 
 **Related articles :**  
   
-**[Launching a GUI Application fails with X11 connection rejected because of wrong authentication - EE Learning and Support - ADI Confluence](https://analog.atlassian.net/wiki/pages/viewpage.action?pageId=337281676)**  
+**[Launching a GUI Application fails with X11 connection rejected because of wrong authentication - EE Learning and Support - ADI Confluence](troubleshooting/eng-is-end-user-se/svn-launching-a-gu.md)**  
 **X Window Display Initialization failure WARNING DISPLAY "<not defined>" - EE Learning and Support - ADI Confluence** *(source page: X Window Display Initialization failure WARNING DISPLAY &quot;&lt;not defined&gt;&quot;)*  
 **Allegro gives "X Error: BadAccess" at startup - EE Learning and Support - EE Documentation** *(source page: Allegro gives &quot;X Error: BadAccess&quot; at startup)*  
   
 **Reference Ticket:**  
   
 **[INC1142657 | Incident | ServiceNow](https://analogdevicesprod.service-now.com/incident.do?sys_id=335ec001cfc40394792eb2e34d851c2b&sysparm_view=&sysparm_record_target=task&sysparm_record_row=1&sysparm_record_list=assigned_toISEMPTY%5Eactive%3Dtrue%5Esys_class_name%21%3Dsc_req_item%5Eassignment_group%3D1b425a811bb8b4108b9bedb8b04bcbb4%5Esys_class_name%21%3Dsc_request%5EORDERBYopened_at&sysparm_record_rows=3)**
+
+<span id="audience"></span><span id="user-1669980"></span>
 
 |  |  |
 | --- | --- |

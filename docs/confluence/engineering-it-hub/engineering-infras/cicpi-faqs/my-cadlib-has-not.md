@@ -1,6 +1,8 @@
 # My Cadlib has not been converted for Cadence6 , what should I do?
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109849512/My+Cadlib+has+not+been+converted+for+Cadence6+what+should+I+do>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109849512/My+Cadlib+has+not+been+converted+for+Cadence6+what+should+I+do](my-cadlib-has-not.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -21,6 +23,8 @@
 If the process Cadlib you wish to use is not ready for Cadence 6 ,but you need to use Cadence 6, you should either use cadence5 or discuss converting the cadlib with the CAD group.
 
 Information on CADLIB processes and current status is available in the [CADLIB Content Portal](https://cad.analog.com/cadlib-contents-0).
+
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1217175"></span>
 
 |  |  |
 | --- | --- |

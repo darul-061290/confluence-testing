@@ -1,6 +1,8 @@
 # How can I troubleshoot issues with the project command?
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109848727/How+can+I+troubleshoot+issues+with+the+project+command>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109848727/How+can+I+troubleshoot+issues+with+the+project+command](how-can-i-troubles.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -36,6 +38,8 @@ To further help diagnose issues with the command *project,* ask the user to run
 For example, project -v <project-name></project-name>
 
 The -v (verbose) option will give additional information, you should send this information on to the CICPI CAD group for further investigation.
+
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1216186"></span>
 
 |  |  |
 | --- | --- |

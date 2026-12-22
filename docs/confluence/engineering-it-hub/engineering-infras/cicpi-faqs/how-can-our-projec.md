@@ -1,6 +1,8 @@
 # How can our project team use /nobackup in our scripts?
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109848832/How+can+our+project+team+use+nobackup+in+our+scripts>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109848832/How+can+our+project+team+use+nobackup+in+our+scripts](how-can-our-projec.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -21,6 +23,8 @@
 Within your group automation scripts simply use "/nobackup/$user/", but be aware that team members in other sites may not have a nobackup area to reference.
 
 So, if your scripts are being used in other sites, you may need to use the $domainname to differentiate between sites.
+
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1216341"></span>
 
 |  |  |
 | --- | --- |

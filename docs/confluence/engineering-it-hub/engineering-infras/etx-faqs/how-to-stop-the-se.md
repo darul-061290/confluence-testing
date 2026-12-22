@@ -1,6 +1,8 @@
 # How to Stop the session sharing in ETX?
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109840442/How+to+Stop+the+session+sharing+in+ETX>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109840442/How+to+Stop+the+session+sharing+in+ETX](how-to-stop-the-se.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -30,15 +32,17 @@ To stop the session sharing in ETX, do the following:
 
 1. Click on the share button on the active session.  
 
-   *[attachment not copied: etx share button.png]* [open the file](https://confluence.analog.com/download/attachments/109840442/etx%20share%20button.png)
+   *[attachment not copied: etx share button.png]* [open the file](../../../assets/109840442/etx%20share%20button.png)
 2. It reaches into the Share settings window.  
 
-   *[attachment not copied: etx share settings.JPG]* [open the file](https://confluence.analog.com/download/attachments/109840442/etx%20share%20settings.JPG)
+   *[attachment not copied: etx share settings.JPG]* [open the file](../../../assets/109840442/etx%20share%20settings.JPG)
 3. Now, pause and stop icons is visible.  
    The other two icons are for saving the sharing list and loading it later.
 4. Click on the **Stop** button (**stop sharing).**
 
 Now, the sharing is stopped.
+
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1420723"></span>
 
 |  |  |
 | --- | --- |

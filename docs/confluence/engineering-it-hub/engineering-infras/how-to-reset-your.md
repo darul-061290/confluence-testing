@@ -80,6 +80,8 @@ Use this only if you **know your current Linux password**. It is useful if you d
 
 ### Guest machines by site
 
+<span id="site"></span><span id="guest-machine"></span><span id="location"></span>
+
 | Site | Guest machine | Location |
 | --- | --- | --- |
 | Ashburn | guestc7.engus1.analog.com | Ashburn, VA, United States |
@@ -94,6 +96,8 @@ Use this only if you **know your current Linux password**. It is useful if you d
 ## Linux Password Policy
 
 The Linux password policy is **stricter than the Windows policy**, so your Linux and Windows passwords should not be the same.
+
+<span id="rule"></span><span id="requirement"></span>
 
 | Rule | Requirement |
 | --- | --- |
@@ -113,6 +117,8 @@ We also recommend that you do not include your login name or your own name, and 
 - **GNOME Keyring:** if the keyring does not unlock after the change, see [GNOME Keyring Not Unlocking After Linux/LDAP Password Change](vdi-faqs/gnome-keyring-not.md).
 
 ## Troubleshooting
+
+<span id="what-you-see"></span><span id="what-to-do"></span>
 
 | What you see | What to do |
 | --- | --- |
@@ -140,6 +146,8 @@ The reset portal cannot unlock a locked Linux account. Submit a ticket to [Engin
 ## Support
 
 If you still need help, submit a ticket to [Engineering IT](https://getit.corpnt.analog.com/sc/catalog.product.aspx?parent_category_id=&category_id=Tools&product_id=IT%5FSupport%5FTicket). In the **I'm having issue with** field, select **Password Reset**.
+
+<span id="audience"></span><span id="user"></span>
 
 |  |  |
 | --- | --- |

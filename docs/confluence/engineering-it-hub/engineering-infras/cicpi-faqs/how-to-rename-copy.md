@@ -1,6 +1,8 @@
 # How to rename, copy, and clone existing CICPI project?
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109848089/How+to+rename+copy+and+clone+existing+CICPI+project>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109848089/How+to+rename+copy+and+clone+existing+CICPI+project](how-to-rename-copy.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -63,6 +65,7 @@ For the next steps you should be sosadmin:
 2. Go the the new projects sosadmin area and start the SOS GUI.
 3. Run the Update command to update the workArea. *Note: The cache will build during this operation so this stage can take several hours.*
 4. Once the update has completed, notify the project members that they can now run the project -p command to build out their workarea.
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1216862"></span>
 
 |  |  |
 | --- | --- |

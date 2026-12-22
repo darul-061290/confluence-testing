@@ -34,6 +34,8 @@ Add or extend the desktops from the KDE settings:
 !!! info
     If the desktops still do not appear, KDE settings may be corrupted. Rename `~/.kde` and `~/.config` as described in the [RHEL 8 FAQs and Troubleshooting Guide](../how-to-connect-to/rhel-8-faqs-and-tr.md), then log in again. If it persists, submit a ticket to [Engineering IT](https://getit.corpnt.analog.com/sc/catalog.product.aspx?parent_category_id=&category_id=Tools&product_id=IT%5FSupport%5FTicket).
 
+<span id="audience"></span><span id="user"></span>
+
 |  |  |
 | --- | --- |
 | **Audience** | User |

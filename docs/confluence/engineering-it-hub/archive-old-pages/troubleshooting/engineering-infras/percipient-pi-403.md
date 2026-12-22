@@ -1,6 +1,8 @@
 # Percipient/ pi: 403 client error, no license
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109840482/Percipient+pi+403+client+error+no+license>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109840482/Percipient+pi+403+client+error+no+license](percipient-pi-403.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -43,6 +45,8 @@ To resolve this issue, use the following command:
 `pi ws refresh --reset`
 
 Then test if this fixed thigns by running a pi command such as "`pi ws st -v`" or "`pi up`" ...
+
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1047024"></span>
 
 |  |  |
 | --- | --- |

@@ -1,6 +1,8 @@
 # CICPI/SOS Users
 
-**Original:** <https://analog.atlassian.net/wiki/spaces/ENGIS/pages/337018903/CICPI+SOS+Users>
+**Original:** [https://analog.atlassian.net/wiki/spaces/ENGIS/pages/337018903/CICPI+SOS+Users](cicpi-sos-users.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -49,7 +51,7 @@ $self->{$type} ||= DBI->connect("DBI:mysql:database=$db;host=$host","$user","$pa
 
 The SOS CentOS7 guest machines also have an ETX session profile titled **SOS Guests,** available to SOS users. Example from the Ashburn ETX dashboard:
 
-*[attachment not copied: engus1\_etx2.PNG]* [open the file](https://analog.atlassian.net/wiki/download/attachments/337018903/engus1_etx2.PNG)
+*[attachment not copied: engus1\_etx2.PNG]* [open the file](../../../../../../assets/337018903/engus1_etx2.PNG)
 
 If you do not see the ETX SOS guest profile, please submit a [ServiceNow](https://getit.corpnt.analog.com/sc/catalog.product.aspx?product%5Fid=new_service_request) ticket. The existing CentOS7 and RHEL6 guest machines can also be used to run SOS6.
 
@@ -62,11 +64,13 @@ For example:
 - ssh -X ashsosguest1.engus1.analog.com
 - vncviewer ashsosguest1.engus1.analog.com:5999
 
+<span id="site"></span><span id="machine-names"></span><span id="etx-dashboard"></span>
+
 | Site | Machine Names | ETX Dashboard |
 | --- | --- | --- |
 | Cavite | adgtsosguest1.adgtdesign.analog.com | <https://etx.adgtdesign.analog.com/> |
 | Beijing | bdcsosguest1.bdcdesign.analog.com | <https://etx.bdcdesign.analog.com/> |
-| Ashburn | ashsosguest1.engus1.analog.com, ashsosguest2.engus1.analog.com | <https://etx.engus1.analog.com/etx/> |
+| Ashburn | ashsosguest1.engus1.analog.com, ashsosguest2.engus1.analog.com | [https://etx.engus1.analog.com/etx/](../../../../troubleshooting/etx/index.md) |
 | San Jose | svsosguest1.adsiv.analog.com, svsosguest2.adsiv.analog.com | [https://etx.adsiv.analog.com](https://etx.adsiv.analog.com/)/ |
 | Bangalore | adblsosguest1.adbldesign.analog.com, adblsosguest2.adbldesign.analog.com | <https://adbletx.adbldesign.analog.com/> |
 | Milan | mlnsosguest1.engeu1.analog.com | <https://etx.engeu1.analog.com/> |

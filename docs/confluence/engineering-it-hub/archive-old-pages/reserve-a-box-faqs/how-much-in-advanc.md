@@ -1,6 +1,8 @@
 # How much in advance can I make a reservation?
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109848388/How+much+in+advance+can+I+make+a+reservation>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109848388/How+much+in+advance+can+I+make+a+reservation](how-much-in-advanc.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -19,6 +21,8 @@
 *This page is a read-only copy. Edits belong on the original.*
 
 You may reserve boxes in this quarter and the next quarter.
+
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1215233"></span>
 
 |  |  |
 | --- | --- |

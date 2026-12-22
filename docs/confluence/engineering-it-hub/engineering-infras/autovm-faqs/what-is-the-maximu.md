@@ -1,6 +1,8 @@
 # What is the maximum amount of resources I can configure my VDI for? How much does it cost?
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109848803/What+is+the+maximum+amount+of+resources+I+can+configure+my+VDI+for+How+much+does+it+cost>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109848803/What+is+the+maximum+amount+of+resources+I+can+configure+my+VDI+for+How+much+does+it+cost](what-is-the-maximu.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -18,11 +20,15 @@
 
 *This page is a read-only copy. Edits belong on the original.*
 
+<span id="default-recommended"></span><span id="minimum"></span><span id="maximum"></span><span id="cost-per-additional-year"></span>
+
 |  | Default/Recommended | Minimum | Maximum | Cost per additional/year |
 | --- | --- | --- | --- | --- |
 | Cores | 6 | 2 | 8 | 2 cores for $200 |
 | RAM | 16GB | 6 | 64GB | 2 GB for $50 |
 | Total cost | $800/year | $0 | $2,200 |  |
+
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1214070"></span>
 
 |  |  |
 | --- | --- |

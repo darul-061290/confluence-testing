@@ -1,6 +1,8 @@
 # How to do ETX Suspended Session Sharing?
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109840433/How+to+do+ETX+Suspended+Session+Sharing>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109840433/How+to+do+ETX+Suspended+Session+Sharing](how-to-do-etx-susp.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -29,31 +31,32 @@ To do ETX suspended session sharing, do the following:
 1. Create a new ETX profile by copying a default profile.
    1. Copied the Bangalore VDI - Windows Mode and renamed it with a custom name.  
 
-      *[attachment not copied: image2022-10-12\_14-52-24.png]* [open the file](https://confluence.analog.com/download/attachments/109840433/image2022-10-12_14-52-24.png)
+      *[attachment not copied: image2022-10-12\_14-52-24.png]* [open the file](../../../assets/109840433/image2022-10-12_14-52-24.png)
 
         
 
-      *[attachment not copied: image2022-10-12\_14-55-4.png]* [open the file](https://confluence.analog.com/download/attachments/109840433/image2022-10-12_14-55-4.png)
+      *[attachment not copied: image2022-10-12\_14-55-4.png]* [open the file](../../../assets/109840433/image2022-10-12_14-55-4.png)
 2. Edit the Profile settings and Go to Advanced mode.  
 
-   *[attachment not copied: image2022-10-12\_14-58-7.png]* [open the file](https://confluence.analog.com/download/attachments/109840433/image2022-10-12_14-58-7.png)
+   *[attachment not copied: image2022-10-12\_14-58-7.png]* [open the file](../../../assets/109840433/image2022-10-12_14-58-7.png)
 3. Select security from the left Panel:
    1. Go to session sharing.
    2. **Allow collaborative sharing** and **Allow suspended session sharing.**
    3. **Save  
 
-      *[attachment not copied: image2022-10-12\_15-3-13.png]* [open the file](https://confluence.analog.com/download/attachments/109840433/image2022-10-12_15-3-13.png)**
+      *[attachment not copied: image2022-10-12\_15-3-13.png]* [open the file](../../../assets/109840433/image2022-10-12_15-3-13.png)**
 4. Share the active Session and Activate Suspended Session Sharing.  
    1. Share the active session.  
 
-      *[attachment not copied: image2022-10-12\_15-13-23.png]* [open the file](https://confluence.analog.com/download/attachments/109840433/image2022-10-12_15-13-23.png)
+      *[attachment not copied: image2022-10-12\_15-13-23.png]* [open the file](../../../assets/109840433/image2022-10-12_15-13-23.png)
    2. Invite the participants and **Start  
 
-      *[attachment not copied: image2022-10-12\_15-12-0.png]* [open the file](https://confluence.analog.com/download/attachments/109840433/image2022-10-12_15-12-0.png)**
+      *[attachment not copied: image2022-10-12\_15-12-0.png]* [open the file](../../../assets/109840433/image2022-10-12_15-12-0.png)**
    3. The **Suspended session sharing** will be active.   
 
-      *[attachment not copied: image2022-10-12\_15-19-15.png]* [open the file](https://confluence.analog.com/download/attachments/109840433/image2022-10-12_15-19-15.png)
+      *[attachment not copied: image2022-10-12\_15-19-15.png]* [open the file](../../../assets/109840433/image2022-10-12_15-19-15.png)
    4. Tick **“Suspended session sharing”** and the suspended sharing is a success.
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1420712"></span>
 
 |  |  |
 | --- | --- |

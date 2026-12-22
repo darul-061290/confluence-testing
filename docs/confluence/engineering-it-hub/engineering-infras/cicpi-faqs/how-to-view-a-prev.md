@@ -1,6 +1,8 @@
 # How to view a previously archived project?
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109849507/How+to+view+a+previously+archived+project>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109849507/How+to+view+a+previously+archived+project](how-to-view-a-prev.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -33,8 +35,9 @@ The view\_project does not work in RedHat8 machines.
 3. If you want to view only a subset of projects use the -p option e.g. `view_project -p mpd`.
 4. The following image shows an example of available archives in /proj/proj\_archives in Limerick.  
 
-   *[attachment not copied: view\_archive.png]* [open the file](https://confluence.analog.com/download/attachments/109849507/view_archive.png)
+   *[attachment not copied: view\_archive.png]* [open the file](../../../assets/109849507/view_archive.png)
 5. Type in the number corresponding to the project you would like to view.
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1217171"></span>
 
 |  |  |
 | --- | --- |

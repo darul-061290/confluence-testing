@@ -1,6 +1,8 @@
 # CentOS7 OS Initial bugs and fixes
 
-**Original:** <https://analog.atlassian.net/wiki/spaces/ENGIS/pages/337019718/CentOS7+OS+Initial+bugs+and+fixes>
+**Original:** [https://analog.atlassian.net/wiki/spaces/ENGIS/pages/337019718/CentOS7+OS+Initial+bugs+and+fixes](centos7-os-initial.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -18,6 +20,8 @@
 *This page is a read-only copy. Edits belong on the original.*
 
 Please use the following form to track any problems you find with CentOS7.
+
+<span id="problem-description"></span><span id="reporter"></span><span id="assignee"></span><span id="resolved"></span><span id="fix"></span><span id="additional-notes"></span>
 
 | Problem description | Reporter | Assignee | Resolved | Fix | Additional Notes |
 | --- | --- | --- | --- | --- | --- |

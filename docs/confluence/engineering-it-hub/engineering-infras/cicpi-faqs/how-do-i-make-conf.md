@@ -1,6 +1,8 @@
 # How do I make configuration changes as a CICPI system admin?
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109848722/How+do+I+make+configuration+changes+as+a+CICPI+system+admin>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109848722/How+do+I+make+configuration+changes+as+a+CICPI+system+admin](how-do-i-make-conf.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -21,6 +23,8 @@
 Once you've logged in, you'll see that there is an *Admin*button on the top right-hand side of the page.
 
 Clicking on it will bring you to logs, admin functions, and CICPI configuration.
+
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1216181"></span>
 
 |  |  |
 | --- | --- |

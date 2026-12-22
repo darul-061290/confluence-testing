@@ -1,6 +1,8 @@
 # How does the LM KEEP_FREE rule work?
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109843926/How+does+the+LM+KEEP_FREE+rule+work>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109843926/How+does+the+LM+KEEP\_FREE+rule+work](how-does-the-lm-ke.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -31,6 +33,8 @@ Yes - 10% is kept for non RS-LM jobs because LM sees real usage not just its cou
 When I say non RS-LM jobs, there could be jobs on other queues (other than spectreRF) on which LM checks aren’t set, to handle these queue violations - LM can send email notifications to users and admins if, some designers run spectre jobs (>configurable limits) outside of spectreRF queue (valid RS-LM queue).
 
 This means that when LM can only dispatch RS jobs to consume a maximum of 90% of licenses.
+
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1333979"></span>
 
 |  |  |
 | --- | --- |

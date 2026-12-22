@@ -1,6 +1,8 @@
 # Spyglass waivers not working correctly
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109840498/Spyglass+waivers+not+working+correctly>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109840498/Spyglass+waivers+not+working+correctly](spyglass-waivers-n.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -38,6 +40,8 @@ The possible cause of this issue is due to the way the violation database is int
 To issue is fixed in 2019.06-SP2-14 version of SpyGlass.
 
 [EEHELP-74894](https://jira.analog.com/browse/EEHELP-74894)
+
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1047091"></span>
 
 |  |  |
 | --- | --- |

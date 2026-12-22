@@ -1,6 +1,8 @@
 # How do I delete a project?
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109848885/How+do+I+delete+a+project>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109848885/How+do+I+delete+a+project](how-do-i-delete-a.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -31,6 +33,7 @@ Through command line:
 
 1. Log into your admin server.
 2. Run the script */cad/adi/apps/adi/cicpi/bin/cicpi\_remove.pl [project name]*and answer the prompts.
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1216734"></span>
 
 |  |  |
 | --- | --- |

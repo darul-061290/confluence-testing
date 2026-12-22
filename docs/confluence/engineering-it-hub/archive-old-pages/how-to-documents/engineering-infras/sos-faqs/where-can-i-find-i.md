@@ -1,6 +1,8 @@
 # Where can I find Information on the Various SOS Icons and their Meanings?
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109848074/Where+can+I+find+Information+on+the+Various+SOS+Icons+and+their+Meanings>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109848074/Where+can+I+find+Information+on+the+Various+SOS+Icons+and+their+Meanings](where-can-i-find-i.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -20,13 +22,13 @@
 
 This easy to use 
 
-*[attachment not copied: sos\_icons\_list.pdf]* [open the file](https://confluence.analog.com/download/attachments/109848074/sos_icons_list.pdf)
+*[attachment not copied: sos\_icons\_list.pdf]* [open the file](../../../../../assets/109848074/sos_icons_list.pdf)
 
  in pdf format is courtesy of Cliosoft the makers of SOS. An easy to 
 
-*[attachment not copied: sos\_icons\_tab.pdf]* [open the file](https://confluence.analog.com/download/attachments/109848074/sos_icons_tab.pdf)
+*[attachment not copied: sos\_icons\_tab.pdf]* [open the file](../../../../../assets/109848074/sos_icons_tab.pdf)
 
- is also courtesy of Cliosoft.
+ is also courtesy of Cliosoft.<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1216140"></span>
 
 |  |  |
 | --- | --- |

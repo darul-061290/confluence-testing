@@ -1,6 +1,8 @@
 # Secure Development Cloud VPN
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109853551/Secure+Development+Cloud+VPN>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109853551/Secure+Development+Cloud+VPN](secure-development.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -30,7 +32,7 @@ In order for us to be able to support the VPN client on PCs, you must be using a
 
 # VPN Access to Datacenters
 
-We have VPN servers at each centralized datacenter.  Having a VPN connection to these datacenters will enable users to use [ETX](https://cad.analog.com/etx-quick-start-guide) (A remote graphical tool, better than VNC) to connect to their VDI.
+We have VPN servers at each centralized datacenter.  Having a VPN connection to these datacenters will enable users to use [ETX](../../../../engineering-infras/etx-faqs/etx-quick-start-gu.md) (A remote graphical tool, better than VNC) to connect to their VDI.
 
 The VPN Client installers are available to download from the URL mentioned on the below table for respective datacenter.
 
@@ -38,17 +40,17 @@ Once the installer is downloaded from the URL, please extract it and double clic
 
 You will see a prompt UAC (as shown below) to input username and password then ask you to install the SDC VPN Profile, click “yes” to proceed.
 
-![](https://analog-ee.atlassian.net/wiki/download/attachments/109853551/install_vpn.png)
+![](../../../../../assets/109853551/install_vpn.png)
 
 Wait for a couple of minutes to complete the installation, then press any key to continue
 
-![](https://analog-ee.atlassian.net/wiki/download/attachments/109853551/cmd_prompt.png) .
+![](../../../../../assets/109853551/cmd_prompt.png) .
 
 Navigate the desktop or search for the "connect tunnel”
 
 From the icon click on the drop-down and choose which network access you’ll be connecting based on the use case as mentioned below.
 
-![](https://analog-ee.atlassian.net/wiki/download/attachments/109853551/vpn_options.png)
+![](../../../../../assets/109853551/vpn_options.png)
 
 **Windows 10 Users, note:**  You will need elevated permissions to install the VPN client.  If you don't have that access, please contact ITSD to get help installing the client on your PC.  EIS helpdesk (Engg IS L1.5) personnel do not have the ability to help you with this.
 
@@ -73,6 +75,8 @@ An example of the new connections is as follows (Datacenterwill be replaced by t
 # Which datacenter to use
 
 Each datacenter will require a different configuration.  Based on the map and table below, determine your datacenter
+
+<span id="north-america"></span><span id="emea"></span>
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -125,7 +129,7 @@ The VPN Client we are using is called "  **Connect Tunnel**  " VPN client.  Onc
 
 Note: - please make sure that the profile gets copied successfully, you should see following message on successful copy, else you may have to retry the procedure.
 
-![](https://analog-ee.atlassian.net/wiki/download/attachments/109853551/package_cpy_error.png)
+![](../../../../../assets/109853551/package_cpy_error.png)
 
 # VPN Changes in Jul/Aug 2020
 
@@ -149,13 +153,13 @@ Ashburn - 9-15-2020; 7AM EST
 
 Windows 10 should look similar to this:
 
-![](https://analog-ee.atlassian.net/wiki/download/attachments/109853551/connect_tunnel_app.png)
+![](../../../../../assets/109853551/connect_tunnel_app.png)
 
 # For Duo Push Users
 
 ### Enter your Windows Username/Password and click 'Connect" .
 
-![](https://analog-ee.atlassian.net/wiki/download/attachments/109853551/duo_push.png)
+![](../../../../../assets/109853551/duo_push.png)
 
 #### After clicking on Connect, you will get a push notification on your phone. Accepting the push notification on your phone will log you in to VPN.
 
@@ -167,7 +171,7 @@ If you are not receiving a push notification on your phone, refer to this:
 
 ### Enter your Windows Username/Password, add a comma, then tap on your Yubikey
 
-![](https://analog-ee.atlassian.net/wiki/download/attachments/109853551/yubikey_snap.png)
+![](../../../../../assets/109853551/yubikey_snap.png)
 
 Yubikey users need to log in to SDC VPN using Duo Append mode: <https://guide.duo.com/append-mode>
 
@@ -196,9 +200,11 @@ In the password field, enter your Windows password, follow by a comma, then ente
       - Click on the start menu, type 'cmd', and click on the 'Command Prompt' Application that show up.
       - *Type the following command* 
         - netsh int ip show config "Connect Tunnel"
-    - Find the line with "IP Address"![](https://analog-ee.atlassian.net/wiki/download/attachments/109853551/connect_tunnel_ip.png)
+    - Find the line with "IP Address"![](../../../../../assets/109853551/connect_tunnel_ip.png)
     - The following table defines which addresses correlate to which site
-      - |  |  |
+      - <span id="ip-address"></span><span id="site"></span>
+
+        |  |  |
         | --- | --- |
         | **IP Address** | **Site** |
         | 10.66.x.y | Wilmington |
@@ -212,7 +218,7 @@ In the password field, enter your Windows password, follow by a comma, then ente
         | 10.43.x.y | Valencia |
         | 10.104.x.y | Milan |
         | 10.123.x.y | Cairo |
-    - If your IP matches a site that you are not expecting, then you may be able to use the following information to force your VPN to connect to your intended site
+    - If your IP matches a site that you are not expecting, then you may be able to use the following information to force your VPN to connect to your intended site<span id="site"></span><span id="local-vpn-server"></span>
 
       |  |  |
       | --- | --- |
@@ -229,14 +235,16 @@ In the password field, enter your Windows password, follow by a comma, then ente
       | Milan | [mln.sdcr.analog.com](http://mln.sdcr.analog.com) |
       | Cairo | [cai.sdcr.analog.com](http://cai.sdcr.analog.com) |
     - If you are connected to the VPN, disconnect first.
-    - Open your SDC Remote Access VPN client and choose Properties![](https://analog-ee.atlassian.net/wiki/download/attachments/109853551/edit_config.png)
-    - In the next window, enter the Local VPN Server for the site you want to connect to![](https://analog-ee.atlassian.net/wiki/download/attachments/109853551/sdc_vpn_config.png)
-    - Change the server to one for the data center where you want to connect like "[bang.sdcr.analog.com](http://bang.sdcr.analog.com)"![](https://analog-ee.atlassian.net/wiki/download/attachments/109853551/change_sdc.png)
+    - Open your SDC Remote Access VPN client and choose Properties![](../../../../../assets/109853551/edit_config.png)
+    - In the next window, enter the Local VPN Server for the site you want to connect to![](../../../../../assets/109853551/sdc_vpn_config.png)
+    - Change the server to one for the data center where you want to connect like "[bang.sdcr.analog.com](http://bang.sdcr.analog.com)"![](../../../../../assets/109853551/change_sdc.png)
       - Select "Other" for Login into dropdown and type "SDCR Access" on the text field box and click OK.  
-        ![](https://analog-ee.atlassian.net/wiki/download/attachments/109853551/scdr_access.png)
+        ![](../../../../../assets/109853551/scdr_access.png)
       - Enter your AD userid and Password and try to connect.
 
-# Attachments [vpnlogin-yubikey.png](https://analog-ee.atlassian.net/wiki/download/attachments/109853551/vpnlogin-yubikey.png) [vpnlogin-push.png](https://analog-ee.atlassian.net/wiki/download/attachments/109853551/vpnlogin-push.png)
+# Attachments [vpnlogin-yubikey.png](../../../../../assets/109853551/vpnlogin-yubikey.png) [vpnlogin-push.png](../../../../../assets/109853551/vpnlogin-push.png)
+
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1421126"></span>
 
 |  |  |
 | --- | --- |

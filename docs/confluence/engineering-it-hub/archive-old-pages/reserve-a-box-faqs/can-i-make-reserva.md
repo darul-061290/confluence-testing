@@ -1,6 +1,8 @@
 # Can I make reservations in other sites?
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109848354/Can+I+make+reservations+in+other+sites>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109848354/Can+I+make+reservations+in+other+sites](can-i-make-reserva.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -23,6 +25,8 @@ No, by default.
 You need to submit a CADBUG request and state the reason.
 
 However, you can be added to reservations made by other owners from any other sites.
+
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1215216"></span>
 
 |  |  |
 | --- | --- |

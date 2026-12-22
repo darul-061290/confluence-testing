@@ -1,6 +1,8 @@
 # What happens when RS goes down and comes up after few minutes?
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109843997/What+happens+when+RS+goes+down+and+comes+up+after+few+minutes>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109843997/What+happens+when+RS+goes+down+and+comes+up+after+few+minutes](what-happens-when.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -27,6 +29,8 @@ RS can go down for many reasons, unintended crash or for an upgrade etc..
 
 RS does not keep its allotment history and come back alive with its last allotment number which may be very-very stale now.  
 So, based on the current situation, LM would freshly allot licenses using its allocation algorithm.
+
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-support-agent-1108695"></span>
 
 |  |  |
 | --- | --- |

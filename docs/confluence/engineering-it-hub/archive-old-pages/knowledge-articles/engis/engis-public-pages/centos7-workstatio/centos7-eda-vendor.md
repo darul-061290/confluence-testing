@@ -1,6 +1,8 @@
 # CentOS7 EDA Vendor Information
 
-**Original:** <https://analog.atlassian.net/wiki/spaces/ENGIS/pages/337021812/CentOS7+EDA+Vendor+Information>
+**Original:** [https://analog.atlassian.net/wiki/spaces/ENGIS/pages/337021812/CentOS7+EDA+Vendor+Information](centos7-eda-vendor.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -74,7 +76,7 @@ For older versions, Release 17.0 (HFSS 2016) is the first time that Ansys's Plat
 
 ## MathWorks
 
-The following is taken from [MathWorks Linux System Requirements](https://uk.mathworks.com/support/requirements/matlab-system-requirements.html), where the page lists Red Hat Enterprise Linux 7 (minimum 7.3) as supported. As captured in [CentOS 7 support at ADI](https://analog.atlassian.net/wiki/pages/viewpage.action?pageId=337281556)] CentOS7.6 that is planned to be deployed in ADI is binary compatible with RHEL 7.6.
+The following is taken from [MathWorks Linux System Requirements](https://uk.mathworks.com/support/requirements/matlab-system-requirements.html), where the page lists Red Hat Enterprise Linux 7 (minimum 7.3) as supported. As captured in [CentOS 7 support at ADI](centos-7-support-a.md)] CentOS7.6 that is planned to be deployed in ADI is binary compatible with RHEL 7.6.
 
 *"MATLAB and Simulink have been validated on the Linux distributions listed on this page. It is likely that other distributions with Linux kernel version 2.6 or later and glibc version 2.12 or later can successfully run MATLAB and Simulink, but technical support will be limited."*
 

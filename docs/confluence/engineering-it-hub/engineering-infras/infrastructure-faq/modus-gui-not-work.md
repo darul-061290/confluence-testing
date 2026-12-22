@@ -1,6 +1,8 @@
 # Modus GUI not working on CentOS machine
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109840469/Modus+GUI+not+working+on+CentOS+machine>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109840469/Modus+GUI+not+working+on+CentOS+machine](modus-gui-not-work.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -66,6 +68,8 @@ echo KDE > ~/.etxdesktop
 
 !!! note
     **Important Note:** Modus 18.\* and lower are not supported in CentOS 7. It is suggested that you move to Modus 19.10 or a higher version.
+
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1046982"></span>
 
 |  |  |
 | --- | --- |

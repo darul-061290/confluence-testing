@@ -1,6 +1,8 @@
 # Cannot access SDC VPN Client  install site
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109840382/Cannot+access+SDC+VPN+Client+install+site>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109840382/Cannot+access+SDC+VPN+Client+install+site](cannot-access-sdc.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -27,6 +29,8 @@ Unable to open the site <ftp://ftp.analog.com/pub/SDC_VPN_Client> for the SDC VP
 To resolve this issue, try a different browser and/or try putting the FTP URL into the file browser address window.
 
 **Note**: you must be on the Analog Devices Network to access the FTP location. If the problem persists, open an EE-Help ticket.
+
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1043281"></span>
 
 |  |  |
 | --- | --- |

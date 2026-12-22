@@ -1,6 +1,8 @@
 # RHEL8 Top Level Test Plan
 
-**Original:** <https://analog.atlassian.net/wiki/spaces/ENGIS/pages/337019467/RHEL8+Top+Level+Test+Plan>
+**Original:** [https://analog.atlassian.net/wiki/spaces/ENGIS/pages/337019467/RHEL8+Top+Level+Test+Plan](rhel8-top-level-te.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -17,7 +19,7 @@
 
 *This page is a read-only copy. Edits belong on the original.*
 
-*(See also main [RHEL 8 Transition](https://analog.atlassian.net/wiki/pages/viewpage.action?pageId=337281118)**page)*
+*(See also main [RHEL 8 Transition](index.md)**page)*
 
 ## Testing/Deployment Time Frame
 

@@ -1,6 +1,8 @@
 # Plutus Help Doc
 
-**Original:** <https://analog.atlassian.net/wiki/spaces/CLOUDINFRA/pages/163152915/Plutus+Help+Doc>
+**Original:** [https://analog.atlassian.net/wiki/spaces/CLOUDINFRA/pages/163152915/Plutus+Help+Doc](plutus-help-doc.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -40,7 +42,7 @@ The Landing Page provides a consolidated dashboard view of account ownership val
 - Helps identify validation gaps across CSPs instantly.
 - Provides visibility into account health across the cloud service provider.
 
-### *[attachment not copied: image-2026-5-13\_19-31-8.png]* [open the file](https://analog.atlassian.net/wiki/download/attachments/163152915/image-2026-5-13_19-31-8.png)
+### *[attachment not copied: image-2026-5-13\_19-31-8.png]* [open the file](../../../assets/163152915/image-2026-5-13_19-31-8.png)
 
 > **Figure 1: Landing Page – Account Ownership Overview**
 
@@ -60,7 +62,7 @@ This page provides detailed account validation status across all CSPs, including
 - Displays validated and pending validation accounts.
 - Provides an action to submit the account for validation.
 
-### *[attachment not copied: image-2026-7-29\_13-11-49.png]* [open the file](https://analog.atlassian.net/wiki/download/attachments/163152915/image-2026-7-29_13-11-49.png)
+### *[attachment not copied: image-2026-7-29\_13-11-49.png]* [open the file](../../../assets/163152915/image-2026-7-29_13-11-49.png)
 
 > **Figure 2: Account Management – Account Validation Page**
 
@@ -81,7 +83,7 @@ This page provides detailed account validation status across all CSPs, including
 
 **Figure 3: Account Management – Account Validation**
 
-*[attachment not copied: image-2026-7-29\_13-23-22.png]* [open the file](https://analog.atlassian.net/wiki/download/attachments/163152915/image-2026-7-29_13-23-22.png)
+*[attachment not copied: image-2026-7-29\_13-23-22.png]* [open the file](../../../assets/163152915/image-2026-7-29_13-23-22.png)
 
 ---
 
@@ -106,7 +108,7 @@ This page allows users to search, filter, and modify account details using advan
   - Allows modification of selected account details
   - Updates are saved based on validation rules and permissions
 
-*[attachment not copied: image-2026-5-13\_19-32-41.png]* [open the file](https://analog.atlassian.net/wiki/download/attachments/163152915/image-2026-5-13_19-32-41.png)
+*[attachment not copied: image-2026-5-13\_19-32-41.png]* [open the file](../../../assets/163152915/image-2026-5-13_19-32-41.png)
 
 > **Figure 3: Account Modification Page – Filter & Edit View**
 
@@ -140,7 +142,7 @@ This page provides a consolidated view of accounts that have data issues or inco
 
 ---
 
-### *[attachment not copied: image-2026-5-13\_19-35-5.png]* [open the file](https://analog.atlassian.net/wiki/download/attachments/163152915/image-2026-5-13_19-35-5.png)
+### *[attachment not copied: image-2026-5-13\_19-35-5.png]* [open the file](../../../assets/163152915/image-2026-5-13_19-35-5.png)
 
 > **Figure 4: Account Anomalies Overview Page**
 
@@ -185,6 +187,6 @@ The **Account Status** page provides a consolidated view of all onboarded clou
 
 ---
 
-*[attachment not copied: image-2026-6-8\_12-59-57.png]* [open the file](https://analog.atlassian.net/wiki/download/attachments/163152915/image-2026-6-8_12-59-57.png)
+*[attachment not copied: image-2026-6-8\_12-59-57.png]* [open the file](../../../assets/163152915/image-2026-6-8_12-59-57.png)
 
 **Figure 6: Account Management – Account Status Page**

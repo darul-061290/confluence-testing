@@ -1,6 +1,8 @@
 # Scope For Personas Views
 
-**Original:** <https://analog.atlassian.net/wiki/spaces/CLOUDINFRA/pages/163152008/Scope+For+Personas+Views>
+**Original:** [https://analog.atlassian.net/wiki/spaces/CLOUDINFRA/pages/163152008/Scope+For+Personas+Views](index.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -33,7 +35,7 @@
   - Last 3 months invoice v/s payment - Planned
   - Daily cost trend across cloud provider - Planned
   - Accruals for the current month - Planned
-- [Personas View - Cloud Admin](https://analog.atlassian.net/wiki/display/CLOUDINFRA/Personas+View+-+Cloud+Admin)
+- [Personas View - Cloud Admin](personas-view-clou.md)
 
 ## 2. Account Owner
 
@@ -45,7 +47,7 @@
   - Top 5 accounts, project consuming the highest cost.
   - Spend across Account and  Project
   - Actual v/s budget - Planned
-- [Personas view - Account Owner](https://analog.atlassian.net/wiki/pages/viewpage.action?pageId=337281282)
+- [Personas view - Account Owner](personas-view-acco.md)
 
 ## 3. Project Admin ( Technical Owner)
 
@@ -56,7 +58,7 @@
   - Cost Trends by week, month, quarter, and year.
   - Top 5 accounts, project consuming the highest cost.
   - Spend across Account and  Project
-- [Personas view - Project Admin](https://analog.atlassian.net/wiki/pages/viewpage.action?pageId=337281726)
+- [Personas view - Project Admin](personas-view-proj.md)
 
 ## 4. Executive Leader
 
@@ -68,7 +70,7 @@
   - Top 5 accounts, project consuming the highest cost.
   - Spend across Account, Project, BU and Tenant
   - Actual v/s budget - Planned
-- [Personas View - Executive Leader](https://analog.atlassian.net/wiki/pages/viewpage.action?pageId=337281061)
+- [Personas View - Executive Leader](personas-view-exec.md)
 
 ## 5. Finance Team
 
@@ -82,7 +84,7 @@
   - Actual v/s budget - Planned
   - Last 3 months invoice v/s payment - Planned
   - Accruals for the current month - Planned
-- [Personas view - Finance Team](https://analog.atlassian.net/wiki/pages/viewpage.action?pageId=337281583)
+- [Personas view - Finance Team](personas-view-fina.md)
 
 ## 6. Account Reader
 
@@ -90,9 +92,11 @@
 - AD group name : plutus-account-reader
 - Scope :
   - Search functionality to retrieve detailed account information such as account ownership, project associations, and project administrators.
-- [Personas view - Account Reader](https://analog.atlassian.net/wiki/pages/viewpage.action?pageId=337281434)
+- [Personas view - Account Reader](personas-337281434.md)
 
 **Comparison**
+
+<span id="cloud-admin"></span><span id="executive-leader"></span><span id="finance-team"></span><span id="account-owner"></span><span id="project-admin"></span><span id="account-reader"></span>
 
 | Cloud Admin | Executive leader | Finance Team | Account Owner | Project Admin | Account Reader |
 | --- | --- | --- | --- | --- | --- |

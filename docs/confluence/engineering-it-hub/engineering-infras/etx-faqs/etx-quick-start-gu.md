@@ -1,6 +1,8 @@
 # ETX Quick Start Guide
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109849737/ETX+Quick+Start+Guide>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109849737/ETX+Quick+Start+Guide](etx-quick-start-gu.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -31,10 +33,10 @@ Exceed TurboX Provides remote access to applications running on Linux servers in
    You can only connect to a VDI with ETX, if that VDI is at a datacenter that has an ETX server.  If you do not have a VDI at a datacenter, then either request one on the [Cad Portal](https://autovm.eng.analog.com/) or be willing to use a guest machine.
 2. Be sure to have signed up for 2FA
 
-   To be able to VPN into the Secure cloud, you will need to be enrolled into 2FA.  Please click here for the [2FA Documentation](https://analog-ee.atlassian.net/wiki/display/EEENGIS/Two+Factor+Authentication+%282FA%29+User+Guide).
+   To be able to VPN into the Secure cloud, you will need to be enrolled into 2FA.  Please click here for the 2FA Documentation.
 3. Download and install the SDC VPN Client
 
-   To Access ETX in the Secure Cloud, you'll need to install the SDC VPN client on your machine.  Please follow the directions located on the[Secure Development Cloud VPN](https://analog-ee.atlassian.net/wiki/display/EEKMS/Secure+Development+Cloud+VPN) page.
+   To Access ETX in the Secure Cloud, you'll need to install the SDC VPN client on your machine.  Please follow the directions located on the[Secure Development Cloud VPN](../../archive-old-pages/how-to-documents/engineering-infras/vpn-faqs/secure-development.md) page.
 4. Open a Web Browser
 
    To access your Linux Environment using ETX, use a web browser (e.g. Firefox, Safari, Chrome, Internet Explorer and Microsoft Edge).
@@ -42,7 +44,7 @@ Exceed TurboX Provides remote access to applications running on Linux servers in
 
    To view the ETX broker for your site please see ETX Brokers *(source page: ETX Brokers)* or simply go to [***etx.domain.analog.com***](http://etx.domain.analog.com) (domain stands for the domain name of your site, e.g. [etx.adgtdesign.analog.com](http://etx.adgtdesign.analog.com) for Philippines).
 6. Log-in Using your Linux Credentials  
-   ![](https://analog-ee.atlassian.net/wiki/download/attachments/109849737/resize/etx_login.png-514x394.png)
+   ![](../../../assets/109849737/resize)
 
    **When using ETX for the first time you must download/install the MSI file first before launching a profile.**
 
@@ -75,7 +77,8 @@ Exceed TurboX Provides remote access to applications running on Linux servers in
 
    You will know when you are done if you can see the profile in the active sessions like the picture below and your ETX session will start.
 
-   For more details of the usage, tricks and tips on ETX, kindly visit [ETX User Guide](https://analog.atlassian.net/wiki/pages/viewpage.action?pageId=337281587) .
+   For more details of the usage, tricks and tips on ETX, kindly visit [ETX User Guide](../../archive-old-pages/how-to-documents/engineering-infras/etx-user-guide.md) .
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1420717"></span>
 
 |  |  |
 | --- | --- |

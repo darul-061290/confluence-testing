@@ -1,6 +1,8 @@
 # Using PuTTY and Windows PowerShell
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109860233/Using+PuTTY+and+Windows+PowerShell>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109860233/Using+PuTTY+and+Windows+PowerShell](using-putty-and-wi.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -44,7 +46,7 @@
 12. If your password has expired, you will be prompted to reset it. Otherwise, enter the command **passwd.**
 13. It will request for you to enter your current password. Press enters afterwards.
 14. It will then ask you for a new password.  
-    Here is the Linux password policy: [https://cad.analog.com/linux-ldap-password-policy](https://confluence.analog.com/linux+ldap+password+policy)
+    Here is the Linux password policy: [https://cad.analog.com/linux-ldap-password-policy](../../linux-ldap-passwor.md)
 15. Enter it twice to confirm the password.
 16. Now try and access the share again.
 17. If it doesn’t work, and if you have it mapped, disconnect and remap it again.
@@ -54,15 +56,16 @@
 1. On your Windows PC, open the Start menu and search for and open " **Windows PowerShell"**
 2. please enter  guest machine name  **ssh <domain>.****[analog.com](http://analog.com/ "http://analog.com/")****-l <uid>**
 3. (eg. ssh  [guestc7.engus1.analog.com](http://guestc7.engus1.analog.com) -l pfutado2)
-4. *[attachment not copied: image-2025-11-11\_11-17-24.png]* [open the file](https://confluence.analog.com/download/attachments/109860233/image-2025-11-11_11-17-24.png)
+4. *[attachment not copied: image-2025-11-11\_11-17-24.png]* [open the file](../../../../assets/109860233/image-2025-11-11_11-17-24.png)
 5. log in using your Linux password and DUO MFA
 6. If your password has expired, you will be prompted to reset it. Otherwise, enter the command **passwd.**
 7. It will request for you to enter your current password. Press enters afterwards.
 8. It will then ask you for a new password.  
-   Here is the Linux password policy: [https://cad.analog.com/linux-ldap-password-policy](https://confluence.analog.com/linux+ldap+password+policy)
+   Here is the Linux password policy: [https://cad.analog.com/linux-ldap-password-policy](../../linux-ldap-passwor.md)
 9. Enter it twice to confirm the password.
 10. Now try and access the share again.
 11. If it doesn’t work, and if you have it mapped, disconnect and remap it again.
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1669352"></span>
 
 |  |  |
 | --- | --- |

@@ -1,6 +1,8 @@
 # How do I know that RS is not running a job because licenses are not granted?
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109843929/How+do+I+know+that+RS+is+not+running+a+job+because+licenses+are+not+granted>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109843929/How+do+I+know+that+RS+is+not+running+a+job+because+licenses+are+not+granted](how-do-i-know-that.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -25,6 +27,8 @@ didnot find sufficient licenses to run your job.
 Look at LM's webpage: [http://license-master.spd.analog.com](http://license-master.spd.analog.com/)  
 Click on LICENSE ALLOTMENTS tab to see allotments and consumption  
 across all clusters.
+
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-support-agent-1108695"></span>
 
 |  |  |
 | --- | --- |

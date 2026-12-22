@@ -1,6 +1,8 @@
 # DUO Setup
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109840390/DUO+Setup>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109840390/DUO+Setup](duo-setup.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -28,9 +30,11 @@ Duo is required for 2-factor authentication.
 
 For example, I need to set up my new phone for DUO. It is looking for a bar-code. It is an Android phone.
 
-For more information, see [DUO Enrollment](https://analog-ee.atlassian.net/wiki/spaces/EEKMS/pages/109847750/2FA+Enrollment).
+For more information, see [DUO Enrollment](../../../../engineering-infras/2fa-enrollment.md).
 
 [EEHELP-23512](https://jira.analog.com/browse/EEHELP-23512)
+
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1407214"></span>
 
 |  |  |
 | --- | --- |

@@ -1,6 +1,8 @@
 # How to connect to and manage your VDI
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109851710/How+to+connect+to+and+manage+your+VDI>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109851710/How+to+connect+to+and+manage+your+VDI](how-to-connect-to.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -24,9 +26,9 @@ The standard naming convention for a user's VDI Machine is username -lx01. domai
 
 ## How to Connect to a VDI Machine Using ETX (Exceed TurboX)
 
-Please follow the [ETX Quick Start Guide](https://analog-ee.atlassian.net/wiki/display/EEKMS/ETX+Quick+Start+Guide).
+Please follow the [ETX Quick Start Guide](../engineering-infras/etx-faqs/etx-quick-start-gu.md).
 
-For additional information, see the [ETX User Guide](https://analog.atlassian.net/wiki/pages/viewpage.action?pageId=337281587).
+For additional information, see the [ETX User Guide](how-to-documents/engineering-infras/etx-user-guide.md).
 
 ## How to Connect to a VDI Machine Using VNC
 
@@ -34,11 +36,11 @@ To install VNC, go to [GetITServices](https://getit.corpnt.analog.com/) .
 
 Launch VNC Viewer from your PC/Laptop and connect to hostname -lx01. domain .[analog.com](http://analog.com):5999, and login using your Linux credentials.
 
-For additional information, see the [VNC6 User Documentation](https://analog.atlassian.net/wiki/pages/viewpage.action?pageId=337281603) .
+For additional information, see the [VNC6 User Documentation](../engineering-infras/infrastructure-faq/vnc6-user-document.md) .
 
 ## How to Connect to a VDI Machine Using PuTTY
 
-Refer to the [PuTTY](https://analog.atlassian.net/wiki/pages/viewpage.action?pageId=337281361).
+Refer to the [PuTTY](how-to-documents/engineering-infras/putty.md).
 
 ## How to Manage your VDI
 
@@ -50,6 +52,7 @@ To reboot, reconfigure your VDI, go to [AutoVM](https://autovm.eng.analog.com) .
    Get Help via [SNow](https://getit.corpnt.analog.com/sc/catalog.product.aspx?product_id=new_service_request) .
 2. Where does my homedir reside now?   
    To determine where your homedir is, enter df ~ on the command line.
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1399433"></span>
 
 |  |  |
 | --- | --- |

@@ -1,6 +1,8 @@
 # Is data in the nobackup area actually backed up?
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109849372/Is+data+in+the+nobackup+area+actually+backed+up>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109849372/Is+data+in+the+nobackup+area+actually+backed+up](is-data-in-the-nob.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -23,6 +25,8 @@
 The nobackup area has a quota for each user. If your quota is full, you will not be able to write more data.
 
 To check your quota, run **`quota -v`** or **`df -kh /nobackup/<userid>`** (replace `<userid>` with your user ID).
+
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1217091"></span>
 
 |  |  |
 | --- | --- |

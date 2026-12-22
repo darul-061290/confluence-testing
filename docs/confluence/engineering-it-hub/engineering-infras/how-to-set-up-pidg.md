@@ -18,6 +18,8 @@ Pidgin is an instant messaging client available on Linux desktops and VDIs. On R
 2. Click **Add...**.
 3. On the **Basic** tab, enter the values in the table below.
 
+<span id="field"></span><span id="what-to-enter"></span>
+
 | Field | What to enter |
 | --- | --- |
 | Protocol | **Bonjour** |
@@ -36,6 +38,8 @@ Pidgin is an instant messaging client available on Linux desktops and VDIs. On R
 
 Use the menus in the Buddy List window:
 
+<span id="menu"></span><span id="what-you-can-do"></span>
+
 | Menu | What you can do |
 | --- | --- |
 | **Buddies > New Instant Message** (Ctrl+M) | Start a chat with a person. |
@@ -50,6 +54,8 @@ Use the menus in the Buddy List window:
 2. Select your account, then click **Modify...** to change it or **Delete** to remove it.
 
 ## Troubleshooting
+
+<span id="what-you-see"></span><span id="what-to-do"></span>
 
 | What you see | What to do |
 | --- | --- |
@@ -70,6 +76,8 @@ Some older Linux desktops use the **Office Communicator** protocol instead of Bo
 ## Support
 
 If you still cannot connect, submit a ticket to [Engineering IT](https://getit.corpnt.analog.com/sc/catalog.product.aspx?parent_category_id=&category_id=Tools&product_id=IT%5FSupport%5FTicket).
+
+<span id="audience"></span><span id="user"></span>
 
 |  |  |
 | --- | --- |

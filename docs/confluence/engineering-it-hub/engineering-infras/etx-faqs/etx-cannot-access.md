@@ -1,6 +1,8 @@
 # ETX-Cannot Access Shared Session
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109839024/ETX-Cannot+Access+Shared+Session>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109839024/ETX-Cannot+Access+Shared+Session](etx-cannot-access.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -23,7 +25,7 @@
 When the user attempts to share their ETX session with a co-worker, the co-worker (with whom they have shared the session) encounters the following error while lunching:  
 'Cannot Access Shared Session' 
 
-*[attachment not copied: etx cannot access shared session.PNG]* [open the file](https://confluence.analog.com/download/attachments/109839024/etx%20cannot%20access%20shared%20session.PNG)
+*[attachment not copied: etx cannot access shared session.PNG]* [open the file](../../../assets/109839024/etx%20cannot%20access%20shared%20session.PNG)
 
 # Solution
 
@@ -34,11 +36,12 @@ To resolve this issue, do the following:
    2. It observes that the 'Available status' is currently displayed as 'Departed'.
    3. Delete the profile and terminate the shared session as follows:  
 
-      *[attachment not copied: image-2023-9-7\_15-18-2.png]* [open the file](https://confluence.analog.com/download/attachments/109839024/image-2023-9-7_15-18-2.png)
+      *[attachment not copied: image-2023-9-7\_15-18-2.png]* [open the file](../../../assets/109839024/image-2023-9-7_15-18-2.png)
 2. Click on **Clear client cache** on the ETX page and save, as follows (This must be done on both the sender and receiver ETX pages):  
 
-   *[attachment not copied: image-2023-9-7\_15-21-12.png]* [open the file](https://confluence.analog.com/download/attachments/109839024/image-2023-9-7_15-21-12.png)
+   *[attachment not copied: image-2023-9-7\_15-21-12.png]* [open the file](../../../assets/109839024/image-2023-9-7_15-21-12.png)
 3. Now, re-sharing the session helps resolve the issue.
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1043880"></span>
 
 |  |  |
 | --- | --- |

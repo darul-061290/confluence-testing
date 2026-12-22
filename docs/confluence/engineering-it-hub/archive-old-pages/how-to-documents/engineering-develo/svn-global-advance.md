@@ -2,6 +2,8 @@
 
 **Original:** <https://analogdevicesprod.service-now.com/kb_view.do?sysparm_article=KB0010150>
 
+<span id="source-system"></span><span id="servicenow"></span>
+
 |  |  |
 | --- | --- |
 | Source system | ServiceNow |
@@ -23,6 +25,8 @@
 *This page is a read-only copy. Edits belong on the original.*
 
 **Advanced Design System (ADS 2016)**
+
+<span id="escalation"></span><span id="categorization"></span>
 
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -95,7 +99,9 @@ Also, the Power Amplifier (PA) group in Wilmington uses ADS as it has rich user-
 
 21. Uncheck “Run Advanced Design System 2016.01” and click “Finish”. 
 
-Guide - <https://analog.atlassian.net/wiki/pages/releaseview.action?pageId=138579524>
+Guide - https://analog.atlassian.net/wiki/pages/releaseview.action?pageId=138579524
+
+<span id="related-kbs"></span><span id="version-history"></span>
 
 |  |  |
 | --- | --- |

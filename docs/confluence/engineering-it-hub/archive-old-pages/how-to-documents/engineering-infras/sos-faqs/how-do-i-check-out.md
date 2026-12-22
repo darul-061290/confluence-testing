@@ -1,6 +1,8 @@
 # How do I check out or check in a hierarchy of cellviews?
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109848102/How+do+I+check+out+or+check+in+a+hierarchy+of+cellviews>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109848102/How+do+I+check+out+or+check+in+a+hierarchy+of+cellviews](how-do-i-check-out.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -27,6 +29,8 @@ SOS has the capability of checking out/in a hierarchy of cellviews in a single o
 5. Click on OK to proceed.
 
 **Note**:The procedure is very similar to check the hierarchy back in.
+
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1216063"></span>
 
 |  |  |
 | --- | --- |

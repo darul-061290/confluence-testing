@@ -1,6 +1,8 @@
 # What happens when I hit Request at my Site on the Project page?
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109843319/What+happens+when+I+hit+Request+at+my+Site+on+the+Project+page>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109843319/What+happens+when+I+hit+Request+at+my+Site+on+the+Project+page](what-happens-when.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -20,7 +22,9 @@
 
 Hitting the Request at my Site button, shows a new page and includes all the sites that already have access to the project. If your site is not listed you can request access to the project at your own site. To do this you type in your *First.Last*name and find your \_Location\_in the drop down list. Click on **Request at my site**to complete the process. You will be sent a series of emails outlining the progress of the project set up at your site and instructions on what you need to do to either view or join the project, once the set up is complete The example below shows you the Request access page for the project adm8316 and includes existing SOS cache site locations.
 
-*[attachment not copied: Request-access-v4.png]* [open the file](https://confluence.analog.com/download/attachments/109843319/Request-access-v4.png)
+*[attachment not copied: Request-access-v4.png]* [open the file](../../../assets/109843319/Request-access-v4.png)
+
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1216897"></span>
 
 |  |  |
 | --- | --- |

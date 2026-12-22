@@ -1,6 +1,8 @@
 # The value isn’t changing, and jobs in LM queues are PEND, Is LALLOT stuck?
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109847188/The+value+isn+t+changing+and+jobs+in+LM+queues+are+PEND+Is+LALLOT+stuck>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109847188/The+value+isn+t+changing+and+jobs+in+LM+queues+are+PEND+Is+LALLOT+stuck](the-value-isn-t-ch.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -31,6 +33,7 @@ To know more, see:
 3. If you see allotment < in-use as reported by "badmin licenses" and you also see the jobs are in PEND with RP "l" (license not available) then check to see if licenses are available using: <http://license-master.spd.analog.com/lm/bin/lm.cgi?view=2>OR Your traditional way of finding out if licenses are available.
 4. If lot of licenses are available as reported by above page and yet you see "badmin licenses" reporting allotments < in-use then there could be network issue.  
    This issue can be resolved by admin running "badmin reconfig".
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1333995"></span>
 
 |  |  |
 | --- | --- |

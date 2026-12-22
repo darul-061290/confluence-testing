@@ -1,6 +1,8 @@
 # Comparison for Code Assist tools
 
-**Original:** <https://analog.atlassian.net/wiki/spaces/CLOUDINFRA/pages/163156195/Comparison+for+Code+Assist+tools>
+**Original:** [https://analog.atlassian.net/wiki/spaces/CLOUDINFRA/pages/163156195/Comparison+for+Code+Assist+tools](comparison-for-cod.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -18,6 +20,8 @@
 *This page is a read-only copy. Edits belong on the original.*
 
 ## 1. Overview
+
+<span id="item"></span><span id="claude-code-anthropic-enterprise"></span><span id="gemini-code-assist-google-enterprise"></span>
 
 | Item | Claude Code (Anthropic – Enterprise) | Gemini Code Assist (Google – Enterprise) |
 | --- | --- | --- |
@@ -46,6 +50,8 @@ Gemini Code Assist is a first‑party Google Cloud product tightly integrated wi
 
 ### 3.1 Supported Editors & Environments
 
+<span id="capability"></span><span id="claude-code"></span><span id="gemini-code-assist"></span>
+
 | Capability | Claude Code | Gemini Code Assist |
 | --- | --- | --- |
 | VS Code | ✅ | ✅ |
@@ -58,6 +64,8 @@ Gemini Code Assist is a first‑party Google Cloud product tightly integrated wi
 ---
 
 ### 3.2 Core Developer Features
+
+<span id="feature"></span><span id="claude-code"></span><span id="gemini-code-assist"></span>
 
 | Feature | Claude Code | Gemini Code Assist |
 | --- | --- | --- |
@@ -81,6 +89,8 @@ Gemini Code Assist is a first‑party Google Cloud product tightly integrated wi
 
 ### 4.1 Model Usage
 
+<span id="aspect"></span><span id="claude-code"></span><span id="gemini-code-assist"></span>
+
 | Aspect | Claude Code | Gemini Code Assist |
 | --- | --- | --- |
 | Primary Models | Claude family (e.g., Claude 3.x / 4.x\*) | Gemini family (e.g., Gemini 1.5 / 2.x\*) |
@@ -94,6 +104,8 @@ Gemini Code Assist is a first‑party Google Cloud product tightly integrated wi
 ---
 
 ### 4.2 Training & Context Sources
+
+<span id="aspect"></span><span id="claude-code"></span><span id="gemini-code-assist"></span>
 
 | Aspect | Claude Code | Gemini Code Assist |
 | --- | --- | --- |
@@ -109,6 +121,8 @@ Gemini Code Assist is a first‑party Google Cloud product tightly integrated wi
 
 ### 5.1 User Onboarding & Identity
 
+<span id="capability"></span><span id="claude-code"></span><span id="gemini-code-assist"></span>
+
 | Capability | Claude Code | Gemini Code Assist |
 | --- | --- | --- |
 | Central Admin Console | ✅ | ✅ |
@@ -120,6 +134,8 @@ Gemini Code Assist is a first‑party Google Cloud product tightly integrated wi
 ---
 
 ### 5.2 Policy & Configuration Management
+
+<span id="capability"></span><span id="claude-code"></span><span id="gemini-code-assist"></span>
 
 | Capability | Claude Code | Gemini Code Assist |
 | --- | --- | --- |
@@ -135,6 +151,8 @@ Gemini Code Assist is a first‑party Google Cloud product tightly integrated wi
 
 ### 6.1 Data Handling
 
+<span id="aspect"></span><span id="claude-code"></span><span id="gemini-code-assist"></span>
+
 | Aspect | Claude Code | Gemini Code Assist |
 | --- | --- | --- |
 | Code / Prompt Sent to Vendor | Yes | Yes |
@@ -146,6 +164,8 @@ Gemini Code Assist is a first‑party Google Cloud product tightly integrated wi
 ---
 
 ### 6.2 Compliance & Legal
+
+<span id="area"></span><span id="claude-code"></span><span id="gemini-code-assist"></span>
 
 | Area | Claude Code | Gemini Code Assist |
 | --- | --- | --- |
@@ -161,6 +181,8 @@ Gemini Code Assist is a first‑party Google Cloud product tightly integrated wi
 
 ### 7.1 Licensing
 
+<span id="aspect"></span><span id="claude-code"></span><span id="gemini-code-assist"></span>
+
 | Aspect | Claude Code | Gemini Code Assist |
 | --- | --- | --- |
 | Pricing Model | Per‑user / Contractual | Per‑user |
@@ -171,6 +193,8 @@ Gemini Code Assist is a first‑party Google Cloud product tightly integrated wi
 ---
 
 ### 7.2 Cost Monitoring
+
+<span id="capability"></span><span id="claude-code"></span><span id="gemini-code-assist"></span>
 
 | Capability | Claude Code | Gemini Code Assist |
 | --- | --- | --- |
@@ -183,6 +207,8 @@ Gemini Code Assist is a first‑party Google Cloud product tightly integrated wi
 ---
 
 ## 8. Integration & Ecosystem Fit
+
+<span id="area"></span><span id="claude-code"></span><span id="gemini-code-assist"></span>
 
 | Area | Claude Code | Gemini Code Assist |
 | --- | --- | --- |
@@ -211,6 +237,8 @@ Gemini Code Assist is a first‑party Google Cloud product tightly integrated wi
 ---
 
 ## 10. Decision Placeholder (To Be Completed)
+
+<span id="area"></span><span id="claude-code"></span><span id="gemini-code-assist"></span>
 
 | Area | Claude Code | Gemini Code Assist |
 | --- | --- | --- |

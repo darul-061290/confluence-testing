@@ -1,6 +1,8 @@
 # Working with Jira Guide
 
-**Original:** <https://analog.atlassian.net/wiki/spaces/ENGIS/pages/337019336/Working+with+Jira+Guide>
+**Original:** [https://analog.atlassian.net/wiki/spaces/ENGIS/pages/337019336/Working+with+Jira+Guide](working-with-jira.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -26,6 +28,8 @@ Jira supports several issue types, each serving a distinct purpose. Using the co
 Issue Type Hierarchy
 
 **Epic** → **Story / Task / Bug** → **Subtask**
+
+<span id="issue-type"></span><span id="purpose"></span><span id="when-to-use"></span><span id="can-have-children"></span>
 
 | **Issue Type** | **Purpose** | **When to Use** | **Can Have Children?** |
 | --- | --- | --- | --- |
@@ -62,6 +66,8 @@ Labels categorize issues by the functional domain or capability area they belong
 
 ### Available Labels
 
+<span id="label"></span><span id="domain"></span><span id="use-when"></span>
+
 | **Label** | **Domain** | **Use When** |
 | --- | --- | --- |
 | `ICEngGovtEnclave` | Government Enclave | Work related to government-classified or enclave environments, compliance with government security requirements, or isolated government tenant infrastructure. |
@@ -81,7 +87,7 @@ Labels categorize issues by the functional domain or capability area they belong
 
 Due to Jira's ability to easily create new labels, it is recommended to search "ICEng" in the Labels field. This will show a list of all labels the team uses.
 
-*[attachment not copied: image-2026-7-7\_14-42-28.png]* [open the file](https://analog.atlassian.net/wiki/download/attachments/337019336/image-2026-7-7_14-42-28.png)
+*[attachment not copied: image-2026-7-7\_14-42-28.png]* [open the file](../../../../assets/337019336/image-2026-7-7_14-42-28.png)
 
 ### Labeling Rules
 
@@ -100,7 +106,7 @@ For **Epics** and **Bugs**, the Start Date and End Date fields are located in th
 
 Screenshot: Big Picture Tab — Start and End Date Fields (Epic / Bug)
 
-*[attachment not copied: image-2026-7-7\_14-44-19.png]* [open the file](https://analog.atlassian.net/wiki/download/attachments/337019336/image-2026-7-7_14-44-19.png)
+*[attachment not copied: image-2026-7-7\_14-44-19.png]* [open the file](../../../../assets/337019336/image-2026-7-7_14-44-19.png)
 
 ### Stories, Tasks, and Subtasks — Time and Effort Tab
 
@@ -108,7 +114,7 @@ For **Stories**, **Tasks**, and **Subtasks**, the Start Date and End Date fields
 
 Screenshot: Time and Effort Tab — Start and End Date Fields (Story / Task / Subtask)
 
-*[attachment not copied: image-2026-7-7\_14-43-38.png]* [open the file](https://analog.atlassian.net/wiki/download/attachments/337019336/image-2026-7-7_14-43-38.png)
+*[attachment not copied: image-2026-7-7\_14-43-38.png]* [open the file](../../../../assets/337019336/image-2026-7-7_14-43-38.png)
 
 ### Date Guidelines
 

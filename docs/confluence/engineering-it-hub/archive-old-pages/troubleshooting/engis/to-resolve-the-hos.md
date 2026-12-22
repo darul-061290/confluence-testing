@@ -1,6 +1,8 @@
 # To resolve the host_key issue while ssh into the machine and the Display issue.
 
-**Original:** <https://analog.atlassian.net/wiki/spaces/ENGIS/pages/337020483/To+resolve+the+host_key+issue+while+ssh+into+the+machine+and+the+Display+issue.>
+**Original:** [https://analog.atlassian.net/wiki/spaces/ENGIS/pages/337020483/To+resolve+the+host\_key+issue+while+ssh+into+the+machine+and+the+Display+issue.](to-resolve-the-hos.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -24,7 +26,7 @@ To resolve this issue we have created a certain steps:
   
  
 
-*[attachment not copied: Screenshot 2025-01-27 114555.png]* [open the file](https://analog.atlassian.net/wiki/download/attachments/337020483/Screenshot%202025-01-27%20114555.png)
+*[attachment not copied: Screenshot 2025-01-27 114555.png]* [open the file](../../../../assets/337020483/Screenshot%202025-01-27%20114555.png)
 
   
   
@@ -37,7 +39,7 @@ Step 1 :
 2. Copy the ssh-rsa key line fully.   
   
 
-*[attachment not copied: Screenshot 2025-01-27 114711.png]* [open the file](https://analog.atlassian.net/wiki/download/attachments/337020483/Screenshot%202025-01-27%20114711.png)
+*[attachment not copied: Screenshot 2025-01-27 114711.png]* [open the file](../../../../assets/337020483/Screenshot%202025-01-27%20114711.png)
 
   
   
@@ -53,7 +55,7 @@ Step 2 :
   
 Command : cat $USER/.ssh/known\_hosts |grep <FQDN(hostname of the target machine)>
 
-*[attachment not copied: image-2025-7-14\_18-31-1.png]* [open the file](https://analog.atlassian.net/wiki/download/attachments/337020483/image-2025-7-14_18-31-1.png)
+*[attachment not copied: image-2025-7-14\_18-31-1.png]* [open the file](../../../../assets/337020483/image-2025-7-14_18-31-1.png)
 
 Step 3: if you are able to complete this far.  
   

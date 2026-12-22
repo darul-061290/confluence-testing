@@ -1,6 +1,8 @@
 # How do I add members to a project?
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109848868/How+do+I+add+members+to+a+project>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109848868/How+do+I+add+members+to+a+project](how-do-i-add-membe.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -19,6 +21,8 @@
 *This page is a read-only copy. Edits belong on the original.*
 
 From the project's main page, click on the *Member Management*button. You can add other project admins, members, and read-only users. The lists should be comma separated, and members' Unix ID, or firstname.lastname, can be used in the lists.
+
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1216722"></span>
 
 |  |  |
 | --- | --- |

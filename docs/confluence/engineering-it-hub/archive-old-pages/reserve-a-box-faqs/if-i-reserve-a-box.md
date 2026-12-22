@@ -1,6 +1,8 @@
 # If I reserve a box in RAB, can anyone still send jobs to it through RS?
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109848394/If+I+reserve+a+box+in+RAB+can+anyone+still+send+jobs+to+it+through+RS>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109848394/If+I+reserve+a+box+in+RAB+can+anyone+still+send+jobs+to+it+through+RS](if-i-reserve-a-box.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -21,6 +23,8 @@
 No.
 
 RAB is designed to allow users to schedule boxes that are closed off from the RS farm so that they can use all the box's resources during their scheduled time. 
+
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1215237"></span>
 
 |  |  |
 | --- | --- |

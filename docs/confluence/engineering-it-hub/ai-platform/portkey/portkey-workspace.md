@@ -2,6 +2,8 @@
 
 **Original:** [https://analog.atlassian.net/wiki/spaces/CLOUDINFRA/pages/163152175/Portkey+Workspace+Guide](portkey-workspace.md)
 
+<span id="source-system"></span><span id="confluence"></span>
+
 |  |  |
 | --- | --- |
 | **Source system** | Confluence |

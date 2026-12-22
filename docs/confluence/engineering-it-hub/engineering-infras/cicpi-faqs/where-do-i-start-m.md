@@ -1,6 +1,8 @@
 # Where do I start my Cadence session?
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109847925/Where+do+I+start+my+Cadence+session>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109847925/Where+do+I+start+my+Cadence+session](where-do-i-start-m.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -19,6 +21,8 @@
 *This page is a read-only copy. Edits belong on the original.*
 
 Run project to set up the project default directory structure (DDS) after project creation. Using the default directory structure you would start Cadence from: /proj//sos\_user/userid If project does not use the DDS, speak to the project admin about where to start Cadence for that project.
+
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1216276"></span>
 
 |  |  |
 | --- | --- |

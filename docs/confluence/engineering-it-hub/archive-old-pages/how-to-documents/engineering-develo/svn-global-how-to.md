@@ -2,6 +2,8 @@
 
 **Original:** <https://analogdevicesprod.service-now.com/kb_view.do?sysparm_article=KB0013143>
 
+<span id="source-system"></span><span id="servicenow"></span>
+
 |  |  |
 | --- | --- |
 | Source system | ServiceNow |
@@ -23,6 +25,8 @@
 *This page is a read-only copy. Edits belong on the original.*
 
 **How to unload an ICM workspace?**
+
+<span id="escalation"></span><span id="categorization"></span>
 
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -59,6 +63,8 @@ icmp4 reload -c kathy.zhao+hs97+hs97a+269
 > Ensure you have the required permissions to reload the client.
 
 > Once reloaded, the workspace should be available for normal use.
+
+<span id="related-kbs"></span><span id="version-history"></span>
 
 |  |  |
 | --- | --- |

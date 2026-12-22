@@ -1,6 +1,8 @@
 # How can I open a PDF file in Linux?
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109839160/How+can+I+open+a+PDF+file+in+Linux>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109839160/How+can+I+open+a+PDF+file+in+Linux](how-can-i-open-a-p.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -22,6 +24,8 @@ To open a PDF file for viewing in Linux, you may run 'chrome' or 'evince' in the
 
 > chrome file.pdf  
 > evince file.pdf
+
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1082953"></span>
 
 |  |  |
 | --- | --- |

@@ -1,6 +1,8 @@
 # How do I use a tag ?
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109848114/How+do+I+use+a+tag>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109848114/How+do+I+use+a+tag](how-do-i-use-a-tag.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -26,6 +28,8 @@ To revert files to their tagged versions in the SOS GUI, follow these steps:
 4. Move your tag above the main RSO.
 
 By following these steps, updating your workarea will revert files with your tag to their tagged revisions, while all other files will update according to the main RSO, i.e., the latest versions.
+
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1216123"></span>
 
 |  |  |
 | --- | --- |

@@ -1,6 +1,8 @@
 # Git, GitHub, and CI/CD: Getting Started Guide
 
-**Original:** <https://analog.atlassian.net/wiki/spaces/ENGIS/pages/337019377/Git+GitHub+and+CI+CD+Getting+Started+Guide>
+**Original:** [https://analog.atlassian.net/wiki/spaces/ENGIS/pages/337019377/Git+GitHub+and+CI+CD+Getting+Started+Guide](git-github-and-ci.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -16,6 +18,8 @@
 | Copied at | 2026-10-07T11:43:02 |
 
 *This page is a read-only copy. Edits belong on the original.*
+
+<span id="author"></span><span id="jared-rathbun"></span>
 
 |  |  |
 | --- | --- |
@@ -69,7 +73,7 @@ A typical cycle looks like this:
 
 > **TIP** Write commit messages that explain *why*, not just *what*. "Fix bug" is weak. "Fix crash when user submits empty email" is useful to the next person (often future-you).
 
-*[attachment not copied: image-2026-7-14\_14-24-51.png]* [open the file](https://analog.atlassian.net/wiki/download/attachments/337019377/image-2026-7-14_14-24-51.png)
+*[attachment not copied: image-2026-7-14\_14-24-51.png]* [open the file](../../../../assets/337019377/image-2026-7-14_14-24-51.png)
 
 ### Branches
 
@@ -83,6 +87,8 @@ feature/login    ●───●───●───●    (your work, merged b
 
 **Common branch types:**
 
+<span id="branch"></span><span id="purpose"></span><span id="example-name"></span>
+
 | Branch | Purpose | Example name |
 | --- | --- | --- |
 | **`main`** | The single source of truth. Stable, deployable code lives here. | `main` |
@@ -93,7 +99,7 @@ feature/login    ●───●───●───●    (your work, merged b
 
 > **WARNING** Never commit directly to `main` on a shared project. Always branch, then merge back through a review (see Pull Requests in Part 2). This keeps `main` stable for everyone.
 
-*[attachment not copied: image-2026-7-14\_14-38-24.png]* [open the file](https://analog.atlassian.net/wiki/download/attachments/337019377/image-2026-7-14_14-38-24.png)
+*[attachment not copied: image-2026-7-14\_14-38-24.png]* [open the file](../../../../assets/337019377/image-2026-7-14_14-38-24.png)
 
 ### The everyday Git workflow
 
@@ -125,7 +131,7 @@ When two branches change the same lines differently, Git can't decide which wins
 
 A **repository** is a project's home on GitHub — all its code, history, branches, and settings in one place. You get a copy locally by **cloning** it (`git clone <url>`), and you sync with `push` (send up) and `pull` (bring down).
 
-*[attachment not copied: image-2026-7-14\_14-40-58.png]* [open the file](https://analog.atlassian.net/wiki/download/attachments/337019377/image-2026-7-14_14-40-58.png)
+*[attachment not copied: image-2026-7-14\_14-40-58.png]* [open the file](../../../../assets/337019377/image-2026-7-14_14-40-58.png)
 
 #### How do I work on a GitHub repository?
 
@@ -134,7 +140,7 @@ In order to contribute to a GitHub repository, you must clone it locally.
 - To do this, you use the `git clone <repo>` command in your terminal. For example, `git clone [git@github.com](mailto:git@github.com):adi-innersource/engis-jira-tools.git`
 - To find the URL for the repository, use the green "Code" button on the repo home page
 
-*[attachment not copied: image-2026-7-14\_15-13-0.png]* [open the file](https://analog.atlassian.net/wiki/download/attachments/337019377/image-2026-7-14_15-13-0.png)
+*[attachment not copied: image-2026-7-14\_15-13-0.png]* [open the file](../../../../assets/337019377/image-2026-7-14_15-13-0.png)
 
 - You may be asking, "how do I authenticate during cloning?" This is where SSH keys come in. To add an SSH key, follow these instructions:
   - [Generating a new key](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/adding-a-new-ssh-key-to-your-github-account?platform=linux)
@@ -149,7 +155,7 @@ You don't always need the command line to create a branch. GitHub lets you creat
 3. Because the branch doesn't exist yet, GitHub shows a **Create branch: feature/user-login from 'main'** option. Click it.
 4. GitHub creates the branch off `main` and switches your view to it. The branch now lives on GitHub, but not yet on your machine.
 
-*[attachment not copied: image-2026-7-20\_15-48-13.png]* [open the file](https://analog.atlassian.net/wiki/download/attachments/337019377/image-2026-7-20_15-48-13.png)
+*[attachment not copied: image-2026-7-20\_15-48-13.png]* [open the file](../../../../assets/337019377/image-2026-7-20_15-48-13.png)
 
 !!! info
     Follow the same branch naming conventions as the command line (`feature/`, `bugfix/`, `hotfix/`, `rel/`). See the branch types table in Part 1.
@@ -204,11 +210,11 @@ Reviewers read the proposed changes line by line, ask questions, and approve or 
 
 ### GitHub Actions (a first look)
 
-**GitHub Actions** is GitHub's built-in automation. It runs workflows automatically when something happens — for example, running your tests every time a PR is opened. This is the bridge into CI/CD, which is covered [here](https://analog.atlassian.net/wiki/spaces/ENGIS/pages/337022983/DevOps+CI+CD+Overview).
+**GitHub Actions** is GitHub's built-in automation. It runs workflows automatically when something happens — for example, running your tests every time a PR is opened. This is the bridge into CI/CD, which is covered here.
 
-*[attachment not copied: image-2026-7-14\_14-43-56.png]* [open the file](https://analog.atlassian.net/wiki/download/attachments/337019377/image-2026-7-14_14-43-56.png)
+*[attachment not copied: image-2026-7-14\_14-43-56.png]* [open the file](../../../../assets/337019377/image-2026-7-14_14-43-56.png)
 
-*[attachment not copied: image-2026-7-14\_14-45-14.png]* [open the file](https://analog.atlassian.net/wiki/download/attachments/337019377/image-2026-7-14_14-45-14.png)
+*[attachment not copied: image-2026-7-14\_14-45-14.png]* [open the file](../../../../assets/337019377/image-2026-7-14_14-45-14.png)
 
 !!! info
     GitHub Actions are most commonly trigged in the event of PRs, meaning they are opened, closed, or merged into another branch.
@@ -225,7 +231,7 @@ Navigate to [GitHub](https://hub.analog.com/services/github) in your preferred w
 
 ### Step 2 - Navigate to "Create GitHub Repository" page
 
-*[attachment not copied: image-2026-7-14\_14-58-44.png]* [open the file](https://analog.atlassian.net/wiki/download/attachments/337019377/image-2026-7-14_14-58-44.png)
+*[attachment not copied: image-2026-7-14\_14-58-44.png]* [open the file](../../../../assets/337019377/image-2026-7-14_14-58-44.png)
 
 ### Step 3 - Enter the Repository Name
 
@@ -236,31 +242,31 @@ Enter a clear and concise repository name and description. For example, engis-an
 !!! info
     You should prefix your repository name with engis-
 
-*[attachment not copied: image-2026-7-14\_15-0-9.png]* [open the file](https://analog.atlassian.net/wiki/download/attachments/337019377/image-2026-7-14_15-0-9.png)
+*[attachment not copied: image-2026-7-14\_15-0-9.png]* [open the file](../../../../assets/337019377/image-2026-7-14_15-0-9.png)
 
 ### Step 4 - Add the Admin Team
 
 Enter the admin team for the repository. Make sure to use "Existing Team" and not "New Team." A GitHub team has been created, **engineering-infra-services-admins.**
 
-*[attachment not copied: image-2026-7-14\_15-2-26.png]* [open the file](https://analog.atlassian.net/wiki/download/attachments/337019377/image-2026-7-14_15-2-26.png)
+*[attachment not copied: image-2026-7-14\_15-2-26.png]* [open the file](../../../../assets/337019377/image-2026-7-14_15-2-26.png)
 
 ### Step 5 - Add the Committers Team
 
-Add the committer team to the repository. If you are not in the **engineering-infra-services-committers** team, reach out to one of the [EngIS GitHub Admins](https://analog.atlassian.net/wiki/spaces/ENGIS/pages/337023629/GitHub+Teams).
+Add the committer team to the repository. If you are not in the **engineering-infra-services-committers** team, reach out to one of the EngIS GitHub Admins.
 
-*[attachment not copied: image-2026-7-14\_15-3-49.png]* [open the file](https://analog.atlassian.net/wiki/download/attachments/337019377/image-2026-7-14_15-3-49.png)
+*[attachment not copied: image-2026-7-14\_15-3-49.png]* [open the file](../../../../assets/337019377/image-2026-7-14_15-3-49.png)
 
 ### Step 6 - Choose the Repository Template
 
 Choose the "Standard ADI InnerSource Repository." You can use "Empty Repository", however that requires adding additional files once created.
 
-*[attachment not copied: image-2026-7-14\_15-8-4.png]* [open the file](https://analog.atlassian.net/wiki/download/attachments/337019377/image-2026-7-14_15-8-4.png)
+*[attachment not copied: image-2026-7-14\_15-8-4.png]* [open the file](../../../../assets/337019377/image-2026-7-14_15-8-4.png)
 
 ### Step 7 - Assign Repository to GitHub App
 
 Assigning GitHub Apps is something you usually won't have to do. You can skip through this.
 
-*[attachment not copied: image-2026-7-14\_15-8-55.png]* [open the file](https://analog.atlassian.net/wiki/download/attachments/337019377/image-2026-7-14_15-8-55.png)
+*[attachment not copied: image-2026-7-14\_15-8-55.png]* [open the file](../../../../assets/337019377/image-2026-7-14_15-8-55.png)
 
 ### Step 8 - Create the Repository
 
@@ -276,6 +282,8 @@ Clone the repository locally and start contributing!
 
 ### Everyday Git commands
 
+<span id="command"></span><span id="what-it-does"></span>
+
 | Command | What it does |
 | --- | --- |
 | `git clone <url>` | Copy a repository to your machine |
@@ -288,6 +296,8 @@ Clone the repository locally and start contributing!
 | `git merge <branch>` | Combine another branch into your current one |
 
 ### Glossary
+
+<span id="term"></span><span id="meaning"></span>
 
 | Term | Meaning |
 | --- | --- |

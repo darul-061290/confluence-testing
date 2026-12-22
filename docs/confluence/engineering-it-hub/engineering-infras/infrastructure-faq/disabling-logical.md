@@ -1,6 +1,8 @@
 # Disabling Logical process (HT) on DELL and CISCO (UCS) machines
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109842797/Disabling+Logical+process+HT+on+DELL+and+CISCO+UCS+machines>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109842797/Disabling+Logical+process+HT+on+DELL+and+CISCO+UCS+machines](disabling-logical.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -44,19 +46,19 @@ Please follow below steps if machine was IDRAC.
 2. Reboot the system " **Power Cycle System (Cold boot)** "
 3. Press **F2** to enter the system in setup mode.
 
-*[attachment not copied: image-2024-9-16\_16-19-27.png]* [open the file](https://confluence.analog.com/download/attachments/109842797/image-2024-9-16_16-19-27.png)
+*[attachment not copied: image-2024-9-16\_16-19-27.png]* [open the file](../../../assets/109842797/image-2024-9-16_16-19-27.png)
 
         4.  Enter " **System BIOS** " by pressing "Enter"
 
-*[attachment not copied: image-2024-9-16\_16-20-39.png]* [open the file](https://confluence.analog.com/download/attachments/109842797/image-2024-9-16_16-20-39.png)
+*[attachment not copied: image-2024-9-16\_16-20-39.png]* [open the file](../../../assets/109842797/image-2024-9-16_16-20-39.png)
 
       5.   Enter into " **Processor Settings** "
 
-*[attachment not copied: image-2024-9-16\_16-21-48.png]* [open the file](https://confluence.analog.com/download/attachments/109842797/image-2024-9-16_16-21-48.png)
+*[attachment not copied: image-2024-9-16\_16-21-48.png]* [open the file](../../../assets/109842797/image-2024-9-16_16-21-48.png)
 
     6.  Disable the " **Logical Processor** ".
 
-*[attachment not copied: image-2024-9-16\_16-22-32.png]* [open the file](https://confluence.analog.com/download/attachments/109842797/image-2024-9-16_16-22-32.png)
+*[attachment not copied: image-2024-9-16\_16-22-32.png]* [open the file](../../../assets/109842797/image-2024-9-16_16-22-32.png)
 
     7.   Press " **ESC** " to move back and save the changes.  The machine will reboot.
 
@@ -85,16 +87,16 @@ Please follow below steps if machine was IDRAC.
 1. Please **restart** the machine from console.
 2. Press **F2** to enter **BIOS Setup**, when you see the below image on console.  
 
-   *[attachment not copied: image-2024-9-19\_17-24-59.png]* [open the file](https://confluence.analog.com/download/attachments/109842797/image-2024-9-19_17-24-59.png)
+   *[attachment not copied: image-2024-9-19\_17-24-59.png]* [open the file](../../../assets/109842797/image-2024-9-19_17-24-59.png)
 3. Enter into "**Advanced** " → " **Socket Configuration** ". Then press **Enter  
 
-   *[attachment not copied: image-2024-9-19\_17-26-4.png]* [open the file](https://confluence.analog.com/download/attachments/109842797/image-2024-9-19_17-26-4.png)**
+   *[attachment not copied: image-2024-9-19\_17-26-4.png]* [open the file](../../../assets/109842797/image-2024-9-19_17-26-4.png)**
 4. **Select " Processor Configuration " .  
 
-   *[attachment not copied: image-2024-9-19\_17-35-18.png]* [open the file](https://confluence.analog.com/download/attachments/109842797/image-2024-9-19_17-35-18.png)**
+   *[attachment not copied: image-2024-9-19\_17-35-18.png]* [open the file](../../../assets/109842797/image-2024-9-19_17-35-18.png)**
 5. **Navigate to "Hyper Threading (ALL) ", change it to "disable"  
 
-   *[attachment not copied: image-2024-9-19\_17-34-42.png]* [open the file](https://confluence.analog.com/download/attachments/109842797/image-2024-9-19_17-34-42.png)**
+   *[attachment not copied: image-2024-9-19\_17-34-42.png]* [open the file](../../../assets/109842797/image-2024-9-19_17-34-42.png)**
 6. Press " **F10** " to " **Save & Reset System** ".
 7. Once machine was up and running, check with below command to verify **" Siblings & Cpu cores "** were same or not.  If it's same HT was disabled.  
 
@@ -118,6 +120,8 @@ OPTIONAL: Use this visual panel to communicate important information, tips or in
 # Outcome
 
 By disabling HT reduces the number of logical processors, which can lower CPU utilization and prevent overloading and avoid getting machine dashed out.
+
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1326278"></span>
 
 |  |  |
 | --- | --- |

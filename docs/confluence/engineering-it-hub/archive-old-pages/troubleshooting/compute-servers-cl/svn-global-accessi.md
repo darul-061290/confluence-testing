@@ -2,6 +2,8 @@
 
 **Original:** <https://analogdevicesprod.service-now.com/kb_view.do?sysparm_article=KB0011517>
 
+<span id="source-system"></span><span id="servicenow"></span>
+
 |  |  |
 | --- | --- |
 | Source system | ServiceNow |
@@ -21,6 +23,8 @@
 *This page is a read-only copy. Edits belong on the original.*
 
 **Global - Accessing console of old PowerEdge R610 servers**
+
+<span id="escalation"></span><span id="categorization"></span>
 
 | **Escalation** | | **Categorization** | |
 | --- | --- | --- | --- |

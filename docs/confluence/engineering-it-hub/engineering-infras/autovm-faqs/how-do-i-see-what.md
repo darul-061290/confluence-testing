@@ -1,6 +1,8 @@
 # How do I see what to connect to with VNC?
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109848799/How+do+I+see+what+to+connect+to+with+VNC>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109848799/How+do+I+see+what+to+connect+to+with+VNC](how-do-i-see-what.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -24,7 +26,7 @@ On [https://autovm.eng.analog.com](https://autovm.eng.analog.com/) , after you
 
 Here it is in action (Just plug the value returned into VNC viewer like shown):
 
-![image-20261214-012942.png](../../../assets/337281162/image-20261214-012942.png)
+![image-20261214-012942.png](../../../assets/337281162/image-20261214-012942.png)<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1214078"></span>
 
 |  |  |
 | --- | --- |

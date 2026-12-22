@@ -1,6 +1,8 @@
 # Portkey's Troubleshooting – Common Errors, Meanings, and Resolutions:
 
-**Original:** <https://analog.atlassian.net/wiki/spaces/CLOUDINFRA/pages/163153295/Portkey+s+Troubleshooting+%E2%80%93+Common+Errors+Meanings+and+Resolutions>
+**Original:** [https://analog.atlassian.net/wiki/spaces/CLOUDINFRA/pages/163153295/Portkey+s+Troubleshooting+%E2%80%93+Common+Errors+Meanings+and+Resolutions](portkey-s-troubles.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |

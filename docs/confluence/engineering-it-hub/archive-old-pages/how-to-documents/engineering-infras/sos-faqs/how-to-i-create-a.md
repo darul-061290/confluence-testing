@@ -1,6 +1,8 @@
 # How to I create a tag ?
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109848083/How+to+I+create+a+tag>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109848083/How+to+I+create+a+tag](how-to-i-create-a.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -24,6 +26,7 @@ To create a tag:
 2. The *Project->Define Tag* form appears.
 3. In the *Tag Name* field, supply the name.
 4. Click *OK.*
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1216127"></span>
 
 |  |  |
 | --- | --- |

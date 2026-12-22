@@ -1,6 +1,8 @@
 # CICPI FAQs
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109845990/CICPI+FAQs>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109845990/CICPI+FAQs](index.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |

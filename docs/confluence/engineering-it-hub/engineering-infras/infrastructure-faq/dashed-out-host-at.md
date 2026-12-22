@@ -1,6 +1,8 @@
 # Dashed out Host at Ashburn
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109843302/Dashed+out+Host+at+Ashburn>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109843302/Dashed+out+Host+at+Ashburn](dashed-out-host-at.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -22,6 +24,8 @@
 
 Please use this page to document information on dashed out hosts at Ashburn and track actions taken to fix the issue.
 
+<span id="hostname"></span><span id="date-reported"></span><span id="l1-5-reporter"></span><span id="issue-synopsys"></span><span id="engis-assignee"></span><span id="assignment-date"></span><span id="snow-ticket-no"></span><span id="retire-repair"></span><span id="resolution-date"></span>
+
 | Hostname | Date reported | L1.5 reporter | Issue Synopsys | ENGIS  Assignee | Assignment date | SNOW Ticket No. | retire/repair | Resolution date |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  |  |  |  |  |  |
@@ -29,6 +33,8 @@ Please use this page to document information on dashed out hosts at Ashburn and 
 |  |  |  |  |  |  |  |  |  |
 |  |  |  |  |  |  |  |  |  |
 |  |  |  |  |  |  |  |  |  |
+
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1408141"></span>
 
 |  |  |
 | --- | --- |

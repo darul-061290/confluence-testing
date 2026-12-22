@@ -1,6 +1,8 @@
 # FTP
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109845225/FTP>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109845225/FTP](ftp.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -60,6 +62,8 @@ Caution should be taken when [ftp'ing proprietary data.](#propdata)
 
 Use the following ADI internal anonymous ftp servers to exchange proprietary data with other Analog employees. You can place data for other employees in the /pub directory on either your site's anonymous ftp server or the anonymous ftp server at the recipient's site. A list of groups/location sand their respective anonymous ftp server names follows:
 
+<span id="group-location"></span><span id="anonymous-ftp-server"></span>
+
 | Group/Location | Anonymous FTP Server |
 | --- | --- |
 | ADBVDESIGN, Limerick | ftp.adbvdesign.analog.com |
@@ -117,6 +121,8 @@ Password: <Type your email address in here>
 ftp>cd /pub   
 ftp>bin   
 ftp>put <filename>
+
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1178234"></span>
 
 |  |  |
 | --- | --- |

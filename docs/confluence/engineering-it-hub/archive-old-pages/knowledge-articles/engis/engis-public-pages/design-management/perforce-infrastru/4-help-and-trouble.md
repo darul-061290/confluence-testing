@@ -1,6 +1,8 @@
 # 4 Help and Troubleshooting
 
-**Original:** <https://analog.atlassian.net/wiki/spaces/ENGIS/pages/337021392/4+Help+and+Troubleshooting>
+**Original:** [https://analog.atlassian.net/wiki/spaces/ENGIS/pages/337021392/4+Help+and+Troubleshooting](4-help-and-trouble.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |

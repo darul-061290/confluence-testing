@@ -1,6 +1,8 @@
 # Security Warning - Milan VDI
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109840431/Security+Warning+-+Milan+VDI>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109840431/Security+Warning+-+Milan+VDI](security-warning-m.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -22,7 +24,7 @@
 
 In a recent VDI migration from Valencia to Milan, users encountered a security warning when launching the Milan VDI, as follows:
 
-*[attachment not copied: image-2023-9-26\_15-14-2.png]* [open the file](https://confluence.analog.com/download/attachments/109840431/image-2023-9-26_15-14-2.png)
+*[attachment not copied: image-2023-9-26\_15-14-2.png]* [open the file](../../assets/109840431/image-2023-9-26_15-14-2.png)
 
 # Solution
 
@@ -37,6 +39,7 @@ To resolve this issue, do the following:
    # sudo /cad/adi/admin/ETX/install\_etxcn.sh -u (to uninstall package)  
    # sudo /cad/adi/admin/ETX/install\_etxcn.sh -i (to install package)
 3. Now ask user to give a try to launch the VDI.
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1355440"></span>
 
 |  |  |
 | --- | --- |

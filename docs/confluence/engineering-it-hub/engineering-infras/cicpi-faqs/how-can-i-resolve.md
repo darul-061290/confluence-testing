@@ -1,6 +1,8 @@
 # How can I resolve ownership issues with SOS files when a user leaves?
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109849127/How+can+I+resolve+ownership+issues+with+SOS+files+when+a+user+leaves>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109849127/How+can+I+resolve+ownership+issues+with+SOS+files+when+a+user+leaves](how-can-i-resolve.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -32,6 +34,8 @@ Change the ownership of the files created by this user to a current member of th
    2. In the next dialog box click the Owner attribute to change and hit OK.
 
 This will go through and change all files previously owned by the inactive member to the member you had selected. Now project members should be able to check in/out files that had been owned by the inactive member.
+
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1216928"></span>
 
 |  |  |
 | --- | --- |

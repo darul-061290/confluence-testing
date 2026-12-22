@@ -27,6 +27,8 @@ X11 uses a cookie stored in `~/.Xauthority` to authorize connections to the X se
 
 ## Prerequisites
 
+<span id="check"></span><span id="command"></span><span id="expected-result"></span>
+
 | Check | Command | Expected result |
 | --- | --- | --- |
 | Display is set | `echo $DISPLAY` | A value such as `:10.0` or `localhost:10.0` |
@@ -95,6 +97,8 @@ hostname/unix:10  MIT-MAGIC-COOKIE-1  <hex string>
 
 ## Troubleshooting
 
+<span id="symptom"></span><span id="likely-cause"></span><span id="action"></span>
+
 | Symptom | Likely cause | Action |
 | --- | --- | --- |
 | `xauth: file ... does not exist` | File was missing | Complete Steps 2 to 4 |
@@ -144,6 +148,7 @@ xauth list
 ## Notes
 
 - Ensure the `$DISPLAY` variable is set correctly before running any `xauth` command.
+<span id="category"></span><span id="linux-gui-x11-authentication"></span>
 
 |  |  |
 | --- | --- |

@@ -1,6 +1,8 @@
 # What is Process to Increase /nobackup Disk Space?
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109840473/What+is+Process+to+Increase+nobackup+Disk+Space>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109840473/What+is+Process+to+Increase+nobackup+Disk+Space](what-is-process-to.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -55,6 +57,8 @@ If you need more disk space in your `/nobackup` folder, you can request addition
     - Requested storage capacity
     - Reason for the increase
     - Required duration
+
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1216744"></span>
 
 |  |  |
 | --- | --- |

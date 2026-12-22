@@ -1,6 +1,8 @@
 # VPN Internal authentication error and DUO setup
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109838997/VPN+Internal+authentication+error+and+DUO+setup>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109838997/VPN+Internal+authentication+error+and+DUO+setup](vpn-internal-authe.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -22,7 +24,7 @@
 
 Getting  internal authentication error While connecting SDC VPN.
 
-*[attachment not copied: internal authentication2 .png]* [open the file](https://confluence.analog.com/download/attachments/109838997/internal%20authentication2%20.png)
+*[attachment not copied: internal authentication2 .png]* [open the file](../../../../../assets/109838997/internal%20authentication2%20.png)
 
 # Solution
 
@@ -32,19 +34,21 @@ To setup automatic DUO push, do the following:
 
 1. Login to <https://duo2fa.eng.analog.com/>  
 
-   *[attachment not copied: DUO login.png]* [open the file](https://confluence.analog.com/download/attachments/109838997/DUO%20login.png)
+   *[attachment not copied: DUO login.png]* [open the file](../../../../../assets/109838997/DUO%20login.png)
 2. Choose [2FA Device Management](https://duo2fa.eng.analog.com/duo_private).  
 
-   *[attachment not copied: Choose 2fa device management.png]* [open the file](https://confluence.analog.com/download/attachments/109838997/Choose%202fa%20device%20management.png)
+   *[attachment not copied: Choose 2fa device management.png]* [open the file](../../../../../assets/109838997/Choose%202fa%20device%20management.png)
 3. Try one of the following options and authenticate.
    - Send me a push
    - Call me
 4. You will get the My settings and devices.  
 
-   *[attachment not copied: image2021-1-7\_17-2-59.png]* [open the file](https://confluence.analog.com/download/attachments/109838997/image2021-1-7_17-2-59.png)
+   *[attachment not copied: image2021-1-7\_17-2-59.png]* [open the file](../../../../../assets/109838997/image2021-1-7_17-2-59.png)
 5. Change the option **When I log in:** **Automatically send this device a Duo Push**And save it.
 
 This resolves the internal authentication error.
+
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1408165"></span>
 
 |  |  |
 | --- | --- |

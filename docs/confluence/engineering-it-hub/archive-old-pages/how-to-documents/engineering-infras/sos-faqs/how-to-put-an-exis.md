@@ -1,6 +1,8 @@
 # How to put an existing library under SOS control?
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109848078/How+to+put+an+existing+library+under+SOS+control>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109848078/How+to+put+an+existing+library+under+SOS+control](how-to-put-an-exis.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -49,7 +51,7 @@ On the library RMB (right mouse button) click, the SOS command *Check In/Out Up
 - To make an initial check in of all the cells in the library, right click and select *Check-In*. After a time the entire library contents should be presented in a list.
 - Click on *OK* to begin checking in.
 - Verify they have been checked into SOS by looking in the SOS GUI.
-- Before using the newly checked in library, follow the instructions on [Using the SOS library](https://analog-ee.atlassian.net/wiki/display/EESOS/SOS+Training).
+- Before using the newly checked in library, follow the instructions on Using the SOS library.
 
 ## Method 2
 
@@ -57,7 +59,8 @@ On the library RMB (right mouse button) click, the SOS command *Check In/Out Up
 - In the *Library Manager*, right click on the library name and select *ADI Put under SOS Design Management*.
 - Click on *OK.*
 - Verify they have been checked into SOS by looking in the SOS GUI.
-- Before using the newly checked in library, follow the instructions on [Using the SOS library](https://analog-ee.atlassian.net/wiki/display/EESOS/SOS+Training).
+- Before using the newly checked in library, follow the instructions on Using the SOS library.
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1216092"></span>
 
 |  |  |
 | --- | --- |

@@ -1,6 +1,8 @@
 # How do I start the CICPI daemon?
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109848954/How+do+I+start+the+CICPI+daemon>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109848954/How+do+I+start+the+CICPI+daemon](how-do-i-start-the.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -22,6 +24,8 @@ To start the CICPI daemon:
 
 1. Log into the SOS or admin server as root.
 2. Run */etc/init.d/cicpid*start.
+
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1216796"></span>
 
 |  |  |
 | --- | --- |

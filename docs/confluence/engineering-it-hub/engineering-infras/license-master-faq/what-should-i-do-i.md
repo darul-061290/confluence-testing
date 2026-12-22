@@ -1,6 +1,8 @@
 # What should I do if there are no licenses available?
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109850247/What+should+I+do+if+there+are+no+licenses+available>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109850247/What+should+I+do+if+there+are+no+licenses+available](what-should-i-do-i.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -19,6 +21,8 @@
 *This page is a read-only copy. Edits belong on the original.*
 
 CAD/Sysadmin does not police licenses. Users should check-in licenses when they are not in use. It is the user's responsibility to contact individuals who seem to have violated the check-in-license-when-not-in-use policyn (A license checked out for a solid week is probably not in use the whole time).
+
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1356820"></span>
 
 |  |  |
 | --- | --- |

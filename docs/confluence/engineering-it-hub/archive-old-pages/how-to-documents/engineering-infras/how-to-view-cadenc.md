@@ -1,6 +1,8 @@
 # How to view Cadence Schematics/Layouts in a locked SOS project?
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109849820/How+to+view+Cadence+Schematics+Layouts+in+a+locked+SOS+project>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109849820/How+to+view+Cadence+Schematics+Layouts+in+a+locked+SOS+project](how-to-view-cadenc.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -51,7 +53,7 @@ Edit that cad.paths file and after the first "CADPATH" line, add another CADPATH
 
 Save and close the cad.paths file. Now try starting cadence.
 
-It will work on old RHEL5 or 6 boxes. If you are using older Cadence databases, you may need RHEL5.
+It will work on old RHEL5 or 6 boxes. If you are using older Cadence databases, you may need RHEL5.<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1351455"></span>
 
 |  |  |
 | --- | --- |

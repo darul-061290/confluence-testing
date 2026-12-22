@@ -1,6 +1,8 @@
 # How to check Quota for Home and Nobackup folders
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109840438/How+to+check+Quota+for+Home+and+Nobackup+folders>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109840438/How+to+check+Quota+for+Home+and+Nobackup+folders](how-to-check-quota.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -51,6 +53,8 @@ Contact Engineering IT if your quota details are missing, the portal does not op
 your folder is full, or you receive an error.  
 Include your Linux username, site, affected folder, error and a screenshot  
 when submitting a support ticket.
+
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1043997"></span>
 
 |  |  |
 | --- | --- |

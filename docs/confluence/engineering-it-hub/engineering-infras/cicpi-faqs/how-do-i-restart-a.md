@@ -1,6 +1,8 @@
 # How do I restart an SOS server through CICPI?
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109847943/How+do+I+restart+an+SOS+server+through+CICPI>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109847943/How+do+I+restart+an+SOS+server+through+CICPI](how-do-i-restart-a.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -26,6 +28,7 @@ To restart an SOS server through CICPI:
 4. On the project page, scroll down to either the Primary SOS Server section or the SOS Cache Locations section, depending on whether the site is hosting the primary server or has a cache server.
 5. Click the *Expand*button for the section.
 6. Click the *Ping*button if you want to check to see that the SOS server is actually down. Otherwise, you can click the *Restart*button to restart the server.
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-support-agent-1108695"></span>
 
 |  |  |
 | --- | --- |

@@ -1,6 +1,8 @@
 # How to I set up and configure the CICPI daemon to run at my Site?
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109849019/How+to+I+set+up+and+configure+the+CICPI+daemon+to+run+at+my+Site>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109849019/How+to+I+set+up+and+configure+the+CICPI+daemon+to+run+at+my+Site](how-to-i-set-up-an.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -18,7 +20,9 @@
 
 *This page is a read-only copy. Edits belong on the original.*
 
-For detailed information, visit [CICPI Documentation - Setting up a CICPI Daemon](https://analog-ee.atlassian.net/wiki/display/EECICPI/CICPI+Daemon+Setup?src=contextnavpagetreemode).
+For detailed information, visit CICPI Documentation - Setting up a CICPI Daemon.
+
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1216854"></span>
 
 |  |  |
 | --- | --- |

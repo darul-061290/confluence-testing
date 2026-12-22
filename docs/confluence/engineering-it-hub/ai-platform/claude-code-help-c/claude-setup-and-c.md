@@ -3,6 +3,8 @@
 !!! info
     **Key points**
 
+    <span id="point"></span><span id="details"></span>
+
     | Point | Details |
     | --- | --- |
     | Existing users | Existing Portkey users are being migrated first; new users are onboarded from early November. |
@@ -12,6 +14,8 @@
 Use this page to set up Claude Enterprise with Claude Code in the terminal, VS Code, Claude Desktop, or Claude on the web.
 
 # Before you start
+
+<span id="step"></span><span id="action"></span>
 
 | Step | Action |
 | --- | --- |
@@ -33,6 +37,8 @@ Use this page to set up Claude Enterprise with Claude Code in the terminal, VS C
    - If you requested a Portkey API key but never configured Claude Code with it, there is nothing to remove.
 
 # Choose how to use Claude
+
+<span id="option"></span><span id="use-this-when"></span><span id="what-to-do"></span><span id="typical-time"></span>
 
 | Option | Use this when | What to do | Typical time |
 | --- | --- | --- | --- |
@@ -99,6 +105,8 @@ claude --version
 2. Accept the prompts that appear:
 3. At **Managed settings require approval**, select **1. Yes, I trust these settings**.
 
+<span id="prompt"></span><span id="recommended-action"></span>
+
 | Prompt | Recommended action |
 | --- | --- |
 | Use Claude Code's terminal setup? | At **Use Claude Code's terminal setup?**, select **Yes, use recommended settings**. |
@@ -127,6 +135,8 @@ claude --version
 !!! tip
     **Success criteria**
 
+    <span id="criterion"></span><span id="confirmation"></span>
+
     | Criterion | Confirmation |
     | --- | --- |
     | Launch | You can launch `claude` successfully. |
@@ -141,6 +151,8 @@ claude --version
 1. Open VS Code.
 2. Open Extensions:
 3. Search for **Claude Code**.
+
+<span id="platform"></span><span id="shortcut"></span>
 
 | Platform | Shortcut |
 | --- | --- |

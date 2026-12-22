@@ -2,6 +2,8 @@
 
 **Original:** <https://analogdevicesprod.service-now.com/kb_view.do?sysparm_article=KB0010257>
 
+<span id="source-system"></span><span id="servicenow"></span>
+
 |  |  |
 | --- | --- |
 | Source system | ServiceNow |
@@ -23,6 +25,8 @@
 *This page is a read-only copy. Edits belong on the original.*
 
 **Global - EE/CAD Software Available for Installation**
+
+<span id="escalation"></span><span id="categorization"></span>
 
 | **Escalation** | | **Categorization** | |
 | --- | --- | --- | --- |
@@ -63,7 +67,7 @@ Users are automatically subscribed to the mailing list for tools they download s
 
 - - The employee may need a Linux account if they do not already have one.
   - Also, the employee can use this via VDI which has a licensing setup
-  - For more information: [Engineering Enablement Learning and Support - EE Learning and Support - ADI Confluence](https://analog.atlassian.net/wiki/display/EEKMS/Engineering+Enablement+Learning+and+Support)
+  - For more information: Engineering Enablement Learning and Support - EE Learning and Support - ADI Confluence
 
 ### **Escalation**
 

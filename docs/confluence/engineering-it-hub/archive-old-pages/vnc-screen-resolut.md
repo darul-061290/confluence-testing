@@ -1,6 +1,8 @@
 # VNC Screen Resolution
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109842724/VNC+Screen+Resolution>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109842724/VNC+Screen+Resolution](vnc-screen-resolut.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -35,28 +37,30 @@ To check current resolution, do the following:
 
 1. Type ***xrandr***  to get the available resolutions.
 
-   *[attachment not copied: xrandr (1).jpg]* [open the file](https://confluence.analog.com/download/attachments/109842724/xrandr%20%281%29.jpg)
+   *[attachment not copied: xrandr (1).jpg]* [open the file](../../assets/109842724/xrandr%20%281%29.jpg)
 
    **Note**: The "**\***" refer as denote current resolution.
 2. Select the right resolution.  
    *Type  xrandr -s  n    Example:* ***xrandr -s 1***
 3. If you don't find the list of resolution, create a file name as /home/userid/.vnc/.config add following resolutions:
 
-   *[attachment not copied: image2018-10-26\_17-56-20.png]* [open the file](https://confluence.analog.com/download/attachments/109842724/image2018-10-26_17-56-20.png)
+   *[attachment not copied: image2018-10-26\_17-56-20.png]* [open the file](../../assets/109842724/image2018-10-26_17-56-20.png)
 
-   *[attachment not copied: image2018-10-26\_17-55-12.png]* [open the file](https://confluence.analog.com/download/attachments/109842724/image2018-10-26_17-55-12.png)
+   *[attachment not copied: image2018-10-26\_17-55-12.png]* [open the file](../../assets/109842724/image2018-10-26_17-55-12.png)
 4. Create new session for putty. 
 
-   ***[attachment not copied: image2018-10-26\_16-57-37.png]***[**open the file**](https://confluence.analog.com/download/attachments/109842724/image2018-10-26_16-57-37.png)
+   ***[attachment not copied: image2018-10-26\_16-57-37.png]***[**open the file**](../../assets/109842724/image2018-10-26_16-57-37.png)
 
-   ***[attachment not copied: image2018-10-26\_17-0-12.png]***[**open the file**](https://confluence.analog.com/download/attachments/109842724/image2018-10-26_17-0-12.png)
+   ***[attachment not copied: image2018-10-26\_17-0-12.png]***[**open the file**](../../assets/109842724/image2018-10-26_17-0-12.png)
 5. After Creating the new session login to VNC server using new desktop.
 
-   *[attachment not copied: image2018-10-26\_17-1-38.png]* [open the file](https://confluence.analog.com/download/attachments/109842724/image2018-10-26_17-1-38.png)
+   *[attachment not copied: image2018-10-26\_17-1-38.png]* [open the file](../../assets/109842724/image2018-10-26_17-1-38.png)
 
 **Related issues**
 
 [EEHELP-3041](https://jira.analog.com/browse/EEHELP-3041)
+
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1408160"></span>
 
 |  |  |
 | --- | --- |

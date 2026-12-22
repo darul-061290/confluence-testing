@@ -1,6 +1,8 @@
 # Why Iam not seeing the jobs running in the queue?
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109843827/Why+Iam+not+seeing+the+jobs+running+in+the+queue>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109843827/Why+Iam+not+seeing+the+jobs+running+in+the+queue](why-iam-not-seeing.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -27,6 +29,8 @@ bqueues indicates LALLOT column for IES:289 but I do not see 289 jobs running in
 Run the "bqueues" command to see that if there are multiple RS queues with license IES configured. The license allotment is for the entire RS cluster and not limited to a single queue.
 
 Further the license allotment number can be greater than the number of running jobs in the system. If lots of licenses are free, then additional licenses are allotted to the RS to enable future jobs to grab them swiftly.
+
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-support-agent-1108695"></span>
 
 |  |  |
 | --- | --- |

@@ -1,6 +1,8 @@
 # Setting Quota Limits
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109848931/Setting+Quota+Limits>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109848931/Setting+Quota+Limits](setting-quota-limi.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -128,6 +130,8 @@ The quota will need to be resized to get into effect.
 [Job 3197] Running: Setting quota status.  
 [Job 3197] Running: Sending quota rules. 2 Quota rules sent.                       
 [Job 3197] Job succeeded: Successful`
+
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1216775"></span>
 
 |  |  |
 | --- | --- |

@@ -1,6 +1,8 @@
 # 2 Windows Users
 
-**Original:** <https://analog.atlassian.net/wiki/spaces/ENGIS/pages/337019088/2+Windows+Users>
+**Original:** [https://analog.atlassian.net/wiki/spaces/ENGIS/pages/337019088/2+Windows+Users](2-windows-users.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -26,6 +28,8 @@ Windows users should make the following updates to their systems:
 
 If you have a P4PORT environment variable set in Windows, then please update your P4PORT environment variable setting to reflect the SDC VPN site you normally connect to. Using the following table as a guide.
 
+<span id="sdc-location"></span><span id="previous-setting"></span><span id="new-p4port-setting"></span><span id="region"></span>
+
 | SDC Location | Previous Setting | New P4PORT Setting | Region |
 | --- | --- | --- | --- |
 | Ashburn | ashp4edge1.engus1:1666 ashp4edge1.engus1.analog.com:1666 | [p4e.engus1.analog.com](http://p4e.engus1.analog.com):1666 | US |
@@ -48,4 +52,4 @@ If you have any .p4config files on your computer or in your Perforce workspaces,
 
 Update the hostname and port, as shown in the image below, from the old server to the  corresponding new server in the table above.
 
-*[attachment not copied: image-2023-4-28\_9-23-17.png]* [open the file](https://analog.atlassian.net/wiki/download/attachments/337019088/image-2023-4-28_9-23-17.png)
+*[attachment not copied: image-2023-4-28\_9-23-17.png]* [open the file](../../../../../../../assets/337019088/image-2023-4-28_9-23-17.png)

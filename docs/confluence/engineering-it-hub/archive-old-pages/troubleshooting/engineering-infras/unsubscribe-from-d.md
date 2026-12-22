@@ -1,6 +1,8 @@
 # Unsubscribe from dig-cell-lib-40nm@adsdesign.analog.com
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109847616/Unsubscribe+from+dig-cell-lib-40nm+adsdesign.analog.com>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109847616/Unsubscribe+from+dig-cell-lib-40nm+adsdesign.analog.com](unsubscribe-from-d.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -27,6 +29,8 @@ To Unsubscribe from [dig-cell-lib-40nm@adsdesign.analog.com](mailto:dig-cell-lib
 **To resolve this issue:**
 
 To unsubscribe send an email to [dig-cell-lib-40nm-leave@adsdesign.analog.com](mailto:dig-cell-lib-40nm-leave@adsdesign.analog.com) .This will automatically remove you from the mailing list.
+
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1356903"></span>
 
 |  |  |
 | --- | --- |

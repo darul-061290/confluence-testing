@@ -1,6 +1,8 @@
 # P4 - How to Change Editor?
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109840480/P4+-+How+to+Change+Editor>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109840480/P4+-+How+to+Change+Editor](p4-how-to-change-e.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -32,7 +34,8 @@ To change the default editor (gedit) to other editors (like gvim, etc.), do the 
 4. Add any other extension that you normally use.
 5. Restart p4v  
 
-   *[attachment not copied: p4-change editor.jpg]* [open the file](https://confluence.analog.com/download/attachments/109840480/p4-change%20editor.jpg)
+   *[attachment not copied: p4-change editor.jpg]* [open the file](../../../../assets/109840480/p4-change%20editor.jpg)
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1047004"></span>
 
 |  |  |
 | --- | --- |

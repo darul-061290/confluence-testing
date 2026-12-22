@@ -1,6 +1,8 @@
 # Why did we move from CICPI/SOS to ADVantage
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109848059/Why+did+we+move+from+CICPI+SOS+to+ADVantage>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109848059/Why+did+we+move+from+CICPI+SOS+to+ADVantage](why-did-we-move-fr.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -21,6 +23,8 @@
 At ADI today, we are a global company with locations across all time zones, with projects frequently bridging multiple design centers.  We used to use SOS for most of our projects to manage project data. However, SOS6 is at the at the end of its life.
 
 Before we made the decision to move, we did a long and serious evaluation of SOS 7. During this evaluation, flaws were perceived in the tool, which made it infeasible to deploy at the scale ADI needed. A team evaluated other tools, and Perforce with MethodICs overlay came out on top. The new tool includes the features we need in SOS but also has features needed for digital and software groups and IP reuse capabilities.
+
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1215794"></span>
 
 |  |  |
 | --- | --- |

@@ -1,6 +1,8 @@
 # What is the plan for SOS license availability going forward?
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109848069/What+is+the+plan+for+SOS+license+availability+going+forward>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109848069/What+is+the+plan+for+SOS+license+availability+going+forward](what-is-the-plan-f.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -25,6 +27,8 @@ As of February 1st, 2019, the only licenses available for SOS will be for those 
 The expectation is that from April 2019 to April 2020, the license restrictions will be lessened as the February tapeout projects are completed. During this time, the license may be accessible.
 
 After April 2020, there will be a small number of licenses available for legacy support of projects.
+
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1216132"></span>
 
 |  |  |
 | --- | --- |

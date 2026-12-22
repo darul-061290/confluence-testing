@@ -1,6 +1,8 @@
 # Why can not I connect to my VPN today after months of success?
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109849921/Why+can+not+I+connect+to+my+VPN+today+after+months+of+success>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109849921/Why+can+not+I+connect+to+my+VPN+today+after+months+of+success](why-can-not-i-conn.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -21,6 +23,7 @@
 It is possible that your machine at work has been rebooted and your vncserver session has been terminated. To start vncserver just type 'vncserver' at command prompt in your machine. This will give you a session number. If you are doing this from home telnet into your machine and type vncserver.  
   
   
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1352560"></span>
 
 |  |  |
 | --- | --- |

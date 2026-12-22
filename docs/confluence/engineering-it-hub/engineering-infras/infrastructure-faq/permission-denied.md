@@ -1,6 +1,8 @@
 # Permission denied - TSMC 28NM for Warthog project
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109840484/Permission+denied+-+TSMC+28NM+for+Warthog+project>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109840484/Permission+denied+-+TSMC+28NM+for+Warthog+project](permission-denied.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -39,6 +41,7 @@ Digital Guardian controls access to the TSMC 28nm library. The notification may 
 3. Continue working and verify that the required project files are accessible.
 4. If access remains blocked or required files cannot be opened, contact the ENGIT.
 5. Provide the error message and affected file path when reporting the issue.
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1047028"></span>
 
 |  |  |
 | --- | --- |

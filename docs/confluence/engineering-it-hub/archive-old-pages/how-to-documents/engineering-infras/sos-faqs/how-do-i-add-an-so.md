@@ -1,6 +1,8 @@
 # How do I add an SOS library to my Cadence project?
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109848096/How+do+I+add+an+SOS+library+to+my+Cadence+project>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109848096/How+do+I+add+an+SOS+library+to+my+Cadence+project](how-do-i-add-an-so.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -38,6 +40,8 @@ To do the changes:
 Your library manager should now reflect the changes you've made.
 
 In the SOS GUI, Click the Check In button on the right of the SOS GUI window to check in the cad.paths file.
+
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1215986"></span>
 
 |  |  |
 | --- | --- |

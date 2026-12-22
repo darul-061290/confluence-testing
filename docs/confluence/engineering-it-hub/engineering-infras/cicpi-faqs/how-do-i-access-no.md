@@ -1,6 +1,8 @@
 # How do I access nobackup?
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109848838/How+do+I+access+nobackup>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109848838/How+do+I+access+nobackup](how-do-i-access-no.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -23,6 +25,8 @@ To access nobackup:
 `cd /nobackup/$user`
 
 (**NB:**This resolves to `/nobackup/"YourUsername")`
+
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1216345"></span>
 
 |  |  |
 | --- | --- |

@@ -1,6 +1,8 @@
 # How to Setup/Configure Pidgin
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109840486/How+to+Setup+Configure+Pidgin>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109840486/How+to+Setup+Configure+Pidgin](how-to-setup-confi.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -28,7 +30,7 @@ To configure Pidgin on their Linux desktops, do the following:
 
 1. From terminal type “pidgin” command Then it will Open pidgin Account setup.
 
-   *[attachment not copied: image2019-2-22\_14-33-31.png]* [open the file](https://confluence.analog.com/download/attachments/109840486/image2019-2-22_14-33-31.png)
+   *[attachment not copied: image2019-2-22\_14-33-31.png]* [open the file](../../assets/109840486/image2019-2-22_14-33-31.png)
 2. Click on **Add**->**Basic->Protocol->Office Communicator**
 3. Add the followings:
 
@@ -38,14 +40,16 @@ To configure Pidgin on their Linux desktops, do the following:
    - Remember Password: [REDACTED - credential removed] tick
    - Local Alias: Venkat Avvari (User Name)
 
-     *[attachment not copied: image2019-2-22\_14-34-25.png]* [open the file](https://confluence.analog.com/download/attachments/109840486/image2019-2-22_14-34-25.png)
+     *[attachment not copied: image2019-2-22\_14-34-25.png]* [open the file](../../assets/109840486/image2019-2-22_14-34-25.png)
 4. Click **Add**
 5. Once you click on Add, it asks for SSL Certificate Verification Accept.  
    Certificate for [nwdlyncint.ad.analog.com](http://nwdlyncint.ad.analog.com) : **Accept** Accept  
    Certificate for [lyncdiscoverinternal.analog.com](http://lyncdiscoverinternal.analog.com): **Accept** Accept  
    Certificate for [nwdlyncpool.ad.analog.com](http://nwdlyncpool.ad.analog.com): **Accept**
 
-   ***[attachment not copied: image2019-2-22\_14-28-16.png]***[**open the file**](https://confluence.analog.com/download/attachments/109840486/image2019-2-22_14-28-16.png)
+   ***[attachment not copied: image2019-2-22\_14-28-16.png]***[**open the file**](../../assets/109840486/image2019-2-22_14-28-16.png)
+
+<span id="audience"></span><span id="who-is-this-article-intended-for-redacted-credential-removed-from-system-admin-user-or-support-agent-user-1047036"></span>
 
 |  |  |
 | --- | --- |

@@ -1,6 +1,8 @@
 # How do I see the SOS status of cellviews?
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109848106/How+do+I+see+the+SOS+status+of+cellviews>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109848106/How+do+I+see+the+SOS+status+of+cellviews](how-do-i-see-the-s.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -23,6 +25,7 @@ To see the SOS status of specific cells or views:
 - Select that cell, or view, or the library you wish to see the status of.
 - Right click over the selected item and choose Show Status
 - Use filters as needed: Un-managed, Checked-in, Checked-out, etc.
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1216104"></span>
 
 |  |  |
 | --- | --- |

@@ -1,6 +1,8 @@
 # How to Manually Edit the Custom SOS Configuration?
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109849025/How+to+Manually+Edit+the+Custom+SOS+Configuration>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109849025/How+to+Manually+Edit+the+Custom+SOS+Configuration](how-to-manually-ed.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -20,12 +22,14 @@
 
 You may need to edit the ACL sosd.cfg file manually. On the Member Management page ensure the box is checked at the bottom of the page, called Use a custom SOS configuration.
 
-*[attachment not copied: acl-sosd.cfg\_.png]* [open the file](https://confluence.analog.com/download/attachments/109849025/acl-sosd.cfg_.png)
+*[attachment not copied: acl-sosd.cfg\_.png]* [open the file](../../../assets/109849025/acl-sosd.cfg_.png)
 
   
 If you are going to manually update the sosd.cfg file you need to use sosadmin commands *getcfg*and *putcfg*to edit this configuration file. Refer to the section: Editing ACL files using sosadmin commands for more information.
 
 **Note:**If you change the settings on the Member Management page to update the ACL sosd.cfg file manually you should note that the the CICPI Member Management page for your project will not reflect the manual changes you have added in the custom sosd.cfg file. Therefore you will need to consult the sosd.cfg file for the correct settings. You can deselect the custom sosd.cfg check box if you no longer wish to manually make changes. However you may have to reference the sosd.cfg file going forward and ensure the CICPI Member Management page for the project matches the sosd.cfg file contents. You may have to update the Member Management page to reflect your manual changes.
+
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1216858"></span>
 
 |  |  |
 | --- | --- |

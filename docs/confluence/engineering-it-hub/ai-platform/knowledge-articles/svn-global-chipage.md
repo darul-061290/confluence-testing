@@ -2,6 +2,8 @@
 
 **Original:** <https://analogdevicesprod.service-now.com/kb_view.do?sysparm_article=KB0013535>
 
+<span id="source-system"></span><span id="servicenow"></span>
+
 |  |  |
 | --- | --- |
 | Source system | ServiceNow |
@@ -23,6 +25,8 @@
 *This page is a read-only copy. Edits belong on the original.*
 
 **Global - ChipAgents Overview and Usage**
+
+<span id="escalation"></span><span id="categorization"></span>
 
 | Escalation | | Categorization | |
 | --- | --- | --- | --- |
@@ -54,17 +58,19 @@ ChipAgents are AI-powered agents designed to assist with semiconductor- and engi
 
 **E-Assist (Engineering Assistant AI): <https://analogdevicesprod.service-now.com/kb_view.do?sysparm_article=KB0013142>**
 
+<span id="chipagent-important-bookmarks"></span>
+
 | **ChipAgent Important Bookmarks** | |
 | --- | --- |
 | **Description** | **Links** |
-| **Agents in Action** | **[Agents in Action - ChipAgents Success Stories](https://analog.atlassian.net/wiki/spaces/EEAI/pages/188744638/Agents+in+Action+-+ChipAgents+Success+Stories)** **logo  go/aia** |
+| **Agents in Action** | **Agents in Action - ChipAgents Success Stories** **logo  go/aia** |
 | **ChipAgents Config Repo** | **<https://github.com/adi-innersource/chipagents-config>** **logo  go/chipagents-config** |
-| **ChipAgents Confluence** | **[This page](https://analog.atlassian.net/wiki/x/LQRACw)**  **logo  go/chipagents** |
+| **ChipAgents Confluence** | **This page**  **logo  go/chipagents** |
 | **ChipAgents Dashboard** | **<https://chipagentssrv.engawsus1.analog.com/agent/dashboard/>**  **logo  go/chipagents-dashboard** |
 | **ChipAgents Docs** | **<https://chipagentssrv.engawsus1.analog.com/agent/docs>**  **logo  go/chipagents-docs** |
-| **ChipAgents FAQs** | **[ChipAgents FAQs](https://analog.atlassian.net/wiki/spaces/EEAI/pages/188744624/ChipAgents+FAQs)**  **logo  go/chipagents-faq** |
+| **ChipAgents FAQs** | **ChipAgents FAQs**  **logo  go/chipagents-faq** |
 | **ChipAgents Help** | **[#help-chipagents](https://analog.enterprise.slack.com/archives/C090VVBBAV8)**  **logo  go/chipagents-help** |
-| **ChipAgents Tutorial** | **[ChipAgents Tutorial](https://analog.atlassian.net/wiki/x/twNACw)**  **logo  go/chipagents-tutorial** |
+| **ChipAgents Tutorial** | **ChipAgents Tutorial**  **logo  go/chipagents-tutorial** |
 
 # Intended Audience
 
@@ -121,4 +127,4 @@ Q: Can I rely on ChipAgents for final design decisions?
 
 A: No. All outputs must be reviewed and validated by qualified engineers.
 
-**More ChipAgent FAQs can be found here [ChipAgents FAQs - AI for Engineering - ADI Confluence](https://analog.atlassian.net/wiki/spaces/EEAI/pages/188744624/ChipAgents+FAQs#ChipAgentsFAQs-HowcanIgetaccesstochipagents%3F)**
+**More ChipAgent FAQs can be found here ChipAgents FAQs - AI for Engineering - ADI Confluence**

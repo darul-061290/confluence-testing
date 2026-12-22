@@ -2,6 +2,8 @@
 
 **Original:** <https://analogdevicesprod.service-now.com/kb_view.do?sysparm_article=KB0012950>
 
+<span id="source-system"></span><span id="servicenow"></span>
+
 |  |  |
 | --- | --- |
 | Source system | ServiceNow |
@@ -23,6 +25,8 @@
 *This page is a read-only copy. Edits belong on the original.*
 
 **Global - ADMAP**
+
+<span id="escalation"></span><span id="categorization"></span>
 
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -66,6 +70,8 @@ Use your ADI NT ID and password to log in.
 ### If Issue Persists:
 
 Escalate the issue to L2 Support
+
+<span id="related-kbs"></span><span id="version-history"></span>
 
 |  |  |
 | --- | --- |

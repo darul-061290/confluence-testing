@@ -1,6 +1,8 @@
 # RHEL 8 Transition
 
-**Original:** <https://analog.atlassian.net/wiki/spaces/ENGIS/pages/337018909/RHEL+8+Transition>
+**Original:** [https://analog.atlassian.net/wiki/spaces/ENGIS/pages/337018909/RHEL+8+Transition](index.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -17,6 +19,8 @@
 
 *This page is a read-only copy. Edits belong on the original.*
 
+<span id="sdc-datacenter"></span><span id="migration-timeline-cy24"></span>
+
 | **SDC Datacenter​** | **Migration Timeline(CY24)​** |
 | --- | --- |
 | ~~USA-Wilmington​~~ | ~~Nov 10 (Sun)~~ |
@@ -27,6 +31,8 @@
 | USA-San Jose​ | ~~Dec 21 (Sat) – 22 (Sun)~~​ |
 | IRL-Limerick & ITA-Milan​ | Dec 26 (Thu) – 28 (Sat)​ |
 | IND-Bangalore ​ | Dec 28 (Sat) – 30 (Mon)​ |
+
+<span id="rhel8-transition-contacts"></span><span id="org"></span><span id="region"></span><span id="role"></span>
 
 | RHEL8 Transition Contacts | Org | Region | Role |
 | --- | --- | --- | --- |

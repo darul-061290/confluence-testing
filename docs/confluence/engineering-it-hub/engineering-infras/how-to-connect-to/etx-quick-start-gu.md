@@ -6,6 +6,8 @@ This guide explains how to enable a new user on a company-provided laptop to acc
 
 Complete the two steps below, in order.
 
+<span id="step"></span><span id="activity"></span><span id="outcome"></span>
+
 | Step | Activity | Outcome |
 | --- | --- | --- |
 | 1 | Verify the Netskope Client | Netskope is running with all services enabled (green). |
@@ -14,6 +16,8 @@ Complete the two steps below, in order.
 ## Step 1: Verify Netskope
 
 Netskope is pre-installed on the laptop. Check its status from the system tray in the bottom-right corner of your screen. Confirm the following:
+
+<span id="service"></span><span id="expected-status"></span>
 
 | Service | Expected status |
 | --- | --- |
@@ -68,6 +72,8 @@ AWS Cloud access is provisioned only for projects hosted on the AWS Cloud, and m
 
 For any issues, contact the IT Service Desk (ITSD) using one of the channels below.
 
+<span id="channel"></span><span id="details"></span>
+
 | Channel | Details |
 | --- | --- |
 | Call | x3500 from an ADI phone or Microsoft Teams |
@@ -76,14 +82,18 @@ For any issues, contact the IT Service Desk (ITSD) using one of the channels bel
 
 ## Important URLs
 
+<span id="resource"></span><span id="link"></span><span id="description"></span>
+
 | Resource | Link | Description |
 | --- | --- | --- |
 | Linux Password Reset Portal | [passreset.eng.analog.com](https://passreset.eng.analog.com) | Reset your Linux password (Microsoft Entra ID SSO and MFA) |
-| ETX User Guide | [ETX User Guide](https://analog.atlassian.net/wiki/pages/viewpage.action?pageId=337281587) | Detailed ETX documentation |
+| ETX User Guide | [ETX User Guide](../../archive-old-pages/how-to-documents/engineering-infras/etx-user-guide.md) | Detailed ETX documentation |
 | VDI Management | [autovm.eng.analog.com](https://autovm.eng.analog.com) | Build a VD at the on-prem location, and reboot or reconfigure the CPU and memory of your Linux VD |
 | Cloud Self-Service Portal | [cssp.web.analog.com](https://cssp.web.analog.com/) | Build a VD at the on-prem location or on the AWS Cloud (both are supported) |
 | CAD Support | eehelp.web.analog.com | CAD tool support |
 | IT Support | [getit.corpnt.analog.com](https://getit.corpnt.analog.com/) | Linux infrastructure, Windows, VPN and email support |
+
+<span id="audience"></span><span id="user"></span>
 
 |  |  |
 | --- | --- |

@@ -2,6 +2,8 @@
 
 **Original:** [https://analog.atlassian.net/wiki/spaces/ENGIS/pages/337023900/Export+Classification+Explanation](export-classificat.md)
 
+<span id="source-system"></span><span id="confluence"></span>
+
 |  |  |
 | --- | --- |
 | Source system | Confluence |
@@ -38,6 +40,8 @@ Outlined below are the differences between technology controlled under the U.S. 
 5. Finally we have a few products and technologies controlled under the ITAR and they are designated as **Expectl\_ITAR**.
 
 Numbers 1 - 4 are all EAR technologies and should NOT be referred to as ITAR. The below table identifies access restrictions by Citizenship Code to these technology categories. These restrictions must be configured wherever the technology resides.
+
+<span id="us-export-license-required"></span>
 
 |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |

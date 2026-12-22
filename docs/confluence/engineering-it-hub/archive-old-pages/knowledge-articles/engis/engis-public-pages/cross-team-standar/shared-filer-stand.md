@@ -1,6 +1,8 @@
 # Shared Filer standards
 
-**Original:** <https://analog.atlassian.net/wiki/spaces/ENGIS/pages/337020443/Shared+Filer+standards>
+**Original:** [https://analog.atlassian.net/wiki/spaces/ENGIS/pages/337020443/Shared+Filer+standards](shared-filer-stand.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -21,6 +23,8 @@ Standard conventions for managing NetApp storage
 
 ## Naming Standards
 
+<span id="catagory"></span><span id="standard"></span><span id="example"></span>
+
 | Catagory | Standard | example |
 | --- | --- | --- |
 | Cluster name | <site prefix>ntapclst for primary  <site prefix>buntapclst for backup | csntapclst  ashbuntapclst |
@@ -35,6 +39,8 @@ Standard conventions for managing NetApp storage
 
 ## Snapshot standards - these are basics, and more can be used
 
+<span id="catagory"></span><span id="snapshots"></span><span id="labels"></span>
+
 | Catagory | snapshots | labels |
 | --- | --- | --- |
 | default | 14 daily, 24 hourly | daily |
@@ -43,6 +49,8 @@ Standard conventions for managing NetApp storage
 | backup (on backup filers) | 60 daily | daily |
 
 ## Configurations
+
+<span id="category"></span><span id="standard"></span>
 
 | Category | Standard |  |
 | --- | --- | --- |

@@ -1,6 +1,8 @@
 # Repositioning Tabs from Bottom to Top in a Terminal Window
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109860533/Repositioning+Tabs+from+Bottom+to+Top+in+a+Terminal+Window>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109860533/Repositioning+Tabs+from+Bottom+to+Top+in+a+Terminal+Window](repositioning-tabs.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -35,15 +37,17 @@ To resolve this issue:
 1.Open the Konsole window and click on **Settings** from the top menu, then select **Manage Profiles**.  
 → The profile management window will open.
 
-*[attachment not copied: image-2026-5-25\_9-12-35.png]* [open the file](https://confluence.analog.com/download/attachments/109860533/image-2026-5-25_9-12-35.png)
+*[attachment not copied: image-2026-5-25\_9-12-35.png]* [open the file](../../../assets/109860533/image-2026-5-25_9-12-35.png)
 
 2. In the configuration window, navigate to **Tab Bar / Splitters** from the left panel. Under the **Appearance** section, set the **Position** option to **Above terminal area**.  
 → The tab bar position will be updated to the top.
 
-*[attachment not copied: image-2026-5-25\_9-14-4.png]* [open the file](https://confluence.analog.com/download/attachments/109860533/image-2026-5-25_9-14-4.png)
+*[attachment not copied: image-2026-5-25\_9-14-4.png]* [open the file](../../../assets/109860533/image-2026-5-25_9-14-4.png)
 
 3. Click **Apply**, then click **OK** to save the changes.  
 → The tab bar will now be displayed at the top of the terminal window.
+
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-support-agent-1042042"></span>
 
 |  |  |
 | --- | --- |

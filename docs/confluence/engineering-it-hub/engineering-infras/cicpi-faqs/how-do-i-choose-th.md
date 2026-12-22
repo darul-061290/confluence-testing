@@ -1,6 +1,8 @@
 # How do I choose the primary site for my project?
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109848879/How+do+I+choose+the+primary+site+for+my+project>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109848879/How+do+I+choose+the+primary+site+for+my+project](how-do-i-choose-th.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -21,6 +23,8 @@
 In most cases the best choice for the primary site is where the majority of the layout will be done or where you expect the tape-out to be.
 
 SOS updates are usually faster for users at the primary site. It is not possible to change the primary site once a project is setup so you should consider this carefully when requesting a project.
+
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1216730"></span>
 
 |  |  |
 | --- | --- |

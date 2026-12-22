@@ -1,6 +1,8 @@
 # Infrastructure FAQs
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109857199/Infrastructure+FAQs>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109857199/Infrastructure+FAQs](index.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |

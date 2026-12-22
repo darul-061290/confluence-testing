@@ -1,6 +1,8 @@
 # Is there any log file of what LicenseMaster did and how the allotment decisons are made?
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109846545/Is+there+any+log+file+of+what+LicenseMaster+did+and+how+the+allotment+decisons+are+made>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109846545/Is+there+any+log+file+of+what+LicenseMaster+did+and+how+the+allotment+decisons+are+made](is-there-any-log-f.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -31,6 +33,8 @@ Path:  /soft/cadmin/lmaster/bin/lmaster.log   in Norwood.
 LM writes every event, meaning request from RS, LM’s decision to allot, Current license consumption etc.. into an SQLite database on the server.
 
 Path: /soft/cadmin/lmaster/bin/.db/Events.db
+
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1333983"></span>
 
 |  |  |
 | --- | --- |

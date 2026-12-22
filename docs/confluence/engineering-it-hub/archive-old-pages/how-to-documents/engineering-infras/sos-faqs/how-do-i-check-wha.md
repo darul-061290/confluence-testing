@@ -1,6 +1,8 @@
 # How do I check what has changed, before updating my workarea?
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109848081/How+do+I+check+what+has+changed+before+updating+my+workarea>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109848081/How+do+I+check+what+has+changed+before+updating+my+workarea](how-do-i-check-wha.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -27,6 +29,7 @@ To Check what has changed:
 4. Click on Select-Show Selected. This should give you a window of files that have changed.
 5. Now when you go back and do update Workarea use the Changed Files options and update the workarea.
 6. You can also use Revision-Choose Revision and choose the file and revision you want to work with, instead of doing an entire workarea update
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1215964"></span>
 
 |  |  |
 | --- | --- |

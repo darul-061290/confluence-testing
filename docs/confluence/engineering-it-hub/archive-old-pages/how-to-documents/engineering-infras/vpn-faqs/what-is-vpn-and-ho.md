@@ -1,6 +1,8 @@
 # What is VPN and how is it different from the Fiberlink?
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109849891/What+is+VPN+and+how+is+it+different+from+the+Fiberlink>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109849891/What+is+VPN+and+how+is+it+different+from+the+Fiberlink](what-is-vpn-and-ho.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -21,6 +23,8 @@
 VPN is the High-Speed Corporate Remote Access Solution. This solution is for people who have an ADI-configured PC. VPN works if you are using an ADI PC and a high speed Connection e.g. DSL or Cable modem. Fiberlink is ADI's Internet Dialer. A full description of both is available as the [Analog Devices Fiberlink/VPN User Guide](http://signals.corpnt.analog.com/C7/UserGuidesAndHelp/Document%20Library/Fiberlink_VPN_Userguide2.pdf).
 
 For more information regarding Fiberlink, please click on the [Fiberlink Dialer/VPN Quick Start Guide](http://signals.corpnt.analog.com/C7/UserGuidesAndHelp/Document%20Library/fiberlinkquickstartguide2.pdf).
+
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1352520"></span>
 
 |  |  |
 | --- | --- |

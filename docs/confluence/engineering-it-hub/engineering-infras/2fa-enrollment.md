@@ -1,6 +1,8 @@
 # 2FA Enrollment
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109847750/2FA+Enrollment>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109847750/2FA+Enrollment](2fa-enrollment.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -21,6 +23,8 @@
 # Introduction
 
 ADI uses two Multi-Factor Authentication (MFA) methods depending on your role and use case:
+
+<span id="mfa-method"></span><span id="used-for"></span><span id="who-needs-it"></span>
 
 | MFA Method | Used For | Who Needs It |
 | --- | --- | --- |
@@ -45,14 +49,14 @@ Follow these steps to install and configure Microsoft Authenticator:
 2. Go to: <https://mysignins.microsoft.com/security-info> and sign in with your ADI work account.
 3. Select **Add sign-in method** and choose **Microsoft** **Authenticator.**
 
-   ![](https://analog.atlassian.net/wiki/download/attachments/50738695/image-2026-8-4_11-21-57.png?version=1&modificationDate=1785918819641&api=v2)
+   ![](../../assets/50738695/image-2026-8-4_11-21-57.png)
 4. Follow the prompts until a QR code is displayed.
 5. Open **Microsoft Authenticator** on your phone.
 6. Tap **+** > **Work or school account** > **Scan QR code.**
 7. Scan the QR code shown on your computer.
 8. Approve the test notification or enter the code shown in the app. Finish the wizard.
 
-   ![](https://analog.atlassian.net/wiki/download/attachments/50738695/image-2026-8-4_11-29-17.png?version=1&modificationDate=1785918819877&api=v2)
+   ![](../../assets/50738695/image-2026-8-4_11-29-17.png)
 9. Sign out and back into a Microsoft 365 service (Outlook, Teams, etc.). Confirm that a notification is sent to the Microsoft Authenticator app.
 
 ## Set-up DUO Authenticator (Contractors / Elevated Access Only)
@@ -76,16 +80,16 @@ For quick instructions, please watch these video tutorials:
 2. Select **Start** setup on the Welcome screen.
 3. Choose your device type (**Mobile phone** recommended) and select **Continue**.
 
-   ![](https://analog.atlassian.net/wiki/download/attachments/50738695/image-2026-8-4_11-38-46.png?version=1&modificationDate=1785918819931&api=v2)
+   ![](../../assets/50738695/image-2026-8-4_11-38-46.png)
 4. Select the country, enter your phone number, verify it is correct, check the confirmation box, and click Continue.
 
-   ![](https://analog.atlassian.net/wiki/download/attachments/50738695/image-2026-8-4_11-52-24.png?version=1&modificationDate=1785918819979&api=v2)
+   ![](../../assets/50738695/image-2026-8-4_11-52-24.png)
 5. Choose your device's operating system and select Continue.
 
-   ![](https://analog.atlassian.net/wiki/download/attachments/50738695/image-2026-8-4_11-53-5.png?version=1&modificationDate=1785918820029&api=v2)
+   ![](../../assets/50738695/image-2026-8-4_11-53-5.png)
 6. Install Duo Mobile from the App Store (iOS) or Google Play (Android). Return to the enrollment window and select I have Duo Mobile installed.
 
-   ![](https://analog.atlassian.net/wiki/download/attachments/50738695/image-2026-8-4_12-2-4.png?version=1&modificationDate=1785918820076&api=v2)
+   ![](../../assets/50738695/image-2026-8-4_12-2-4.png)
 7. Scan the barcode displayed on screen using Duo Mobile's built-in scanner. The Continue button activates after a successful scan.
 8. Select **Send me a Push** to test. Tap Approve on the notification received on your phone.
 
@@ -99,7 +103,9 @@ Adding a backup device ensures you can authenticate if your primary device is un
 
 # How to enroll a Yubikey?
 
-Detailed instructions for configuring your Yubikey and enrolling with it are available on our Yubikey policy page [here](https://analog-ee.atlassian.net/wiki/display/EEKMS/Yubikey+Policy).
+Detailed instructions for configuring your Yubikey and enrolling with it are available on our Yubikey policy page [here](../archive-old-pages/how-to-documents/engineering-infras/yubikey-policy.md).
+
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1421122"></span>
 
 |  |  |
 | --- | --- |

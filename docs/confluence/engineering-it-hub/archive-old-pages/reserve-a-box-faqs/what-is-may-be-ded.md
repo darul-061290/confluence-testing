@@ -1,6 +1,8 @@
 # What is May Be Dedicated (MBD) and how do i use it?
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109848411/What+is+May+Be+Dedicated+MBD+and+how+do+i+use+it>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109848411/What+is+May+Be+Dedicated+MBD+and+how+do+i+use+it](what-is-may-be-ded.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -18,7 +20,9 @@
 
 *This page is a read-only copy. Edits belong on the original.*
 
-Refer to [Reserve-A-Box](https://analog.atlassian.net/wiki/spaces/EEENGIS/pages/147030092/Reserve-A-Box).
+Refer to Reserve-A-Box.
+
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1211552"></span>
 
 |  |  |
 | --- | --- |

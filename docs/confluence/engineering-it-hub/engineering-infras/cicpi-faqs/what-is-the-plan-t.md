@@ -1,6 +1,8 @@
 # What is the plan to move legacy projects from CICPI to ADVantage?
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109848063/What+is+the+plan+to+move+legacy+projects+from+CICPI+to+ADVantage>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109848063/What+is+the+plan+to+move+legacy+projects+from+CICPI+to+ADVantage](what-is-the-plan-t.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -20,12 +22,16 @@
 
 Legacy projects will follow the initial plan, i.e. will not need to migrate to ADVantage Lite.  Depending on the project's needs, there will be different options available.
 
+<span id="for-a-legacy-cicpi-project-i-want-to-access-data-to"></span><span id="how-to-do-it"></span><span id="known-limitations"></span>
+
 |  |  |  |
 | --- | --- | --- |
 | **For a legacy CICPI project, I want to access data to ....** | **How to do it** | **Known Limitations** |
 | Read and Copy data | Access as usual | Data cannot be checked out |
 | Reference Old data | Cache methodology to place a copy in /cache/sos to reference.  This can also be utilized to get changelists if needed |  |
 | Access on legacy projects for one reason or another (fusa, failure,etc.) | Long term small pool of licenses exists to verify and pull data for this purpose. |  |
+
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1216897"></span>
 
 |  |  |
 | --- | --- |

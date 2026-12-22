@@ -1,6 +1,8 @@
 # CentOS7 Software Testing
 
-**Original:** <https://analog.atlassian.net/wiki/spaces/ENGIS/pages/337018917/CentOS7+Software+Testing>
+**Original:** [https://analog.atlassian.net/wiki/spaces/ENGIS/pages/337018917/CentOS7+Software+Testing](centos7-software-t.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -17,13 +19,15 @@
 
 *This page is a read-only copy. Edits belong on the original.*
 
-*F(See also main**[CentOS7 Workstation Upgrade](https://analog.atlassian.net/wiki/pages/viewpage.action?pageId=337281225) page)*
+*F(See also main**[CentOS7 Workstation Upgrade](index.md) page)*
 
 ## Applications to test
 
 As the owner of each tool please ensure they have all been tested on CentOS7 and ensure that the modules have been updated to work correctly.
 
 If you have multiple versions of a tool that need testing put them in the same box on separate lines.
+
+<span id="tool-name"></span><span id="vendor"></span><span id="version"></span><span id="coe"></span><span id="owner-tester"></span><span id="works"></span><span id="comments"></span>
 
 |  | Tool Name | Vendor | Version | CoE | Owner/Tester | Works | Works | Works | Comments |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -39,7 +43,7 @@ If you have multiple versions of a tool that need testing put them in the same b
 | 10 | adml |  |  | ESV | Ponnambalam Lakshmanan | - ☑ Yes | - ☐ No | - ☐ NA |  |
 | 11 | admonitor |  |  | RFA | Unknown User (pmuralid) | - ☑ Yes | - ☐ No | - ☐ NA |  |
 | 12 | adpal |  |  | ESV | Ponnambalam Lakshmanan | - ☑ Yes | - ☐ No | - ☐ NA |  |
-| 13 | ads | [Keysight](https://analog.atlassian.net/wiki/pages/viewpage.action?pageId=337021812#CentOS7EDAVendorInformation-Keysight) | 12 versions | RFA | Jerry Hershkowitz | - ☑ Yes | - ☐ No | - ☐ NA | Versions 2012.x, 2013,x and 2014.x, which work on RHEL6, do not launch on CentOS7.  They are old, so no need to try to make them work; .versionchecker has been modified, so they will not show as available for OSREV 7.  In initial tests, for all newer versions, GUI launched with no apparent problems. Probably need [LNX-88](https://jira.analog.com/browse/LNX-88) resolved, though, to avoid certain common filesystem problems. |
+| 13 | ads | Keysight | 12 versions | RFA | Jerry Hershkowitz | - ☑ Yes | - ☐ No | - ☐ NA | Versions 2012.x, 2013,x and 2014.x, which work on RHEL6, do not launch on CentOS7.  They are old, so no need to try to make them work; .versionchecker has been modified, so they will not show as available for OSREV 7.  In initial tests, for all newer versions, GUI launched with no apparent problems. Probably need [LNX-88](https://jira.analog.com/browse/LNX-88) resolved, though, to avoid certain common filesystem problems. |
 | 14 | ads\_eval |  |  | RFA | Jerry Hershkowitz | - ☑ Yes | - ☐ No | - ☐ NA |  |
 | 15 | adsim |  |  | ESV | Ameya Mulye | - ☐ Yes | - ☐ No | - ☐ NA |  |
 | 16 | advantest |  |  | EI | Unknown User (dmeleedy) | - ☐ Yes | - ☐ No | - ☑ NA | testers don't use RHEL7 at all |
@@ -86,7 +90,7 @@ If you have multiple versions of a tool that need testing put them in the same b
 | 57 | certitude | Synopsys |  | ESV | Ameya Mulye | - ☑ Yes | - ☐ No | - ☐ NA |  |
 | 58 | cflow | Open Source |  | DIG | Unknown User (fszorc) | - ☑ Yes | - ☐ No | - ☐ NA |  |
 | 59 | chrome |  |  | EI | Unknown User (jdunn) | - ☑ Yes | - ☐ No | - ☐ NA |  |
-| 60 | cic | [Cadence](https://analog.atlassian.net/wiki/pages/viewpage.action?pageId=337021812#CentOS7EDAVendorInformation-Cadence) | 20+versions | RFA | Aidan Hennessy | - ☐ Yes | - ☐ No | - ☐ NA |  |
+| 60 | cic | Cadence | 20+versions | RFA | Aidan Hennessy | - ☐ Yes | - ☐ No | - ☐ NA |  |
 | 61 | cic\_overlay |  |  | RFA | Aidan Hennessy | - ☑ Yes | - ☐ No | - ☐ NA |  |
 | 62 | coco |  |  | EI | Unknown User (jdunn) | - ☐ Yes | - ☐ No | - ☐ NA |  |
 | 63 | codesourcery |  |  | DIG | Deepak Srivatsav Sridharan | - ☐ Yes | - ☐ No | - ☑ NA | Tool no longer needed Codesourcery previously was used to build GCC for ARM and free of cost. I was later acquired by Mentor and it's been charged. ARM now provides pre-compiler GCC releases themselves now. |
@@ -146,8 +150,8 @@ If you have multiple versions of a tool that need testing put them in the same b
 | 117 | groovy |  |  | SEE | Joe Cantwell | - ☑ Yes | - ☐ No | - ☐ NA | works as expected for all versions |
 | 118 | heatwave |  |  | RFA | Patrick Elebert | - ☑ Yes | - ☐ No | - ☐ NA |  |
 | 119 | heatwave\_overlay |  |  | RFA | Patrick Elebert | - ☑ Yes | - ☐ No | - ☐ NA |  |
-| 120 | hercules | [Synopsys](https://analog.atlassian.net/wiki/pages/viewpage.action?pageId=337021812#CentOS7EDAVendorInformation-Synopsys) | 10 versions | RFA | Wayne Doyle | - ☐ Yes | - ☐ No | - ☐ NA |  |
-| 121 | hfss | [Ansys](https://analog.atlassian.net/wiki/pages/viewpage.action?pageId=337021812#CentOS7EDAVendorInformation-Ansys) | 6 versions | RFA | Jerry Hershkowitz | - ☐ Yes | - ☐ No | - ☐ NA |  |
+| 120 | hercules | Synopsys | 10 versions | RFA | Wayne Doyle | - ☐ Yes | - ☐ No | - ☐ NA |  |
+| 121 | hfss | Ansys | 6 versions | RFA | Jerry Hershkowitz | - ☐ Yes | - ☐ No | - ☐ NA |  |
 | 122 | hsim | Synopsys |  | RFA |  | - ☑ Yes | - ☐ No | - ☑ NA | Only available for pre RHEL6 OS anyway |
 | 123 | hspice | Synopsys | 3 versions | RFA | Unknown User (estamata) | - ☑ Yes | - ☐ No | - ☐ NA | All 3 versions work fine. License variable SNPSLMD\_LICENSE\_FILE is now set correctly. |
 | 124 | hyperlynx |  | 3 versions | RFA | Jerry Hershkowitz | - ☐ Yes | - ☐ No | - ☐ NA |  |

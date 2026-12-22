@@ -1,6 +1,8 @@
 # ETX - Gray screen (VDI) while launching ETX
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109839917/ETX+-+Gray+screen+VDI+while+launching+ETX>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109839917/ETX+-+Gray+screen+VDI+while+launching+ETX](etx-gray-screen-vd.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -51,7 +53,7 @@ To resolve Kerberos issue, do the following:
 1. Go to user's machine via SSH and check if we encounter any 'Permission denied' errors.  
    # ssh [username-lx01.adbldesign.analog.com](http://username-lx01.adbldesign.analog.com)  
 
-   *[attachment not copied: Screenshot 2023-07-24 090248.png]* [open the file](https://confluence.analog.com/download/attachments/109839917/Screenshot%202023-07-24%20090248.png)
+   *[attachment not copied: Screenshot 2023-07-24 090248.png]* [open the file](../../../assets/109839917/Screenshot%202023-07-24%20090248.png)
 2. Try with 'kdestroy; kinit'. If the issue still persists, reach out to senior support to reinstall 'Kerberos' on the machine.
 
 **Note**: Due to a Kerberos issue on the machine, the home directory cannot be mounted, resulting in a grey screen error. Deleting/renaming . KDE via CIFS will not resolve the issue in this case. To fix this, reach out to senior support.
@@ -67,6 +69,8 @@ Following are a few more possible actions to avoid grey screens:
 
 ## CIFS servers list
 
+<span id="site"></span><span id="cifs-hostname"></span>
+
 | Site | CIFS hostname |
 | --- | --- |
 | Ashburn | \\[cifs.engus1.analog.com](http://cifs.engus1.analog.com)\ |
@@ -81,6 +85,8 @@ Following are a few more possible actions to avoid grey screens:
 | Santa Clara | \\[cifs.adsiv.analog.com](http://cifs.adsiv.analog.com)\ |
 | Valencia | \\[cifs.valdesign.analog.com](http://cifs.valdesign.analog.com)\ |
 | Wilmington | \\[cifs.adsdesign.analog.com](http://cifs.adsdesign.analog.com)\ |
+
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1043901"></span>
 
 |  |  |
 | --- | --- |

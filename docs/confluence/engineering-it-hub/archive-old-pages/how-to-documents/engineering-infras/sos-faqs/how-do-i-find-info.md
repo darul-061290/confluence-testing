@@ -1,6 +1,8 @@
 # How do I find information about a Project?
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109848104/How+do+I+find+information+about+a+Project>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109848104/How+do+I+find+information+about+a+Project](how-do-i-find-info.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -18,7 +20,7 @@
 
 *This page is a read-only copy. Edits belong on the original.*
 
-For the detailed information, see [Searching for projects](https://analog-ee.atlassian.net/wiki/display/EECICPI/CICPI+Introduction#cicpiintroduction-Searchingforprojects).
+For the detailed information, see Searching for projects.
 
 - soscmd query project
   - Returns which SOS project your workarea is connected to.
@@ -29,7 +31,8 @@ For the detailed information, see [Searching for projects](https://analog-ee.at
   - This information is usually required when asking CAD for a cache server.  
     For example,  
 
-    *[attachment not copied: findProjInfo.png]* [open the file](https://confluence.analog.com/download/attachments/109848104/findProjInfo.png)
+    *[attachment not copied: findProjInfo.png]* [open the file](../../../../../assets/109848104/findProjInfo.png)
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1216070"></span>
 
 |  |  |
 | --- | --- |

@@ -2,6 +2,8 @@
 
 **Original:** <https://analogdevicesprod.service-now.com/kb_view.do?sysparm_article=KB0010319>
 
+<span id="source-system"></span><span id="servicenow"></span>
+
 |  |  |
 | --- | --- |
 | Source system | ServiceNow |
@@ -21,6 +23,8 @@
 *This page is a read-only copy. Edits belong on the original.*
 
 **How to Access CIFS Shares from Windows Machine**
+
+<span id="escalation"></span><span id="categorization"></span>
 
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -101,7 +105,7 @@ If they aren’t matching, then you can double click to change them to the prope
 
 ## **Resource Links:**
 
-[Access Linux Shares via CIFS - EE Learning and Support - ADI Confluence](https://analog.atlassian.net/wiki/display/EEKMS/Access+Linux+Shares+via+CIFS)  
+[Access Linux Shares via CIFS - EE Learning and Support - ADI Confluence](../../../engineering-infras/access-linux-share.md)  
   
 **Validation:**
 

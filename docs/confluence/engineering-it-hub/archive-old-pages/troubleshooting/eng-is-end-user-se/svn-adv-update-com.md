@@ -2,6 +2,8 @@
 
 **Original:** <https://analogdevicesprod.service-now.com/kb_view.do?sysparm_article=KB0011216>
 
+<span id="source-system"></span><span id="servicenow"></span>
+
 |  |  |
 | --- | --- |
 | Source system | ServiceNow |
@@ -20,7 +22,7 @@
 
 *This page is a read-only copy. Edits belong on the original.*
 
-# [adv --update command fails with error "ERROR:Workspace Error. Could not 'p4 sync' file(s) in your](https://analog.atlassian.net/wiki/pages/viewpage.action?pageId=50727268) [workspace:"](https://analog.atlassian.net/wiki/pages/viewpage.action?pageId=50727268)
+# adv --update command fails with error "ERROR:Workspace Error. Could not 'p4 sync' file(s) in yourworkspace:"
 
 **Affected Component:**
 

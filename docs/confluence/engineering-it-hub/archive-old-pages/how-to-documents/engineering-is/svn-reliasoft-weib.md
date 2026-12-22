@@ -2,6 +2,8 @@
 
 **Original:** <https://analogdevicesprod.service-now.com/kb_view.do?sysparm_article=KB0012981>
 
+<span id="source-system"></span><span id="servicenow"></span>
+
 |  |  |
 | --- | --- |
 | Source system | ServiceNow |
@@ -20,6 +22,8 @@
 | Labels | Analog IT Knowledge, Engineering IS, QA Group, Published |
 
 *This page is a read-only copy. Edits belong on the original.*
+
+<span id="escalation"></span><span id="categorization"></span>
 
 | **Escalation** | | **Categorization** | |
 | --- | --- | --- | --- |

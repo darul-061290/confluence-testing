@@ -1,6 +1,8 @@
 # How to Use ETX Multi Monitor and Dynamic Resize Window mode?
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109840429/How+to+Use+ETX+Multi+Monitor+and+Dynamic+Resize+Window+mode>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109840429/How+to+Use+ETX+Multi+Monitor+and+Dynamic+Resize+Window+mode](how-to-use-etx-mul.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -28,22 +30,23 @@ To use ETX multi monitor and dynamic resize window mode, do the following:
 
 1. To create a new profile, copy a profile from any default profiles.  
 
-   *[attachment not copied: copy profile.png]* [open the file](https://confluence.analog.com/download/attachments/109840429/copy%20profile.png)
+   *[attachment not copied: copy profile.png]* [open the file](../../../assets/109840429/copy%20profile.png)
 2. Give any name for it and save the profile.  
 
-   *[attachment not copied: Name for profile.png]* [open the file](https://confluence.analog.com/download/attachments/109840429/Name%20for%20profile.png)
+   *[attachment not copied: Name for profile.png]* [open the file](../../../assets/109840429/Name%20for%20profile.png)
 3. Click on the gear icon and edit the profile.  
 
-   *[attachment not copied: Edit icon.png]* [open the file](https://confluence.analog.com/download/attachments/109840429/Edit%20icon.png)
+   *[attachment not copied: Edit icon.png]* [open the file](../../../assets/109840429/Edit%20icon.png)
 4. Click on **Advance mode**.  
 
-   *[attachment not copied: Advanced mode.png]* [open the file](https://confluence.analog.com/download/attachments/109840429/Advanced%20mode.png)
+   *[attachment not copied: Advanced mode.png]* [open the file](../../../assets/109840429/Advanced%20mode.png)
 5. Change the Resizing Policy to Dynamic.  
 
-   *[attachment not copied: Dynamic.png]* [open the file](https://confluence.analog.com/download/attachments/109840429/Dynamic.png)
+   *[attachment not copied: Dynamic.png]* [open the file](../../../assets/109840429/Dynamic.png)
 6. Change the Monitor Settings to Use All.  
 
-   *[attachment not copied: All Monitor.png]* [open the file](https://confluence.analog.com/download/attachments/109840429/All%20Monitor.png)
+   *[attachment not copied: All Monitor.png]* [open the file](../../../assets/109840429/All%20Monitor.png)
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1043942"></span>
 
 |  |  |
 | --- | --- |

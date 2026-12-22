@@ -1,6 +1,8 @@
 # What is the function Ping Primary button on project webpage?
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109849569/What+is+the+function+Ping+Primary+button+on+project+webpage>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109849569/What+is+the+function+Ping+Primary+button+on+project+webpage](what-is-the-functi.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -19,6 +21,8 @@
 *This page is a read-only copy. Edits belong on the original.*
 
 *Ping Primary*executes the unix command *ping*on the project's primary server. *ping*is the command that will solicit a response from a Unix machine, usually to verify it is up and running.
+
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1217229"></span>
 
 |  |  |
 | --- | --- |

@@ -1,6 +1,8 @@
 # How can I check the availability of compute farm resources?
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109839040/How+can+I+check+the+availability+of+compute+farm+resources>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109839040/How+can+I+check+the+availability+of+compute+farm+resources](how-can-i-check-th.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -44,6 +46,8 @@ In the terminal, enter: bload
 
 In the terminal, enter: bqueues
 
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1082762"></span>
+
 |  |  |
 | --- | --- |
 | **Audience** | Who is this article intended for? Select from System Admin, User, or Support Agent. |
@@ -67,6 +71,8 @@ If you already submitted a job, enter: bjobs
 ![image-20261204-051515.png](../../../assets/337281613/image-20261204-051515.png)
 
 ## How to interpret the results
+
+<span id="what-you-see"></span><span id="what-it-means-next-step"></span>
 
 |  |  |
 | --- | --- |

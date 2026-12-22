@@ -1,6 +1,8 @@
 # CSSP 2.1 - Project Admin User
 
-**Original:** <https://analog.atlassian.net/wiki/spaces/CLOUDINFRA/pages/163153556/CSSP+2.1+-+Project+Admin+User>
+**Original:** [https://analog.atlassian.net/wiki/spaces/CLOUDINFRA/pages/163153556/CSSP+2.1+-+Project+Admin+User](cssp-2-1-project-a.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -21,15 +23,15 @@ New features for Project admin are managing RAB for the projects that they are A
 
 the Action can be accessed on the Admin page under RAB section
 
-*[attachment not copied: image-2026-2-11\_18-30-51.png]* [open the file](https://analog.atlassian.net/wiki/download/attachments/163153556/image-2026-2-11_18-30-51.png)
+*[attachment not copied: image-2026-2-11\_18-30-51.png]* [open the file](../../../assets/163153556/image-2026-2-11_18-30-51.png)
 
 Select a RAB that you want to perform lifecycle action against
 
-*[attachment not copied: image-2026-2-11\_18-32-55.png]* [open the file](https://analog.atlassian.net/wiki/download/attachments/163153556/image-2026-2-11_18-32-55.png)
+*[attachment not copied: image-2026-2-11\_18-32-55.png]* [open the file](../../../assets/163153556/image-2026-2-11_18-32-55.png)
 
 Click on the 3 Dots under Action column
 
-*[attachment not copied: image-2026-2-11\_18-33-32.png]* [open the file](https://analog.atlassian.net/wiki/download/attachments/163153556/image-2026-2-11_18-33-32.png)
+*[attachment not copied: image-2026-2-11\_18-33-32.png]* [open the file](../../../assets/163153556/image-2026-2-11_18-33-32.png)
 
 and you can perform the action you are looking for
 

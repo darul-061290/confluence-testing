@@ -1,6 +1,8 @@
 # Cross team standards
 
-**Original:** <https://analog.atlassian.net/wiki/spaces/ENGIS/pages/337021425/Cross+team+standards>
+**Original:** [https://analog.atlassian.net/wiki/spaces/ENGIS/pages/337021425/Cross+team+standards](index.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |

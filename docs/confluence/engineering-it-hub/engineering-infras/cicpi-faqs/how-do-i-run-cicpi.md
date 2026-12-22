@@ -1,6 +1,8 @@
 # How do I run cicpid in debug mode to diagnose recent failures?
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109849007/How+do+I+run+cicpid+in+debug+mode+to+diagnose+recent+failures>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109849007/How+do+I+run+cicpid+in+debug+mode+to+diagnose+recent+failures](how-do-i-run-cicpi.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -38,6 +40,7 @@ To diagnose recent failures:
    ```
 6. Use the *-fg*option if you want to keep the process in the foreground  
    `/cad/adi/apps/adi/cicpi/bin/cicpid -level=3 -fg`
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1216840"></span>
 
 |  |  |
 | --- | --- |

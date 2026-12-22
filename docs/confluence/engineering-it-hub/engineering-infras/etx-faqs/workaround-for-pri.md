@@ -1,6 +1,8 @@
 # Workaround for Print Screen Key Not Working in ETX Linux VDI Sessions
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/471629925/Workaround+for+Print+Screen+Key+Not+Working+in+ETX+Linux+VDI+Sessions>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/471629925/Workaround+for+Print+Screen+Key+Not+Working+in+ETX+Linux+VDI+Sessions](workaround-for-pri.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -61,6 +63,8 @@ Create a custom shortcut for Spectacle, such as `Ctrl + Shift + P`, and use that
 
 # Key mapping reference
 
+<span id="linux-kde-term"></span><span id="physical-windows-keyboard-key"></span><span id="notes"></span>
+
 | Linux/KDE term | Physical Windows keyboard key | Notes |
 | --- | --- | --- |
 | `Meta` | `⊞ Windows` key | Often intercepted by the local Windows operating system. Avoid using it in ETX shortcuts. |
@@ -75,4 +79,4 @@ Create a custom shortcut for Spectacle, such as `Ctrl + Shift + P`, and use that
 
 # Image Reference
 
-*[attachment not copied: Screenshot 2026-09-07 214245.png]* [open the file](https://confluence.analog.com/download/attachments/471629925/Screenshot%202026-09-07%20214245.png)
+*[attachment not copied: Screenshot 2026-09-07 214245.png]* [open the file](../../../assets/471629925/Screenshot%202026-09-07%20214245.png)

@@ -1,6 +1,8 @@
 # Compute Farm crashing by Digital Guardian
 
-**Original:** <https://analog.atlassian.net/wiki/spaces/ENGIS/pages/337019470/Compute+Farm+crashing+by+Digital+Guardian>
+**Original:** [https://analog.atlassian.net/wiki/spaces/ENGIS/pages/337019470/Compute+Farm+crashing+by+Digital+Guardian](compute-farm-crash.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -22,6 +24,8 @@
 We see a large number of systems becoming unresponsive making an entire site almost unusable for design engineers to submit jobs. The issue appears suddenly and then vanishes in couple of days after multiple restarts. The issue is repeating very prominently at Bangalore in every 2-3 weeks; we had similar cases reported from Milan and San Jose as well. Issue is seen across multiple DG versions and different hardware models.
 
 ***Issue is still seen randomly, and investigation is on-going with Fortra - Digital Guardian vendor***
+
+<span id="date"></span><span id="major-sites-hosts-affected"></span><span id="observations"></span><span id="actions-taken"></span><span id="remarks"></span>
 
 | Date | Major Sites/ Hosts Affected | Observations | Actions taken | Remarks |
 | --- | --- | --- | --- | --- |

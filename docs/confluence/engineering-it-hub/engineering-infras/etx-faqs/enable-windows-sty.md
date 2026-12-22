@@ -1,6 +1,8 @@
 # Enable Windows-Style Window Snapping Shortcuts in Linux (Windows Key + Arrow Keys)
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109860472/Enable+Windows-Style+Window+Snapping+Shortcuts+in+Linux+Windows+Key+Arrow+Keys>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109860472/Enable+Windows-Style+Window+Snapping+Shortcuts+in+Linux+Windows+Key+Arrow+Keys](enable-windows-sty.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -26,15 +28,15 @@ This article explains how to enable Windows-style window snapping shortcuts in L
 
    1. On the ETX page, create a copy of the session using either Windows Mode or Multi-Monitor Mode based on your requirement, and save it.
 
-*[attachment not copied: image-2026-3-13\_17-45-1-1.png]* [open the file](https://confluence.analog.com/download/attachments/109860472/image-2026-3-13_17-45-1-1.png)
+*[attachment not copied: image-2026-3-13\_17-45-1-1.png]* [open the file](../../../assets/109860472/image-2026-3-13_17-45-1-1.png)
 
   2. Open the Edit options on the copied profile and select Advanced settings which is on the bottom of dialogue box
 
-*[attachment not copied: image-2026-3-13\_17-45-31-1.png]* [open the file](https://confluence.analog.com/download/attachments/109860472/image-2026-3-13_17-45-31-1.png)
+*[attachment not copied: image-2026-3-13\_17-45-31-1.png]* [open the file](../../../assets/109860472/image-2026-3-13_17-45-31-1.png)
 
   3. Under “**Input**” section → Go to "**Modifier Keys**" and change the " **Windows/Cmd Key** " option to “**Both Remote**”, then click Save.
 
-*[attachment not copied: image-2026-3-13\_17-45-40-1.png]* [open the file](https://confluence.analog.com/download/attachments/109860472/image-2026-3-13_17-45-40-1.png)
+*[attachment not copied: image-2026-3-13\_17-45-40-1.png]* [open the file](../../../assets/109860472/image-2026-3-13_17-45-40-1.png)
 
 # Outcome:
 
@@ -50,6 +52,8 @@ Verify that the active window automatically snaps to the corresponding part of t
 # Note :
 
 This configuration applies only to new sessions created using the updated profile. It will not affect existing sessions (active or suspended) that were launched using older profiles before the settings were changed.
+
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1657099"></span>
 
 |  |  |
 | --- | --- |

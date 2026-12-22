@@ -2,6 +2,8 @@
 
 **Original:** <https://analogdevicesprod.service-now.com/kb_view.do?sysparm_article=KB0011346>
 
+<span id="source-system"></span><span id="servicenow"></span>
+
 |  |  |
 | --- | --- |
 | Source system | ServiceNow |
@@ -32,7 +34,7 @@ L1: For Windows OS, follow troubleshooting guide below, for Linux VDI's assign t
 
 ## Troubleshooting Guide
 
-(Extracted from <https://analog.atlassian.net/wiki/pages/viewpage.action?pageId=103942178> )
+(Extracted from https://analog.atlassian.net/wiki/pages/viewpage.action?pageId=103942178 )
 
 ### 
 

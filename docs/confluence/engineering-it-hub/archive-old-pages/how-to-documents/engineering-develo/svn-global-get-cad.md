@@ -2,6 +2,8 @@
 
 **Original:** <https://analogdevicesprod.service-now.com/kb_view.do?sysparm_article=KB0012665>
 
+<span id="source-system"></span><span id="servicenow"></span>
+
 |  |  |
 | --- | --- |
 | Source system | ServiceNow |
@@ -23,6 +25,8 @@
 *This page is a read-only copy. Edits belong on the original.*
 
 **Global - Get CAD Portal**
+
+<span id="escalation"></span><span id="categorization"></span>
 
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -108,6 +112,8 @@ Virtual desktop interface. It's basically a virtual machine that's a workstation
 
 ### **What is the maximum amount of resources I can configure my VDI for? How much does it cost?**
 
+<span id="default-recommended"></span><span id="minimum"></span><span id="maximum"></span><span id="cost-per-additional-year"></span>
+
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
 |  | Default/Recommended | Minimum | Maximum | Cost per additional/year |
@@ -146,6 +152,8 @@ Here it is in action (Just plug the value returned into VNC viewer like shown):
 7. If the health check shows issues, advise the user to reboot their VDI.
 
 8. If rebooting doesn’t work, ask them to submit a EEhelp ticket here: <https://jira.analog.com/servicedesk/customer/portal/15/create/108>.
+
+<span id="related-kbs"></span><span id="version-history"></span>
 
 <span id="mcetoc_1ia4ncrto8"></span>
 

@@ -1,6 +1,8 @@
 # What should I do if I get a quota alert?
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109849133/What+should+I+do+if+I+get+a+quota+alert>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109849133/What+should+I+do+if+I+get+a+quota+alert](what-should-i-do-i.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -23,6 +25,8 @@ If you receive an email indicating the project has reached its quota limit, it w
 CICPI-> Search -> Project Name-> More Information -> Project Page -> Disk Space Usage
 
 Review your team’s data usage, large files, infrequently used files etc. and delete unwanted files. If you cannot reduce your space, contact CAD/Sysadmin to discuss project data allowance.
+
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1216932"></span>
 
 |  |  |
 | --- | --- |

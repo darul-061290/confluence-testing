@@ -2,6 +2,8 @@
 
 **Original:** <https://analogdevicesprod.service-now.com/kb_view.do?sysparm_article=KB0011361>
 
+<span id="source-system"></span><span id="servicenow"></span>
+
 |  |  |
 | --- | --- |
 | Source system | ServiceNow |
@@ -51,4 +53,4 @@ To install a new configuration
 - Xtensa Config
 - "Install a New Build" from a downloaded build
 - Finish
-More details: <https://analog.atlassian.net/wiki/display/CSE/xtensa+tools>
+More details: https://analog.atlassian.net/wiki/display/CSE/xtensa+tools

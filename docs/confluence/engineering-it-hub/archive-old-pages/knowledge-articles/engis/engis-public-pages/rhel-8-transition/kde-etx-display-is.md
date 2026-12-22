@@ -1,6 +1,8 @@
 # KDE/ETX Display Issues
 
-**Original:** <https://analog.atlassian.net/wiki/spaces/ENGIS/pages/337019039/KDE+ETX+Display+Issues>
+**Original:** [https://analog.atlassian.net/wiki/spaces/ENGIS/pages/337019039/KDE+ETX+Display+Issues](kde-etx-display-is.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -20,6 +22,8 @@
 This page is to track various issues reported by different engineers , look for common patterns and explore solutions
 
 Major problem areas based on various issues reported.
+
+<span id="sl"></span><span id="problem-area"></span><span id="typical-issues"></span><span id="fix-work-arounds"></span>
 
 |  |  |  |  |
 | --- | --- | --- | --- |

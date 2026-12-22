@@ -1,6 +1,8 @@
 # Milan Exit
 
-**Original:** <https://analog.atlassian.net/wiki/spaces/ENGIS/pages/337018965/Milan+Exit>
+**Original:** [https://analog.atlassian.net/wiki/spaces/ENGIS/pages/337018965/Milan+Exit](milan-exit.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -18,6 +20,8 @@
 *This page is a read-only copy. Edits belong on the original.*
 
 # Support Team
+
+<span id="us-east"></span><span id="us-west"></span><span id="emea"></span>
 
 |  | US East | US West | EMEA |
 | --- | --- | --- | --- |

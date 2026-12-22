@@ -1,6 +1,8 @@
 # Batch job queuing system
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109846043/Batch+job+queuing+system>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109846043/Batch+job+queuing+system](batch-job-queuing.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -97,6 +99,8 @@ With RS, what you would probably prefer is for your job to remain in the RS syst
 RS does have a capability of running a specified program immediately before starting your job. This is called a pre-exec script. RS also has the capability of having a pre-defined set of rules to use with a job, and to have multiple such pre-defined sets. RS queues are the mechanism to associate the pre-defined rules with your RS job.
 
 Your CAD group has probably created a number of RS queues intended to be used with different software packages. Use the bqueues command to see what RS queues are available at your site. Most of these queues are intended to be used with a particular commercial software tool, which is probably obvious by the name of the queue. Such queues have a pre-exec script associated with them, that will test for the availability of the licenses necessary to run the tool they were designed for. When RS determines that a CPU in the RS clusteris available for running your job, RS will first run the pre-exec script to check that a license is available. If so, it will start your job. If not, your job will remain in the queue, in a pending state, until RS determines that another CPU is free for your job. Once again it will try the pre-exec script; eventually, hopefully, a license will be available, and your job should run.
+
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1178293"></span>
 
 |  |  |
 | --- | --- |

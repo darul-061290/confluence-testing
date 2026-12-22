@@ -1,6 +1,8 @@
 # 18/8 Limerick Mx7k VDI downtime plan
 
-**Original:** <https://analog.atlassian.net/wiki/spaces/ENGIS/pages/337021080/18+8+Limerick+Mx7k+VDI+downtime+plan>
+**Original:** [https://analog.atlassian.net/wiki/spaces/ENGIS/pages/337021080/18+8+Limerick+Mx7k+VDI+downtime+plan](18-8-limerick-mx7k.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |

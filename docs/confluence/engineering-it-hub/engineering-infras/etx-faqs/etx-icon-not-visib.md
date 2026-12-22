@@ -1,6 +1,8 @@
 # ETX Icon Not Visible on Windows Taskbar - Multimonitor Profile
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/387940388/ETX+Icon+Not+Visible+on+Windows+Taskbar+-+Multimonitor+Profile>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/387940388/ETX+Icon+Not+Visible+on+Windows+Taskbar+-+Multimonitor+Profile](etx-icon-not-visib.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -54,6 +56,8 @@ Follow these steps to make the ETX icon appear on the Windows Taskbar.
 
 # Expected Result
 
+<span id="before-resolution"></span><span id="after-resolution"></span>
+
 | Before Resolution | After Resolution |
 | --- | --- |
 | ETX icon visible in System Tray | ETX icon visible on Taskbar |
@@ -86,7 +90,7 @@ wide760
 
 # Image Reference
 
-*[attachment not copied: Screenshot 2026-08-19 214218.png]* [open the file](https://confluence.analog.com/download/attachments/387940388/Screenshot%202026-08-19%20214218.png)
+*[attachment not copied: Screenshot 2026-08-19 214218.png]* [open the file](../../../assets/387940388/Screenshot%202026-08-19%20214218.png)
 
 # Ticket Reference
 

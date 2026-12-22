@@ -1,6 +1,8 @@
 # Getting error while logging into RAB
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109848367/Getting+error+while+logging+into+RAB>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109848367/Getting+error+while+logging+into+RAB](getting-error-whil.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -29,6 +31,8 @@ Your location information in the RAB user database may be incorrect.
 # Solution
 
 To resolve this issue, open a CADBUG.
+
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1215224"></span>
 
 |  |  |
 | --- | --- |

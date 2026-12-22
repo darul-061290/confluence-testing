@@ -1,6 +1,8 @@
 # Guest Access Information
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109847766/Guest+Access+Information>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109847766/Guest+Access+Information](guest-access-infor.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -24,19 +26,21 @@ An existing active Global LDAP UNIX/Linux Account is required in order to log in
 
 Guest machines are shared resources Please be mindful of other users using these machines.  Running unnecessary processes can have a large impact on other users using these machines.  The guest machines listed in the table below should be used for SSH access only.  Additionally, please write output from regressions/simulations to a location on the Local Area Network such as a project area that is local to the site you are logging into, not across the WAN.
 
-Graphical sessions should be run via ETX If you need a full graphical session to a guest machine, we have made profiles available on all ETX servers to allow you to do so on RHEL6 and CentOS7 systems.  Please do not use VNC to connect to the guest machines listed below. ETX information can be found  [here](https://analog-ee.atlassian.net/wiki/pages/viewpage.action?pageId=109849119&moved=true).
+Graphical sessions should be run via ETX If you need a full graphical session to a guest machine, we have made profiles available on all ETX servers to allow you to do so on RHEL6 and CentOS7 systems.  Please do not use VNC to connect to the guest machines listed below. ETX information can be found  here.
 
 RHEL6 access for legacy applications is available at each site by logging into machines using the hostname guestrh6.<DOMAIN>.  If you use the table below and identify the guest machine for the site you want to access, simply change the hostname from guest to guestrh6.
 
 RHEL5 access for Cadence 5.1 is available at each site by accessing the hostname guestrh5.<your domain>.[analog.com](http://analog.com) in the same way you would access the guest machines.  At larger sites, this may be a collection of machines of which you will be automatically put on one when connecting to the guestrh5 hostname. If this hostname doesn't work for you, contact your local SYSadmin for the correct name, as some sites don't have their own domain to differentiate the hostnames.  Once you connect, pay attention to the actual hostname that you are logged into, so you can connect directly to it if you lose connection and need to reconnect.
 
-For more information on Account types and contact information for the various R&D site please have a look at the  [Account Types](https://analog-ee.atlassian.net/wiki/display/EEKMS/Account+Types)  webpage. Note that Export Restricted Users and Contractors  *will not*  be able to log into guest machine and will need to request an account via the local support group.
+For more information on Account types and contact information for the various R&D site please have a look at the  [Account Types](../../archive-old-pages/knowledge-articles/engineering-infras/account-types.md)  webpage. Note that Export Restricted Users and Contractors  *will not*  be able to log into guest machine and will need to request an account via the local support group.
 
-To Login, if you do not have a Virtual Desktop in the Engineering R&D Environment, you can utilize a Linux Guest machine via a  [remote shell tool such as PuTTY](https://analog-ee.atlassian.net/wiki/pages/viewpage.action?pageId=109857162&moved=true). A basic example of how to log in is as follows: `ssh -X guest.adsdesign.analog.com`
+To Login, if you do not have a Virtual Desktop in the Engineering R&D Environment, you can utilize a Linux Guest machine via a  remote shell tool such as PuTTY. A basic example of how to log in is as follows: `ssh -X guest.adsdesign.analog.com`
 
 You will be prompted to verify you want to connect and then asked for your LINUX password.
 
-The current list of guest machines available at ADI sites can be found in [Guest Machine Site Matrix](https://analog-ee.atlassian.net/wiki/display/EEUDE/Guest+Machine+Access).
+The current list of guest machines available at ADI sites can be found in Guest Machine Site Matrix.
+
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1398782"></span>
 
 |  |  |
 | --- | --- |

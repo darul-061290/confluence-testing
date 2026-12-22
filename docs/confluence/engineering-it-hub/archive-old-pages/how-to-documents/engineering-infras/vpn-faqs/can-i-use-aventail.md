@@ -1,6 +1,8 @@
 # Can I use Aventail to connect on a Linux machine?
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109849903/Can+I+use+Aventail+to+connect+on+a+Linux+machine>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109849903/Can+I+use+Aventail+to+connect+on+a+Linux+machine](can-i-use-aventail.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -21,6 +23,7 @@
 CRC does not support LINUX machines.  
   
   
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1352536"></span>
 
 |  |  |
 | --- | --- |

@@ -1,6 +1,8 @@
 # Why is “DYNAMIC_SCALE” named that way when it seems to be a static rule, and what about it is “dynamic”?
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109846790/Why+is+DYNAMIC_SCALE+named+that+way+when+it+seems+to+be+a+static+rule+and+what+about+it+is+dynamic>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109846790/Why+is+DYNAMIC\_SCALE+named+that+way+when+it+seems+to+be+a+static+rule+and+what+about+it+is+dynamic](why-is-dynamic-sca.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -28,6 +30,8 @@ To know more about it, see the following reasons:
 The number of jobs dispatched per allotment cycle is:  k\*SiteWeight\*(1-SiteUsage) \* FreeLicenses/ScaleFactor.  Where k is allocation constant.
 
 So, this means even if 12 licenses are available it may dispatch 3 jobs (with scale=4) or less (1 or 2) when site at question is already using up some of the licenses, hence it's dynamic to some extent now based on the current usage of licenses by the site in the question.
+
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1333991"></span>
 
 |  |  |
 | --- | --- |

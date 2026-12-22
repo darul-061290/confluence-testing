@@ -1,6 +1,8 @@
 # I checked license status utility and see some licenses are free, but my RS job is still in PEND status. Why?
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109843981/I+checked+license+status+utility+and+see+some+licenses+are+free+but+my+RS+job+is+still+in+PEND+status.+Why>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109843981/I+checked+license+status+utility+and+see+some+licenses+are+free+but+my+RS+job+is+still+in+PEND+status.+Why](i-checked-license.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -27,6 +29,7 @@ If you indeed see RP column having "l" and still see some of the licenses are f
 
 1. These licenses are reserved for interactive usage.
 2. Your site has used significant number of licenses at this point in time so system might be fair sharing the remaining licenses across different sites.
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-support-agent-1108695"></span>
 
 |  |  |
 | --- | --- |

@@ -1,6 +1,8 @@
 # DevOps + CI/CD 101 - Overview and Getting Started
 
-**Original:** <https://analog.atlassian.net/wiki/spaces/ENGIS/pages/337022983/DevOps+CI+CD+101+-+Overview+and+Getting+Started>
+**Original:** [https://analog.atlassian.net/wiki/spaces/ENGIS/pages/337022983/DevOps+CI+CD+101+-+Overview+and+Getting+Started](devops-ci-cd-101-o.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -16,6 +18,8 @@
 | Copied at | 2026-10-07T11:43:02 |
 
 *This page is a read-only copy. Edits belong on the original.*
+
+<span id="author"></span><span id="jared-rathbun"></span>
 
 |  |  |
 | --- | --- |
@@ -34,6 +38,8 @@ Think of it as taking source control one step further: instead of stopping at "t
 ## CI/CD explained
 
 CI/CD is the automated pipeline at the center of DevOps. It has two halves:
+
+<span id="term"></span><span id="stands-for"></span><span id="what-it-does"></span>
 
 | Term | Stands for | What it does |
 | --- | --- | --- |
@@ -73,7 +79,7 @@ Code typically flows through staged environments so problems surface before cust
 - **Staging** — a production-like rehearsal environment for final checks.
 - **Production** — the live environment real users interact with.
 
-*[attachment not copied: image-2026-8-5\_10-8-24.png]* [open the file](https://analog.atlassian.net/wiki/download/attachments/337022983/image-2026-8-5_10-8-24.png)
+*[attachment not copied: image-2026-8-5\_10-8-24.png]* [open the file](../../../../assets/337022983/image-2026-8-5_10-8-24.png)
 
 ## Why this matters
 
@@ -82,6 +88,8 @@ Without CI/CD, releasing is manual, slow, and error-prone. With it, teams ship s
 ## Core DevOps practices
 
 CI/CD is the engine, but a few surrounding practices are what make it dependable at scale:
+
+<span id="practice"></span><span id="what-it-means"></span><span id="why-it-matters"></span>
 
 | Practice | What it means | Why it matters |
 | --- | --- | --- |
@@ -94,6 +102,8 @@ CI/CD is the engine, but a few surrounding practices are what make it dependable
 ## Common CI/CD tools
 
 You don't need to know all of these, but you'll hear them referenced constantly:
+
+<span id="category"></span><span id="examples"></span>
 
 | Category | Examples |
 | --- | --- |
@@ -146,6 +156,8 @@ Good tooling only pays off with good habits. These conventions keep the whole wo
 ### Branching strategy
 
 The simplest branching model is GitHub Flow. Apply it consistently across your repo/team.
+
+<span id="model"></span><span id="how-it-works"></span><span id="best-for"></span>
 
 | Model | How it works | Best for |
 | --- | --- | --- |

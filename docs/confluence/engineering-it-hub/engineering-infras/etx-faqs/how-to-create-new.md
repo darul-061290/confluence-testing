@@ -1,6 +1,8 @@
 # How to Create New Profile for Specific Node (Hostname) in ETX?
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109840385/How+to+Create+New+Profile+for+Specific+Node+Hostname+in+ETX>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109840385/How+to+Create+New+Profile+for+Specific+Node+Hostname+in+ETX](how-to-create-new.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -28,22 +30,23 @@ To create new profile for specific node in ETX, do the following:
 
 1. To create a new profile, copy a profile from any default profiles.  
 
-   *[attachment not copied: copy profile.png]* [open the file](https://confluence.analog.com/download/attachments/109840385/copy%20profile.png)
+   *[attachment not copied: copy profile.png]* [open the file](../../../assets/109840385/copy%20profile.png)
 2. Give a name and save the profile.  
 
-   *[attachment not copied: Name for profile.png]* [open the file](https://confluence.analog.com/download/attachments/109840385/Name%20for%20profile.png)
+   *[attachment not copied: Name for profile.png]* [open the file](../../../assets/109840385/Name%20for%20profile.png)
 3. Click on the gear icon and edit the profile.   
 
-   *[attachment not copied: Edit icon.png]* [open the file](https://confluence.analog.com/download/attachments/109840385/Edit%20icon.png)
+   *[attachment not copied: Edit icon.png]* [open the file](../../../assets/109840385/Edit%20icon.png)
 4. Click on Advanced Mode.  
 
-   *[attachment not copied: Advanced mode.png]* [open the file](https://confluence.analog.com/download/attachments/109840385/Advanced%20mode.png)
+   *[attachment not copied: Advanced mode.png]* [open the file](../../../assets/109840385/Advanced%20mode.png)
 5. Select the Session tab.  
 
-   *[attachment not copied: image2021-12-23\_3-45-42.png]* [open the file](https://confluence.analog.com/download/attachments/109840385/image2021-12-23_3-45-42.png)
+   *[attachment not copied: image2021-12-23\_3-45-42.png]* [open the file](../../../assets/109840385/image2021-12-23_3-45-42.png)
 6. Select the **Node targeting**as Specific node.
 7. Add the node name from the list item.
 8. Click on **Save.**
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1408149"></span>
 
 |  |  |
 | --- | --- |

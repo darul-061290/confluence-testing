@@ -1,6 +1,8 @@
 # Why don't I see the library or any changes after joining the project?
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109849279/Why+don+t+I+see+the+library+or+any+changes+after+joining+the+project>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109849279/Why+don+t+I+see+the+library+or+any+changes+after+joining+the+project](why-don-t-i-see-th.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -21,6 +23,8 @@
 CICPI uses SOS for data management purposes. SOS works in a sandbox mode, preventing you from seeing changes until you issue the *update*command.
 
 All SOS commands can be done via the Cadence Library Manager, the SOS gui or on the command line, e.g. from the command line *soscmd update*. Information on SOS for users is available [online](http://www.adbvdesign.analog.com/cad/sosDocumentation/).
+
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1217043"></span>
 
 |  |  |
 | --- | --- |

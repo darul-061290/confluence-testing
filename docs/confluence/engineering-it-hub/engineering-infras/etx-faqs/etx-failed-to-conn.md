@@ -1,6 +1,8 @@
 # ETX - Failed to connect to host:5510(163)
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109840425/ETX+-+Failed+to+connect+to+host+5510+163>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109840425/ETX+-+Failed+to+connect+to+host+5510+163](etx-failed-to-conn.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -22,7 +24,7 @@
 
 ETX - Failed to connect to host:5510(163)
 
-*[attachment not copied: ETX-Failed to connect.png]* [open the file](https://confluence.analog.com/download/attachments/109840425/ETX-Failed%20to%20connect.png)
+*[attachment not copied: ETX-Failed to connect.png]* [open the file](../../../assets/109840425/ETX-Failed%20to%20connect.png)
 
 # Cause
 
@@ -31,6 +33,8 @@ Unable to communicate with the ETX Desktop: In most cases, this is caused when t
 # Solution
 
 To resolve this issue, reboot the Laptop/Desktop.
+
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1043897"></span>
 
 |  |  |
 | --- | --- |

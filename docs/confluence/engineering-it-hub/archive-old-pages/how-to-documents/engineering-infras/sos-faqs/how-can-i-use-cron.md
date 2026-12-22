@@ -1,6 +1,8 @@
 # How can I use cron to auto-update my work area?
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109848092/How+can+I+use+cron+to+auto-update+my+work+area>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109848092/How+can+I+use+cron+to+auto-update+my+work+area](how-can-i-use-cron.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -34,6 +36,8 @@ To use cron to perform the update:
 4. Quit the editor and you are done. Verify by typing `crontab -l`
 
 The above example will cause the sos workarea given by path <path to my workarea> to update at 7am each morning. You will need to change to suit your time and your workarea path. Make sure you put in the root workarea path i.e. the directory containing the folder .SOS.
+
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1215938"></span>
 
 |  |  |
 | --- | --- |

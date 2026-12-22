@@ -1,6 +1,8 @@
 # Incompatible tool versions with IC20 Virtuoso version
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109840449/Incompatible+tool+versions+with+IC20+Virtuoso+version>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109840449/Incompatible+tool+versions+with+IC20+Virtuoso+version](incompatible-tool.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -39,7 +41,7 @@ To resolve this issue, do the following:
 3. Run "module list" command in the project directory and verify tool versions.
 4. Re-run cds20
 
-For known tool version compatibility list, see [IC20 tool version compatibility list](https://analog-ee.atlassian.net/wiki/pages/viewpage.action?pageId=112202022).
+For known tool version compatibility list, see IC20 tool version compatibility list.
 
 Users working on Dory projects ran cds20.No error or warning have been reported but Virtuoso didn't launch/started.
 
@@ -48,6 +50,8 @@ We found that older version of XCelium (`xlm/adi/18.03-s06`), not ADI default, 
 Loading new, ADI default module of xlm (module load xlm/adi/19.03-s13), solved the problem.
 
 For real life example, see [Dory project](https://jira.analog.com/browse/EEHELP-71896).
+
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1044666"></span>
 
 |  |  |
 | --- | --- |

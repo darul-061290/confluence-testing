@@ -1,6 +1,8 @@
 # Release Document
 
-**Original:** <https://analog.atlassian.net/wiki/spaces/CLOUDINFRA/pages/163152812/Release+Document>
+**Original:** [https://analog.atlassian.net/wiki/spaces/CLOUDINFRA/pages/163152812/Release+Document](index.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |

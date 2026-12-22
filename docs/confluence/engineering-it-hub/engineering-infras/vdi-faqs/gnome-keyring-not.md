@@ -4,6 +4,8 @@
 
 After a Linux/LDAP password change, the **GNOME Keyring may not unlock**. You can sign in with the new Linux password, but the keyring prompt does not accept it. This happens because the existing keyring is still protected by your *previous* password.
 
+<span id="item"></span><span id="password-it-expects"></span>
+
 | Item | Password it expects |
 | --- | --- |
 | Linux/LDAP login | New password |
@@ -81,6 +83,7 @@ Default_keyring.keyring
 - GNOME Keyring accepts your current Linux password and no longer prompts repeatedly.
 - `default` and `Default_keyring.keyring` exist in `~/.local/share/keyrings/`.
 - The affected keyring functionality is restored.
+<span id="audience"></span><span id="user"></span>
 
 |  |  |
 | --- | --- |

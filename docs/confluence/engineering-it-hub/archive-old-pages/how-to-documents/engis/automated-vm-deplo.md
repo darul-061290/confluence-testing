@@ -1,6 +1,8 @@
 # Automated VM Deployment at Milan
 
-**Original:** <https://analog.atlassian.net/wiki/spaces/ENGIS/pages/337020088/Automated+VM+Deployment+at+Milan>
+**Original:** [https://analog.atlassian.net/wiki/spaces/ENGIS/pages/337020088/Automated+VM+Deployment+at+Milan](automated-vm-deplo.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |

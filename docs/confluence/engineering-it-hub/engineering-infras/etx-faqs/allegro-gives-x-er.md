@@ -1,6 +1,8 @@
 # Allegro gives "X Error: BadAccess" at startup
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109840380/Allegro+gives+X+Error+BadAccess+at+startup>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109840380/Allegro+gives+X+Error+BadAccess+at+startup](allegro-gives-x-er.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -37,7 +39,7 @@ To resolve this issue, use a 101 Keyboard layout when starting the application. 
    1. Full screen: scroll to the top of the screen, click on the hamburger/menu icon
    2. Window: Right click on the title bar of the window  
 
-      *[attachment not copied: image2019-9-4\_17-42-11.png]* [open the file](https://confluence.analog.com/download/attachments/109840380/image2019-9-4_17-42-11.png)
+      *[attachment not copied: image2019-9-4\_17-42-11.png]* [open the file](../../../assets/109840380/image2019-9-4_17-42-11.png)
 3. Click on Input > Switch to Alternate Keyboard
 4. Start Allegro, T2B or whichever tool you want
 5. Click on Input > Switch to Primary Keyboard whenever you want to use the original layout
@@ -47,6 +49,8 @@ To resolve this issue, use a 101 Keyboard layout when starting the application. 
 Cadence Support article:  
 Article (20489296) Title: "X Error: BadAccess" when executing Sigrity tools on an Exceed (EOD) terminal  
 URL: <https://support.cadence.com/apex/ArticleAttachmentPortal?id=a1O3w000009bewYEAQ>
+
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1043273"></span>
 
 |  |  |
 | --- | --- |

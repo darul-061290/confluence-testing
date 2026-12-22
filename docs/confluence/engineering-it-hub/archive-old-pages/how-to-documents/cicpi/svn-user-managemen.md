@@ -2,6 +2,8 @@
 
 **Original:** <https://analogdevicesprod.service-now.com/kb_view.do?sysparm_article=KB0011508>
 
+<span id="source-system"></span><span id="servicenow"></span>
+
 |  |  |
 | --- | --- |
 | Source system | ServiceNow |
@@ -21,6 +23,8 @@
 *This page is a read-only copy. Edits belong on the original.*
 
 **User Management Guidelines for CICPI Project(s)**
+
+<span id="escalation"></span><span id="categorization"></span>
 
 | **Escalation** | | **Categorization** | |
 | --- | --- | --- | --- |
@@ -100,6 +104,8 @@ Ii.if there are no user id's or only sosadmin is there or all user id's are expi
   6.Once the user is added to a running project they can execute project -p <proj\_name> to setup the workarea within /proj/<proj> space.
 
  
+
+<span id="related-kbs"></span><span id="version-history"></span>
 
 |  |  |
 | --- | --- |

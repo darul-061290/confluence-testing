@@ -2,6 +2,8 @@
 
 **Original:** <https://analogdevicesprod.service-now.com/kb_view.do?sysparm_article=KB0013401>
 
+<span id="source-system"></span><span id="servicenow"></span>
+
 |  |  |
 | --- | --- |
 | Source system | ServiceNow |
@@ -23,6 +25,8 @@
 *This page is a read-only copy. Edits belong on the original.*
 
 **Global - Support Escalation for Copilot Github License**
+
+<span id="escalation"></span><span id="categorization"></span>
 
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -93,6 +97,8 @@ To ensure faster resolution, include the following details when submitting a tic
 - Error messages or screenshots (if available)
 - Date/time the issue started
 - Repository type (public/private/enterprise)
+
+<span id="relevant-kbs"></span><span id="kb-history"></span>
 
 | Relevant KBs | KB History |
 | --- | --- |

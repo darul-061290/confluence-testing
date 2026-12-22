@@ -1,6 +1,8 @@
 # What is nobackup?
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109847968/What+is+nobackup>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109847968/What+is+nobackup](what-is-nobackup.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -19,6 +21,8 @@
 *This page is a read-only copy. Edits belong on the original.*
 
 The nobackup area is useful as a scratchpad location for temporary or regeneratable data. It is normally cheap disk, sometimes local system hard drives etc., which your sysadmin staff make available for your personal usage. This resource is currently being rolled out across ADI, so check with your Sysadmin staff to verify nobackup availability in your subnet. Data in this area is NOT backed up.
+
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1216897"></span>
 
 |  |  |
 | --- | --- |

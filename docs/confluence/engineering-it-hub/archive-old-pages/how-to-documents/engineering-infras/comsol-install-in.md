@@ -1,6 +1,8 @@
 # Comsol Install in Windows
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109851791/Comsol+Install+in+Windows>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109851791/Comsol+Install+in+Windows](comsol-install-in.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -19,6 +21,8 @@
 *This page is a read-only copy. Edits belong on the original.*
 
 # Comsol licenses are restricted by region:
+
+<span id="region"></span><span id="port"></span><span id="host"></span>
 
 | Region | Port | Host |
 | --- | --- | --- |
@@ -50,7 +54,7 @@
    19. The installation will now begin, and it may take a while depending on the number of products to be installed.
    20. When the installation completes, click the **Close** button.
 
-OPTIONAL: Use this visual panel to communicate important information, tips or information that users must be aware of. 
+OPTIONAL: Use this visual panel to communicate important information, tips or information that users must be aware of. <span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-support-agent-1461014"></span>
 
 |  |  |
 | --- | --- |

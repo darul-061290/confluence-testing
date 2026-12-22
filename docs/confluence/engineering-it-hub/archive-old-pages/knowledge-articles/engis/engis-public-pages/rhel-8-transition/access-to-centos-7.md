@@ -1,6 +1,8 @@
 # Access to CentOS 7
 
-**Original:** <https://analog.atlassian.net/wiki/spaces/ENGIS/pages/337024877/Access+to+CentOS+7>
+**Original:** [https://analog.atlassian.net/wiki/spaces/ENGIS/pages/337024877/Access+to+CentOS+7](access-to-centos-7.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -19,7 +21,7 @@
 
 CentOS 7 ETX Guest profiles are available at each site. Here is an example from Ashburn:
 
-*[attachment not copied: image-2024-11-26\_20-22-9.png]* [open the file](https://analog.atlassian.net/wiki/download/attachments/337024877/image-2024-11-26_20-22-9.png)
+*[attachment not copied: image-2024-11-26\_20-22-9.png]* [open the file](../../../../../../assets/337024877/image-2024-11-26_20-22-9.png)
 
 You can also ssh to specific CentOS 7 guest machines which are available at each site. Example ssh -X ashc7guest.engus1.analog.com
 

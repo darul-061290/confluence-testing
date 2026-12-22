@@ -1,6 +1,8 @@
 # RS jobs pending with reason "k"
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109840492/RS+jobs+pending+with+reason+k>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109840492/RS+jobs+pending+with+reason+k](rs-jobs-pending-wi.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -101,6 +103,8 @@ Check its status:
 ```
 bjobs -l <job_id>
 ```
+
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1047063"></span>
 
 |  |  |
 | --- | --- |

@@ -1,6 +1,8 @@
 # Procedure for resetting Linux password
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109860248/Procedure+for+resetting+Linux+password>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109860248/Procedure+for+resetting+Linux+password](procedure-for-rese.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -36,7 +38,7 @@ Receives an email that your Engineering UNIX account \*\*\* xyzabcd \*\*\* passw
 
 **Note**: The Linux policy is STRICTER than the Windows policy.
 
-For more information, see [Linux LDAP Password Policy](https://analog-ee.atlassian.net/wiki/display/EEKMS/Linux+LDAP+Password+Policy).
+For more information, see [Linux LDAP Password Policy](../../linux-ldap-passwor.md).
 
 # Procedure
 
@@ -45,7 +47,7 @@ You can update your ADI Linux password by either using the **[CAD Web Portal](h
 1. Go to **[CAD Web Portal](https://getcad.eng.analog.com/).  
    <https://getcad.eng.analog.com/passreset>**
 
-*[attachment not copied: image-2025-10-31\_10-37-52.png]* [open the file](https://confluence.analog.com/download/attachments/109860248/image-2025-10-31_10-37-52.png)
+*[attachment not copied: image-2025-10-31\_10-37-52.png]* [open the file](../../../../assets/109860248/image-2025-10-31_10-37-52.png)
 
 **Or**
 
@@ -56,11 +58,13 @@ ssh -X [guestc7.adsdesign.analog.com](http://guestc7.adsdesign.analog.com/)
 
 You will be prompted to verify you want to connect and then asked for your LINUX password.
 
-***You can change your password using **PuTTY** or **Windows PowerShell**. For detailed instructions, please refer to the*** [Using PuTTY and Windows PowerShell - EE Learning and Support - ADI Confluence](https://analog-ee.atlassian.net/wiki/display/EEKMS/Using+PuTTY+and+Windows+PowerShell).
+***You can change your password using **PuTTY** or **Windows PowerShell**. For detailed instructions, please refer to the*** [Using PuTTY and Windows PowerShell - EE Learning and Support - ADI Confluence](using-putty-and-wi.md).
 
 The current list of guest machines available at ADI sites can be found in the following section
 
 # Guest Machines
+
+<span id="adi-site"></span><span id="guest-machine-name"></span><span id="location"></span>
 
 | **[ADI Site](https://cad.analog.com/guest-access?order=name&sort=asc)** | **[Guest Machine Name](https://cad.analog.com/guest-access?order=field_guest_machine_name&sort=asc)** | **[Location](https://cad.analog.com/guest-access?order=name_1&sort=asc)** |
 | --- | --- | --- |
@@ -74,6 +78,7 @@ The current list of guest machines available at ADI sites can be found in the fo
 | Wilmington | [guestc7.adsdesign.analog.com](http://guest.adsdesign.analog.com/) | Wilmington, MA United States |
 
   
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1575877"></span>
 
 |  |  |
 | --- | --- |

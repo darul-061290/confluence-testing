@@ -1,6 +1,8 @@
 # Connection Error to RAB: Unable to Connect to .[domain].analog.com
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109848362/Connection+Error+to+RAB+Unable+to+Connect+to+.+domain+.analog.com>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109848362/Connection+Error+to+RAB+Unable+to+Connect+to+.+domain+.analog.com](connection-error-t.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -27,6 +29,8 @@ When I log into RAB, I get a message like "Error: could not connect to .[domain]
 To resolve this issue, contact your local ENGIS if you'd like to have RAB set up, please open a CADBUG.
 
 RAB is not supported at your site. For a list of sites at which RAB is currently enabled, visit the [Application Support Status](https://cad.analog.com/adi-sites/application-support-status) page.
+
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1215220"></span>
 
 |  |  |
 | --- | --- |

@@ -1,6 +1,8 @@
 # Where should I start my Cadence session from when I have followed the Default Directory Structure?
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109847948/Where+should+I+start+my+Cadence+session+from+when+I+have+followed+the+Default+Directory+Structure>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109847948/Where+should+I+start+my+Cadence+session+from+when+I+have+followed+the+Default+Directory+Structure](where-should-i-sta.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -19,6 +21,8 @@
 *This page is a read-only copy. Edits belong on the original.*
 
 The easiest way to find out where you should start your Cadence session from is to run `project -p`. This will inform you of where to start Cadence.
+
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1216276"></span>
 
 |  |  |
 | --- | --- |

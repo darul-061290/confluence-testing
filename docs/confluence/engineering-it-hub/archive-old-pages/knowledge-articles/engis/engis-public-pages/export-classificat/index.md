@@ -1,6 +1,8 @@
 # Export Classification and Status
 
-**Original:** <https://analog.atlassian.net/wiki/spaces/ENGIS/pages/337025554/Export+Classification+and+Status>
+**Original:** [https://analog.atlassian.net/wiki/spaces/ENGIS/pages/337025554/Export+Classification+and+Status](index.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |

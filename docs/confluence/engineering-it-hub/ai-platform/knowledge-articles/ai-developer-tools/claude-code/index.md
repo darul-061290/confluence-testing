@@ -1,6 +1,8 @@
 # Claude Code
 
-**Original:** <https://analog.atlassian.net/wiki/spaces/CLOUDINFRA/pages/163152331/Claude+Code>
+**Original:** [https://analog.atlassian.net/wiki/spaces/CLOUDINFRA/pages/163152331/Claude+Code](index.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -28,7 +30,7 @@
 
 ### Requirements
 
-Before starting to use Claude Code please [request an API key for Portkey](https://hub.analog.com/@/tools/portkey/), our AI gateway tool.
+Before starting to use Claude Code please [request an API key for Portkey](../../../portkey/index.md), our AI gateway tool.
 
 ### Installation:
 

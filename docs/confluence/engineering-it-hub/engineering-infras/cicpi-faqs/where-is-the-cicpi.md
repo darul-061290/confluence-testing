@@ -1,6 +1,8 @@
 # Where is the CICPI webpage, and how do I log in?
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109847940/Where+is+the+CICPI+webpage+and+how+do+I+log+in>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109847940/Where+is+the+CICPI+webpage+and+how+do+I+log+in](where-is-the-cicpi.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -18,7 +20,9 @@
 
 *This page is a read-only copy. Edits belong on the original.*
 
-The webpage is located at <http://cicpi.adsdesign.analog.com/cicpi/>. Log into CICPI with your Windows NT account.
+The webpage is located at [http://cicpi.adsdesign.analog.com/cicpi/](../../archive-old-pages/how-to-documents/cicpi/index.md). Log into CICPI with your Windows NT account.
+
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1216276"></span>
 
 |  |  |
 | --- | --- |

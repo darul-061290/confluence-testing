@@ -1,6 +1,8 @@
 # RHEL 8.8 Shared TMUX Systems User Guide
 
-**Original:** <https://analog.atlassian.net/wiki/spaces/ENGIS/pages/337019082/RHEL+8.8+Shared+TMUX+Systems+User+Guide>
+**Original:** [https://analog.atlassian.net/wiki/spaces/ENGIS/pages/337019082/RHEL+8.8+Shared+TMUX+Systems+User+Guide](rhel-8-8-shared-tm.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -666,6 +668,8 @@ Resume exactly where you left off.
 ---
 
 # TMUX Quick Reference
+
+<span id="task"></span><span id="command"></span>
 
 | Task | Command |
 | --- | --- |

@@ -1,6 +1,8 @@
 # How do I find out who is using a license I need?
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109850252/How+do+I+find+out+who+is+using+a+license+I+need>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109850252/How+do+I+find+out+who+is+using+a+license+I+need](how-do-i-find-out.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -24,7 +26,7 @@ Identify which users currently have an engineering software license checked out.
 
 ### Option 1: Using the License Portal
 
-1. Open [Engineering Enablement Learning and Support - EE Learning and Support - EE Documentation](https://analog-ee.atlassian.net/wiki/spaces/EEKMS/overview)
+1. Open Engineering Enablement Learning and Support - EE Learning and Support - EE Documentation
 
 ![image-20261211-035349.png](../../../assets/337281493/image-20261211-035349.png)
 
@@ -53,6 +55,8 @@ licenses
 
 !!! info
     **Expected result:** License usage information is displayed.
+
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1356827"></span>
 
 |  |  |
 | --- | --- |

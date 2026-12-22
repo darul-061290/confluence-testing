@@ -2,6 +2,8 @@
 
 **Original:** <https://analogdevicesprod.service-now.com/kb_view.do?sysparm_article=KB0011522>
 
+<span id="source-system"></span><span id="servicenow"></span>
+
 |  |  |
 | --- | --- |
 | Source system | ServiceNow |
@@ -20,7 +22,7 @@
 
 *This page is a read-only copy. Edits belong on the original.*
 
-**Machine unable to reach all kerberized mounts -  /cad, /home, /proj, /cache, /nobackup**
+**Machine unable to reach all kerberized mounts -  /cad, /home, /proj, /cache, /nobackup**<span id="escalation"></span><span id="categorization"></span>
 
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -99,6 +101,8 @@ Escalate when:
 Assignment Group: ENG IS
 
  
+
+<span id="relevant-kbs"></span><span id="version-history"></span>
 
 |  |  |
 | --- | --- |

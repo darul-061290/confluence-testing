@@ -2,6 +2,8 @@
 
 **Original:** <https://analogdevicesprod.service-now.com/kb_view.do?sysparm_article=KB0011207>
 
+<span id="source-system"></span><span id="servicenow"></span>
+
 |  |  |
 | --- | --- |
 | Source system | ServiceNow |
@@ -24,6 +26,8 @@
 
 **Launch Failure - The client launcher timed out or the server did not respond with ETX**
 
+<span id="escalation"></span><span id="categorization"></span>
+
 | **Escalation** | | **Categorization** | |
 | --- | --- | --- | --- |
 | **L1** | IT Service Desk | **Service** | Engineering Development Environment |
@@ -37,7 +41,7 @@ ETX
 
 When an user attempts to launch an ETX session , the launcher doesn't gets triggered instead user encounters a pop-up message saying "Launch Failure - The client launcher timed out or the server did not respond". As shown below.
 
-![](https://analog.atlassian.net/wiki/download/attachments/50727216/image2021-1-31_15-36-31.png?version=1&modificationDate=1612087593705&api=v2)
+![](../../../../assets/50727216/image2021-1-31_15-36-31.png)
 
 **Root Cause:**
 
@@ -57,11 +61,11 @@ There are two major causes of the issue:
 
       2. Click on "User setting" on top right corner of the page .
 
-![](https://analog.atlassian.net/wiki/download/attachments/50727216/image2021-1-31_15-50-40.png?version=1&modificationDate=1612088440668&api=v2)
+![](../../../../assets/50727216/image2021-1-31_15-50-40.png)
 
      3.Click on Client setting and Download and install the MSI launcher after agreeing to EULA.
 
-![](https://analog.atlassian.net/wiki/download/attachments/50727216/image2021-1-31_16-6-33.png?version=1&modificationDate=1612089394207&api=v2)
+![](../../../../assets/50727216/image2021-1-31_16-6-33.png)
 
    4.We should be all set to launch the ETX profile now.
 
@@ -69,15 +73,15 @@ There are two major causes of the issue:
 
       1.Click on three dots on top right corner of the browser window and click on "**Settings"**
 
-**![](https://analog.atlassian.net/wiki/download/attachments/50727216/image2021-1-31_16-15-1.png?version=1&modificationDate=1612089901892&api=v2)**
+**![](../../../../assets/50727216/image2021-1-31_16-15-1.png)**
 
   2.On left panel, click on "**Privacy and Security**".
 
-**![](https://analog.atlassian.net/wiki/download/attachments/50727216/image2021-1-31_16-19-8.png?version=1&modificationDate=1612090148870&api=v2)**
+**![](../../../../assets/50727216/image2021-1-31_16-19-8.png)**
 
  3.Click on "**Clear browsing data**".
 
-![](https://analog.atlassian.net/wiki/download/attachments/50727216/image2021-1-31_16-21-53.png?version=1&modificationDate=1612090313877&api=v2)
+![](../../../../assets/50727216/image2021-1-31_16-21-53.png)
 
 4.Click on "**Clear data**" ,ensure that "**All time**" is selected in the drop down.
 
@@ -88,6 +92,8 @@ There are two major causes of the issue:
    **Note**: Above mentioned steps are for chrome as a browser, it may vary for firefox ,Edge or IE browsers.
 
 If issue still persists, coordinate this to support team.
+
+<span id="relevant-kbs"></span><span id="version-history"></span>
 
 |  |  |
 | --- | --- |

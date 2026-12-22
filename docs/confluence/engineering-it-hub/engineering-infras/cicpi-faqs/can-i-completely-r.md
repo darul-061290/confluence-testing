@@ -1,6 +1,8 @@
 # Can I completely remove a user from the project?
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109849406/Can+I+completely+remove+a+user+from+the+project>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109849406/Can+I+completely+remove+a+user+from+the+project](can-i-completely-r.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -21,6 +23,8 @@
 Users who have been removed from the project will still remain on the member management page, but they will be inactive. Leaving inactive members on the member management page helps with troubleshooting issues in the future.
 
 For example, there have been instances where project members could not edit project data, and it was due to the data having been created by the inactive member. This known bug is currently being addressed by Cliosoft.
+
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1217113"></span>
 
 |  |  |
 | --- | --- |

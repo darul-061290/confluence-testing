@@ -1,6 +1,8 @@
 # ETX User Guide
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109849119/ETX+User+Guide>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109849119/ETX+User+Guide](etx-user-guide.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -45,7 +47,7 @@ To start Exceed TurboX Dashboard:
 To sign into Exceed TurboX Dashboard:
 
 1. On the sign-in screen, enter your Linux username and password.
-2. If you want to display Exceed TurboX Dashboard in a different language, select the name of the language in the drop-down list located in the bottom-left corner of the screen.![](https://analog-ee.atlassian.net/wiki/download/attachments/109849119/resize/etx_language-519x397.png)
+2. If you want to display Exceed TurboX Dashboard in a different language, select the name of the language in the drop-down list located in the bottom-left corner of the screen.![](../../../../assets/109849119/resize)
 3. After entering your Linux Credentials, Click  **Sign in.**  You can now start using Exceed TurboX Dashboard.
 
 ## Using and configuring Exceed TurboX Dashboard
@@ -65,6 +67,8 @@ The following photos describe the four main dashboard areas and information abou
 
 Each icon has different functions as described in the table below:
 
+<span id="viewing-administrator-messages"></span><span id="etx-administrators-can-send-message-to-individual-group-users-about-server-maintenance-or-other-pertinent-system-information-note-you-can-delete-individual-messages-by-hovering-over-the-message-and-clicking-on-the-delete-this-message-icon-or-delete-all-messages-by-clicking-the-delete-all-read-messages-icon-after-signing-in-you-can-view-your-messages-at-any-time-by-clicking-the-messages-icon-in-the-dashboard-toolbar"></span>
+
 |  |  |
 | --- | --- |
 | **Viewing administrator messages** | ETX administrators can send message to individual/group users about server maintenance or other pertinent system information.  Note: You can delete individual messages by hovering over the message and clicking on the Delete this message icon or delete all messages by clicking the Delete all read messages icon.  After signing-in, you can view your messages at any time by clicking the Messages icon in the dashboard toolbar. |
@@ -72,6 +76,8 @@ Each icon has different functions as described in the table below:
 | **Signing out of Exceed TurboX** | Signing out of Exceed TurboX Dashboard does not affect any session that is running or suspended. If you are working in a session and sign out of the dashboard, or close your Web browser, you can continue working in the session at a later time.  You must sign into the dashboard again only if you need to launch other sessions, manage your profiles o r to resume a previous session  Note: I f you close Exceed TurboX Dashboard while you are working in a session, you can start the dashboard again from the Exceed TurboX menu. |
 
 #### Search bar
+
+<span id="searching-for-a-session-or-profile"></span><span id="the-search-text-box-located-in-the-top-right-corner-of-exceed-turbox-dashboard-lets-you-search-for-active-suspended-and-shared-sessions-and-profiles-by-name-to-perform-a-search-1-in-the-search-box-enter-the-complete-or-partial-name-of-the-session-or-profile-you-want-to-locate-2-click-the-search-for-sessions-and-profiles-icon-the-search-results-are-displayed-in-exceed-turbox-dashboard"></span>
 
 |  |  |
 | --- | --- |
@@ -83,6 +89,8 @@ Each icon has different functions as described in the table below:
 ##### Expanding and collapsing sessions and profile panels
 
 To expand or collapse a panel, use the following action icons at the top of the panel.
+
+<span id="click-to-show-the-contents-of-a-collapsed-panel"></span>
 
 |  |  |
 | --- | --- |
@@ -127,6 +135,8 @@ The  **lock icon**  displayed in the top-right hand corner of the profile indica
 
 Hover your mouse pointer over an image in the Profiles panel to access the following action icons:
 
+<span id="toggle-between-marking-the-profile-as-a-favorite-and-unmarking-it-as-a-favorite"></span>
+
 |  |  |
 | --- | --- |
 |  | Toggle between marking the profile as a favorite and unmarking it as a favorite. |
@@ -140,6 +150,8 @@ Hover your mouse pointer over an image in the Profiles panel to access the follo
 
 Hover your mouse pointer over the thumbnail image of a session in the Active panel to access the following action icon:
 
+<span id="transfer-the-active-session-to-your-local-computer"></span>
+
 |  |  |
 | --- | --- |
 |  | Transfer the active session to your local computer. |
@@ -152,6 +164,8 @@ Hover your mouse pointer over the thumbnail image of a session in the Active pan
 
 Hover your mouse pointer over the thumbnail image of a session in the Suspended panel to access the following action icons:
 
+<span id="resume-the-suspended-session"></span>
+
 |  |  |
 | --- | --- |
 |  | Resume the suspended session. |
@@ -162,6 +176,8 @@ Hover your mouse pointer over the thumbnail image of a session in the Suspended
 
 Hover your mouse pointer over the thumbnail image of a session in the Shared panel to access the following action icons:
 
+<span id="join-the-shared-session"></span>
+
 |  |  |
 | --- | --- |
 |  | Join the shared session. |
@@ -171,7 +187,7 @@ Hover your mouse pointer over the thumbnail image of a session in the Shared pan
 
 There are three types of profiles configured by the system administrators to help the users so they can easily connect to their machines as shown in the picture below
 
-![](https://analog-ee.atlassian.net/wiki/download/attachments/109849119/etx_profile.png.png)
+![](../../../../assets/109849119/etx_profile.png.png)
 
 The  **"Guest" profile**  is the ETX broker site's  **guest machine.**  When launching this session, you will be automatically entering the sites guest machine in a window mode.
 
@@ -198,11 +214,11 @@ To share your session:
 
 1. In Exceed TurboX Dashboard, launch the session you want to share. The Active panel appears displaying the session thumbnail.
 2. Place the mouse pointer over the active session's thumbnail to display the action icons.
-3. Click the share icon. ![](https://analog-ee.atlassian.net/wiki/download/attachments/109849119/resize/etx_share-31x28.png) the following dialog box will display
+3. Click the share icon. ![](../../../../assets/109849119/resize) the following dialog box will display
 4. To add a user, begin typing their name in the "Search" box. A list of users will display, select a user from this list.  
    **Note,** that only users previously registered with the ETX broker will display.  **For example, if you want to share a session with a machine registered to the Limerick ETX Server/Broker, then all users will need to have logged into the Limerick ETX Server/Broker before their name will appear in the share list.**
 5. If you have previously saved shared session lists, you can load one or more of them. If you load multiple lists, the users from each list are listed together.
-6. If you want to reuse the share list in the future, click the  **Save**  icon. ![](https://analog-ee.atlassian.net/wiki/download/attachments/109849119/etx_save.png)
+6. If you want to reuse the share list in the future, click the  **Save**  icon. ![](../../../../assets/109849119/etx_save.png)
 7. Click  **Start.**
 
 #### Joining sessions upon invitation
@@ -214,8 +230,8 @@ To join a shared session:
 1. In the  **Shared**  panel in Exceed TurboX Dashboard, place your mouse pointer over the thumbnail of the shared session you want to join. The sharing action icons are displayed.
 2. Do one of the following:
 
-   - To join after opening Share Manager, which lets you view information about the session and who has been invited to join, click the Details icon to open Share Manager, and then click Join in the bottom, right-hand corner. ![](https://analog-ee.atlassian.net/wiki/download/attachments/109849119/resize/etx_info-29x29.png)
-   - To join without using Share Manager, click the  **Join**  icon. ![](https://analog-ee.atlassian.net/wiki/download/attachments/109849119/resize/etx_resume-30x31.png)
+   - To join after opening Share Manager, which lets you view information about the session and who has been invited to join, click the Details icon to open Share Manager, and then click Join in the bottom, right-hand corner. ![](../../../../assets/109849119/resize)
+   - To join without using Share Manager, click the  **Join**  icon. ![](../../../../assets/109849119/resize)
 3. If you are prompted to permit the Java applet to run, click **Run.**
 
    The session opens in a new window on your desktop.
@@ -237,7 +253,7 @@ To leave a session, do one of the following:
 
 - Close the session window.
 - In Share Manager, click  **Leave**  in the bottom, right hand corner.
-- In exceed TurboX Dashboard, place your mouse pointer over the session's thumbnail in the Shared panel and click the  **Leave**  icon. ![](https://analog-ee.atlassian.net/wiki/download/attachments/109849119/resize/etx_leave-27x26.png)
+- In exceed TurboX Dashboard, place your mouse pointer over the session's thumbnail in the Shared panel and click the  **Leave**  icon. ![](../../../../assets/109849119/resize)
 
 ## Troubleshooting
 
@@ -299,7 +315,7 @@ You will then be prompted to download the trace file.  Please download the trac
 
 ### Additional FAQs
 
-Found here: <https://cad.analog.com/etx-faqs>
+Found here: [https://cad.analog.com/etx-faqs](../../../engineering-infras/etx-faqs/index.md)
 
 ### How do I change the Desktop Window Manager
 
@@ -353,19 +369,19 @@ In some locations the primary keyboard mapping is set to the regional language a
 Hover your mouse over the session on your Windows taskbar.
 
 Then right click on the thumbnail that appears and select 'Input' and then select 'Switch to Alternate Keyboard' or 'Switch to Primary Keyboard' depending on which one you are currently using.  
-![](https://analog-ee.atlassian.net/wiki/download/attachments/109849119/resize/alternatekeyboardmapping-380x291.png)
+![](../../../../assets/109849119/resize)
 
 Attachments:
 
-![](https://confluence.analog.com/modules/file/icons/image-x-generic.png) [etx-buzzer1.png](https://analog-ee.atlassian.net/wiki/download/attachments/109849119/etx-buzzer1.png)
+![](https://confluence.analog.com/modules/file/icons/image-x-generic.png) [etx-buzzer1.png](../../../../assets/109849119/etx-buzzer1.png)
 
-![](https://confluence.analog.com/modules/file/icons/image-x-generic.png) [etx-buzzer2.png](https://analog-ee.atlassian.net/wiki/download/attachments/109849119/etx-buzzer2.png)
+![](https://confluence.analog.com/modules/file/icons/image-x-generic.png) [etx-buzzer2.png](../../../../assets/109849119/etx-buzzer2.png)
 
-![](https://confluence.analog.com/modules/file/icons/image-x-generic.png) [etx-speed1.png](https://analog-ee.atlassian.net/wiki/download/attachments/109849119/etx-speed1.png)
+![](https://confluence.analog.com/modules/file/icons/image-x-generic.png) [etx-speed1.png](../../../../assets/109849119/etx-speed1.png)
 
-![](https://confluence.analog.com/modules/file/icons/image-x-generic.png) [etx-speed2.png](https://analog-ee.atlassian.net/wiki/download/attachments/109849119/etx-speed2.png)
+![](https://confluence.analog.com/modules/file/icons/image-x-generic.png) [etx-speed2.png](../../../../assets/109849119/etx-speed2.png)
 
-![](https://confluence.analog.com/modules/file/icons/image-x-generic.png) [etx-window-fullscreen.png](https://analog-ee.atlassian.net/wiki/download/attachments/109849119/etx-window-fullscreen_0.png)
+![](https://confluence.analog.com/modules/file/icons/image-x-generic.png) [etx-window-fullscreen.png](../../../../assets/109849119/etx-window-fullscreen_0.png)
 
 ### On this page
 

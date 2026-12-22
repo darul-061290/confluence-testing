@@ -2,6 +2,8 @@
 
 **Original:** <https://analogdevicesprod.service-now.com/kb_view.do?sysparm_article=KB0011650>
 
+<span id="source-system"></span><span id="servicenow"></span>
+
 |  |  |
 | --- | --- |
 | Source system | ServiceNow |
@@ -27,6 +29,8 @@
 Please connect to DRAC console of new blades in cfl110\* series using IPs mentioned below with "OME Modular (Lead)" and default DRAC creds.
 
 ![35dac3f6-drac-dell.png](../../../../assets/337281303/35dac3f6-drac-dell.png)
+
+<span id="adblmx7k02-backup"></span><span id="gwqswm3"></span><span id="10-121-192-30"></span>
 
 |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |

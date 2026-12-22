@@ -1,6 +1,8 @@
 # License Contention
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109842721/License+Contention>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109842721/License+Contention](license-contention.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -61,6 +63,8 @@ EDA licenses are limited. During times of heavy demand, we see congestion, so we
   - Cadence expects Innovus to handle X instances in 24 hours.
 
 For more information, see <https://support.cadence.com/apex/ArticleAttachmentPortal?id=a1Od0000000nWFhEAM&pageName=ArticleContent>.
+
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1575672"></span>
 
 |  |  |
 | --- | --- |

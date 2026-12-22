@@ -1,6 +1,8 @@
 # Change Citizenship Status in Workday
 
-**Original:** <https://analog.atlassian.net/wiki/spaces/ENGIS/pages/337019294/Change+Citizenship+Status+in+Workday>
+**Original:** [https://analog.atlassian.net/wiki/spaces/ENGIS/pages/337019294/Change+Citizenship+Status+in+Workday](change-citizenship.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -17,7 +19,7 @@
 
 *This page is a read-only copy. Edits belong on the original.*
 
-## ***Please note:** If a change is submitted, your profile is updated and then reverts,  please contact HR support.* *[attachment not copied: image-2023-10-26\_13-19-40.png]* [open the file](https://analog.atlassian.net/wiki/download/attachments/337019294/image-2023-10-26_13-19-40.png) *← click here*
+## ***Please note:** If a change is submitted, your profile is updated and then reverts,  please contact HR support.* *[attachment not copied: image-2023-10-26\_13-19-40.png]* [open the file](../../../../../../assets/337019294/image-2023-10-26_13-19-40.png) *← click here*
 
 ## Go to [WorkDay](https://www.myworkday.com/analogdevices/login.htmld)
 
@@ -25,8 +27,8 @@
 
 Example: Edit Personal Information and add “Permanent Resident (United States of America)”
 
-*[attachment not copied: image-2023-10-25\_11-30-52-1.png]* [open the file](https://analog.atlassian.net/wiki/download/attachments/337019294/image-2023-10-25_11-30-52-1.png)
+*[attachment not copied: image-2023-10-25\_11-30-52-1.png]* [open the file](../../../../../../assets/337019294/image-2023-10-25_11-30-52-1.png)
 
 Employees can add Permanent Resident (United States of America) to their Personal Information in Workday:
 
-*[attachment not copied: image-2023-10-25\_11-31-0-1.png]* [open the file](https://analog.atlassian.net/wiki/download/attachments/337019294/image-2023-10-25_11-31-0-1.png)
+*[attachment not copied: image-2023-10-25\_11-31-0-1.png]* [open the file](../../../../../../assets/337019294/image-2023-10-25_11-31-0-1.png)

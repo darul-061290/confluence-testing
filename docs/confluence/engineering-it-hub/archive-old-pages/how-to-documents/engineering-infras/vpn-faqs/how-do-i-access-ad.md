@@ -1,6 +1,8 @@
 # How do I access ADI from an ADI laptop? Should I use Aventail, VPN, or both?
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109849897/How+do+I+access+ADI+from+an+ADI+laptop+Should+I+use+Aventail+VPN+or+both>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109849897/How+do+I+access+ADI+from+an+ADI+laptop+Should+I+use+Aventail+VPN+or+both](how-do-i-access-ad.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -21,6 +23,7 @@
 Either option will work but the fastest option is VPN with a DSL connection. For further information on VPN check out the [Analog Devices Fiberlink/VPN User Guide](http://signals.corpnt.analog.com/C7/UserGuidesAndHelp/Document%20Library/Fiberlink_VPN_Userguide2.pdf).  
   
   
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1352528"></span>
 
 |  |  |
 | --- | --- |

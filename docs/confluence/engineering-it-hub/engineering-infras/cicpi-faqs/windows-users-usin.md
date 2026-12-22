@@ -1,6 +1,8 @@
 # Windows users using SOS is getting a read access error when accessing a project.
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109848809/Windows+users+using+SOS+is+getting+a+read+access+error+when+accessing+a+project.>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109848809/Windows+users+using+SOS+is+getting+a+read+access+error+when+accessing+a+project.](windows-users-usin.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -29,6 +31,8 @@ It is possible that the user's Windows NT username and Unix user id are not the 
 # Solution
 
  To resolve this, go to the CICPI Member Management page, select the *Add NT ID*checkbox for the user, and click *Submit*.
+
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1216276"></span>
 
 |  |  |
 | --- | --- |

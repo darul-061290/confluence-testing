@@ -1,6 +1,8 @@
 # Monitoring and ensuring stability of snmptrapd service in Nagios
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109849455/Monitoring+and+ensuring+stability+of+snmptrapd+service+in+Nagios>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109849455/Monitoring+and+ensuring+stability+of+snmptrapd+service+in+Nagios](monitoring-and-ens.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -25,6 +27,8 @@ The snmptrapd service is sometimes temperamental add it to Nagios to check it is
 # Solution
 
 To resolve this issue, check that none of the handler scripts are running (and no existing snmptrapd process) then restart the service.
+
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1217135"></span>
 
 |  |  |
 | --- | --- |

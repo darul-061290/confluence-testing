@@ -1,6 +1,8 @@
 # How to add Desktops/workspaces on VDI taskbar?
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109847808/How+to+add+Desktops+workspaces+on+VDI+taskbar>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109847808/How+to+add+Desktops+workspaces+on+VDI+taskbar](how-to-add-desktop.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -20,7 +22,7 @@
 
 This template will help us in fix the issue, which were desktops/workspaces missing on the VDI taskbar? and also, to extend the number of desktops on the VDI's Taskbar.
 
-*[attachment not copied: image-2024-7-24\_15-55-13.png]* [open the file](https://confluence.analog.com/download/attachments/109847808/image-2024-7-24_15-55-13.png)
+*[attachment not copied: image-2024-7-24\_15-55-13.png]* [open the file](../../assets/109847808/image-2024-7-24_15-55-13.png)
 
 # Issue
 
@@ -38,10 +40,10 @@ The solution was to add new or extend the desktops/workspaces on the VDI taskbar
 
 - To add desktops/workspaces to the VDI taskbar, click on "Kickstart Off."
 
-  *[attachment not copied: image-2024-7-24\_16-10-15-1.png]* [open the file](https://confluence.analog.com/download/attachments/109847808/image-2024-7-24_16-10-15-1.png)
+  *[attachment not copied: image-2024-7-24\_16-10-15-1.png]* [open the file](../../assets/109847808/image-2024-7-24_16-10-15-1.png)
 - Search for "desktops" and select "Virtual Desktops."
 
-  *[attachment not copied: image-2024-7-24\_16-16-49-1.png]* [open the file](https://confluence.analog.com/download/attachments/109847808/image-2024-7-24_16-16-49-1.png)
+  *[attachment not copied: image-2024-7-24\_16-16-49-1.png]* [open the file](../../assets/109847808/image-2024-7-24_16-16-49-1.png)
 
 - Enter the number of desktops needed:
 
@@ -49,11 +51,13 @@ The solution was to add new or extend the desktops/workspaces on the VDI taskbar
   - Number of Rows: Specify how many rows to arrange (e.g., if the value is 2, desktops will be arranged in a 3x3 format).
   - Desktop Names: Rename the desktops as desired.
 
-    *[attachment not copied: image-2024-7-24\_16-10-51-1.png]* [open the file](https://confluence.analog.com/download/attachments/109847808/image-2024-7-24_16-10-51-1.png)
+    *[attachment not copied: image-2024-7-24\_16-10-51-1.png]* [open the file](../../assets/109847808/image-2024-7-24_16-10-51-1.png)
 
 - Apply the settings and click "OK." Finally, it will display as follows:
 
-  *[attachment not copied: image-2024-7-24\_16-19-1.png]* [open the file](https://confluence.analog.com/download/attachments/109847808/image-2024-7-24_16-19-1.png)
+  *[attachment not copied: image-2024-7-24\_16-19-1.png]* [open the file](../../assets/109847808/image-2024-7-24_16-19-1.png)
+
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1178293"></span>
 
 |  |  |
 | --- | --- |

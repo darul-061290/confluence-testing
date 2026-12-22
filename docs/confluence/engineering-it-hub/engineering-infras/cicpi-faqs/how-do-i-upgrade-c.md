@@ -1,6 +1,8 @@
 # How do I upgrade cicpid when there is a new version available?
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109848970/How+do+I+upgrade+cicpid+when+there+is+a+new+version+available>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109848970/How+do+I+upgrade+cicpid+when+there+is+a+new+version+available](how-do-i-upgrade-c.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -27,6 +29,7 @@ To upgrade cicpid when there is a new version:
 5. If it says *Running: 0*, you can continue. If there are jobs running, wait until there are no jobs running to continue.
 6. Go back to the *Edit CICPID*page. Click the *hup*link to HUP the daemon. It will also restart the daemon and use the updated one.
 7. In a couple of minutes, you can refresh the page. You should then be able to see that the daemon has been updated on the *Edit CICPID*page.
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1216808"></span>
 
 |  |  |
 | --- | --- |

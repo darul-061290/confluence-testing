@@ -1,6 +1,8 @@
 # PuTTY
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109857162/PuTTY>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109857162/PuTTY](putty.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -56,7 +58,7 @@ PuTTY is an SSH and telnet client, developed originally by Simon Tatham for the 
 4. If your password has expired, you will be prompted to reset it. Otherwise, enter the command **passwd.**
 5. It will request for you to enter your current password. Press enters afterwards.
 6. It will then ask you for a new password.   
-   Here is the Linux password policy: [https://cad.analog.com/linux-ldap-password-policy](https://confluence.analog.com/linux+ldap+password+policy)
+   Here is the Linux password policy: [https://cad.analog.com/linux-ldap-password-policy](../../linux-ldap-passwor.md)
 7. Enter it twice to confirm the password.
 8. Now try and access the share again.
 9. If it doesn’t work, and if you have it mapped, disconnect and remap it again.
@@ -67,6 +69,7 @@ PuTTY is an SSH and telnet client, developed originally by Simon Tatham for the 
 2. If you are using an ADI PC, you can use telnet or SSH but if you use SSH you will need to change the port to 4201.
 3. As Putty is only an SSH/Telnet client, you will not be able to xdisplay graphical applications back through the Putty session to your Windows desktop.
   
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1576299"></span>
 
 |  |  |
 | --- | --- |

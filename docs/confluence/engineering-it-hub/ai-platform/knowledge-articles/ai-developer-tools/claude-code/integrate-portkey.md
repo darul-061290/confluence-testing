@@ -1,6 +1,8 @@
 # Integrate Portkey with Claude Code using settings.json file method in VS Code.
 
-**Original:** <https://analog.atlassian.net/wiki/spaces/CLOUDINFRA/pages/163152275/Integrate+Portkey+with+Claude+Code+using+settings.json+file+method+in+VS+Code.>
+**Original:** [https://analog.atlassian.net/wiki/spaces/CLOUDINFRA/pages/163152275/Integrate+Portkey+with+Claude+Code+using+settings.json+file+method+in+VS+Code.](integrate-portkey.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -177,6 +179,8 @@ Open a new terminal (or restart VS Code) and test:
 claude
 
 You should see Claude Code start without any errors. Try a simple query:
+
+<span id="hello-can-you-confirm-youre-working-through-portkey"></span>
 
 | > Hello, can you confirm you're working through Portkey? |
 | --- |

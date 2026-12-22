@@ -1,6 +1,8 @@
 # We upgraded the amount of RAM on one of our SOS/admin servers. How do I configure CICPI to take advantage of the additional RAM?
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109847945/We+upgraded+the+amount+of+RAM+on+one+of+our+SOS+admin+servers.+How+do+I+configure+CICPI+to+take+advantage+of+the+additional+RAM>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109847945/We+upgraded+the+amount+of+RAM+on+one+of+our+SOS+admin+servers.+How+do+I+configure+CICPI+to+take+advantage+of+the+additional+RAM](we-upgraded-the-am.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -25,6 +27,7 @@ To configure CICPI to take advantage of the additional RAM:
 3. Scroll down to the server for with the upgraded RAM. Click the *Edit Config*link in the Config column.
 4. Change the number for *How many slots (job threads) the daemon should run [slots]*to match the new number of GBs of RAM the server has.
 5. Click the *Update*button.
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1216897"></span>
 
 |  |  |
 | --- | --- |

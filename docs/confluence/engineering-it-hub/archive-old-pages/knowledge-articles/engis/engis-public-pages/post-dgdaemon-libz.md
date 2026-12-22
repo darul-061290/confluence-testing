@@ -1,6 +1,8 @@
 # Post dgdaemon libz segfault issues: DG audit and tidy up
 
-**Original:** <https://analog.atlassian.net/wiki/spaces/ENGIS/pages/337019157/Post+dgdaemon+libz+segfault+issues+DG+audit+and+tidy+up>
+**Original:** [https://analog.atlassian.net/wiki/spaces/ENGIS/pages/337019157/Post+dgdaemon+libz+segfault+issues+DG+audit+and+tidy+up](post-dgdaemon-libz.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -59,6 +61,8 @@ On the site admin box as root:
 3. Investigate and resolve issues where DG has not updated the /dgagent/prcsflags.dat file
 
 ### Hosts with issues:
+
+<span id="fqdn-hostname"></span><span id="issue"></span><span id="resolution"></span><span id="comments"></span>
 
 |  | FQDN Hostname | Issue | Resolution | Comments |
 | --- | --- | --- | --- | --- |

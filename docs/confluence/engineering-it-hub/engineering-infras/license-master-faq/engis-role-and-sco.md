@@ -1,6 +1,8 @@
 # ENGIS Role and Scope in License Ticket Handling
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109856776/ENGIS+Role+and+Scope+in+License+Ticket+Handling>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109856776/ENGIS+Role+and+Scope+in+License+Ticket+Handling](engis-role-and-sco.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -49,6 +51,7 @@ Check license usage on "[License Master Deck](https://license-master-wilm.adsdes
 - ashsvcrh7licsrv5.engsvc
 - ashsvcrh7licsrv6.engsvc
 - ashsvcrh7licsrv7.engsvc
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-system-administrator-1477689"></span>
 
 |  |  |
 | --- | --- |

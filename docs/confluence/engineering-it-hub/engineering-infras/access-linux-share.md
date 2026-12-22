@@ -29,6 +29,8 @@
 
 ## 2. Connect to a Share
 
+<span id="platform"></span><span id="procedure"></span>
+
 | Platform | Procedure |
 | --- | --- |
 | **Windows** | 1. In File Explorer, press `Ctrl+L` to focus the address bar. win-step1-ctrl-l.png 2. Enter the CIFS hostname, for example `\\cifs.engus1.analog.com` (Ashburn). win-step2-hostname.png 3. *Optional:* from **This PC**, select **Map network drive** so the share appears as a drive in the sidebar. win-step3-map-drive.png |
@@ -37,6 +39,8 @@
 ## 3. CIFS Servers by Site
 
 CIFS servers available at SDC Engineering sites:
+
+<span id="site"></span><span id="cifs-hostname"></span>
 
 | Site | CIFS Hostname |
 | --- | --- |

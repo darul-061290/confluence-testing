@@ -1,6 +1,8 @@
 # Is there a printable quick find guide for using the CICPI website?
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109849388/Is+there+a+printable+quick+find+guide+for+using+the+CICPI+website>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109849388/Is+there+a+printable+quick+find+guide+for+using+the+CICPI+website](is-there-a-printab.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -18,7 +20,9 @@
 
 *This page is a read-only copy. Edits belong on the original.*
 
-Yes a *Quick Find Guide (Cheat Sheet)*to using the CICPI website and a *CICPI How To Guide (FAQs)*which can be printed out for convenience is available [Quick Find Guide](https://analog.atlassian.net/wiki/download/attachments/222134496/cicpi-cheat-sheet_0.pdf?version=1&modificationDate=1718700572311&api=v2).
+Yes a *Quick Find Guide (Cheat Sheet)*to using the CICPI website and a *CICPI How To Guide (FAQs)*which can be printed out for convenience is available [Quick Find Guide](../../../assets/222134496/cicpi-cheat-sheet_0.pdf).
+
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1217101"></span>
 
 |  |  |
 | --- | --- |

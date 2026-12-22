@@ -1,6 +1,8 @@
 # How can I see changes in my work area since my last update before updating again?
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109848094/How+can+I+see+changes+in+my+work+area+since+my+last+update+before+updating+again>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109848094/How+can+I+see+changes+in+my+work+area+since+my+last+update+before+updating+again](how-can-i-see-chan.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -29,6 +31,8 @@ In the SOS GUI:
 A pop-up appears showing you the cells that have changed since your last update.To actually update to those changed items, go back to Cadence windows:
 
 In Library Manager->Design Manager -> Update -> Changed CellViews & Files.
+
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1215952"></span>
 
 |  |  |
 | --- | --- |

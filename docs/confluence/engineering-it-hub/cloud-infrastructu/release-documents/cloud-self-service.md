@@ -1,6 +1,8 @@
 # Cloud Self Service Portal - Release Doc- Version 1
 
-**Original:** <https://analog.atlassian.net/wiki/spaces/CLOUDINFRA/pages/163152679/Cloud+Self+Service+Portal+-+Release+Doc-+Version+1>
+**Original:** [https://analog.atlassian.net/wiki/spaces/CLOUDINFRA/pages/163152679/Cloud+Self+Service+Portal+-+Release+Doc-+Version+1](cloud-self-service.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |

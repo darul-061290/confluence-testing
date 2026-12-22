@@ -1,6 +1,8 @@
 # What are the benefits of moving to VDI?
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109848801/What+are+the+benefits+of+moving+to+VDI>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109848801/What+are+the+benefits+of+moving+to+VDI](what-are-the-benef.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -21,6 +23,7 @@
 1. Instead of your workstation being plugged into the wall in your cube, your VDI is hosted on hardware that we've put in the server room. This means that your VDI will no longer have one point of failure in the way the physical workstations do, like accidentally being unplugged or having the network cable not connected.
 2. You can access your VDI from anywhere.
 3. In the event where your system crashes or gets stuck on bootup/shutdown, you would have the ability to reboot your VDI remotely from the webapp w/o having to get us to manually press the power button since that's all virtual, and (3) you can tweak your core/RAM needs on your VDI on the fly from the webapp and have them pretty much immediately come into effect (w/ the cores you would need to execute reboot from the site but you get what I mean).
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1214066"></span>
 
 |  |  |
 | --- | --- |

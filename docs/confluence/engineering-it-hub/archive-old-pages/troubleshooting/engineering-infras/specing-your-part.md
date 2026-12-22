@@ -1,6 +1,8 @@
 # Specing your part beyond process temperature range
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109840496/Specing+your+part+beyond+process+temperature+range>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109840496/Specing+your+part+beyond+process+temperature+range](specing-your-part.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -33,6 +35,7 @@ To resolve this issue, do the following:
    2. The second option is for ADI to do the device model validation at -55C. The characterisation team (e.g. Carolyn Yao) would be the one doing the work. The first thing they would need to see is also a list of devices used on the product. Then they can provide an estimate of testchip layout time and resources (they would need a layout engineer to help with layout), cost of running testchip (your P/L would need to pay for it), and characterization time (it would vary significantly depending on your device list). You would be looking at one to two years of engineering time.
    3. Once the device models have been provided, then you would need to get characterisation of all IP (e.g. standard cells, memories, NVM, etc.). Engineering Enablement Cell library team can help with standard cell characterisations but we currently dont have ability to characterise memories. Very often our memory vendors on older processes (e.g. ARM) are not interested in providing additional corners or any enhancements to their IPs.
 3. An alternative method to extending the process to the new temperature range is to do a product specific qualification at the extended range. This allows you to design at the current process temperature range (so no device model extension and no IP characterisation) but incurs some risk that the part may not meet the desired specs at the extended temperature. There is a spec describing this here: <http://www.tipd.analog.com/cgi-bin/ADLIB/display.x?adlib&ADI1004>. These are classified as enhanced products and usually target Mil/Aero industries. There are restrictions on fabrication in China, packing, assembly/fabrication sites, etc.
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1398778"></span>
 
 |  |  |
 | --- | --- |

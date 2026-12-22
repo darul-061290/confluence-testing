@@ -1,6 +1,8 @@
 # How to get more than 64GB of RAM?
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109848786/How+to+get+more+than+64GB+of+RAM>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109848786/How+to+get+more+than+64GB+of+RAM](how-to-get-more-th.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -20,7 +22,7 @@
 
 Submit a Generic IT Service Request selecting **Engineering IT Support** and fill out all required details.
 
-![image-20261214-014950.png](../../../assets/337281454/image-20261214-014950.png)
+![image-20261214-014950.png](../../../assets/337281454/image-20261214-014950.png)<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1214074"></span>
 
 |  |  |
 | --- | --- |

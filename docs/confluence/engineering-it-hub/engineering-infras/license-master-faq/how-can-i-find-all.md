@@ -1,6 +1,8 @@
 # How can I find all the licenses configured in RS system?
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109843855/How+can+I+find+all+the+licenses+configured+in+RS+system>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109843855/How+can+I+find+all+the+licenses+configured+in+RS+system](how-can-i-find-all.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -54,6 +56,8 @@ Example:
 
     - **allotment:** Number of licenses allocated to the scheduler.
     - **in-use:** Number of licenses currently being used.
+
+<span id="a-udience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1334011"></span>
 
 |  |  |
 | --- | --- |

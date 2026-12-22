@@ -2,6 +2,8 @@
 
 **Original:** <https://analogdevicesprod.service-now.com/kb_view.do?sysparm_article=KB0011524>
 
+<span id="source-system"></span><span id="servicenow"></span>
+
 |  |  |
 | --- | --- |
 | Source system | ServiceNow |
@@ -23,6 +25,8 @@
 *This page is a read-only copy. Edits belong on the original.*
 
 **Digital Guardian in Linux** 
+
+<span id="escalation"></span><span id="categorization"></span>
 
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -320,6 +324,8 @@ Assign Linux DG incidents when:
 **References**
 
 - [KB0011415 Engineering Linux Digital Guardian - Thesaurus](https://analogdevicesprod.service-now.com/kb_view.do?sysparm_article=KB0011415)
+
+<span id="related-kbs"></span>
 
 |  |
 | --- |

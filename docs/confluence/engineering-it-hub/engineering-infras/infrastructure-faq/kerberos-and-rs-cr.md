@@ -1,6 +1,8 @@
 # Kerberos and RS Cron Failures
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109840453/Kerberos+and+RS+Cron+Failures>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109840453/Kerberos+and+RS+Cron+Failures](kerberos-and-rs-cr.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -96,11 +98,13 @@ klist
 ### Reference
 
 !!! info
-    [Kerberos User Guide](https://analog-ee.atlassian.net/wiki/display/EEENGIS/Kerberos+User+Guide)
+    Kerberos User Guide
 
     **Related issue:** EEHELP-23550
 
 # 
+
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1044722"></span>
 
 |  |  |
 | --- | --- |

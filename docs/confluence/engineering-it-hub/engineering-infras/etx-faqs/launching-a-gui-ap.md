@@ -1,6 +1,8 @@
 # Launching a GUI Application fails with X11 connection rejected because of wrong authentication
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109840465/Launching+a+GUI+Application+fails+with+X11+connection+rejected+because+of+wrong+authentication>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109840465/Launching+a+GUI+Application+fails+with+X11+connection+rejected+because+of+wrong+authentication](launching-a-gui-ap.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -45,6 +47,7 @@ To resolve this issue, do the following:
    `du -h --max-depth=1 $HOME --exclude=.snapshot | sort -n`
 3. Check the permission for the .Xauthority file ,we should set to 600(ie.rw for the onwer) if its not.  
    `chmod 0600 ~/.Xauthority`
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1407882"></span>
 
 |  |  |
 | --- | --- |

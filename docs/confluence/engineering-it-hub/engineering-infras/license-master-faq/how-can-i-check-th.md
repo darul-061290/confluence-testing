@@ -1,6 +1,8 @@
 # How can I check the availability of licenses in ADI?
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109839055/How+can+I+check+the+availability+of+licenses+in+ADI>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109839055/How+can+I+check+the+availability+of+licenses+in+ADI](how-can-i-check-th.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -30,6 +32,8 @@ Check license availability and historical license usage.
     - Select the license feature you want to check.
     - Review the available license information.
     - Where supported, review historical license usage or availability for a specific user.
+
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1082953"></span>
 
 |  |  |
 | --- | --- |

@@ -1,6 +1,8 @@
 # How can I investigate Member Management issues?
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109848821/How+can+I+investigate+Member+Management+issues>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109848821/How+can+I+investigate+Member+Management+issues](how-can-i-investig.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -29,7 +31,7 @@ If a user has been added to the Member Management list by a Project Admin, but n
 1. Check for custom sosd.cfg file:
    1. Ensure the project is not using a custom sosd.cfg file. If it is, the Use a Custom SOS Configuration option will be selected.  
 
-      *[attachment not copied: acl-sosd.cfg\_.png]* [open the file](https://confluence.analog.com/download/attachments/109848821/acl-sosd.cfg_.png)
+      *[attachment not copied: acl-sosd.cfg\_.png]* [open the file](../../../assets/109848821/acl-sosd.cfg_.png)
 
         
       This option is located at the bottom of the Member Management List page.
@@ -55,6 +57,8 @@ If a user has been added to the Member Management list by a Project Admin, but n
       4. If the user shows up on the project Member Management list but is not in the sosd.cfg file, the project admin or a user with Super User permissions should try submitting the changes again.
 
 By following these steps, you can troubleshoot issues related to user updates on the CICPI project's Member Management page and ensure that changes are properly reflected in the sosd.cfg file.
+
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1216332"></span>
 
 |  |  |
 | --- | --- |

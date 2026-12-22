@@ -1,6 +1,8 @@
 # Where to find log messages?
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109847935/Where+to+find+log+messages>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109847935/Where+to+find+log+messages](where-to-find-log.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -25,6 +27,8 @@ On a default RHEL5 system the snmptrapd process also logs to /var/log/messages. 
 `doNotLogTraps yes`
 
 to the file /etc/snmp/snmptrapd.conf.
+
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1216276"></span>
 
 |  |  |
 | --- | --- |

@@ -1,6 +1,8 @@
 # How do I use the /nobackup area?
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109848976/How+do+I+use+the+nobackup+area>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109848976/How+do+I+use+the+nobackup+area](how-do-i-use-the-n.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -29,6 +31,8 @@ Put temporary regenerate data here.
 The following automated links are set up:  
 /proj/<proj-name>/sos\_user/analog/nobackup --> /nobackup/user/proj-name/analog  
 /proj/<proj-name>/sos\_user/digital/nobackup --> /nobackup/user/proj-name/digital
+
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1216812"></span>
 
 |  |  |
 | --- | --- |

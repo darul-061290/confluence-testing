@@ -1,6 +1,8 @@
 # Why do I see LALLOT for IES or VCS stuck at 0?
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109843948/Why+do+I+see+LALLOT+for+IES+or+VCS+stuck+at+0>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109843948/Why+do+I+see+LALLOT+for+IES+or+VCS+stuck+at+0](why-do-i-see-lallo.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -21,6 +23,8 @@
 If you do not have any jobs in PEND then it's expected to have LALLOT set to 0.
 
 LM will not allocate licenses for a cluster unless there are jobs which can make use of those licenses.
+
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1334003"></span>
 
 |  |  |
 | --- | --- |

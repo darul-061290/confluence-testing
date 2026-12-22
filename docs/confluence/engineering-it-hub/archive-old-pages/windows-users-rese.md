@@ -1,6 +1,8 @@
 # Windows Users Resetting Their Linux Password
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109838953/Windows+Users+Resetting+Their+Linux+Password>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109838953/Windows+Users+Resetting+Their+Linux+Password](windows-users-rese.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -22,9 +24,9 @@
 
 Many PC based Engineering R&D Design and Development tools need to connect to the Linux R&D environment via a Linux service called Samba. In order to access Samba so that you can use PCB/Allegro tools, run Cadence or other Design Tools on your PC, you need to have and maintain a valid Linux R&D account .
 
-This means that you will need to log into Linux periodically to change your Linux password. Your password will expire every 6 months as per [ADI's Linux R&D password Policy](https://cad.analog.com/linux-ldap-password-policy).
+This means that you will need to log into Linux periodically to change your Linux password. Your password will expire every 6 months as per [ADI's Linux R&D password Policy](linux-ldap-passwor.md).
 
-Please bear in mind that 2-Factor Authentication is also required to log into the Linux R&D Environment. [DUO/2FA Quick Links Page](https://cad.analog.com/duo-2fa)
+Please bear in mind that 2-Factor Authentication is also required to log into the Linux R&D Environment. [DUO/2FA Quick Links Page](troubleshooting/duo-2fa/index.md)
 
 If you believe you have a Linux account but do not know the password you can [CLICK HERE](https://getcad.eng.analog.com/passreset)and use your Active Directory (Windows) credentials to verify your identity and reset your Linux password. This will generate a random password with a short expiration time. When you receive the temporary password via email you should change it to a password of your choice immediately by logging in to a Linux system and running the ***passwd*** command.
 
@@ -34,17 +36,19 @@ You must now login to a Linux system using the temporary password you have just 
 
 If you do not have a Linux box that you regularly use then we recommend the use of PuTTY to connect to one of your local site guest machines
 
-- For information on PuTTY and how to download it [CLICK HERE](https://cad.analog.com/putty)
+- For information on PuTTY and how to download it [CLICK HERE](how-to-documents/engineering-infras/putty.md)
 - - To see an example of the PuTTY configuration window [CLICK HERE](https://cad.analog.com/sites/default/files/putty.png)
   - On first connection you will see a *“Security Alert”* popup, click Yes to accept this as it is a trusted host.
 - For a list of site guest machines [CLICK HERE](https://cad.analog.com/guest-access)
 - When you have logged in to the terminal please use the *passwd*command to change your password
 
-**Note:** The [Linux Password Policy](https://cad.analog.com/linux-ldap-password-policy) is stricter than the Windows password policy and the two passwords should not be the same.
+**Note:** The [Linux Password Policy](linux-ldap-passwor.md) is stricter than the Windows password policy and the two passwords should not be the same.
 
 **Related issues**
 
 [EEHELP-2075](https://jira.analog.com/browse/EEHELP-2075)
+
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1082844"></span>
 
 |  |  |
 | --- | --- |

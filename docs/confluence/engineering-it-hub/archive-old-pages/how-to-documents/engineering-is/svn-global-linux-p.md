@@ -2,6 +2,8 @@
 
 **Original:** <https://analogdevicesprod.service-now.com/kb_view.do?sysparm_article=KB0011595>
 
+<span id="source-system"></span><span id="servicenow"></span>
+
 |  |  |
 | --- | --- |
 | Source system | ServiceNow |
@@ -23,6 +25,8 @@
 *This page is a read-only copy. Edits belong on the original.*
 
 # **Global - Linux Password Reset**
+
+<span id="escalation"></span><span id="categorization"></span>
 
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -218,9 +222,9 @@ Escalate to **L2 Support**.
 
 **Note:** Do **NOT** assign tickets to **Engineering and User Services Support****Reference:**
 
-[How to reset your Linux password as a Windows PC User(analog.com)](https://analog.atlassian.net/wiki/display/EEKMS/Windows+Users+Resetting+Their+Linux+Password)
+[How to reset your Linux password as a Windows PC User(analog.com)](../../windows-users-rese.md)
 
-[Linux LDAP Password Policy(analog.com)](https://analog.atlassian.net/wiki/display/EEKMS/Windows+Users+Resetting+Their+Linux+Password)
+[Linux LDAP Password Policy(analog.com)](../../windows-users-rese.md)
 
 [Global - MFA Reset Guide](https://analogdevicesprod.service-now.com/kb_view.do?sysparm_article=KB0010047)
 

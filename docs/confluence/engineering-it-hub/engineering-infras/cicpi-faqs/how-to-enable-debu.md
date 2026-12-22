@@ -1,6 +1,8 @@
 # How to enable debugging?
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109849013/How+to+enable+debugging>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109849013/How+to+enable+debugging](how-to-enable-debu.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -21,6 +23,8 @@
 The receiver script (netapp\_quota.sh) takes an argument '-d' which causes it to save the raw trap data to a file in /tmp.
 
 You can alter the snmptrapd.conf file so that the script is called with -d. You can view the trap data or to manually run any of the scripts you can cat the file and pipe the contents to either the receiver script or any of the handlers.
+
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1216850"></span>
 
 |  |  |
 | --- | --- |

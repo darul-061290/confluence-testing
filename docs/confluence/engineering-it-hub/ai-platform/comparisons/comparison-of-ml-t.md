@@ -1,6 +1,8 @@
 # comparison of ML Training options
 
-**Original:** <https://analog.atlassian.net/wiki/spaces/CLOUDINFRA/pages/163154813/comparison+of+ML+Training+options>
+**Original:** [https://analog.atlassian.net/wiki/spaces/CLOUDINFRA/pages/163154813/comparison+of+ML+Training+options](comparison-of-ml-t.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -49,6 +51,8 @@ However:
 
 ## 1. High-Level Comparison
 
+<span id="area"></span><span id="azure-machine-learning"></span><span id="aws-sagemaker"></span><span id="google-vertex-ai"></span>
+
 | Area | Azure Machine Learning | AWS SageMaker | Google Vertex AI |
 | --- | --- | --- | --- |
 | Best fit | Microsoft-centric enterprises, regulated workloads, hybrid ML, governance-heavy MLOps | AWS-native enterprises, large-scale production ML, mature MLOps, deep AWS ecosystem | GCP data/AI-first organizations, BigQuery-heavy analytics, Gemini/TPU-centric workloads |
@@ -90,6 +94,8 @@ Google has strong hybrid/multicloud Kubernetes capabilities through **Anthos/GKE
 But Vertex AI managed custom training is primarily a Google Cloud managed service. Anthos/GKE can help you run your own containerized ML workloads on-prem, but it is not equivalent to attaching on-prem GPUs as first-class Vertex AI managed training compute in the same way Azure ML supports Arc-enabled Kubernetes compute targets. [[cloud.google.com]](https://cloud.google.com/learn/training/kubernetes-anthos-hybridcloud), [[docs.cloud...google.com]](https://docs.cloud.google.com/vertex-ai/docs/quotas)
 
 ### Verdict for on-prem GPU
+
+<span id="rank"></span><span id="provider"></span><span id="assessment"></span>
 
 | Rank | Provider | Assessment |
 | --- | --- | --- |
@@ -134,6 +140,8 @@ User feedback on Google Developer forums shows real-world frustration with Verte
 **Interpretation:** Vertex AI can be excellent when capacity is available, especially for GCP-native teams, but actual GPU availability may require zone/region experimentation, quota planning, reservations, or use of TPUs where workloads fit.
 
 ### GPU Availability Summary
+
+<span id="provider"></span><span id="gpu-availability-assessment"></span>
 
 | Provider | GPU availability assessment |
 | --- | --- |
@@ -213,6 +221,8 @@ This suggests Vertex AI has stronger G2 review presence, while SageMaker has str
 
 ### Popularity Verdict
 
+<span id="popularity-lens"></span><span id="winner"></span><span id="evidence"></span>
+
 | Popularity lens | Winner | Evidence |
 | --- | --- | --- |
 | Overall cloud market | **AWS** | AWS 28%, Microsoft 21%, Google 14% in Q4 2025 cloud infrastructure share |
@@ -225,6 +235,8 @@ This suggests Vertex AI has stronger G2 review presence, while SageMaker has str
 ## 6. Enterprise Decision Matrix for Your Context
 
 Given your enterprise already has Microsoft tools and plugs into Azure AD / Entra ID, I would score the platforms like this:
+
+<span id="evaluation-criterion"></span><span id="azure-ml"></span><span id="aws-sagemaker"></span><span id="google-vertex-ai"></span>
 
 | Evaluation Criterion | Azure ML | AWS SageMaker | Google Vertex AI |
 | --- | --- | --- | --- |
@@ -256,6 +268,8 @@ Choose **Azure ML** as the enterprise-standard ML platform because:
 ### If you want a multi-cloud ML strategy
 
 Use this split:
+
+<span id="workload-type"></span><span id="recommended-platform"></span>
 
 | Workload type | Recommended platform |
 | --- | --- |
@@ -328,6 +342,8 @@ Provide comprehensive comparison on user experience in the ML training pipeline
 Yes — from a **classical ML training lifecycle** perspective, all three are end-to-end platforms, but they are not equal in **breadth, maturity, user experience, and governance flow**.
 
 ## Short Answer
+
+<span id="lifecycle-area"></span><span id="strongest-provider"></span><span id="why"></span>
 
 | Lifecycle Area | Strongest Provider | Why |
 | --- | --- | --- |
@@ -403,6 +419,8 @@ Vertex is particularly strong when datasets are in BigQuery or Cloud Storage and
 
 ### Verdict
 
+<span id="provider"></span><span id="dataset-versioning-ux"></span>
+
 | Provider | Dataset/versioning UX |
 | --- | --- |
 | **Azure ML** | Best explicit data asset versioning and enterprise reproducibility |
@@ -435,6 +453,8 @@ Vertex AI Workbench and Colab Enterprise integration provide a clean notebook ex
 Generally clean and data-scientist friendly, especially for BigQuery-heavy workflows.
 
 ### Verdict
+
+<span id="provider"></span><span id="notebook-eda-ux"></span>
 
 | Provider | Notebook/EDA UX |
 | --- | --- |
@@ -469,6 +489,8 @@ Good, but less “environment registry” oriented than Azure ML. More container
 
 ### Verdict
 
+<span id="provider"></span><span id="environment-management-ux"></span>
+
 | Provider | Environment management UX |
 | --- | --- |
 | **Azure ML** | Best managed environment abstraction for reproducibility |
@@ -501,6 +523,8 @@ Vertex AI Experiments is very strong. It tracks steps, inputs, outputs, paramete
 Very clean for experiment comparison and lineage, especially if workflows are built in Vertex Pipelines.
 
 ### Verdict
+
+<span id="provider"></span><span id="experiment-tracking-ux"></span>
 
 | Provider | Experiment tracking UX |
 | --- | --- |
@@ -535,6 +559,8 @@ Probably the cleanest for interactive model comparison.
 
 ### Verdict
 
+<span id="provider"></span><span id="evaluation-ux"></span>
+
 | Provider | Evaluation UX |
 | --- | --- |
 | **Vertex AI** | Best interactive comparison of experiments and model performance |
@@ -568,6 +594,8 @@ Clean and intuitive, especially for versioning and endpoint deployment.
 
 ### Verdict
 
+<span id="provider"></span><span id="model-registry-ux"></span>
+
 | Provider | Model registry UX |
 | --- | --- |
 | **SageMaker** | Most mature production registry with approvals, model cards, CI/CD hooks |
@@ -600,6 +628,8 @@ Vertex AI Model Registry version pages allow deploying and testing models, setti
 Simple and polished for standard online/batch prediction workflows.
 
 ### Verdict
+
+<span id="provider"></span><span id="deployment-ux"></span>
 
 | Provider | Deployment UX |
 | --- | --- |
@@ -638,6 +668,8 @@ Good directionally and flexible for BigQuery-centric monitoring, but less mature
 
 ### Verdict
 
+<span id="provider"></span><span id="monitoring-ux"></span>
+
 | Provider | Monitoring UX |
 | --- | --- |
 | **SageMaker** | Best out-of-the-box model/data/bias/feature attribution drift monitoring |
@@ -647,6 +679,8 @@ Good directionally and flexible for BigQuery-centric monitoring, but less mature
 ---
 
 # 3. Overall Feature Breadth by Lifecycle Stage
+
+<span id="lifecycle-stage"></span><span id="azure-ml"></span><span id="aws-sagemaker"></span><span id="google-vertex-ai"></span>
 
 | Lifecycle Stage | Azure ML | AWS SageMaker | Google Vertex AI |
 | --- | --- | --- | --- |

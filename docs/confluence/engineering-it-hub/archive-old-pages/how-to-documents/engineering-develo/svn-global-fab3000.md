@@ -2,6 +2,8 @@
 
 **Original:** <https://analogdevicesprod.service-now.com/kb_view.do?sysparm_article=KB0010995>
 
+<span id="source-system"></span><span id="servicenow"></span>
+
 |  |  |
 | --- | --- |
 | Source system | ServiceNow |
@@ -28,6 +30,7 @@
   - [Installation Instructions](#installation-instructions)
 - [FAB3000 software Licensing:](#fab3000-software-licensing)
   - [All Other Issues](#all-other-issues)
+<span id="escalation"></span><span id="categorization"></span>
 
 | **Escalation** | | **Categorization** | |
 | --- | --- | --- | --- |
@@ -66,11 +69,15 @@ The license is re-hosted from Wilmington to Ashburn. Please edit the license var
 
 ## All Other Issues
 
+<span id="per-jira-tickets-its-managed-by-ee-pcb-team-ticket-can-be-submitted-to-https-jira-analog-com-servicedesk-customer-portal-15-create-149"></span>
+
 |  |
 | --- |
 | Per Jira tickets, its managed by EE - PCB team. Ticket can be submitted to : <https://jira.analog.com/servicedesk/customer/portal/15/create/149> |
 
 **Reference: <http://www.adieng.analog.com/sw/sw.html#ADI_Module_fab3000>**
+
+<span id="relevant-kbs"></span><span id="version-history"></span>
 
 |  |  |
 | --- | --- |

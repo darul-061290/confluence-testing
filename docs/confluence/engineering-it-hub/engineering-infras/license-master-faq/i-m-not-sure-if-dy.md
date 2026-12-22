@@ -1,6 +1,8 @@
 # I’m not sure if DYNAMIC_SCALE is all that useful, if it would apply the same scaling number to all jobs and if some of these jobs needs 1 to 10 licenses.
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109846522/I+m+not+sure+if+DYNAMIC_SCALE+is+all+that+useful+if+it+would+apply+the+same+scaling+number+to+all+jobs+and+if+some+of+these+jobs+needs+1+to+10+licenses.>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109846522/I+m+not+sure+if+DYNAMIC\_SCALE+is+all+that+useful+if+it+would+apply+the+same+scaling+number+to+all+jobs+and+if+some+of+these+jobs+needs+1+to+10+licenses.](i-m-not-sure-if-dy.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -27,6 +29,8 @@ I believe that DYNAMIC\_SCALE may not be good for individual job, however as a b
 Out of these 25 some may be need-1-licenses and some may be need-16-licenses, so the spare licenses from these 1-license jobs would now be pulled by 16-license jobs.
 
 The probability of all these jobs running smoothly with required licenses goes up and point to note is that at the same time utilization isn’t affected badly.
+
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1333987"></span>
 
 |  |  |
 | --- | --- |

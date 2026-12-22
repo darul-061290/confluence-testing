@@ -8,6 +8,8 @@ This guide answers common questions about RHEL 8, lists known issues with workar
 
 ## RHEL 8 at a Glance
 
+<span id="item"></span><span id="details"></span>
+
 | Item | Details |
 | --- | --- |
 | Operating system | RedHat 8.8 |
@@ -22,7 +24,7 @@ This guide answers common questions about RHEL 8, lists known issues with workar
 !!! note
     The `passwd` command does not work on RHEL 8 because of a known bug. Reset your password from a **CentOS 7** guest machine instead.
 
-1. Start a CentOS 7 guest VDI from the ETX browser (see [Accessing CentOS 7 Systems](https://analog.atlassian.net/wiki/display/ENGIS/Access+to+CentOS+7)).
+1. Start a CentOS 7 guest VDI from the ETX browser (see [Accessing CentOS 7 Systems](../../archive-old-pages/knowledge-articles/engis/engis-public-pages/rhel-8-transition/access-to-centos-7.md)).
 2. In the CentOS 7 session, open a terminal and run `passwd`.
 3. Sign in to your RHEL 8 VDI again with the new password.
 
@@ -36,13 +38,15 @@ RHEL 8 provides both **KDE** and **GNOME**.
 
 ## Known Issues and Workarounds
 
+<span id="tool"></span><span id="issue"></span><span id="workaround-or-solution"></span><span id="status"></span>
+
 | Tool | Issue | Workaround or solution | Status |
 | --- | --- | --- | --- |
 | ETX and GNOME | Multi-monitor does not work from the GNOME window manager. | Switch to KDE by deleting the GNOME entry in `~/.etx_desktop` in your home directory. | Red Hat is working on a fix. Not expected in the near future. |
 | ETX secondary session | A secondary session on the same VD shows a grey screen. | Click **Fix Secondary Session Grey Screen** on the [ETX Issue Self Help Page](https://ashavaapi.engsvc.analog.com:5000/). If the issue persists, contact IT support. | Known issue. IT is working on a fix. |
 | Python 2 | Python 2 scripts are not supported. Red Hat has dropped Python 2. | Port your programs to Python 3. | N/A |
 | gvim | The clipboard copy option does not work. | Use mouse-button copy and paste, or Ctrl+C and Ctrl+V. | N/A |
-| CICPI / SOS | CICPI/SOS is not supported. | To run SOS commands, log in to the CentOS 7 guest machine. Jobs can still run in the RedHat environment. If you must keep using SOSv6, see [CICPI/SOS Users](https://analog.atlassian.net/wiki/pages/viewpage.action?pageId=337018903). | N/A |
+| CICPI / SOS | CICPI/SOS is not supported. | To run SOS commands, log in to the CentOS 7 guest machine. Jobs can still run in the RedHat environment. If you must keep using SOSv6, see CICPI/SOS Users. | N/A |
 | `finger` command | The `finger` command is deprecated. | Use `pinky`. Similar commands include `who`, `w` and `last`. | N/A |
 | `passwd` command | The `passwd` command does not work in RHEL 8 (known bug). | Reset your password from a CentOS 7 guest machine. See Reset Your Linux Password above. | Known bug |
 | cron: command not found | Environment variables and paths are not set when a script runs through cron. | Add `SHELL=/usr/bin/tcsh` at the start of the crontab file. | N/A |
@@ -137,7 +141,7 @@ Most remaining issues come from window manager settings of the previous OS. Rena
 
 ## Tool Versions and Qualification
 
-- EE follows the [CAD Tool Installation and Removal Guidelines](https://analog.atlassian.net/wiki/display/EEFUSA/CAD+Tool+Installation+and+Removal+Guidelines) to manage the release, default version, archival and deletion of software used in functional safety developments.
+- EE follows the CAD Tool Installation and Removal Guidelines to manage the release, default version, archival and deletion of software used in functional safety developments.
 - Any change in tool version must be **qualified** by the project team. This depends on the tool, but can be as simple as rerunning an analysis and showing the results match the older release. Do some level of acceptance testing for any new tool version and document the reason for the change.
 - Most tools EE provides are not FS-qualified. Adice, Adice's related tools and Virtuoso are the exceptions.
 - The latest CAD and IT/system modules are deployed. If you need a specific older version, submit a ticket. IT/EE will assess whether it can be installed. For older versions that are incompatible or rarely used, you may use a CentOS 7 guest ETX.
@@ -145,7 +149,7 @@ Most remaining issues come from window manager settings of the previous OS. Rena
 
 ## Legacy Environments
 
-- A limited number of CentOS 7 guest VDIs can be started from the ETX browser (see [Accessing CentOS 7 Systems](https://analog.atlassian.net/wiki/display/ENGIS/Access+to+CentOS+7)). Use them for password resets, SOS commands, and tools that are not available on RHEL 8.
+- A limited number of CentOS 7 guest VDIs can be started from the ETX browser (see [Accessing CentOS 7 Systems](../../archive-old-pages/knowledge-articles/engis/engis-public-pages/rhel-8-transition/access-to-centos-7.md)). Use them for password resets, SOS commands, and tools that are not available on RHEL 8.
 - A limited set of CFLs is available for batch jobs in a separate CentOS 7 RS cluster. To run interactive or RS batch jobs, log in to a CentOS guest machine.
 - The CentOS 7 cluster is not available at Wilmington/adsdesign or the AWS SDCs (engawsap1/engawsus1).
 
@@ -162,6 +166,8 @@ The dashboard has four main areas: the toolbar, the search bar, the session and 
 
 ### Toolbar
 
+<span id="icon"></span><span id="function"></span>
+
 | Icon | Function |
 | --- | --- |
 | Messages | ETX administrators can send messages to individual users or groups about server maintenance or other system information. After you sign in, click the **Messages** icon to view them. To delete one message, hover over it and click **Delete this message**. To delete all read messages, click **Delete all read messages**. |
@@ -172,14 +178,16 @@ The dashboard has four main areas: the toolbar, the search bar, the session and 
 
 - **Search:** enter the full or partial name of a session or profile in the **Search** box (top-right corner) and click **Search for sessions and profiles**. Active, suspended and shared sessions and profiles are searched by name.
 
-  ![](https://analog-ee.atlassian.net/wiki/download/attachments/109849119/resize/etx_search-244x32.png)
+  ![](../../../assets/109849119/resize)
 - **Sort:** thumbnails are sorted by date in ascending order by default. Use the sorting icons on the left of the search toolbar to sort the thumbnails in all panels. Click the same icon again to reverse the order.
 
-  ![](https://analog-ee.atlassian.net/wiki/download/attachments/109849119/etx_sort.png)
+  ![](../../../assets/109849119/etx_sort.png)
 
 ### Expanding and collapsing panels
 
 Use the icons at the top of each session or profile panel to expand or collapse it.
+
+<span id="icon"></span><span id="function"></span>
 
 | Icon | Function |
 | --- | --- |
@@ -193,7 +201,7 @@ Use the icons at the top of each session or profile panel to expand or collapse 
 
 System administrators configured three profiles so you can connect to your machines easily.
 
-![](https://analog-ee.atlassian.net/wiki/download/attachments/109849119/etx_profile.png.png)
+![](../../../assets/109849119/etx_profile.png.png)<span id="profile"></span><span id="what-it-does"></span>
 
 | Profile | What it does |
 | --- | --- |
@@ -217,6 +225,8 @@ To customize a profile, hover over an existing profile and click the **Duplicate
 
 ETX is configured by the system administrators for the ADI environment. A **lock** icon in the top-right corner of a profile means you can use or duplicate it, but not edit or delete it. Hover over a profile in the **Profiles** panel to see these icons:
 
+<span id="icon"></span><span id="action"></span><span id="what-it-does"></span>
+
 | Icon | Action | What it does |
 | --- | --- | --- |
 |  | Favorite | Marks or unmarks the profile as a favorite. |
@@ -229,6 +239,8 @@ ETX is configured by the system administrators for the ADI environment. A **lock
 ### Action icons for sessions
 
 Hover over a session thumbnail to see its action icons.
+
+<span id="panel"></span><span id="icon"></span><span id="action"></span><span id="what-it-does"></span>
 
 | Panel | Icon | Action | What it does |
 | --- | --- | --- | --- |
@@ -325,7 +337,7 @@ Keep the trace as short as possible and run only the steps needed to reproduce t
 
 ## ETX FAQs
 
-More ETX FAQs are available at [cad.analog.com/etx-faqs](https://cad.analog.com/etx-faqs).
+More ETX FAQs are available at [cad.analog.com/etx-faqs](../etx-faqs/index.md).
 
 ### Change the desktop window manager
 
@@ -359,7 +371,7 @@ Multi-monitor mode shows your PC background by default. To see your Linux backgr
 
 ### Switch between primary and alternate keyboard mapping
 
-![](https://analog-ee.atlassian.net/wiki/download/attachments/109849119/resize/alternatekeyboardmapping-380x291.png)
+![](../../../assets/109849119/resize)
 
 At some locations the primary keyboard mapping is the regional language, and an alternate mapping is usually available. Hover over the session in the Windows taskbar, right-click the thumbnail, choose **Input**, then **Switch to Alternate Keyboard** or **Switch to Primary Keyboard**.
 
@@ -367,6 +379,7 @@ At some locations the primary keyboard mapping is the regional language, and an 
 
 - **Linux OS or tools issues:** submit a ticket through [GetIT](https://getit.corpnt.analog.com/sc/app.aspx?app=home) and select **Engineering Linux Support**.
 - **CAD tool issues:** open a ticket through the [Engineering Enablement Help Center](https://jira.analog.com/servicedesk/customer/portal/15/user/login?destination=portal%2F15).
+<span id="audience"></span><span id="user"></span>
 
 |  |  |
 | --- | --- |

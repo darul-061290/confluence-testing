@@ -1,6 +1,8 @@
 # *F,NOLICN: Unable to checkout license for the simulation
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109838341/F+NOLICN+Unable+to+checkout+license+for+the+simulation>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109838341/F+NOLICN+Unable+to+checkout+license+for+the+simulation](f-nolicn-unable-to.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |

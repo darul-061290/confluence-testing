@@ -1,6 +1,8 @@
 # 3 Linux Users
 
-**Original:** <https://analog.atlassian.net/wiki/spaces/ENGIS/pages/337024721/3+Linux+Users>
+**Original:** [https://analog.atlassian.net/wiki/spaces/ENGIS/pages/337024721/3+Linux+Users](3-linux-users.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |

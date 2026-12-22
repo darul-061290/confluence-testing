@@ -1,6 +1,8 @@
 # ETXC High DPI Scaling Override Option Grayed Out
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/215842895/ETXC+High+DPI+Scaling+Override+Option+Grayed+Out>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/215842895/ETXC+High+DPI+Scaling+Override+Option+Grayed+Out](etxc-high-dpi-scal.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -60,6 +62,8 @@ Instead of the standard user-level compatibility settings.
 When DPI settings are configured at the **All Users** level, Windows stores the compatibility configuration separately and disables the corresponding controls in the normal Compatibility tab. As a result, the **"Override high DPI scaling behavior"** option appears grayed out.
 
 ---
+
+<span id="audience"></span><span id="green-user-red-linux-admin"></span>
 
 |  |  |
 | --- | --- |
@@ -244,4 +248,4 @@ After clearing the All Users compatibility settings:
 
 ETX Client Launch Failure – “Failed to start ETX client” (Compatibility Setting Scenario) *(source page: ETX Client Launch Failure &ndash; &ldquo;Failed to start ETX client&rdquo; (Compatibility Setting Scenario))*
 
-[ETX FAQs](https://analog.atlassian.net/wiki/pages/viewpage.action?pageId=337281190)
+[ETX FAQs](index.md)

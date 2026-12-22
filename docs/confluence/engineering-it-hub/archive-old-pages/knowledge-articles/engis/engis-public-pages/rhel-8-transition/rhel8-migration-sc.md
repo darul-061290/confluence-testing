@@ -1,6 +1,8 @@
 # RHEL8 Migration Schedule - IT Communication
 
-**Original:** <https://analog.atlassian.net/wiki/spaces/ENGIS/pages/337020250/RHEL8+Migration+Schedule+-+IT+Communication>
+**Original:** [https://analog.atlassian.net/wiki/spaces/ENGIS/pages/337020250/RHEL8+Migration+Schedule+-+IT+Communication](rhel8-migration-sc.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -17,7 +19,7 @@
 
 *This page is a read-only copy. Edits belong on the original.*
 
-*[attachment not copied: image-2024-10-28\_10-7-45-1.png]* [open the file](https://analog.atlassian.net/wiki/download/attachments/337020250/image-2024-10-28_10-7-45-1.png)
+*[attachment not copied: image-2024-10-28\_10-7-45-1.png]* [open the file](../../../../../../assets/337020250/image-2024-10-28_10-7-45-1.png)
 
 **OVERVIEW**
 
@@ -40,6 +42,8 @@ Compute systems within ADI’s Engineering Environment currently use the CentOS 
 
 The release of RHEL8 to production is planned to begin on a phased basis starting on **Sunday, November 10, 2024,** and finishing by **Monday, December 30, 2024**. The site-wide schedule is below.
 
+<span id="sdc-location"></span><span id="start-end-date"></span>
+
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
 | **SDC Location** | **Start & End Date** |  | **SDC Location** | **Start & End Date** |
@@ -54,7 +58,7 @@ We understand that major upgrades like this can cause disruption. To minimize th
 
 **ADDITIONAL INFORMATION**
 
-RHEL8 test VDIs are now available at each SDC. You can access them by launching one of the RHEL8 ETX profiles added to each site’s Exceed TurboX Dashboard. This setup allows you to test your tools, workflows, scripts, and other components using RHEL8 before the main rollout. Please note that these RHEL8 VDIs are for testing purposes only and should not be used for production tasks or work, as they may require downtime for updates. More information is available on the [RHEL8 Transition Confluence page](https://analog.atlassian.net/wiki/display/ENGIS/RHEL+8+Transition).
+RHEL8 test VDIs are now available at each SDC. You can access them by launching one of the RHEL8 ETX profiles added to each site’s Exceed TurboX Dashboard. This setup allows you to test your tools, workflows, scripts, and other components using RHEL8 before the main rollout. Please note that these RHEL8 VDIs are for testing purposes only and should not be used for production tasks or work, as they may require downtime for updates. More information is available on the [RHEL8 Transition Confluence page](index.md).
 
 Kind Regards,
 

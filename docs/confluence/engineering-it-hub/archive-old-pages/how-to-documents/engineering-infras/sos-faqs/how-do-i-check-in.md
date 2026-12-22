@@ -1,6 +1,8 @@
 # How do I check-in all cellviews at once?
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109848100/How+do+I+check-in+all+cellviews+at+once>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109848100/How+do+I+check-in+all+cellviews+at+once](how-do-i-check-in.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -23,6 +25,7 @@ To check-in all cells in a library:
 - Select the library **ONLY** (no cells should be selected)
 - Right click over the library name and select Check-in from the popup menu.
 - Verify the list of cells to check-in, (de)select as required, and click **OK.**
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1216059"></span>
 
 |  |  |
 | --- | --- |

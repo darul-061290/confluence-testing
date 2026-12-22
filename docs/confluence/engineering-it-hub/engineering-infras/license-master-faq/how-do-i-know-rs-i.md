@@ -1,6 +1,8 @@
 # How do I know RS is connected to LM?
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109843960/How+do+I+know+RS+is+connected+to+LM>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109843960/How+do+I+know+RS+is+connected+to+LM](how-do-i-know-rs-i.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -46,6 +48,8 @@ binfo | grep License
     **If no connection information appears:**
 
     Contact Engineering IT Support for assistance.
+
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-support-agent-1108695"></span>
 
 |  |  |
 | --- | --- |

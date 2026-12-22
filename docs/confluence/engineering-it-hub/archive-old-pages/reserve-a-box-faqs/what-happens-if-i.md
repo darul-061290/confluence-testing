@@ -1,6 +1,8 @@
 # What happens if I am running out of quota this quarter?
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109848406/What+happens+if+I+am+running+out+of+quota+this+quarter>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109848406/What+happens+if+I+am+running+out+of+quota+this+quarter](what-happens-if-i.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -23,6 +25,8 @@ If you need more quota, open a CADBUG with valid reasons.
 In certain cases, RAB allows you to 'borrow' your quota in the next quarter.
 
 For example, if you are placing a reservation which starts this quarter and ends in the next quarter, but your quota in this quarter is not enough, RAB will deduct the quota from the next quarter.
+
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1215245"></span>
 
 |  |  |
 | --- | --- |

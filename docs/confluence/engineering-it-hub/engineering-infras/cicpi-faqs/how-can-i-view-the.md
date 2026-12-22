@@ -1,6 +1,8 @@
 # How can I view the outdated read-only sosadmin workarea?
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109848937/How+can+I+view+the+outdated+read-only+sosadmin+workarea>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109848937/How+can+I+view+the+outdated+read-only+sosadmin+workarea](how-can-i-view-the.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -19,6 +21,8 @@
 *This page is a read-only copy. Edits belong on the original.*
 
 The sosadmin workarea is generally updated once a day. If you need an update right away a project admin can update the workarea by logging into the project page and clicking the update workarea button.
+
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1216782"></span>
 
 |  |  |
 | --- | --- |

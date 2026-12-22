@@ -1,6 +1,8 @@
 # ETX Client Launch Failure – “Failed to start ETX client” (Compatibility Setting Scenario)
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109953622/ETX+Client+Launch+Failure+Failed+to+start+ETX+client+Compatibility+Setting+Scenario>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109953622/ETX+Client+Launch+Failure+Failed+to+start+ETX+client+Compatibility+Setting+Scenario](etx-client-launch.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -179,9 +181,9 @@ After removing the compatibility flag:
 
 ## **Image Reference**
 
-*[attachment not copied: Screenshot 2026-05-19 160019 (1).png]* [open the file](https://confluence.analog.com/download/attachments/109953622/Screenshot%202026-05-19%20160019%20%281%29.png)
+*[attachment not copied: Screenshot 2026-05-19 160019 (1).png]* [open the file](../../../assets/109953622/Screenshot%202026-05-19%20160019%20%281%29.png)
 
-*[attachment not copied: Screenshot 2026-05-19 154900 (1).png]* [open the file](https://confluence.analog.com/download/attachments/109953622/Screenshot%202026-05-19%20154900%20%281%29.png)
+*[attachment not copied: Screenshot 2026-05-19 154900 (1).png]* [open the file](../../../assets/109953622/Screenshot%202026-05-19%20154900%20%281%29.png)
 
 ---
 
@@ -192,6 +194,8 @@ After removing the compatibility flag:
 ---
 
 ## **Related articles**
+
+<span id="audience"></span><span id="green-user-red-linux-admin"></span>
 
 | **Audience** |  |
 | --- | --- |

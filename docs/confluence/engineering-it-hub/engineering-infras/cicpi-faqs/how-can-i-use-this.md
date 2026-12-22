@@ -1,6 +1,8 @@
 # How can I use this area for temporary layout verification output?
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109848827/How+can+I+use+this+area+for+temporary+layout+verification+output>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109848827/How+can+I+use+this+area+for+temporary+layout+verification+output](how-can-i-use-this.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -28,6 +30,8 @@ For verification manager you could do the following:
 6. ln -s /proj/<projectname>/sos\_$user/$user/cad.paths /nobackup/$user/vmgr/<projectname>/cad.paths
 
 Now all future verification manager runs for this project will end up in the no-backup disk.
+
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1216336"></span>
 
 |  |  |
 | --- | --- |

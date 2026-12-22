@@ -1,6 +1,8 @@
 # SOS Project Area Access Issues
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109840494/SOS+Project+Area+Access+Issues>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109840494/SOS+Project+Area+Access+Issues](sos-project-area-a.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -45,6 +47,8 @@ If you need a /nobackup or addition to a group, do the following:
    2. If you are still having trouble open an EE Help ticket, please be sure to provide the project name and the group you believe is granting access to that project.
 
 [EEHELP-16105](https://jira.analog.com/browse/EEHELP-16105)
+
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1047083"></span>
 
 |  |  |
 | --- | --- |

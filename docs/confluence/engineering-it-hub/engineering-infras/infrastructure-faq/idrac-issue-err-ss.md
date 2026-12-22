@@ -1,6 +1,8 @@
 # iDrac issue ERR_SSL_PROTOCOL_ERROR
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109839882/iDrac+issue+ERR_SSL_PROTOCOL_ERROR>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109839882/iDrac+issue+ERR\_SSL\_PROTOCOL\_ERROR](idrac-issue-err-ss.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -22,7 +24,7 @@
 
 In recent days we are seeing an error message " **ERR\_SSL\_PROTOCOL\_ERROR** " while login to the iDrac page.
 
-![](https://analog-ee.atlassian.net/wiki/download/attachments/109839882/image-2023-12-26_8-59-57-1.png?version=1&modificationDate=1703561397682&api=v2&effects=border-simple,shadow-kn)
+![](../../../assets/109839882/image-2023-12-26_8-59-57-1.png)
 
 # Cause
 
@@ -37,12 +39,14 @@ To resolve this issue, do the following:
 2. Load the default the Firefox module and launch the Firefox.  
    **# module avail firefox  ( To check Firefox available****versions)****# module load firefox/adi/45.0****# firefox &**
 3. We may see messages on the browser, please follow below setup.
-   1. Click on **Advanced** Option **![](https://analog-ee.atlassian.net/wiki/download/attachments/109839882/image-2023-12-26_9-10-1-1.png?version=1&modificationDate=1703562001928&api=v2&effects=border-simple,shadow-kn)**
-   2. Select ****Add Exception****![](https://analog-ee.atlassian.net/wiki/download/attachments/109839882/image-2023-12-26_9-11-46-1.png?version=1&modificationDate=1703562107251&api=v2&effects=border-simple,shadow-kn)
-   3. Select **"Confirm Security Exception",** now the Firefox will be opened**.**![](https://analog-ee.atlassian.net/wiki/download/attachments/109839882/image-2023-12-26_9-12-7-1.png?version=1&modificationDate=1703562128282&api=v2&effects=border-simple,shadow-kn)
+   1. Click on **Advanced** Option **![](../../../assets/109839882/image-2023-12-26_9-10-1-1.png)**
+   2. Select ****Add Exception****![](../../../assets/109839882/image-2023-12-26_9-11-46-1.png)
+   3. Select **"Confirm Security Exception",** now the Firefox will be opened**.**![](../../../assets/109839882/image-2023-12-26_9-12-7-1.png)
 4. Enter the Drac username and password manually on the page.
 
 **Note**: Sometimes launching Firefox is slow on the VDI. Please wait until it opens.
+
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1044530"></span>
 
 |  |  |
 | --- | --- |

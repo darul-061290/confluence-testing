@@ -1,6 +1,8 @@
 # Copy of RHEL7 iscsi Multipath Setup
 
-**Original:** <https://analog.atlassian.net/wiki/spaces/ENGIS/pages/337025664/Copy+of+RHEL7+iscsi+Multipath+Setup>
+**Original:** [https://analog.atlassian.net/wiki/spaces/ENGIS/pages/337025664/Copy+of+RHEL7+iscsi+Multipath+Setup](copy-of-rhel7-iscs.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |

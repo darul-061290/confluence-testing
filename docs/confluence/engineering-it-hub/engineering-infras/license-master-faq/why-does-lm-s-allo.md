@@ -1,6 +1,8 @@
 # Why does LM's allotment table show HUGE PEND jobs but LM is not alloting more licenses for this cluster?
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109844280/Why+does+LM+s+allotment+table+show+HUGE+PEND+jobs+but+LM+is+not+alloting+more+licenses+for+this+cluster>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109844280/Why+does+LM+s+allotment+table+show+HUGE+PEND+jobs+but+LM+is+not+alloting+more+licenses+for+this+cluster](why-does-lm-s-allo.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -23,6 +25,8 @@ Currently, this PEND number is sum of all PEND jobs in RS needing a license to 
 LM is intelligent to watch and learn RS's behavior, LM allots few additional licenses and checks if RS can make use of these, if not then it would not wastefully allot more licenses unless RS breaks this behaviour.
 
 If you see that "badmin licenses" reporting allotment>in-use, then RS is not able to run jobs even if licenses are granted.
+
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1334023"></span>
 
 |  |  |
 | --- | --- |

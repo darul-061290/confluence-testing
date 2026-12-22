@@ -1,6 +1,8 @@
 # CentOS7 Top Level Test Plan
 
-**Original:** <https://analog.atlassian.net/wiki/spaces/ENGIS/pages/337019189/CentOS7+Top+Level+Test+Plan>
+**Original:** [https://analog.atlassian.net/wiki/spaces/ENGIS/pages/337019189/CentOS7+Top+Level+Test+Plan](centos7-top-level.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -17,7 +19,7 @@
 
 *This page is a read-only copy. Edits belong on the original.*
 
-*(See also main**[CentOS7 Workstation Upgrade](https://analog.atlassian.net/wiki/pages/viewpage.action?pageId=337281225) page)*
+*(See also main**[CentOS7 Workstation Upgrade](index.md) page)*
 
 ## Testing/Deployment Time Frame
 
@@ -39,6 +41,6 @@
 
 More information can be found on the following pages:
 
-[CentOS7 Testing Information](https://analog.atlassian.net/wiki/pages/viewpage.action?pageId=337281503)
+[CentOS7 Testing Information](centos7-testing-in.md)
 
-[CentOS7 Software Testing](https://analog.atlassian.net/wiki/pages/viewpage.action?pageId=337281649)
+[CentOS7 Software Testing](centos7-software-t.md)

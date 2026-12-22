@@ -1,6 +1,8 @@
 # How do I know if licensing checks are enabled using LM for queue?
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109843958/How+do+I+know+if+licensing+checks+are+enabled+using+LM+for+queue>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109843958/How+do+I+know+if+licensing+checks+are+enabled+using+LM+for+queue](how-do-i-know-if-l.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -45,6 +47,8 @@ bqueues
 
 !!! info
     If the expected license information is not visible, contact Engineering IT for assistance.
+
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1334007"></span>
 
 |  |  |
 | --- | --- |

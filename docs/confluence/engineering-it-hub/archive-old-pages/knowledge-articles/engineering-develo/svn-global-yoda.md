@@ -2,6 +2,8 @@
 
 **Original:** <https://analogdevicesprod.service-now.com/kb_view.do?sysparm_article=KB0010258>
 
+<span id="source-system"></span><span id="servicenow"></span>
+
 |  |  |
 | --- | --- |
 | Source system | ServiceNow |
@@ -24,6 +26,8 @@
 
 **Global - Yoda**
 
+<span id="escalation"></span><span id="categorization"></span>
+
 |  |  |  |  |
 | --- | --- | --- | --- |
 | **Escalation** | | **Categorization** | |
@@ -44,7 +48,7 @@ To provide support instructions for Yoda. An Engineering Enablement or CAD Softw
 
 ## **Background**
 
-Yoda is supported by the local CAD team described on the page, [Yoda FAQs - EE Learning and Support - ADI Confluence](https://analog.atlassian.net/wiki/display/EEKMS/Yoda+FAQs) 
+Yoda is supported by the local CAD team described on the page, Yoda FAQs - EE Learning and Support - ADI Confluence 
 
 As well as information about the software, license information, and software installer download links and how-tos if available.
 

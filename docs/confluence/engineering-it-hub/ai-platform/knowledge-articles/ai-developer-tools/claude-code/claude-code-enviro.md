@@ -1,6 +1,8 @@
 # Claude Code Environment Variables
 
-**Original:** <https://analog.atlassian.net/wiki/spaces/CLOUDINFRA/pages/163152650/Claude+Code+Environment+Variables>
+**Original:** [https://analog.atlassian.net/wiki/spaces/CLOUDINFRA/pages/163152650/Claude+Code+Environment+Variables](claude-code-enviro.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -16,6 +18,8 @@
 | Copied at | 2026-10-07T11:43:02 |
 
 *This page is a read-only copy. Edits belong on the original.*
+
+<span id="machine-type"></span><span id="users"></span>
 
 | Machine Type | Users |
 | --- | --- |

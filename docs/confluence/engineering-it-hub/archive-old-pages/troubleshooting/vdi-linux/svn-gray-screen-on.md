@@ -2,6 +2,8 @@
 
 **Original:** <https://analogdevicesprod.service-now.com/kb_view.do?sysparm_article=KB0012031>
 
+<span id="source-system"></span><span id="servicenow"></span>
+
 |  |  |
 | --- | --- |
 | Source system | ServiceNow |
@@ -70,6 +72,8 @@ Give it a try with 'kdestroy; kinit'. If the issue still persists, reach out to 
 Due to a Kerberos issue on the machine, the home directory cannot be mounted, resulting in a gray screen error. Deleting/renaming .kde via CIFS will not resolve the issue in this case.
 
 **CIFS Servers List:**
+
+<span id="site"></span><span id="cifs-hostname"></span>
 
 |  |  |
 | --- | --- |

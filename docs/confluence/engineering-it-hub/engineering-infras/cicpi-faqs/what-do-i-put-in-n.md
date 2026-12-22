@@ -1,6 +1,8 @@
 # What do I put in nobackup?
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109847971/What+do+I+put+in+nobackup>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109847971/What+do+I+put+in+nobackup](what-do-i-put-in-n.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -23,6 +25,8 @@ Put only temporary data into this location. We suggest you create a project dire
 `/nobackup/user/projectname.`
 
 Typical data could be regeneratable simulation output or temporary application output.
+
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1216897"></span>
 
 |  |  |
 | --- | --- |

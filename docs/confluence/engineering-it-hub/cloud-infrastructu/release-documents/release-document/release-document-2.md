@@ -1,6 +1,8 @@
 # Release Document 2.0
 
-**Original:** <https://analog.atlassian.net/wiki/spaces/CLOUDINFRA/pages/163154570/Release+Document+2.0>
+**Original:** [https://analog.atlassian.net/wiki/spaces/CLOUDINFRA/pages/163154570/Release+Document+2.0](release-document-2.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -34,6 +36,8 @@ This is the **first production release** of the application. It includes the c
 
 ### Key Features
 
+<span id="s-n"></span><span id="feature-name"></span><span id="description"></span>
+
 | S.N. | Feature Name | Description |
 | --- | --- | --- |
 | 1 | Request a VDI | User can raise a request to avail the VDI, also they can perform life cycle actions (Reboot, Shutdown, Terminate, Start, Stop) |
@@ -46,6 +50,8 @@ This is the **first production release** of the application. It includes the c
 
 As this is the **first release**, there are no prior production bugs. The following issues identified during development and testing have been resolved.
 
+<span id="s-n"></span><span id="issue-summary"></span><span id="impact"></span>
+
 | S.N. | Issue Summary | Impact |
 | --- | --- | --- |
 | 1 | Multi-Subnet Deployment to tackle VM config Availability limitations | Low / Medium / High |
@@ -54,6 +60,8 @@ As this is the **first release**, there are no prior production bugs. The follo
 
 General improvements made during development for better usability and stability.
 
+<span id="s-n"></span><span id="improvement"></span><span id="area"></span>
+
 | S.N. | Improvement | Area |
 | --- | --- | --- |
 | 1 | Enhanced integration with Azure Active Directory to help FastTrack VDI needs for new onboardings / contract workers |  |
@@ -61,6 +69,8 @@ General improvements made during development for better usability and stability.
 ## 5. Known Limitations
 
 Known limitations or features planned for future releases.
+
+<span id="item"></span><span id="description"></span>
 
 | Item | Description |
 | --- | --- |
@@ -80,6 +90,8 @@ Planned focus areas for upcoming releases.
 - Reports for Cloud Admin
 
 ## 8. Sign-off
+
+<span id="role"></span><span id="name"></span><span id="date"></span>
 
 | Role | Name | Date |
 | --- | --- | --- |

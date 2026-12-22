@@ -1,6 +1,8 @@
 # X Window Display Initialization failure WARNING DISPLAY "<not defined>"
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109842736/X+Window+Display+Initialization+failure+WARNING+DISPLAY+not+defined>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109842736/X+Window+Display+Initialization+failure+WARNING+DISPLAY+not+defined](x-window-display-i.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -46,6 +48,8 @@ Clean the ETX cache.
 
 [EEHELP-92501](https://jira.analog.com/browse/EEHELP-92501)  
 [SCTASK0254547 | Catalog Task | ServiceNow (service-now.com)](https://analogdevicesprod.service-now.com/sc_task.do?sys_id=b448dc0a87c5f1d0587c31573cbb358b&sysparm_record_target=task&sysparm_record_row=1&sysparm_record_rows=13&sysparm_record_list=assignment_groupDYNAMICd6435e965f510100a9ad2572f2b47744%5Eassigned_toDYNAMIC90d1921e5f510100a9ad2572f2b477fe%5Eactive%3Dtrue%5Estate%21%3D6%5Esys_class_name%21%3Dsc_req_item%5EORDERBYDESCopened_at)
+
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1408169"></span>
 
 |  |  |
 | --- | --- |

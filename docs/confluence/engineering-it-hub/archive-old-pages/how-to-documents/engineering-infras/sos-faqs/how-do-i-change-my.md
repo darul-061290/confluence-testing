@@ -1,6 +1,8 @@
 # How do I change my default text tditor?
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109848098/How+do+I+change+my+default+text+tditor>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109848098/How+do+I+change+my+default+text+tditor](how-do-i-change-my.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -23,6 +25,8 @@ You can change the default editor from vi to emacs or dtpad.
 Use the File-Preferences Menu to do this.
 
 Give the full path for the tool. All preferences are stored in your workarea. Hence each workarea can have a different set of preferences.
+
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1215995"></span>
 
 |  |  |
 | --- | --- |

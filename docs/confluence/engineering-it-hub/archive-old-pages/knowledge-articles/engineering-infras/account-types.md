@@ -1,6 +1,8 @@
 # Account Types
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109847752/Account+Types>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109847752/Account+Types](account-types.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -24,7 +26,7 @@ At ADI there are several different types of UNIX (Linux/Solaris) accounts at the
 
 - **A Standard Network Based Account**  is an account created on a network disk location and is created for a user at their home site or where they will work extensively. In the case of a Network account, overall space usage is monitored. The space available for this type of account is typically comparable to a  Workstation Based Account, but account access is not workstation dependent, and space is more easily manipulated. Many smaller sites may have all of the local users on a network disk location.
 
-- **A Guest Account**  is an account created with limited space on a network disk location. This account is for users who are visiting a site or need to log into a site to collaborate with other users at that site but will not be using the account as their primary login. The space allocated for this type of account is fairly small. Should more space be required by the account owner, the account would be relocated and converted into a Standard Network Based Account. This type of account is also not workstation dependent, however different sites may have different implementations of the guest account. Different sites may have different backup and cleanup policies for this type of account or restrict access to certain machines. [For a list of R&D Sites with guest machines and their naming, click here](https://analog-ee.atlassian.net/wiki/display/EEUDE/Guest+Machine+Access).
+- **A Guest Account**  is an account created with limited space on a network disk location. This account is for users who are visiting a site or need to log into a site to collaborate with other users at that site but will not be using the account as their primary login. The space allocated for this type of account is fairly small. Should more space be required by the account owner, the account would be relocated and converted into a Standard Network Based Account. This type of account is also not workstation dependent, however different sites may have different implementations of the guest account. Different sites may have different backup and cleanup policies for this type of account or restrict access to certain machines. For a list of R&D Sites with guest machines and their naming, click here.
 - **A Restricted Access Account**  is an account that has been flagged by ADI Corporate as a restricted access or export restricted account, typically a Vendor, Contractor or Chinese National and will be treated as a Standard Network Based Account. This type of account will have access limited to a smaller subset of machines, data and resources, and will never be treated as a Guest Account.
 
 # Space Usage Guidelines and Helpful Commands
@@ -52,6 +54,8 @@ Use the du command to determine the size of a particular file, directory or a di
 The df command can tell you where your current working directory is physically located and what sort of space is available. Use df -k to show you all the mounts, mount details, and space usage for these mounts. A df -k . will show you mount details and usage only in the current working directory.
 
 If you have additional questions regarding any of the information on this page, please contact your local support group for further information.
+
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1421131"></span>
 
 |  |  |
 | --- | --- |

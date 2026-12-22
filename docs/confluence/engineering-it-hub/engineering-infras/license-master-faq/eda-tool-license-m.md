@@ -1,6 +1,8 @@
 # EDA Tool License Management
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109843748/EDA+Tool+License+Management>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109843748/EDA+Tool+License+Management](eda-tool-license-m.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -31,7 +33,7 @@ This section provides the path and procedures to check the status and statistics
 - [View Historical License Statistics](https://grafana.adbldesign.analog.com/)
   - Click on
 
-    *[attachment not copied: image-2023-9-28\_14-51-47.png]* [open the file](https://confluence.analog.com/download/attachments/109843748/image-2023-9-28_14-51-47.png)
+    *[attachment not copied: image-2023-9-28\_14-51-47.png]* [open the file](../../../assets/109843748/image-2023-9-28_14-51-47.png)
   - Select vendor and license feature of interest.
 
 # Effective use of EDA licenses
@@ -42,7 +44,7 @@ This section provides information on how to use the EDA licenses effectively.
   - Always try to free up licenses when not actively using them. This keeps license costs down and profits up.
   - Sometimes licenses are held by users unknowingly; EE issues automated warning emails for some licenses when users hold these for longer than a certain time.
 - Using effective computer power, to use licenses appropriately
-  - [License Contention](https://analog.atlassian.net/wiki/pages/viewpage.action?pageId=337281062)
+  - [License Contention](license-contention.md)
 
 # Removing Stuck Licenses
 
@@ -101,6 +103,7 @@ This section provides the most common questions related to EDA licenses.
    - We generally have periodic renewals of license file with our vendors, so licenses do expire, and need to be renewed.   EE gets reminders of expiring licenses 14-days prior, and we often don't get the new license files, and get them installed, until a day or two before the old licenses expire.   Some tools start to generate notifications to you, as you use the tool, a month prior to the expiration.   You can probably ignore any such messages that you get well ahead of time. If you are getting this message for a less-heavily-used license, within 1 week of the license's expiration, please let us know, via an EEHELP ticket.
 7. **Why is status/statistics for certain licenses and vendors not available?**
    - We focus our efforts on providing visibility of the most heavily used vendors and tools. There are several different reasons why we can't provide statistics for other vendors or tools.   We apologize for this and continually look for ways to improve this.
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1408145"></span>
 
 |  |  |
 | --- | --- |

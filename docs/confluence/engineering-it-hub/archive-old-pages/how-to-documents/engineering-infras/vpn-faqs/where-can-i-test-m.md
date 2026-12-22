@@ -1,6 +1,8 @@
 # Where can I test my bandwidth?
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109849915/Where+can+I+test+my+bandwidth>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109849915/Where+can+I+test+my+bandwidth](where-can-i-test-m.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -23,6 +25,7 @@ For bandwidth testing, we suggest:[http://speedtest.dslreports.com](http://speed
   
   
   
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1352552"></span>
 
 |  |  |
 | --- | --- |

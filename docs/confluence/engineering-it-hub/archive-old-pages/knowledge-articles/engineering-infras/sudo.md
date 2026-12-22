@@ -1,6 +1,8 @@
 # Sudo
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109845481/Sudo>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109845481/Sudo](sudo.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -41,6 +43,8 @@ and you will see the contents of the file on your screen.
 # How do I request sudo privileges?
 
 If you need Sudo privileges on a particular workstation to perform your job, submit an EEHELP request at <http://eehelp.web.analog.com> . The EEHELP request will be reviewed by the manager of CAD System Administration and if sufficient need exists you will be given Sudo privileges.
+
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1178293"></span>
 
 |  |  |
 | --- | --- |

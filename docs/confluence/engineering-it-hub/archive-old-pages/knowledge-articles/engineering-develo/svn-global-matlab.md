@@ -2,6 +2,8 @@
 
 **Original:** <https://analogdevicesprod.service-now.com/kb_view.do?sysparm_article=KB0010194>
 
+<span id="source-system"></span><span id="servicenow"></span>
+
 |  |  |
 | --- | --- |
 | Source system | ServiceNow |
@@ -23,6 +25,8 @@
 *This page is a read-only copy. Edits belong on the original.*
 
 **GLOBAL - MATLAB Software Support Process**
+
+<span id="escalation"></span><span id="categorization"></span>
 
 <span id="mcetoc_1gsh36ar04h"></span>
 
@@ -52,11 +56,11 @@ MATLAB (matrix laboratory) is a multi-paradigm numerical computing environment a
 **NOTE: The size of the complete MATLAB installation is 35GB+**
 
 1. ITSD to advise the user to request the software via GetIT <https://getit.corpnt.analog.com/sc/catalog.product.aspx?product_id=sw_matlab>
-2. User must have a valid account in MathWorks to associate the account with license number. Follow the instructions from the CAD site [Windows Installation (analog.com)](https://analog.atlassian.net/wiki/display/EEKMS/Installing+MATLAB+on+Linux+and+Microsoft+Windows#InstallingMATLABonLinuxandMicrosoftWindows-InstallingMATLABonWindows)
+2. User must have a valid account in MathWorks to associate the account with license number. Follow the instructions from the CAD site Windows Installation (analog.com)
 
 ## **How to access Matlab in Linux?**
 
-1. ITSD must refer the user to the CAD site [Linux (analog.com)](https://analog.atlassian.net/wiki/display/EEKMS/Installing+MATLAB+on+Linux+and+Microsoft+Windows#InstallingMATLABonLinuxandMicrosoftWindows-InstallingMATLABonLinux)
+1. ITSD must refer the user to the CAD site Linux (analog.com)
 
 ## **Matlab Licensing Issues**
 
@@ -65,11 +69,11 @@ MATLAB (matrix laboratory) is a multi-paradigm numerical computing environment a
    2. Associate your account with license number 41048628
 2. Create a file called "network.lic" in a temporary location (e.g. Documents) and put the following two lines into that file:
 
-   **See updated license server on this EEhelp link: [Windows Installation](https://analog.atlassian.net/wiki/display/EEKMS/Installing+MATLAB+on+Linux+and+Microsoft+Windows#InstallingMATLABonLinuxandMicrosoftWindows-Licenseactivation) on license section:**
+   **See updated license server on this EEhelp link: Windows Installation on license section:**
 
    **![503c0d2f-Pasted-image.png](../../../../assets/337281281/503c0d2f-Pasted-image.png)**
 
-**Note: Check the [Windows Installation](https://analog.atlassian.net/wiki/display/EEKMS/Installing+MATLAB+on+Linux+and+Microsoft+Windows#InstallingMATLABonLinuxandMicrosoftWindows-Licenseactivation) time to time to see if the MATLAB licensing server updates.**
+**Note: Check the Windows Installation time to time to see if the MATLAB licensing server updates.**
 
 1. Log into your MathWorks account and click on the "Support" link.
 2. In the "Downloads" box select "Download Products".
@@ -98,11 +102,11 @@ MATLAB (matrix laboratory) is a multi-paradigm numerical computing environment a
 
 ## **Reference:**
 
-### [MathWorks Enterprise Level Agreement Introduction | ADI CAD Portal (analog.com)](https://analog.atlassian.net/wiki/display/EEKMS/MATLAB)
+### MathWorks Enterprise Level Agreement Introduction | ADI CAD Portal (analog.com)
 
-### [Enterprise Matlab Online Training Suite | ADI CAD Portal (analog.com)](https://analog.atlassian.net/wiki/display/EEKMS/Training+information+for+MATLAB)
+### Enterprise Matlab Online Training Suite | ADI CAD Portal (analog.com)
 
-### [MATLAB Installation Reference](https://analog.atlassian.net/wiki/display/EEKMS/Installing+MATLAB+on+Linux+and+Microsoft+Windows#InstallingMATLABonLinuxandMicrosoftWindows-InstallingMATLABonWindows)
+### MATLAB Installation Reference
 
 ## Escalation Support
 
@@ -120,6 +124,8 @@ MATLAB (matrix laboratory) is a multi-paradigm numerical computing environment a
     *Please note that for Software EE tool support, submit a ticket to the Engineering Enablement Support HUB and search for the tool you are seeking support for.*
 
     *Your EEHELP issue reference number is EEHELP-XXXX.*
+
+<span id="relevant-kbs"></span><span id="version-history"></span>
 
 | **Relevant KBs** | **Version History** |
 | --- | --- |

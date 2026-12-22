@@ -2,6 +2,8 @@
 
 **Original:** <https://analogdevicesprod.service-now.com/kb_view.do?sysparm_article=KB0010992>
 
+<span id="source-system"></span><span id="servicenow"></span>
+
 |  |  |
 | --- | --- |
 | Source system | ServiceNow |
@@ -23,6 +25,8 @@
 *This page is a read-only copy. Edits belong on the original.*
 
 # **Global - Medini Analyze**
+
+<span id="escalation"></span><span id="categorization"></span>
 
 | **Escalation** | | **Categorization** | |
 | --- | --- | --- | --- |
@@ -46,7 +50,7 @@ To provide support instructions for Medini Analyze. An Engineering Enablement or
 
 ## **Background**
 
-Medini Analyze is supported by the local CAD team described on the page, <https://analog.atlassian.net/wiki/display/EEKMS/ADI+User+Guide+for+Medini+Analyze>
+Medini Analyze is supported by the local CAD team described on the page, https://analog.atlassian.net/wiki/display/EEKMS/ADI+User+Guide+for+Medini+Analyze
 
 As well as information about the software, license information, and software installer download links and how-tos if available.
 
@@ -60,6 +64,8 @@ Most tickets should not be raised with IT unless admin requests.
 
 - - Any issues that cannot be resolved by ITSD should be escalated to **EEHelp** via **Jira ServiceDesk ticket**[: https://jira.analog.com/servicedesk/customer/portal/15](https://jira.analog.com/servicedesk/customer/portal/15)
   - Source: [ADI User Guide for Medini Analyze - Service project](https://jira.analog.com/servicedesk/customer/kb/view/1078544778?applicationId=c5227376-469c-3692-a705-b5a569e0da1b&portalId=15&pageNumber=1&resultNumber=1&q=Medini%2520Analyze&q_time=1776338825498)
+
+<span id="relevant-kbs"></span><span id="version-history"></span>
 
 | **Relevant KBs** | **Version History** |
 | --- | --- |

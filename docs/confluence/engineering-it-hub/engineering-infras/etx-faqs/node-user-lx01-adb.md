@@ -1,6 +1,8 @@
 # Node 'User-lx01.adbldesign.analog.com:5510',specified as 'Node targeting', is not available (user-id entered in varying case)
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109840478/Node+User-lx01.adbldesign.analog.com+5510+specified+as+Node+targeting+is+not+available+user-id+entered+in+varying+case>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109840478/Node+User-lx01.adbldesign.analog.com+5510+specified+as+Node+targeting+is+not+available+user-id+entered+in+varying+case](node-user-lx01-adb.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -24,7 +26,7 @@ When user attempts to launch ETX session, the user is encountered with an error 
 
 (note the userid appearing in varying case for the VDI hostname in error message.)
 
-*[attachment not copied: image2021-1-31\_17-21-8.png]* [open the file](https://confluence.analog.com/download/attachments/109840478/image2021-1-31_17-21-8.png)
+*[attachment not copied: image2021-1-31\_17-21-8.png]* [open the file](../../../assets/109840478/image2021-1-31_17-21-8.png)
 
 # Cause
 
@@ -32,7 +34,7 @@ ETX uses the userid entered by the user on the initial login page **exactly** as
 
 However, as all VDI hostnames are configured in lower case, ETX fails to find the user's VDI due to its case-sensitive nature, resulting in the error message mentioned above.
 
-*[attachment not copied: image2021-1-31\_17-37-0.png]* [open the file](https://confluence.analog.com/download/attachments/109840478/image2021-1-31_17-37-0.png)
+*[attachment not copied: image2021-1-31\_17-37-0.png]* [open the file](../../../assets/109840478/image2021-1-31_17-37-0.png)
 
 # Solution
 
@@ -41,9 +43,11 @@ To resolve this issue, do the following:
 1. Launch a fresh etx webpage <https://etx.adbldesign.analog.com> (for example, bangalore)
 2. Enter userid in all small cases (e.g "**prajendr**" as username is correct usage \*\***NOT\*\***  **PRajendr ) and** click on **Sign in**
 
-*[attachment not copied: image2021-1-31\_17-49-55.png]* [open the file](https://confluence.analog.com/download/attachments/109840478/image2021-1-31_17-49-55.png)
+*[attachment not copied: image2021-1-31\_17-49-55.png]* [open the file](../../../assets/109840478/image2021-1-31_17-49-55.png)
 
-*[attachment not copied: image2021-1-31\_17-52-35.png]* [open the file](https://confluence.analog.com/download/attachments/109840478/image2021-1-31_17-52-35.png)
+*[attachment not copied: image2021-1-31\_17-52-35.png]* [open the file](../../../assets/109840478/image2021-1-31_17-52-35.png)
+
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1408155"></span>
 
 |  |  |
 | --- | --- |

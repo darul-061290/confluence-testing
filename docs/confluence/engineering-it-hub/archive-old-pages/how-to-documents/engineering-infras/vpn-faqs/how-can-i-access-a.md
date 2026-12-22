@@ -1,6 +1,8 @@
 # How can I access ADI from home with my NT ID enabled?
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109849885/How+can+I+access+ADI+from+home+with+my+NT+ID+enabled>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109849885/How+can+I+access+ADI+from+home+with+my+NT+ID+enabled](how-can-i-access-a.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -40,6 +42,7 @@ To access ADI from home with my NT ID enabled:
   
   
   
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1352512"></span>
 
 |  |  |
 | --- | --- |

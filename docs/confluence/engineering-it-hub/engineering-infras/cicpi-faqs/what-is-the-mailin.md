@@ -1,6 +1,8 @@
 # What is the mailing list address for a particular project?
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109849563/What+is+the+mailing+list+address+for+a+particular+project>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109849563/What+is+the+mailing+list+address+for+a+particular+project](what-is-the-mailin.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -20,6 +22,8 @@
 
 To get the email address for the project, click the *Mailing List Management*button on the project's main page. The email address is listed next to the Members.   
 You can also create sub-mailing lists for the project, e.g. *projectx\_digital*, *projectx\_layout*.
+
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1216897"></span>
 
 |  |  |
 | --- | --- |

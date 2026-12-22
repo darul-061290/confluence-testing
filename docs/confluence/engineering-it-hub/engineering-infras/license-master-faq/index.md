@@ -1,6 +1,8 @@
 # License Master FAQs
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109846455/License+Master+FAQs>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109846455/License+Master+FAQs](index.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |

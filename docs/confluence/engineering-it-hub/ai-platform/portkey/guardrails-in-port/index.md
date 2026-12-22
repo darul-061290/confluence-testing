@@ -1,6 +1,8 @@
 # Guardrails in Portkey
 
-**Original:** <https://analog.atlassian.net/wiki/spaces/CLOUDINFRA/pages/163152995/Guardrails+in+Portkey>
+**Original:** [https://analog.atlassian.net/wiki/spaces/CLOUDINFRA/pages/163152995/Guardrails+in+Portkey](index.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -110,7 +112,7 @@ For bedrock and Azure you hook it to your subscription so they could probably be
 
 When a guardrail evaluates a request or response, it returns a result and executes actions based on whether the check **passes (On Success)** or **fails (On Failure)**.
 
-*[attachment not copied: image-2025-9-25\_14-29-29.png]* [open the file](https://analog.atlassian.net/wiki/download/attachments/163152995/image-2025-9-25_14-29-29.png)
+*[attachment not copied: image-2025-9-25\_14-29-29.png]* [open the file](../../../../assets/163152995/image-2025-9-25_14-29-29.png)
 
 ### **On Success / On Failure Options**
 
@@ -142,24 +144,24 @@ But one or two have more detailed options which will be listed here.
 
 ## Moderate Content
 
-*[attachment not copied: image-2025-9-25\_14-26-41.png]* [open the file](https://analog.atlassian.net/wiki/download/attachments/163152995/image-2025-9-25_14-26-41.png)
+*[attachment not copied: image-2025-9-25\_14-26-41.png]* [open the file](../../../../assets/163152995/image-2025-9-25_14-26-41.png)
 
 This one has a selection of which type of content to block.
 
 ## No PII
 
-*[attachment not copied: image-2025-9-25\_14-27-28.png]* [open the file](https://analog.atlassian.net/wiki/download/attachments/163152995/image-2025-9-25_14-27-28.png)
+*[attachment not copied: image-2025-9-25\_14-27-28.png]* [open the file](../../../../assets/163152995/image-2025-9-25_14-27-28.png)
 
 This one allows the selection of the types of PII to be filtered
 
 ## Check Language
 
-*[attachment not copied: image-2025-9-25\_14-28-33.png]* [open the file](https://analog.atlassian.net/wiki/download/attachments/163152995/image-2025-9-25_14-28-33.png)
+*[attachment not copied: image-2025-9-25\_14-28-33.png]* [open the file](../../../../assets/163152995/image-2025-9-25_14-28-33.png)
 
 This one has an extensive list of languages much more than in the screen shot.
 
 ## Basic Checks
 
-*[attachment not copied: image-2025-9-25\_14-30-46.png]* [open the file](https://analog.atlassian.net/wiki/download/attachments/163152995/image-2025-9-25_14-30-46.png)
+*[attachment not copied: image-2025-9-25\_14-30-46.png]* [open the file](../../../../assets/163152995/image-2025-9-25_14-30-46.png)
 
 This is a selection of some of the basic checks

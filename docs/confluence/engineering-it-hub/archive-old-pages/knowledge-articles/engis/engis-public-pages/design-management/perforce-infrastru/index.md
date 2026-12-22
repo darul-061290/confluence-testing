@@ -1,6 +1,8 @@
 # Perforce Infrastructure Upgrade - Nov 2024
 
-**Original:** <https://analog.atlassian.net/wiki/spaces/ENGIS/pages/337019841/Perforce+Infrastructure+Upgrade+-+Nov+2024>
+**Original:** [https://analog.atlassian.net/wiki/spaces/ENGIS/pages/337019841/Perforce+Infrastructure+Upgrade+-+Nov+2024](index.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |

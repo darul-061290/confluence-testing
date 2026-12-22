@@ -1,6 +1,8 @@
 # How do I use TRAC manager?
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109848986/How+do+I+use+TRAC+manager>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109848986/How+do+I+use+TRAC+manager](how-do-i-use-trac.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -27,6 +29,7 @@ Access the TRAC manager via your project page, Web Links & References. Log into 
 - Search Function for all TRAC Content (Search).
 - View milestones (Roadmap).
 - Edit TRAC pages – (Edit this Page) to change to edit mode.
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1216816"></span>
 
 |  |  |
 | --- | --- |

@@ -1,6 +1,8 @@
 # What is DDS and Sensitive Update on Sept 25th?
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109847977/What+is+DDS+and+Sensitive+Update+on+Sept+25th>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109847977/What+is+DDS+and+Sensitive+Update+on+Sept+25th](what-is-dds-and-se.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -26,6 +28,8 @@ On September 25th the new project webpage was updated with new options.  The fi
 - *None*- Does not create any structures and only an empty directory.
 
 The second change is that the default is now no longer a Wrie-only locked project.  A user must choose between Read and Write locked with additional blurb-age to help them decide.  Also the nomenclature was changed from "sensitive" to Write and Read Locked.
+
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1216897"></span>
 
 |  |  |
 | --- | --- |

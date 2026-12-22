@@ -2,6 +2,8 @@
 
 **Original:** <https://analogdevicesprod.service-now.com/kb_view.do?sysparm_article=KB0011352>
 
+<span id="source-system"></span><span id="servicenow"></span>
+
 |  |  |
 | --- | --- |
 | Source system | ServiceNow |
@@ -23,6 +25,8 @@
 *This page is a read-only copy. Edits belong on the original.*
 
 **SVN Authentication issue to run as cron job**
+
+<span id="escalation"></span><span id="categorization"></span>
 
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -65,6 +69,8 @@ On the system that is running cron job – login and run below and enter passwor
 svn info <svn url>  ( eg. svn info [https://adisvn.adsdesign.analog.com/svn/plutus/trunk)](https://adisvn.adsdesign.analog.com/svn/plutus/trunk)  
   
 then test the crontab
+
+<span id="related-kbs"></span><span id="version-history"></span>
 
 |  |  |
 | --- | --- |

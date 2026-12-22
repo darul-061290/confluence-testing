@@ -1,6 +1,8 @@
 # Does a reconfiguration of RS impact licenses alloted and running jobs?
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109847227/Does+a+reconfiguration+of+RS+impact+licenses+alloted+and+running+jobs>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109847227/Does+a+reconfiguration+of+RS+impact+licenses+alloted+and+running+jobs](does-a-reconfigura.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -41,6 +43,8 @@ If the reconfiguration changes any of these settings:
 - License checks configured in queues
 
 Pending jobs that have not yet been placed will follow the updated configuration.
+
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1333999"></span>
 
 |  |  |
 | --- | --- |

@@ -1,6 +1,8 @@
 # What cad.paths files are associated with my project?
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109847928/What+cad.paths+files+are+associated+with+my+project>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109847928/What+cad.paths+files+are+associated+with+my+project](what-cad-paths-fil.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -22,6 +24,8 @@ Default cad.paths file provided in DDS, created at project creation – check ou
 edit specific user cad.paths, cell libraries, ESD libraries, reference designs, CAD options.  
 For Personal cad.paths file, create my\_cad.paths file to add personal references.  
 Location of my\_cad.paths -> CADPATH ./$USER/my\_cad.paths
+
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1216897"></span>
 
 |  |  |
 | --- | --- |

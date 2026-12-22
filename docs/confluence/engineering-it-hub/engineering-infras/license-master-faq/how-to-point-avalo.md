@@ -1,6 +1,8 @@
 # How to point Avalon to a new license server
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109840440/How+to+point+Avalon+to+a+new+license+server>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109840440/How+to+point+Avalon+to+a+new+license+server](how-to-point-avalo.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -30,8 +32,9 @@ To point Avalon to a new license server, do the following:
 2. Right click on it and select edit.  
    This opens an editable text file as follows:  
 
-   *[attachment not copied: image2021-2-1\_16-12-10.png]* [open the file](https://confluence.analog.com/download/attachments/109840440/image2021-2-1_16-12-10.png)
+   *[attachment not copied: image2021-2-1\_16-12-10.png]* [open the file](../../../assets/109840440/image2021-2-1_16-12-10.png)
 3. Modify the LM\_LICENSE\_FILE variable to the port@host where the Avalon licenses are hosted (which is 6464@adslicsrv2.adsdesign as of )
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1407877"></span>
 
 |  |  |
 | --- | --- |

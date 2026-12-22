@@ -1,6 +1,8 @@
 # What is the process for setting up the admin node?
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109849074/What+is+the+process+for+setting+up+the+admin+node>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109849074/What+is+the+process+for+setting+up+the+admin+node](what-is-the-proces.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -41,6 +43,7 @@ e admin node is a site-local Linux (RHEL5) machine or virtual machine which has 
 10. Start the service  
     `service snmptrapd start`  
     (check /var/log/messages for startup errors)
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1216897"></span>
 
 |  |  |
 | --- | --- |

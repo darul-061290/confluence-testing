@@ -1,6 +1,8 @@
 # How do I update the SOSadmin Work Area?
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109848960/How+do+I+update+the+SOSadmin+Work+Area>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109848960/How+do+I+update+the+SOSadmin+Work+Area](how-do-i-update-th.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -27,6 +29,8 @@ Scroll down the project page -> expand Sosadmin Work Area -> Update
 This can be done for all sites listed.
 
 **Note**: The sosadmin work area is generally updated automatically once a day.)
+
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1216800"></span>
 
 |  |  |
 | --- | --- |

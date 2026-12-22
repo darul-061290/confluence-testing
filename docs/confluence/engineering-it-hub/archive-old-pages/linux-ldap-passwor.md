@@ -1,6 +1,8 @@
 # Linux LDAP Password Policy
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109849759/Linux+LDAP+Password+Policy>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109849759/Linux+LDAP+Password+Policy](linux-ldap-passwor.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |

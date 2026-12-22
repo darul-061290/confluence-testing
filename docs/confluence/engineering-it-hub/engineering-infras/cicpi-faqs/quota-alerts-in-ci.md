@@ -1,6 +1,8 @@
 # Quota alerts in CICPI
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109848999/Quota+alerts+in+CICPI>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109848999/Quota+alerts+in+CICPI](quota-alerts-in-ci.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -29,6 +31,8 @@ Alert emails are sent to the users who own files in the location affected by the
 ## For SOS repositories data (/sos\_db or /sos\_cache)
 
 An alert email is sent to the site administrator or a CADBUG is submitted (depends on the 'use CADBUG' option for the site in 'Domain Settings' under the CICPI Admin section).
+
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1216826"></span>
 
 |  |  |
 | --- | --- |

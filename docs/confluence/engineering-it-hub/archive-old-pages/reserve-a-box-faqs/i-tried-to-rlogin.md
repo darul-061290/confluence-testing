@@ -1,6 +1,8 @@
 # I tried to rlogin to my machine but I'm getting a "Connection reset by peer" message.
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109848400/I+tried+to+rlogin+to+my+machine+but+I+m+getting+a+Connection+reset+by+peer+message.>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109848400/I+tried+to+rlogin+to+my+machine+but+I+m+getting+a+Connection+reset+by+peer+message.](i-tried-to-rlogin.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -19,6 +21,8 @@
 *This page is a read-only copy. Edits belong on the original.*
 
 The rsh and rlogin has been disabled, since it is not secure, so use ssh instead.
+
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1215241"></span>
 
 |  |  |
 | --- | --- |

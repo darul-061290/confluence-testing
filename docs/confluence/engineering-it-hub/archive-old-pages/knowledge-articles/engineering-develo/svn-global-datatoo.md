@@ -2,6 +2,8 @@
 
 **Original:** <https://analogdevicesprod.service-now.com/kb_view.do?sysparm_article=KB0010278>
 
+<span id="source-system"></span><span id="servicenow"></span>
+
 |  |  |
 | --- | --- |
 | Source system | ServiceNow |
@@ -34,6 +36,7 @@
   - [Datatool for Windows Key Request (analog.com)](#datatool-for-windows-key-request-analog-com)
 - [Categorization](#mcetoc_1gs1p1g78dj)
 - [Escalation Support](#mcetoc_1gs1p1g78dk)
+<span id="escalation"></span><span id="categorization"></span>
 
 <span id="mcetoc_1gs1p1g78dj"></span>
 
@@ -121,6 +124,8 @@ From the error message, the user's Static Key has expired. The license is valid 
 ### [Datatool | TE Portal (analog.com)](https://teportal.web.analog.com/datatool)
 
 ### [Datatool for Windows Key Request (analog.com)](http://www.wilmeng.analog.com/adice/auto_key/index.html)
+
+<span id="related-kbs"></span><span id="version-history"></span>
 
 |  |  |
 | --- | --- |

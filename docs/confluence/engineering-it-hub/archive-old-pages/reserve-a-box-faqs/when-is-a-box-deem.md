@@ -35,6 +35,8 @@ If RS jobs are running on a box you reserved, see [Why are there RS jobs running
 
 If you need help with RAB or RS, submit a ticket to [Engineering IT](https://getit.corpnt.analog.com/sc/catalog.product.aspx?parent_category_id=&category_id=Tools&product_id=IT%5FSupport%5FTicket).
 
+<span id="audience"></span><span id="user"></span>
+
 |  |  |
 | --- | --- |
 | **Audience** | User |

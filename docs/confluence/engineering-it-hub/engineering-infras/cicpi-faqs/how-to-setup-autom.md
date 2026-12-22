@@ -1,6 +1,8 @@
 # How to setup automated quota management?
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109847933/How+to+setup+automated+quota+management>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109847933/How+to+setup+automated+quota+management](how-to-setup-autom.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -59,11 +61,11 @@ Sites that have automatic quota management enabled (quota\_auto\_increase=1) but
 
 ## Flowchart of quota increase automation
 
-*[attachment not copied: Flowchart\_of\_Quota\_Increase\_Automation.gif]* [open the file](https://confluence.analog.com/download/attachments/109847933/Flowchart_of_Quota_Increase_Automation.gif)
+*[attachment not copied: Flowchart\_of\_Quota\_Increase\_Automation.gif]* [open the file](../../../assets/109847933/Flowchart_of_Quota_Increase_Automation.gif)
 
 ## Increase quota request form
 
-*[attachment not copied: increase\_quota\_request\_form.gif]* [open the file](https://confluence.analog.com/download/attachments/109847933/increase_quota_request_form.gif)
+*[attachment not copied: increase\_quota\_request\_form.gif]* [open the file](../../../assets/109847933/increase_quota_request_form.gif)
 
 ## Example of chargeback email to finance person at quota\_email
 
@@ -76,6 +78,8 @@ Subject: Charge for NetApp disk space`
 Pat.Sheppard authorizes the Wilmington CAD Group to charge cost center 4309 $ 112.5 for 50 GB of NetApp disk space for project cicpi\_devel at San Jose.
 
 This is an automated email generated from CICPI.
+
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1216891"></span>
 
 |  |  |
 | --- | --- |

@@ -1,6 +1,8 @@
 # Is there a way to debug a problem when it could be CICPI or SOS related?
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109849437/Is+there+a+way+to+debug+a+problem+when+it+could+be+CICPI+or+SOS+related>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109849437/Is+there+a+way+to+debug+a+problem+when+it+could+be+CICPI+or+SOS+related](is-there-a-way-to.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -18,7 +20,9 @@
 
 *This page is a read-only copy. Edits belong on the original.*
 
-Yes! A presentation was given in October 2013 that showed how to [debug some common SOS, and CICPI, issues](https://analog.atlassian.net/wiki/download/attachments/222134366/debugging_sos_issues_cg.pptx?version=1&modificationDate=1715177631363&api=v2). There is also a [SOS/CICPI Debug Flow chart](https://analog.atlassian.net/wiki/download/attachments/222134366/sos_debug_flow_chart_10_29_2013_0.pdf?version=1&modificationDate=1715177632213&api=v2) debug flow available which you can print out and keep close at hand.
+Yes! A presentation was given in October 2013 that showed how to [debug some common SOS, and CICPI, issues](../../../assets/222134366/debugging_sos_issues_cg.pptx). There is also a [SOS/CICPI Debug Flow chart](../../../assets/222134366/sos_debug_flow_chart_10_29_2013_0.pdf) debug flow available which you can print out and keep close at hand.
+
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1217125"></span>
 
 |  |  |
 | --- | --- |

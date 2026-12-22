@@ -1,6 +1,8 @@
 # Can I access this from any Unix system in my subnet?
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109848814/Can+I+access+this+from+any+Unix+system+in+my+subnet>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109848814/Can+I+access+this+from+any+Unix+system+in+my+subnet](can-i-access-this.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -20,6 +22,8 @@
 
 Yes, it should work from any unix system in your subnet!  
 `cd /nobackup/$user`
+
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1216281"></span>
 
 |  |  |
 | --- | --- |

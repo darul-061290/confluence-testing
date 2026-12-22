@@ -2,6 +2,8 @@
 
 **Original:** <https://analogdevicesprod.service-now.com/kb_view.do?sysparm_article=KB0011363>
 
+<span id="source-system"></span><span id="servicenow"></span>
+
 |  |  |
 | --- | --- |
 | Source system | ServiceNow |
@@ -23,6 +25,8 @@
 *This page is a read-only copy. Edits belong on the original.*
 
 **Global - Helix SWARM Support Guide**
+
+<span id="escalation"></span><span id="categorization"></span>
 
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -79,6 +83,8 @@ Username and Password is the **Linux Account**
 
 1. 1. Document the error message in the ticket
    2. Assign to **L2 > ENG IS Support**
+
+<span id="relevant-kbs"></span><span id="version-history"></span>
 
 | **Relevant KBs** | **Version History** |
 | --- | --- |

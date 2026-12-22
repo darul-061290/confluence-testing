@@ -1,6 +1,8 @@
 # Firefox in UNIX not working
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109840436/Firefox+in+UNIX+not+working>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109840436/Firefox+in+UNIX+not+working](firefox-in-unix-no.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -58,6 +60,8 @@ To resolve this issue, do the following:
 3. `firefox &`
 
 [EEHELP-3188](https://jira.analog.com/browse/EEHELP-3188)
+
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1043964"></span>
 
 |  |  |
 | --- | --- |

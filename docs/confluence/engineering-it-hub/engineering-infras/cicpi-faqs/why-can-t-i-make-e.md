@@ -1,6 +1,8 @@
 # Why can't I make edits or updates to the project using project -p?
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109849343/Why+can+t+I+make+edits+or+updates+to+the+project+using+project+-p>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109849343/Why+can+t+I+make+edits+or+updates+to+the+project+using+project+-p](why-can-t-i-make-e.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -25,6 +27,8 @@ This is one possible reason why you cannot make edits or updates.
 Contact the project admin to have yourself added to the project.
 
 After you have been added, exit the SOS session using the command *xsoscmd exitsos -F*and restart your Cadence session. If this is not the problem, contact your local CAD group.
+
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1217076"></span>
 
 |  |  |
 | --- | --- |

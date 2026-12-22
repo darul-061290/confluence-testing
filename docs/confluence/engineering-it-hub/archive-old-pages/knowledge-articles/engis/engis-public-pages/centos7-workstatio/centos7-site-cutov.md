@@ -1,6 +1,8 @@
 # CentOS7 site cutover activities
 
-**Original:** <https://analog.atlassian.net/wiki/spaces/ENGIS/pages/337023366/CentOS7+site+cutover+activities>
+**Original:** [https://analog.atlassian.net/wiki/spaces/ENGIS/pages/337023366/CentOS7+site+cutover+activities](centos7-site-cutov.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |

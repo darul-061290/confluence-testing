@@ -1,6 +1,8 @@
 # What happens to my project area if I convert my design data to cadence6?
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109847965/What+happens+to+my+project+area+if+I+convert+my+design+data+to+cadence6>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109847965/What+happens+to+my+project+area+if+I+convert+my+design+data+to+cadence6](what-happens-to-my.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -19,6 +21,8 @@
 *This page is a read-only copy. Edits belong on the original.*
 
 If you convert a design to cadence6, a new CICPI project must be requested. This will allow all appropriate files to be placed in the correct locations. It will also automatically set up your cad.paths file, standard cell libraries etc. Once the new project work area has been set up you can convert your design data to cadence 6.
+
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1216897"></span>
 
 |  |  |
 | --- | --- |

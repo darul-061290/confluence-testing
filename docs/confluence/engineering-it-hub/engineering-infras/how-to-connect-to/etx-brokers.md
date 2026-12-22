@@ -8,6 +8,8 @@ Broker names follow the pattern `etx.<domain>.analog.com`. For example, the Wilm
 
 ## On-Prem ETX Brokers
 
+<span id="site"></span><span id="domain-name"></span><span id="etx-broker"></span>
+
 | Site | Domain name | ETX broker |
 | --- | --- | --- |
 | Wilmington | adsdesign.analog.com | <https://etx.adsdesign.analog.com/> |
@@ -26,15 +28,19 @@ You can start an ETX session on AWS only if your project is provisioned in the r
 
 You can start an ETX session on AWS only if your project is provisioned in the respective AWS data center. Confirm with your Reporting Manager or Team Lead before requesting access.
 
+<span id="aws-data-center"></span><span id="domain-name"></span><span id="etx-broker"></span>
+
 | AWS data center | Domain name | ETX broker |
 | --- | --- | --- |
-| US East Commercial | engawsus1.analog.com | <https://etx.engawsus1.analog.com/etx/> |
-| Hyderabad India Commercial | engawsap1.analog.com | <https://etx.engawsap1.analog.com/etx/> |
-| Spain Commercial | engawseu1.analog.com | <https://etx.engawseu1.analog.com/etx/> |
+| US East Commercial | engawsus1.analog.com | [https://etx.engawsus1.analog.com/etx/](../../archive-old-pages/troubleshooting/etx/index.md) |
+| Hyderabad India Commercial | engawsap1.analog.com | [https://etx.engawsap1.analog.com/etx/](../../archive-old-pages/troubleshooting/etx/index.md) |
+| Spain Commercial | engawseu1.analog.com | [https://etx.engawseu1.analog.com/etx/](../../archive-old-pages/troubleshooting/etx/index.md) |
 
 ## Support
 
 If you cannot sign in to your broker, submit a ticket to [Engineering IT](https://getit.corpnt.analog.com/sc/catalog.product.aspx?parent_category_id=&category_id=Tools&product_id=IT%5FSupport%5FTicket).
+
+<span id="audience"></span><span id="user"></span>
 
 |  |  |
 | --- | --- |

@@ -1,6 +1,8 @@
 # CentOS7 Workstation Upgrade
 
-**Original:** <https://analog.atlassian.net/wiki/spaces/ENGIS/pages/337021879/CentOS7+Workstation+Upgrade>
+**Original:** [https://analog.atlassian.net/wiki/spaces/ENGIS/pages/337021879/CentOS7+Workstation+Upgrade](index.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -45,8 +47,8 @@ We are going to test and consider deploying CentOS7 on workstations and compute 
 
 # Links
 
-[CentOS7 OS Initial bugs and fixes](https://analog.atlassian.net/wiki/pages/viewpage.action?pageId=337281432)
+[CentOS7 OS Initial bugs and fixes](centos7-os-initial.md)
 
-[CentOS7 Top Level Test Plan](https://analog.atlassian.net/wiki/pages/viewpage.action?pageId=337281477)
+[CentOS7 Top Level Test Plan](centos7-top-level.md)
 
-[CentOS7 EDA Vendor Information](https://analog.atlassian.net/wiki/pages/viewpage.action?pageId=337281231)
+[CentOS7 EDA Vendor Information](centos7-eda-vendor.md)

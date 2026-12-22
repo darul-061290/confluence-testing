@@ -1,6 +1,8 @@
 # How do I verify the project server is running?
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109848993/How+do+I+verify+the+project+server+is+running>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109848993/How+do+I+verify+the+project+server+is+running](how-do-i-verify-th.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -25,6 +27,8 @@ CICPI-> Search -> Project Name-> More Information -> Project Page
 croll down project page and expand Primary SOS Server -> click on Ping button.
 
 Output of ping SOS job on screen -> More Info -> will show whether the primary and cache servers for your project are running.
+
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1216822"></span>
 
 |  |  |
 | --- | --- |

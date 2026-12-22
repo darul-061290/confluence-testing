@@ -1,6 +1,8 @@
 # Is there any automated link to the nobackup area?
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109849378/Is+there+any+automated+link+to+the+nobackup+area>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109849378/Is+there+any+automated+link+to+the+nobackup+area](is-there-any-autom.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -22,6 +24,7 @@ Yes. A new version of the project script has been rolled out. Now anyone running
 
 - `/proj/ad1234/sos_jbloggs/digital/nobackup -> /nobackup/jbloggs/ad1234/digital`
 - `/proj/ad1234/sos_jbloggs/analog/nobackup -> /nobackup/jbloggs/ad1234/analog`
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1217095"></span>
 
 |  |  |
 | --- | --- |

@@ -1,6 +1,8 @@
 # ETX-Error This page can't be displayed
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109840423/ETX-Error+This+page+can+t+be+displayed>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109840423/ETX-Error+This+page+can+t+be+displayed](etx-error-this-pag.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -35,16 +37,18 @@ To resolve this issue, do the following:
 3. Select "**Location** SDC Network access"  
    For example, location: **Bangalore**, Cavite etc.
 4. Than follow the normal procedure by typing the Windows password and DUO authentication
-5. Open the Browser and enter <https://etx.adbldesign.analog.com/etx/>
+5. Open the Browser and enter [https://etx.adbldesign.analog.com/etx/](../../archive-old-pages/troubleshooting/etx/index.md)
 6. Click on "Continue to this website" for IE browser
 7. Type UNIX ID and password
 8. Select the Appropriate profile.
 
-*[attachment not copied: image2019-2-21\_10-9-3.png]* [open the file](https://confluence.analog.com/download/attachments/109840423/image2019-2-21_10-9-3.png)
+*[attachment not copied: image2019-2-21\_10-9-3.png]* [open the file](../../../assets/109840423/image2019-2-21_10-9-3.png)
 
-*[attachment not copied: image2019-2-21\_10-37-16.png]* [open the file](https://confluence.analog.com/download/attachments/109840423/image2019-2-21_10-37-16.png)
+*[attachment not copied: image2019-2-21\_10-37-16.png]* [open the file](../../../assets/109840423/image2019-2-21_10-37-16.png)
 
-*[attachment not copied: image2019-2-22\_11-7-0.png]* [open the file](https://confluence.analog.com/download/attachments/109840423/image2019-2-22_11-7-0.png)
+*[attachment not copied: image2019-2-22\_11-7-0.png]* [open the file](../../../assets/109840423/image2019-2-22_11-7-0.png)
+
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1043893"></span>
 
 |  |  |
 | --- | --- |

@@ -2,6 +2,8 @@
 
 **Original:** <https://analogdevicesprod.service-now.com/kb_view.do?sysparm_article=KB0012788>
 
+<span id="source-system"></span><span id="servicenow"></span>
+
 |  |  |
 | --- | --- |
 | Source system | ServiceNow |
@@ -22,6 +24,8 @@
 
 **Github Runbook**
 
+<span id="escalation"></span><span id="categorization"></span>
+
 |  |  |  |  |
 | --- | --- | --- | --- |
 | **Escalation** | | **Categorization** | |
@@ -33,6 +37,8 @@
 **Procedure**: Follow the FAQ's below. See reference link for further queries [GitHub - Runbook for IT logged support requests](https://confluence.analog.com/pages/viewpage.action?spaceKey=~awhooley&title=GitHub+-+Runbook+for+IT+logged+support+requests "GitHub - Runbook for IT logged support requests")
 
 **Note:** For creating Eehelp tickets, ITSD should use create Jira ticket from ServiceNow 'ticket transfer to Eehelp button'
+
+<span id="question"></span><span id="response"></span>
 
 |  | Question | Response |
 | --- | --- | --- |
@@ -47,6 +53,8 @@
 | Add an external user to GitHub | Send them the following link: [How do I invite outside collaborators to contribute to our repository?](https://hub.analog.com/@/tools/github/faq/#how-do-i-invite-outside-collaborators-to-contribute-to-our-repository)  If they are still having trouble, have them log a support ticket at  [GitHub Support Request](https://jira.analog.com/servicedesk/customer/portal/15/create/1169) |
 | GitHub Copilot | User is requesting access to GitHub Copilot | Ask user to review to submit a ticket to [Request GitHub Copilot Account](https://jira.analog.com/servicedesk/customer/portal/15/create/1317) on EE Helpdesk. The license assignment is automated via the submission of that ticket. |
 | User is requesting support in relation to GitHub Copilot | Ask the user to submit a ticket to [GitHub Copilot Support Request](https://jira.analog.com/servicedesk/customer/portal/15/create/1257) in EE Helpdesk |
+
+<span id="related-kbs"></span><span id="version-history"></span>
 
 |  |  |
 | --- | --- |

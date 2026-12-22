@@ -1,6 +1,8 @@
 # CentOS7 post deployment issues
 
-**Original:** <https://analog.atlassian.net/wiki/spaces/ENGIS/pages/337022633/CentOS7+post+deployment+issues>
+**Original:** [https://analog.atlassian.net/wiki/spaces/ENGIS/pages/337022633/CentOS7+post+deployment+issues](centos7-post-deplo.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -18,6 +20,8 @@
 *This page is a read-only copy. Edits belong on the original.*
 
 This area to be used to log issues following deployment.
+
+<span id="problem-description"></span><span id="reporter"></span><span id="assignee"></span><span id="resolved"></span><span id="fix"></span><span id="additional-notes"></span>
 
 | Problem Description | Reporter | Assignee | Resolved | Fix | Additional Notes |
 | --- | --- | --- | --- | --- | --- |

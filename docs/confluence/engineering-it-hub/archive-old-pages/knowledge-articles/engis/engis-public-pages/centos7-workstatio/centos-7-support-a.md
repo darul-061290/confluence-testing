@@ -1,6 +1,8 @@
 # CentOS 7 support at ADI
 
-**Original:** <https://analog.atlassian.net/wiki/spaces/ENGIS/pages/337021114/CentOS+7+support+at+ADI>
+**Original:** [https://analog.atlassian.net/wiki/spaces/ENGIS/pages/337021114/CentOS+7+support+at+ADI](centos-7-support-a.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -48,9 +50,9 @@ The main risk is that a tool developer and verified on an RHEL based environment
 
 ### Pre-Deployment Plan
 
-Prior to deploying CentOS7 on user systems, the EE team has developed a pre-deployment test plan to ensure that both the inhouse and vendor provide tools used in ADI's development environment will continue to operate as expected under CentOS. The details of this test plan and its associated outcomes can be found in the [CentOS7 Top Level Test Plan](https://analog.atlassian.net/wiki/pages/viewpage.action?pageId=337281477)
+Prior to deploying CentOS7 on user systems, the EE team has developed a pre-deployment test plan to ensure that both the inhouse and vendor provide tools used in ADI's development environment will continue to operate as expected under CentOS. The details of this test plan and its associated outcomes can be found in the [CentOS7 Top Level Test Plan](centos7-top-level.md)
 
-ADI also engaged with our main tool vendors to understand their support model for CentOS. Specific details of their feedback can be found in [CentOS7 EDA Vendor Information](https://analog.atlassian.net/wiki/pages/viewpage.action?pageId=337281231). The general position is that while they officially develop on and support RHEL7, their expectation is that their tools will work on CentOS given that it is binary compatible to RHEL, and they will support CentOS-based installations if any reported issues can also be reproduced on RHEL systems. ADI intends to maintain a pool of RHEL7 systems for tool debug purposes.
+ADI also engaged with our main tool vendors to understand their support model for CentOS. Specific details of their feedback can be found in [CentOS7 EDA Vendor Information](centos7-eda-vendor.md). The general position is that while they officially develop on and support RHEL7, their expectation is that their tools will work on CentOS given that it is binary compatible to RHEL, and they will support CentOS-based installations if any reported issues can also be reproduced on RHEL systems. ADI intends to maintain a pool of RHEL7 systems for tool debug purposes.
 
 ### Post Deployment Plan
 

@@ -1,6 +1,8 @@
 # How do I add additional libraries and get process information?
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109848862/How+do+I+add+additional+libraries+and+get+process+information>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109848862/How+do+I+add+additional+libraries+and+get+process+information](how-do-i-add-addit.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -28,6 +30,8 @@ To modify the *cad.paths*file with *pman*, check it out of *SOS*first.
 soscmd co cad.paths  
 pman  
 soscmd ci cad.paths`
+
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1216718"></span>
 
 |  |  |
 | --- | --- |

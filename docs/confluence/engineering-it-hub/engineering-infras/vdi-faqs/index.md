@@ -1,6 +1,8 @@
 # VDI FAQs
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109857188/VDI+FAQs>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109857188/VDI+FAQs](index.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |

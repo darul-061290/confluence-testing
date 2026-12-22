@@ -1,6 +1,8 @@
 # NetApp filer not sending traps - the SNMP daemon in OnTap 8.1 can have some issues.
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109847938/NetApp+filer+not+sending+traps+-+the+SNMP+daemon+in+OnTap+8.1+can+have+some+issues.>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109847938/NetApp+filer+not+sending+traps+-+the+SNMP+daemon+in+OnTap+8.1+can+have+some+issues.](netapp-filer-not-s.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -27,6 +29,8 @@ NetApp filer not sending traps - the SNMP daemon in OnTap 8.1 can have some i
 To resolve this issue:
 
 If you already had a traphost and added a new one you may find that only the most recently added host receives traps (despite them both being listed in the output of 'snmp traphost'). The command *snmp init 1* will usually resolve this. Sometimes the filer will report that no traphosts are configured but will continue to send the traps anyway, it is not known what causes that (and it often resolves itself).
+
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-support-agent-1042042"></span>
 
 |  |  |
 | --- | --- |

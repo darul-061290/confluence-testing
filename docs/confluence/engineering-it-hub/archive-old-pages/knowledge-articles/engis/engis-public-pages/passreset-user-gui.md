@@ -1,6 +1,8 @@
 # passreset user guide
 
-**Original:** <https://analog.atlassian.net/wiki/spaces/ENGIS/pages/337019098/passreset+user+guide>
+**Original:** [https://analog.atlassian.net/wiki/spaces/ENGIS/pages/337019098/passreset+user+guide](passreset-user-gui.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -17,10 +19,10 @@
 
 *This page is a read-only copy. Edits belong on the original.*
 
-*[attachment not copied: image-2026-7-15\_9-7-23-1.png]* [open the file](https://analog.atlassian.net/wiki/download/attachments/337019098/image-2026-7-15_9-7-23-1.png)
+*[attachment not copied: image-2026-7-15\_9-7-23-1.png]* [open the file](../../../../../assets/337019098/image-2026-7-15_9-7-23-1.png)
 
-*[attachment not copied: image-2026-7-15\_9-7-31-1.png]* [open the file](https://analog.atlassian.net/wiki/download/attachments/337019098/image-2026-7-15_9-7-31-1.png)
+*[attachment not copied: image-2026-7-15\_9-7-31-1.png]* [open the file](../../../../../assets/337019098/image-2026-7-15_9-7-31-1.png)
 
-*[attachment not copied: image-2026-7-15\_9-7-40-1.png]* [open the file](https://analog.atlassian.net/wiki/download/attachments/337019098/image-2026-7-15_9-7-40-1.png)
+*[attachment not copied: image-2026-7-15\_9-7-40-1.png]* [open the file](../../../../../assets/337019098/image-2026-7-15_9-7-40-1.png)
 
-*[attachment not copied: image-2026-7-15\_9-7-53-1.png]* [open the file](https://analog.atlassian.net/wiki/download/attachments/337019098/image-2026-7-15_9-7-53-1.png)
+*[attachment not copied: image-2026-7-15\_9-7-53-1.png]* [open the file](../../../../../assets/337019098/image-2026-7-15_9-7-53-1.png)

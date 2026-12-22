@@ -1,6 +1,8 @@
 # How to add a site to the project?
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109849497/How+to+add+a+site+to+the+project>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109849497/How+to+add+a+site+to+the+project](how-to-add-a-site.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -20,9 +22,11 @@
 
 Go to the Project Information Page and select the *Request At My Site*button.
 
-*[attachment not copied: information-project-page.png]* [open the file](https://confluence.analog.com/download/attachments/109849497/information-project-page.png)
+*[attachment not copied: information-project-page.png]* [open the file](../../../assets/109849497/information-project-page.png)
 
-For more information see the [Request Access At My Site Tutorial](https://analog-ee.atlassian.net/wiki/display/EECICPI/Request+At+My+Site).
+For more information see the Request Access At My Site Tutorial.
+
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1217159"></span>
 
 |  |  |
 | --- | --- |

@@ -1,6 +1,8 @@
 # Commonly reported K Desktop Environment (KDE) issues and solutions
 
-**Original:** <https://analog.atlassian.net/wiki/spaces/ENGIS/pages/337022805/Commonly+reported+K+Desktop+Environment+KDE+issues+and+solutions>
+**Original:** [https://analog.atlassian.net/wiki/spaces/ENGIS/pages/337022805/Commonly+reported+K+Desktop+Environment+KDE+issues+and+solutions](commonly-reported.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -44,13 +46,13 @@ Removing the `~/.cache` folder forces the applications to rebuild their cached f
 
 For example:
 
-*[attachment not copied: CIW\_missing\_menu.png]* [open the file](https://analog.atlassian.net/wiki/download/attachments/337022805/CIW_missing_menu.png)
+*[attachment not copied: CIW\_missing\_menu.png]* [open the file](../../../../../../assets/337022805/CIW_missing_menu.png)
 
   
   
 In general, the menu bar options are controlled, and can be customized, through the Window Decorations settings page:  
 
-*[attachment not copied: image-2025-3-5\_13-13-7.png]* [open the file](https://analog.atlassian.net/wiki/download/attachments/337022805/image-2025-3-5_13-13-7.png)
+*[attachment not copied: image-2025-3-5\_13-13-7.png]* [open the file](../../../../../../assets/337022805/image-2025-3-5_13-13-7.png)
 
 ## Cause
 
@@ -64,7 +66,7 @@ The best way to consistently remove conflicts from CentOS7 is to remove the ~/.c
 
 Please note, that there are many causes of sluggish GUI performance. Each case should be logged with IT for investigation.
 
-*[attachment not copied: image-2025-3-5\_16-40-25.png]* [open the file](https://analog.atlassian.net/wiki/download/attachments/337022805/image-2025-3-5_16-40-25.png)
+*[attachment not copied: image-2025-3-5\_16-40-25.png]* [open the file](../../../../../../assets/337022805/image-2025-3-5_16-40-25.png)
 
 ## Cause
 
@@ -80,7 +82,7 @@ Removing the `~/.cache` folder forces the applications to rebuild their cached f
 
 Opening the Dolphin file browser locks up your system and floods your screen with endless "Filesystem is not responding" error messages. For example:
 
-*[attachment not copied: image-2025-3-5\_16-43-45.png]* [open the file](https://analog.atlassian.net/wiki/download/attachments/337022805/image-2025-3-5_16-43-45.png)
+*[attachment not copied: image-2025-3-5\_16-43-45.png]* [open the file](../../../../../../assets/337022805/image-2025-3-5_16-43-45.png)
 
 ## Cause
 

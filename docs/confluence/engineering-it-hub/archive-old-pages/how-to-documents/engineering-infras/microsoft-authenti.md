@@ -1,6 +1,8 @@
 # Microsoft Authenticator - Re-activate on New Device
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/338558979/Microsoft+Authenticator+-+Re-activate+on+New+Device>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/338558979/Microsoft+Authenticator+-+Re-activate+on+New+Device](microsoft-authenti.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -44,6 +46,7 @@ If you can not access security info page, Contact the [IT Service Desk](https://
 6. Tap **+** > **Work or school account** > **Scan QR code.**
 7. Scan the QR code displayed on your computer screen.
 8. Click Done on your computer screen.
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1421122"></span>
 
 |  |  |
 | --- | --- |

@@ -1,6 +1,8 @@
 # Can I specify multiple licenses in the RS config for a QUEUE?
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109843839/Can+I+specify+multiple+licenses+in+the+RS+config+for+a+QUEUE>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109843839/Can+I+specify+multiple+licenses+in+the+RS+config+for+a+QUEUE](can-i-specify-mult.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -22,6 +24,8 @@ Yes.
 See: rs\_admin(1) queue configuration section.  
 To enable both IES and MMSIM checks on a queue:  
 LICENSES = "IES MMSIM" ;
+
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-support-agent-1108695"></span>
 
 |  |  |
 | --- | --- |

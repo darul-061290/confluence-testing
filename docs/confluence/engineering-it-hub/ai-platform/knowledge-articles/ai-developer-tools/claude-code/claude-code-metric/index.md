@@ -1,6 +1,8 @@
 # Claude Code Metrics
 
-**Original:** <https://analog.atlassian.net/wiki/spaces/CLOUDINFRA/pages/163152711/Claude+Code+Metrics>
+**Original:** [https://analog.atlassian.net/wiki/spaces/CLOUDINFRA/pages/163152711/Claude+Code+Metrics](index.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -23,11 +25,13 @@ Claude code CLI supports exporting metric using the open telemetry standard. The
 
 The export can be enabled by the setting of environment variables or through the managed-settings.json.
 
-More details on the environment setting at [Claude Code Metrics Environment Settings](https://analog.atlassian.net/wiki/pages/viewpage.action?pageId=337281483)
+More details on the environment setting at [Claude Code Metrics Environment Settings](claude-code-metric.md)
 
 Further details on the available metrics can be found at [Monitoring - Claude Docs](https://docs.claude.com/en/docs/claude-code/monitoring-usage#configuration-details)
 
 The main metrics then are
+
+<span id="metric-name"></span><span id="description"></span><span id="unit"></span>
 
 | Metric Name | Description | Unit |
 | --- | --- | --- |
@@ -70,6 +74,8 @@ The metrics have a number of attributes associated with them by default.
 
 All metrics and events share these standard attributes:
 
+<span id="attribute"></span><span id="description"></span><span id="controlled-by"></span>
+
 | Attribute | Description | Controlled By |
 | --- | --- | --- |
 | `session.id` | Unique session identifier | `OTEL_METRICS_INCLUDE_SESSION_ID` (default: true) |
@@ -98,9 +104,9 @@ This could be used to filter metrics by user or department. The caveat is that t
 
 # Sample dashboards
 
-*[attachment not copied: image-2025-10-2\_17-46-1.png]* [open the file](https://analog.atlassian.net/wiki/download/attachments/163152711/image-2025-10-2_17-46-1.png)
+*[attachment not copied: image-2025-10-2\_17-46-1.png]* [open the file](../../../../../../assets/163152711/image-2025-10-2_17-46-1.png)
 
-# *[attachment not copied: image-2025-10-2\_18-43-39.png]* [open the file](https://analog.atlassian.net/wiki/download/attachments/163152711/image-2025-10-2_18-43-39.png)
+# *[attachment not copied: image-2025-10-2\_18-43-39.png]* [open the file](../../../../../../assets/163152711/image-2025-10-2_18-43-39.png)
 
 # Raw metrics in prometheus format
 

@@ -1,6 +1,8 @@
 # What is the purpose of the Add NT ID and Use alternate IDs check boxes? Do they need to be selected for access permissions?
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109849560/What+is+the+purpose+of+the+Add+NT+ID+and+Use+alternate+IDs+check+boxes+Do+they+need+to+be+selected+for+access+permissions>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109849560/What+is+the+purpose+of+the+Add+NT+ID+and+Use+alternate+IDs+check+boxes+Do+they+need+to+be+selected+for+access+permissions](what-is-the-purpos.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -19,6 +21,8 @@
 *This page is a read-only copy. Edits belong on the original.*
 
 In the rare case that you have a project member who is working from the Windows side, you will need to check the Add NT ID box to ensure they have access to the data. This is because SOS is case sensitive, so the Unix id hpotter is not the same as Windows id HPotter. As for the Alternate ID check box, it is used if you have a test account that is aligned with your default account, and you need to do some testing--though this is very rare.
+
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1216276"></span>
 
 |  |  |
 | --- | --- |

@@ -1,6 +1,8 @@
 # Where are the cicpid logs located on a CICPI or admin server?
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109849557/Where+are+the+cicpid+logs+located+on+a+CICPI+or+admin+server>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109849557/Where+are+the+cicpid+logs+located+on+a+CICPI+or+admin+server](where-are-the-cicp.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -19,6 +21,8 @@
 *This page is a read-only copy. Edits belong on the original.*
 
 The logs are located at */var/log/cicpi/cicpid.log.*
+
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1216276"></span>
 
 |  |  |
 | --- | --- |

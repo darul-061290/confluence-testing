@@ -1,6 +1,8 @@
 # How do I tag files with my custom tag?
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109848108/How+do+I+tag+files+with+my+custom+tag>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109848108/How+do+I+tag+files+with+my+custom+tag](how-do-i-tag-files.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -26,6 +28,7 @@
 - Click on the Tag button on the right hand side of the SOS GUI.
 - A dialog box appears.
 - Click on the tag button to tag the files.
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1216108"></span>
 
 |  |  |
 | --- | --- |

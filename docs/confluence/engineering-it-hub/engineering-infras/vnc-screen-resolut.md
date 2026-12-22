@@ -120,6 +120,8 @@ note2d5343de59a0panel\_c1
 
 ## Troubleshooting
 
+<span id="symptom"></span><span id="action"></span>
+
 | Symptom | Action |
 | --- | --- |
 | Only one resolution is listed by `xrandr` | Add the required resolutions as described in Step 3, then create a new session. |
@@ -132,6 +134,8 @@ If the issue persists, contact [Engineering IT](https://getit.corpnt.analog.com/
 **Related issues**
 
 [EEHELP-3041](https://jira.analog.com/browse/EEHELP-3041)
+
+<span id="audience"></span><span id="user"></span>
 
 |  |  |
 | --- | --- |

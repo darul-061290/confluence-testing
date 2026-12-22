@@ -1,6 +1,8 @@
 # How do I edit a customised ACL sosd.cfg if required?
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109848895/How+do+I+edit+a+customised+ACL+sosd.cfg+if+required>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109848895/How+do+I+edit+a+customised+ACL+sosd.cfg+if+required](how-do-i-edit-a-cu.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -29,6 +31,8 @@ Update the temporary file with required changes (i.e. /tmp/ad1234.log) and then 
 For more information on sosadmin commands, see ClioSoft documentation.
 
 `sosadmin help`
+
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1216745"></span>
 
 |  |  |
 | --- | --- |

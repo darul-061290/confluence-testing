@@ -1,6 +1,8 @@
 # Personas view - Finance Team
 
-**Original:** <https://analog.atlassian.net/wiki/spaces/CLOUDINFRA/pages/163151894/Personas+view+-+Finance+Team>
+**Original:** [https://analog.atlassian.net/wiki/spaces/CLOUDINFRA/pages/163151894/Personas+view+-+Finance+Team](personas-view-fina.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -24,9 +26,9 @@
         - **Cost Utilization for the Current Month (Approx)**
         - **Cloud Cost Distribution (6 Months)** across all cloud providers
         - future - Invoice vs payment for past 3 month
-        - *[attachment not copied: image-2025-10-27\_12-22-8.png]* [open the file](https://analog.atlassian.net/wiki/download/attachments/163151894/image-2025-10-27_12-22-8.png)
+        - *[attachment not copied: image-2025-10-27\_12-22-8.png]* [open the file](../../../../assets/163151894/image-2025-10-27_12-22-8.png)
    2. Cost Usage - AWS Cost Utilization view
-      - [Same as Cloud admin](https://analog.atlassian.net/wiki/pages/viewpage.action?pageId=163151896#PersonasViewCloudAdmin-2.CostUsagebyCloudprovider)
+      - Same as Cloud admin
    3. Administration - Not Visible
    4. Report - Account Search/Report generation
-      - [Same as Cloud admin](https://analog.atlassian.net/wiki/pages/viewpage.action?pageId=163151896#PersonasViewCloudAdmin-4.Report)
+      - Same as Cloud admin

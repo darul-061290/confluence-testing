@@ -1,6 +1,8 @@
 # What does R0 mean at the revision level of my project?
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109849353/What+does+R0+mean+at+the+revision+level+of+my+project>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109849353/What+does+R0+mean+at+the+revision+level+of+my+project](what-does-r0-mean.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -20,7 +22,9 @@
 
 While this project was in flux the naming convention for revisions changed.
 
-It is no longer common practice to include the revision suffix for revision 0. Having R *0*will not adversely affect your work, but you should change to the [correct naming convention](https://analog-ee.atlassian.net/wiki/display/EECICPI/CICPI+Project+Management?src=contextnavpagetreemode#Revision_naming)at the next possible opportunity.
+It is no longer common practice to include the revision suffix for revision 0. Having R *0*will not adversely affect your work, but you should change to the correct naming conventionat the next possible opportunity.
+
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1217081"></span>
 
 |  |  |
 | --- | --- |

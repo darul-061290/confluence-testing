@@ -1,6 +1,8 @@
 # How do I check my project disk usage?
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109848874/How+do+I+check+my+project+disk+usage>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109848874/How+do+I+check+my+project+disk+usage](how-do-i-check-my.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -25,6 +27,8 @@ CICPI-> Search -> Project Name-> More Information -> Project Page -> Disk Space 
 Space Used At Sites -> This page allows you to check current disk usage per user, ownership of largest files, ownership of files least accessed, files by extension type.
 
 You can also view statistics on current disk trends on the project.
+
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1216726"></span>
 
 |  |  |
 | --- | --- |

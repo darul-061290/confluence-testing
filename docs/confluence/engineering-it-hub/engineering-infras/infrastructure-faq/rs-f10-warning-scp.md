@@ -1,6 +1,8 @@
 # RS/F10 WARNING, SCP Fails, Account setup prevents Kerberos Credential Forwarding
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109840490/RS+F10+WARNING+SCP+Fails+Account+setup+prevents+Kerberos+Credential+Forwarding>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109840490/RS+F10+WARNING+SCP+Fails+Account+setup+prevents+Kerberos+Credential+Forwarding](rs-f10-warning-scp.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -31,6 +33,8 @@ Your environment setup echo's back to standard out when you open a new terminal;
 Clean up your.alias,.cshrc.user,.cshrc.sup, or any other custom login files and/or anything you might have setup such that there is nothing echoed back to the terminal when opening a new window.
 
 Any output from opening a new terminal can interfere with SCP.
+
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1047059"></span>
 
 |  |  |
 | --- | --- |

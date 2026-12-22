@@ -1,6 +1,8 @@
 # Restore deleted files
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109840488/Restore+deleted+files>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109840488/Restore+deleted+files](restore-deleted-fi.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -130,6 +132,8 @@ Include:
 - Error message, if any
 
 Engineering IT will check whether recovery from backup is possible.
+
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1047043"></span>
 
 |  |  |
 | --- | --- |

@@ -2,6 +2,8 @@
 
 **Original:** <https://analogdevicesprod.service-now.com/kb_view.do?sysparm_article=KB0011344>
 
+<span id="source-system"></span><span id="servicenow"></span>
+
 |  |  |
 | --- | --- |
 | Source system | ServiceNow |
@@ -23,6 +25,8 @@
 *This page is a read-only copy. Edits belong on the original.*
 
 **Global -  AZCG (Labview) Installation Issue**
+
+<span id="escalation"></span><span id="categorization"></span>
 
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -64,7 +68,9 @@ When a user is getting the following error when installing AZCG:
 
 **Helpful Links that you can provide to users:**
 
-<https://analog.atlassian.net/wiki/display/ADIZCGS/Troubleshooting+Issues+During+AZCG+Installation>
+https://analog.atlassian.net/wiki/display/ADIZCGS/Troubleshooting+Issues+During+AZCG+Installation
+
+<span id="relevant-kbs"></span><span id="version-history"></span>
 
 | **Relevant KBs** | **Version History** |
 | --- | --- |

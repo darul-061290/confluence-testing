@@ -1,6 +1,8 @@
 # Keyboard language file in the ETX profile.
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109842790/Keyboard+language+file+in+the+ETX+profile.>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109842790/Keyboard+language+file+in+the+ETX+profile.](keyboard-language.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -29,13 +31,13 @@ To resolve this issue, do the following:
 
 1. Move the cursor on the active session and we can see the session details in an information  icon.  
 
-   *[attachment not copied: image-2023-11-28\_13-22-28.png]* [open the file](https://confluence.analog.com/download/attachments/109842790/image-2023-11-28_13-22-28.png)
+   *[attachment not copied: image-2023-11-28\_13-22-28.png]* [open the file](../../../assets/109842790/image-2023-11-28_13-22-28.png)
 2. Click on it and then we will get other windows with the details of current session.  
 
-   *[attachment not copied: image-2023-11-28\_13-34-13.png]* [open the file](https://confluence.analog.com/download/attachments/109842790/image-2023-11-28_13-34-13.png)
+   *[attachment not copied: image-2023-11-28\_13-34-13.png]* [open the file](../../../assets/109842790/image-2023-11-28_13-34-13.png)
 3. Select the tab **Quick settings** and then we can edit the Primary Keyboard file.   
 
-   *[attachment not copied: image-2023-11-28\_13-35-53.png]* [open the file](https://confluence.analog.com/download/attachments/109842790/image-2023-11-28_13-35-53.png)
+   *[attachment not copied: image-2023-11-28\_13-35-53.png]* [open the file](../../../assets/109842790/image-2023-11-28_13-35-53.png)
 
      
    it will be Auto Select. We can select our Keyboard file apt to our Geo-location and language.   
@@ -50,13 +52,13 @@ We can copy a profile and customize the ETX Profile.
 1. Move cursor on the thumbnail of default profile.
 2. Then we can copy the profile. And we can give a name to it.   
 
-   *[attachment not copied: image-2023-11-28\_13-45-50.png]* [open the file](https://confluence.analog.com/download/attachments/109842790/image-2023-11-28_13-45-50.png)
+   *[attachment not copied: image-2023-11-28\_13-45-50.png]* [open the file](../../../assets/109842790/image-2023-11-28_13-45-50.png)
 3. Then save and edit the settings.
 4. Then go to Advanced Mode.  
 
-   *[attachment not copied: image-2023-11-28\_13-46-58.png]* [open the file](https://confluence.analog.com/download/attachments/109842790/image-2023-11-28_13-46-58.png)
+   *[attachment not copied: image-2023-11-28\_13-46-58.png]* [open the file](../../../assets/109842790/image-2023-11-28_13-46-58.png)
 
-   *[attachment not copied: image-2023-11-28\_13-47-54.png]* [open the file](https://confluence.analog.com/download/attachments/109842790/image-2023-11-28_13-47-54.png)
+   *[attachment not copied: image-2023-11-28\_13-47-54.png]* [open the file](../../../assets/109842790/image-2023-11-28_13-47-54.png)
 5. Then Select from the the Side tab **" Input"**  
    Here we can select the Keyboard files for Primary and Alternate keyboard file.
 6. Select the required keyboard file and save. This will be permanent for the sessions from this profile.
@@ -64,7 +66,8 @@ We can copy a profile and customize the ETX Profile.
    1. Primary keyboard file
    2. Alternate keyboard file  
 
-      *[attachment not copied: image-2023-11-28\_14-1-59.png]* [open the file](https://confluence.analog.com/download/attachments/109842790/image-2023-11-28_14-1-59.png)
+      *[attachment not copied: image-2023-11-28\_14-1-59.png]* [open the file](../../../assets/109842790/image-2023-11-28_14-1-59.png)
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1091131"></span>
 
 |  |  |
 | --- | --- |

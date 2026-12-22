@@ -1,9 +1,11 @@
 # Claude Code Troubleshooting Guide
 
-**Source:** [ADI Hub troubleshooting page](https://hub.analog.com/@/tools/claude-code/setup-and-connection/troubleshooting/), extracted . The page contains no images.
+**Source:** [ADI Hub troubleshooting page](../../archive-old-pages/troubleshooting/index.md), extracted . The page contains no images.
 
 !!! info
     Most fixes require a terminal restart. After making changes: close all terminal windows, open a fresh terminal, then run `claude`.
+
+<span id="what-you-see"></span><span id="go-to"></span>
 
 | What you see | Go to |
 | --- | --- |
@@ -188,6 +190,8 @@ ANTHROPIC_BASE_URL=https://api.portkey.ai
 
 `remote-settings.json` location:
 
+<span id="platform"></span><span id="path"></span>
+
 | Platform | Path |
 | --- | --- |
 | Windows | `C:\Users\USERNAME\.claude\remote-settings.json` |
@@ -201,6 +205,8 @@ ANTHROPIC_BASE_URL=https://api.portkey.ai
 4. Send a test prompt and confirm the system enforces restricted models or policies.
 
 **What you see:**
+
+<span id="windows-claude-is-not-recognized-as-an-internal-or-external-command-operable-program-or-batch-file-macos-linux-claude-command-not-found"></span>
 
 |  |
 | --- |
@@ -240,6 +246,8 @@ export PATH="$HOME/.local/bin:$PATH"
 2. Run `claude --version`. It prints the installed version number.
 
 When multiple configuration files exist, Claude Code applies them in this order. Highest priority wins.
+
+<span id="file"></span><span id="owner"></span><span id="priority"></span>
 
 | File | Owner | Priority |
 | --- | --- | --- |

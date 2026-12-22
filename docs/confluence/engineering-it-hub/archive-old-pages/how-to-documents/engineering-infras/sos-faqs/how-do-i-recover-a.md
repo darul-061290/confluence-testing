@@ -1,6 +1,8 @@
 # How do I recover a deleted directory or file?
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109848076/How+do+I+recover+a+deleted+directory+or+file>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109848076/How+do+I+recover+a+deleted+directory+or+file](how-do-i-recover-a.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -25,12 +27,13 @@ To recover a deleted directory or file:
 3. Find the revision of the directory that last contained the file or directory you want and do a diff with the current directory.
 4. Find the two lines that correspond to the file or directory that was deleted.  
 
-   *[attachment not copied: sosRecoverDir.png]* [open the file](https://confluence.analog.com/download/attachments/109848076/sosRecoverDir.png)
+   *[attachment not copied: sosRecoverDir.png]* [open the file](../../../../../assets/109848076/sosRecoverDir.png)
 5. In you terminal, change into the .SOS directory in your workarea.
 6. In DIRS directory open up the file with the name of the directory you want to edit.
 7. In case of multiple DIRS directories, use find to find the file name (find . -name fileName -print).
 8. In this file add the two lines found in the previous step. After this is done, check in the directory in SOS then restart the tool.
 9. The directory or file should now be visible again.
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1216100"></span>
 
 |  |  |
 | --- | --- |

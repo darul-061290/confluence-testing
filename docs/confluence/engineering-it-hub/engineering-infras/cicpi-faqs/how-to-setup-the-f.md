@@ -1,6 +1,8 @@
 # How to setup the filers
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109849097/How+to+setup+the+filers>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109849097/How+to+setup+the+filers](how-to-setup-the-f.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -27,6 +29,8 @@ snmp init 1`
 **Note**: The *snmp init 1* will cause the SNMP daemon to (re)start on the filer which triggers several traps to be sent (one of them 'coldstart' refers to the state of the SNMP daemon - not the filer) and may cause an alert from any other traphost which you have monitoring the filer. The *snmp* command without any arguments will list the current settings
 
 **Note**: In OnTap  8.1 it seems the output can be incorrect. Occasionally the traphosts are not shown, although the traps are sent. Or if multiple traphosts are listed the traps may not be sent to all of them. A case has been opened with NetApp  support, performing an additional *snmp init 1* usually resolves issues.
+
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1216908"></span>
 
 |  |  |
 | --- | --- |

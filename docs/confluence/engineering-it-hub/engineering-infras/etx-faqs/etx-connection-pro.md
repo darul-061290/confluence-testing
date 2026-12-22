@@ -1,6 +1,8 @@
 # ETX connection problems
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109840421/ETX+connection+problems>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109840421/ETX+connection+problems](etx-connection-pro.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -27,6 +29,8 @@ Cannot connect to ETX and ETX connection failed etc.
 To resolve this issue, Submit a ticket to SysAdmin through the [GetIT portal](http://getit.corpnt.analog.com).
 
 **Note**: Engineering Enablement is unable to help with such requests, so submitting them here will just lead to a delay as we then need to transfer them to SysAdmin.
+
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1043889"></span>
 
 |  |  |
 | --- | --- |

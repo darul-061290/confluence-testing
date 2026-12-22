@@ -7,7 +7,7 @@ Analog Devices Engineer-to-Engineer notes (EE‑Notes), that are created in this
 
 When this document is in edit mode, Confluence macros will be visible. Everything inside a Scroll Ignore macro will be visible on the Confluence page, but will not be part of the pdf output.
 
-This home page has a basic EE-Note skeleton structure that you can use to start filling in EE-Note contents. For more detailed information on configuring this confluence space, the EE-Note workflow process, formatting requirements, and useful macros, please visit the [Using Confluence to Generate EE Notes](https://analog.atlassian.net/wiki/display/~GLinden/Using+Confluence+to+Generate+EE+Notes) Confluence page.
+This home page has a basic EE-Note skeleton structure that you can use to start filling in EE-Note contents. For more detailed information on configuring this confluence space, the EE-Note workflow process, formatting requirements, and useful macros, please visit the Using Confluence to Generate EE Notes Confluence page.
 
 The following table of contents macro is useful for navigating the Confluence page and for viewing your heading and subheading hierarchy. A table of contents does not typically appear in an EE-Note.
 
@@ -17,7 +17,7 @@ EE-Notes require an introduction section that clearly states the document’s sc
 
 # Body
 
-The document’s body sits between the introduction and the related reading sections and should be organized into topics that present a logical flow. The body comprises the majority of document content consisting of headings, paragraphs, figures, tables, captions, lists, notes/cautions, and so on. Formatting requirements are further documented on the [Using Confluence to Generate EE Notes](https://analog.atlassian.net/wiki/display/~GLinden/Using+Confluence+to+Generate+EE+Notes) Confluence page.
+The document’s body sits between the introduction and the related reading sections and should be organized into topics that present a logical flow. The body comprises the majority of document content consisting of headings, paragraphs, figures, tables, captions, lists, notes/cautions, and so on. Formatting requirements are further documented on the Using Confluence to Generate EE Notes Confluence page.
 
 Within the body, there may also be links to other parts of the EE-Note and to Web sites.
 
@@ -48,6 +48,8 @@ Generally — especially when referencing to documents of Analog Devices — ens
 # Document History
 
 Use this section to record revision information. Keeping this data up to date helps everyone know what has changed between document revisions.
+
+<span id="revision"></span><span id="description"></span>
 
 | Revision | Description |
 | --- | --- |

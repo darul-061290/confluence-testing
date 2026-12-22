@@ -2,6 +2,8 @@
 
 **Original:** <https://analogdevicesprod.service-now.com/kb_view.do?sysparm_article=KB0010254>
 
+<span id="source-system"></span><span id="servicenow"></span>
+
 |  |  |
 | --- | --- |
 | Source system | ServiceNow |
@@ -24,6 +26,8 @@
 
 # Bondi Install/Upgrade Issues
 
+<span id="escalation"></span><span id="categorization"></span>
+
 |  |  |  |  |
 | --- | --- | --- | --- |
 | **Escalation** | | **Categorization** | |
@@ -43,6 +47,8 @@
 This document assist users with Bondi use issues after upgrading or installing. Bondi on the Windows platform is self-updating. When Bondi is launched it will run the existing version installed on the machine (v1.3.26 in this case) and if a newer version is available, it will download and install this in the background. However, if Bondi is closed before the update is complete, the update will be cancelled until the next time Bondi is run.  
 
 # **Troubleshooting Pathway:**
+
+<span id="l1-steps-1-have-the-user-run-bondi-2-leave-it-open-for-a-few-minutes-3-then-try-re-starting-it-4-it-should-launch-the-latest-version-on-restart-there-have-been-reports-that-on-some-sites-it-can-take-longer-than-expected-for-the-download-to-complete-even-though-the-size-of-the-update-is-small-60mb-for-additional-troubleshooting-and-all-other-issues-refer-the-user-to-bondi-analog-com"></span>
 
 |  |
 | --- |

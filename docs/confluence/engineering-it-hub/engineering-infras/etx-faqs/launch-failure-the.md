@@ -1,6 +1,8 @@
 # Launch Failure - The client launcher timed out or the server did not respond
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109840463/Launch+Failure+-+The+client+launcher+timed+out+or+the+server+did+not+respond>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109840463/Launch+Failure+-+The+client+launcher+timed+out+or+the+server+did+not+respond](launch-failure-the.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -22,7 +24,7 @@
 
 When a user attempts to launch an ETX session, the launcher doesn't gets triggered instead user encounters a pop-up message saying, "Launch Failure - The client launcher timed out or the server did not respond".
 
-*[attachment not copied: image2021-1-31\_15-36-31.png]* [open the file](https://confluence.analog.com/download/attachments/109840463/image2021-1-31_15-36-31.png)
+*[attachment not copied: image2021-1-31\_15-36-31.png]* [open the file](../../../assets/109840463/image2021-1-31_15-36-31.png)
 
 # Cause
 
@@ -44,29 +46,31 @@ To resolve the Cause 1, do the following: 
    Note: Ensure lowercase is being used for the username. For example, prajendr is the correct user not PRajendr
 2. Click on **User setting** on top right corner of the page.  
 
-   *[attachment not copied: image2021-1-31\_15-50-40.png]* [open the file](https://confluence.analog.com/download/attachments/109840463/image2021-1-31_15-50-40.png)
+   *[attachment not copied: image2021-1-31\_15-50-40.png]* [open the file](../../../assets/109840463/image2021-1-31_15-50-40.png)
 3. Click on **Client settings** and download and install the MSI launcher after agreeing to EULA.  
 
-   *[attachment not copied: image2021-1-31\_16-6-33.png]* [open the file](https://confluence.analog.com/download/attachments/109840463/image2021-1-31_16-6-33.png)
+   *[attachment not copied: image2021-1-31\_16-6-33.png]* [open the file](../../../assets/109840463/image2021-1-31_16-6-33.png)
 4. Now, it all set to lunch the ETX profile now.
 
 ## Solution to Cause 2
 
 1. Click on three dots on top right corner of the browser window and click on **Settings.**
 
-   *[attachment not copied: image2021-1-31\_16-15-1.png]* [open the file](https://confluence.analog.com/download/attachments/109840463/image2021-1-31_16-15-1.png)
+   *[attachment not copied: image2021-1-31\_16-15-1.png]* [open the file](../../../assets/109840463/image2021-1-31_16-15-1.png)
 2. On left panel, click on **"**Privacy and Security**".  
 
-   *[attachment not copied: image2021-1-31\_16-19-8.png]* [open the file](https://confluence.analog.com/download/attachments/109840463/image2021-1-31_16-19-8.png)**
+   *[attachment not copied: image2021-1-31\_16-19-8.png]* [open the file](../../../assets/109840463/image2021-1-31_16-19-8.png)**
 3. **Click on "**Clear browsing data**".  
 
-   *[attachment not copied: image2021-1-31\_16-21-53.png]* [open the file](https://confluence.analog.com/download/attachments/109840463/image2021-1-31_16-21-53.png)**
+   *[attachment not copied: image2021-1-31\_16-21-53.png]* [open the file](../../../assets/109840463/image2021-1-31_16-21-53.png)**
 4. **Click on "**Clear data", ensure** that "**All time**" is selected in the drop down.  
 
-   *[attachment not copied: image2021-1-31\_16-24-1.png]* [open the file](https://confluence.analog.com/download/attachments/109840463/image2021-1-31_16-24-1.png)**
+   *[attachment not copied: image2021-1-31\_16-24-1.png]* [open the file](../../../assets/109840463/image2021-1-31_16-24-1.png)**
 5. **We have cleared all browser cache now. Please try to launch the ETX profile now, it should be just fine.**
 
 **Note**: Earlier mentioned steps are for chrome as a browser, it may vary for Firefox, Edge or IE browsers
+
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1046950"></span>
 
 |  |  |
 | --- | --- |

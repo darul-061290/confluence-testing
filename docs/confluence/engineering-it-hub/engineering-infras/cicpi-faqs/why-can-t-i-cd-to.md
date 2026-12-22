@@ -1,6 +1,8 @@
 # Why can't I cd to /nobackup/$user?
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109847974/Why+can+t+I+cd+to+nobackup+user>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109847974/Why+can+t+I+cd+to+nobackup+user](why-can-t-i-cd-to.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -19,6 +21,8 @@
 *This page is a read-only copy. Edits belong on the original.*
 
 Contact your sysadmin group and they'll create it for you, if it is available at your site.
+
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1216276"></span>
 
 |  |  |
 | --- | --- |

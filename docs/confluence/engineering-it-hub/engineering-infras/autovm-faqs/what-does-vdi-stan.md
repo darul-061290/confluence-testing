@@ -1,6 +1,8 @@
 # What does VDI stand for?
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109848788/What+does+VDI+stand+for>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109848788/What+does+VDI+stand+for](what-does-vdi-stan.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -19,6 +21,8 @@
 *This page is a read-only copy. Edits belong on the original.*
 
 **VDI (Virtual Desktop Infrastructure)** is a technology that runs desktop operating systems and applications on centralized servers, usually in a data center or cloud. Users access them remotely from any device. The desktop, apps, and data stay on the server, and only the screen, keyboard, and mouse input travel over the network.
+
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1214060"></span>
 
 |  |  |
 | --- | --- |

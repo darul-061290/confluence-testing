@@ -1,6 +1,8 @@
 # Which Cadence version should I use?
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109849122/Which+Cadence+version+should+I+use>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109849122/Which+Cadence+version+should+I+use](which-cadence-vers.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -23,6 +25,8 @@ It may be the case that one has to go back a few versions of the cadlib to find 
 To find out which version to use, ls `-la /cad/adi/cadlib/*process*` and look for a cadence44 or cadenceoa directory.
 
 Then pmanl -v *version**process.*
+
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1216924"></span>
 
 |  |  |
 | --- | --- |

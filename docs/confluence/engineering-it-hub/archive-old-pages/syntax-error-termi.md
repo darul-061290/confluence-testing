@@ -1,6 +1,8 @@
 # Syntax Error@Terminal Startup– Due to Duplicate Entry in /etc/hosts
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109953630/Syntax+Error+Terminal+Startup+Due+to+Duplicate+Entry+in+etc+hosts>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109953630/Syntax+Error+Terminal+Startup+Due+to+Duplicate+Entry+in+etc+hosts](syntax-error-termi.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -189,15 +191,17 @@ After removing duplicate entries:
 
 ## **Image Reference**
 
-*[attachment not copied: image - 2026-05-20T122835.397.png]* [open the file](https://confluence.analog.com/download/attachments/109953630/image%20-%202026-05-20T122835.397.png)
+*[attachment not copied: image - 2026-05-20T122835.397.png]* [open the file](../../assets/109953630/image%20-%202026-05-20T122835.397.png)
 
-*[attachment not copied: image - 2026-05-20T122844.077.png]* [open the file](https://confluence.analog.com/download/attachments/109953630/image%20-%202026-05-20T122844.077.png)
+*[attachment not copied: image - 2026-05-20T122844.077.png]* [open the file](../../assets/109953630/image%20-%202026-05-20T122844.077.png)
 
-*[attachment not copied: image - 2026-05-20T122850.578.png]* [open the file](https://confluence.analog.com/download/attachments/109953630/image%20-%202026-05-20T122850.578.png)
+*[attachment not copied: image - 2026-05-20T122850.578.png]* [open the file](../../assets/109953630/image%20-%202026-05-20T122850.578.png)
 
 ## **Reference Tickets**
 
 **[INC1176593 | Incident | ServiceNow](#)**
+
+<span id="audience"></span><span id="linux-admin-red"></span>
 
 | **Audience** |  |
 | --- | --- |

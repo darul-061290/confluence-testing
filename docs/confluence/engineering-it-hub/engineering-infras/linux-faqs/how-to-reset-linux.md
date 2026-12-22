@@ -1,6 +1,8 @@
 # How to Reset Linux Password
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109840467/How+to+Reset+Linux+Password>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109840467/How+to+Reset+Linux+Password](how-to-reset-linux.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -28,7 +30,7 @@ The [Linux Password Reset Portal](https://passreset.eng.analog.com/) now uses **
 
 The [Linux Password Reset Portal](https://passreset.eng.analog.com/) now uses **Microsoft Entra ID SSO + MFA (Microsoft Authenticator)** instead of DUO. You will sign in with your ADI Active Directory account and approve a Microsoft Authenticator prompt to access the portal.
 
-**Before you begin:** Ensure you have [Microsoft Authenticator](https://mysignins.microsoft.com/security-info) configured on your mobile device. If not, see the [2FA Enrollment](https://analog.atlassian.net/wiki/pages/viewpage.action?pageId=337281453) page for setup instructions.
+**Before you begin:** Ensure you have [Microsoft Authenticator](https://mysignins.microsoft.com/security-info) configured on your mobile device. If not, see the [2FA Enrollment](../2fa-enrollment.md) page for setup instructions.
 
 **Linux Password Policy requires:**
 
@@ -41,11 +43,13 @@ The [Linux Password Reset Portal](https://passreset.eng.analog.com/) now uses **
 !!! note
     The Linux policy is STRICTER than the Windows policy.
 
-For more information, see [Linux LDAP Password Policy](https://analog.atlassian.net/wiki/pages/viewpage.action?pageId=337281761).
+For more information, see [Linux LDAP Password Policy](../../archive-old-pages/linux-ldap-passwor.md).
 
 # Procedure
 
 You can update your ADI Linux password by either using the [**Engineering Password Reset Portal**](https://passreset.eng.analog.com/) or by logging into the **Engineering Linux Environment**.
+
+<span id="method"></span><span id="works-on"></span><span id="notes"></span>
 
 | Method | Works On | Notes |
 | --- | --- | --- |
@@ -61,7 +65,7 @@ You can update your ADI Linux password by either using the [**Engineering Passwo
 5. **Approve** the sign-in request by entering the number displayed on computer screen into your **Microsoft Authenticator** app on your mobile device.
 6. Once authenticated, select your **Linux username** from the list.
 
-   *[attachment not copied: image2022-5-19\_10-2-44.png]* [open the file](https://confluence.analog.com/download/attachments/109840467/image2022-5-19_10-2-44.png)
+   *[attachment not copied: image2022-5-19\_10-2-44.png]* [open the file](../../../assets/109840467/image2022-5-19_10-2-44.png)
 7. Enter and confirm your new Linux password (must comply with the Linux password policy above).
 8. Click **Submit**.
 
@@ -79,11 +83,13 @@ The `passwd` command works **only on CentOS 7 guest machines**. It does not work
 
 The `passwd` command works **only on CentOS 7 guest machines**. It does not work on RHEL 8 VDIs.
 
-For Guest Machines list, see [Guest Access Information](https://analog.atlassian.net/wiki/pages/viewpage.action?pageId=337281643).
+For Guest Machines list, see [Guest Access Information](guest-access-infor.md).
 
 # Support
 
 For any difficulties while using the password reset portal, raise an [Engineering IT Support ticket](https://getit.corpnt.analog.com/sc/catalog.product.aspx?parent_category_id=&category_id=Tools&product_id=IT_Support_Ticket). Select "**Password Reset**" on the "**I'm having issue with**" form field.
+
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1046978"></span>
 
 |  |  |
 | --- | --- |

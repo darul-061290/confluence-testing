@@ -1,6 +1,8 @@
 # Claude Code Metrics Environment Settings
 
-**Original:** <https://analog.atlassian.net/wiki/spaces/CLOUDINFRA/pages/163152928/Claude+Code+Metrics+Environment+Settings>
+**Original:** [https://analog.atlassian.net/wiki/spaces/CLOUDINFRA/pages/163152928/Claude+Code+Metrics+Environment+Settings](claude-code-metric.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |

@@ -1,6 +1,8 @@
 # Keep running into swap and crashing
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109840451/Keep+running+into+swap+and+crashing>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109840451/Keep+running+into+swap+and+crashing](keep-running-into.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -83,6 +85,8 @@ After an approved memory adjustment, run:
     If appropriate, retry the affected application or simulation.
 
     If the issue continues, contact Engineering IT.
+
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1044702"></span>
 
 |  |  |
 | --- | --- |

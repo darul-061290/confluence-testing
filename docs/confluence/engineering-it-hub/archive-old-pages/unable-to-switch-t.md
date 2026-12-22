@@ -1,6 +1,8 @@
 # Unable to switch tabs using "Left Alt + Tab"
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109842980/Unable+to+switch+tabs+using+Left+Alt+Tab>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109842980/Unable+to+switch+tabs+using+Left+Alt+Tab](unable-to-switch-t.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -32,13 +34,14 @@ To resolve this issue, do the following:
 
 1. Create a copy session of the ETX profile (windows Mode or Multi Monitor Mode)
 
-   *[attachment not copied: image-2024-3-4\_11-34-47.png]* [open the file](https://confluence.analog.com/download/attachments/109842980/image-2024-3-4_11-34-47.png)
+   *[attachment not copied: image-2024-3-4\_11-34-47.png]* [open the file](../../assets/109842980/image-2024-3-4_11-34-47.png)
 2. Enter to "**Edit**" option on profile and then select "**Advance mode**".
 
-   *[attachment not copied: image-2024-3-4\_11-36-27.png]* [open the file](https://confluence.analog.com/download/attachments/109842980/image-2024-3-4_11-36-27.png)
+   *[attachment not copied: image-2024-3-4\_11-36-27.png]* [open the file](../../assets/109842980/image-2024-3-4_11-36-27.png)
 3. Go to **Input** column and make changes of Alt option as " **Both Remote.** "
 
-   *[attachment not copied: image-2024-3-4\_11-33-15.png]* [open the file](https://confluence.analog.com/download/attachments/109842980/image-2024-3-4_11-33-15.png)
+   *[attachment not copied: image-2024-3-4\_11-33-15.png]* [open the file](../../assets/109842980/image-2024-3-4_11-33-15.png)
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1091241"></span>
 
 |  |  |
 | --- | --- |

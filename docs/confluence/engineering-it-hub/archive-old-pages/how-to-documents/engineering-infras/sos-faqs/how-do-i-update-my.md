@@ -1,6 +1,8 @@
 # How do I update my workarea?
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109848112/How+do+I+update+my+workarea>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109848112/How+do+I+update+my+workarea](how-do-i-update-my.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -24,6 +26,7 @@ To update the workarea:
 2. Choose: Update (Get New Cells And Views Into Workspace) and click OK.
 3. A confirmation pop-up will appear asking you if you want to proceed, click OK.
 4. The SOS message log will appear informing you of the progress and completion of the update. When finished you can dismiss this window.
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1216117"></span>
 
 |  |  |
 | --- | --- |

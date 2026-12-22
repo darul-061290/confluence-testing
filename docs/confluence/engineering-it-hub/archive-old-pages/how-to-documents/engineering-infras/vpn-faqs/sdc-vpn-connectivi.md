@@ -1,6 +1,8 @@
 # SDC VPN Connectivity On MAC PC ( VNC /ETX)
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109843218/SDC+VPN+Connectivity+On+MAC+PC+VNC+ETX>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109843218/SDC+VPN+Connectivity+On+MAC+PC+VNC+ETX](sdc-vpn-connectivi.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -26,7 +28,7 @@ The client can be installed directly from the Apple app store.  It’s called *
 
 The settings are the same as they are for windows but need to enter manually.
 
-Follow steps for ETX setup <https://cad.analog.com/etx-quick-start-guide> and ignore the setup file.
+Follow steps for ETX setup [https://cad.analog.com/etx-quick-start-guide](../../../../engineering-infras/etx-faqs/etx-quick-start-gu.md) and ignore the setup file.
 
 # Remote location
 
@@ -34,7 +36,7 @@ Server name remote access: [vpn.sdcr.analog.com](http://vpn.sdcr.analog.com)
 
 Login group: SDCR Access
 
-*[attachment not copied: SDC.PNG]* [open the file](https://confluence.analog.com/download/attachments/109843218/SDC.PNG)
+*[attachment not copied: SDC.PNG]* [open the file](../../../../../assets/109843218/SDC.PNG)
 
 # ADI office
 
@@ -42,7 +44,9 @@ Server name network access: [bang.sdcn.analog.com](http://bang.sdcn.analog.com) 
 
 Login group: SDCN Access.
 
-*[attachment not copied: ADI.PNG]* [open the file](https://confluence.analog.com/download/attachments/109843218/ADI.PNG)
+*[attachment not copied: ADI.PNG]* [open the file](../../../../../assets/109843218/ADI.PNG)
+
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1093447"></span>
 
 |  |  |
 | --- | --- |

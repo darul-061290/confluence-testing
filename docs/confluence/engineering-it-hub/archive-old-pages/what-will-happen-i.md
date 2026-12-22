@@ -1,6 +1,8 @@
 # What will happen if I make a reservation and leave it idle?
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109848424/What+will+happen+if+I+make+a+reservation+and+leave+it+idle>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109848424/What+will+happen+if+I+make+a+reservation+and+leave+it+idle](what-will-happen-i.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -25,6 +27,8 @@ For example, sometimes you may forget that you've reserved a system.
 When you are not properly utilizing a system which you have reserved, you will receive warning emails. Improper utilization means less than**20%** of the system's resources are being used (20% of CPU on the system OR 20% of the systems memory for all users jobs consume). An example of improper utilization is to reserve a server to open a big size layout for viewing for several days.
 
 The RAB Monitor will send you two friendly reminder emails in the first four days of your reservation for improper utilization. You should login to run jobs as planned or you should cancel the reservations to release the resource. Nothing is changed on your reservations though. **On day 5**, if your reservation is still unused properly, you'll receive the third email warning you that in 48 hours your reservation will be cancelled if you do not use the system properly. At this time, the server will be re-opened to the RS farm but you will still be able to log into it and use it. If you do login and utilize the box, the RAB monitor will detect it and make the box dedicated to you again. Otherwise, **On day 7**, if your reservation is still unused properly, you will receive an email telling you that your reservation has been cancelled and all your logins and processes have exited. The resource will be returned to RS farm and it will be available for the next reservation.
+
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1215253"></span>
 
 |  |  |
 | --- | --- |

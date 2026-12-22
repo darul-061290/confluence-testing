@@ -1,6 +1,8 @@
 # Personas View - Executive Leader
 
-**Original:** <https://analog.atlassian.net/wiki/spaces/CLOUDINFRA/pages/163153531/Personas+View+-+Executive+Leader>
+**Original:** [https://analog.atlassian.net/wiki/spaces/CLOUDINFRA/pages/163153531/Personas+View+-+Executive+Leader](personas-view-exec.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -24,9 +26,9 @@
         - **Cost Utilization for the Current Month (Approx)**
         - **Cloud Cost Distribution (6 Months)** across all cloud providers
 
-          *[attachment not copied: image-2025-10-27\_12-22-8.png]* [open the file](https://analog.atlassian.net/wiki/download/attachments/163153531/image-2025-10-27_12-22-8.png)
+          *[attachment not copied: image-2025-10-27\_12-22-8.png]* [open the file](../../../../assets/163153531/image-2025-10-27_12-22-8.png)
    2. Cost Usage by cloud provider
-      - [Same as Cloud admi](https://analog.atlassian.net/wiki/pages/viewpage.action?pageId=163151896#PersonasViewCloudAdmin-2.CostUsagebyCloudprovider)n
+      - Same as Cloud admin
    3. Administration - Not Visible
    4. Report - Account Search/Report generation
-      - [Same as Cloud admin](https://analog.atlassian.net/wiki/pages/viewpage.action?pageId=163151896#PersonasViewCloudAdmin-4.Report)
+      - Same as Cloud admin

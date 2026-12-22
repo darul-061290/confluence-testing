@@ -1,6 +1,8 @@
 # How do I get to a previously archived project?
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109848916/How+do+I+get+to+a+previously+archived+project>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109848916/How+do+I+get+to+a+previously+archived+project](how-do-i-get-to-a.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -22,11 +24,13 @@ You can access previously archived data (archived through the CICPI page) by usi
 
 If the archived data is not visible in /proj/proj\_archives, go to the project page and scroll down to the Archives section. You can see here whether any archives exist and their locations. If your location is not listed, click on **Request at My Location**,
 
-*[attachment not copied: archive-transfer-request.png]* [open the file](https://confluence.analog.com/download/attachments/109848916/archive-transfer-request.png)
+*[attachment not copied: archive-transfer-request.png]* [open the file](../../../assets/109848916/archive-transfer-request.png)
 
  and a new Archive Transfer Request Form will appear, allowing you to request a copy of the archive to be transferred to your location.
 
-*[attachment not copied: archive-transfer-request2.png]* [open the file](https://confluence.analog.com/download/attachments/109848916/archive-transfer-request2.png)
+*[attachment not copied: archive-transfer-request2.png]* [open the file](../../../assets/109848916/archive-transfer-request2.png)
+
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1216759"></span>
 
 |  |  |
 | --- | --- |

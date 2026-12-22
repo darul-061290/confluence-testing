@@ -6,6 +6,8 @@ A VDI (Virtual Desktop Infrastructure) machine is your personal Linux desktop, h
 
 ## VDI Details
 
+<span id="host-name-format"></span><span id="username-lx01-domain-analog-com"></span>
+
 |  |  |
 | --- | --- |
 | **Host name format** | `<username>-lx01.<domain>.analog.com` |
@@ -29,11 +31,11 @@ A VDI (Virtual Desktop Infrastructure) machine is your personal Linux desktop, h
    ```
    <hostname>-lx01.<domain>.analog.com:5999
    ```
-4. For more detail, see the [VNC6 User Documentation](https://analog.atlassian.net/wiki/pages/viewpage.action?pageId=337281603).
+4. For more detail, see the [VNC6 User Documentation](../infrastructure-faq/vnc6-user-document.md).
 
 ### Option 3: PuTTY
 
-For command-line access, see the [PuTTY](https://analog.atlassian.net/wiki/pages/viewpage.action?pageId=337281361) article.
+For command-line access, see the [PuTTY](../../archive-old-pages/how-to-documents/engineering-infras/putty.md) article.
 
 ## Managing Your VDI
 
@@ -48,6 +50,8 @@ Run the following command on the command line to find out:
 ```
 df ~
 ```
+
+<span id="audience"></span><span id="user"></span>
 
 |  |  |
 | --- | --- |

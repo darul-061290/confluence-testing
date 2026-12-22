@@ -1,6 +1,8 @@
 # CentOS7 Testing Information
 
-**Original:** <https://analog.atlassian.net/wiki/spaces/ENGIS/pages/337019502/CentOS7+Testing+Information>
+**Original:** [https://analog.atlassian.net/wiki/spaces/ENGIS/pages/337019502/CentOS7+Testing+Information](centos7-testing-in.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -17,11 +19,11 @@
 
 *This page is a read-only copy. Edits belong on the original.*
 
-*(See also main**[CentOS7 Workstation Upgrade](https://analog.atlassian.net/wiki/pages/viewpage.action?pageId=337281225) page)*
+*(See also main**[CentOS7 Workstation Upgrade](index.md) page)*
 
 ## Testing Resources
 
-Anyone in EE wanting to test CentOS7 should log into [https://etxqa.adsdesign.analog.com/et](https://etxqa.adsdesign.analog.com/etx/)x and choose the appropriate profile for their site.  The appropriate profiles would be:
+Anyone in EE wanting to test CentOS7 should log into [https://etxqa.adsdesign.analog.com/et](../../../../troubleshooting/etx/index.md)x and choose the appropriate profile for their site.  The appropriate profiles would be:
 
 - CentOS7 Wilmington Guests
 - CentOS7 Greensboro Guests
@@ -40,7 +42,7 @@ Installing/building applications can be done on caddevc7.adsdesign.analog.com, j
 
 If appropriate, guest CentOS7 workstations may also be logged into with "ssh" or with VNC.  Guest CentOS7 workstations at various may have names following similar patterns to:  wilmc7guest2.adsdesign .
 
-**RHEL7 -**If you think your application is having an issue due to the OS, and would like to try it on a RHEL7 workstation, we have setup RHEL7 workstation accessible through ETX similar to the CentOS7 machines.  Log into [https://etxqa.adsdesign.analog.com/et](https://etxqa.adsdesign.analog.com/etx/)x and look for the following profiles:
+**RHEL7 -**If you think your application is having an issue due to the OS, and would like to try it on a RHEL7 workstation, we have setup RHEL7 workstation accessible through ETX similar to the CentOS7 machines.  Log into [https://etxqa.adsdesign.analog.com/et](../../../../troubleshooting/etx/index.md)x and look for the following profiles:
 
 ***(Please do not start your testing here, only use this to debug applications issues on CentOS7)***
 
@@ -72,9 +74,9 @@ If you have issues with applications that need assistance from EI, please create
 
 Some CoEs have setup additional CentOS7 testing pages to cover customer-facing and development software testing. Individual CoE CentOS7 software testing pages are accessible as follows:
 
-- [TaTRaD](https://analog.atlassian.net/wiki/display/TATRAD/CentOS7+TaTRaD+Software+Testing+Plan)
-- [FTE](https://analog.atlassian.net/wiki/display/FTE/FTE+CentOS7+Testing+Plan)
-- [DSE](https://analog.atlassian.net/wiki/display/EEDSC/DSE+CentOS7+testing)
+- TaTRaD
+- FTE
+- DSE
 - ESV CentOS7 Testing Plan *(source page: ESV CentOS7 Testing Plan)*
 - RFA CentOS7 Testing Plan *(source page: RFA CentOS7 Testing Plan)*
 

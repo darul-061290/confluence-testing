@@ -1,6 +1,8 @@
 # Why can't I see some cells in my library?
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109848116/Why+can+t+I+see+some+cells+in+my+library>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109848116/Why+can+t+I+see+some+cells+in+my+library](why-can-t-i-see-so.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -19,6 +21,8 @@
 *This page is a read-only copy. Edits belong on the original.*
 
 Cells may not appear in your Library Manager because you have not updated your workarea. Updating your workarea should fix your problem.
+
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1216177"></span>
 
 |  |  |
 | --- | --- |

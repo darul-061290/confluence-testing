@@ -1,6 +1,8 @@
 # How does RS know about IES and MMSIM, code words?
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109843946/How+does+RS+know+about+IES+and+MMSIM+code+words>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109843946/How+does+RS+know+about+IES+and+MMSIM+code+words](how-does-rs-know-a.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -30,6 +32,8 @@ FEATURE = "Incisive\_Enterprise\_Simulator";
 }
 
 All licenses which are supported part of RS-LM has to be defined in RS configuration file with LICENSE statement.
+
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-support-agent-1108695"></span>
 
 |  |  |
 | --- | --- |

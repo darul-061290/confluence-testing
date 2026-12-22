@@ -1,6 +1,8 @@
 # Configure Google Chrome as the Default Browser in ETX
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/491683842/Configure+Google+Chrome+as+the+Default+Browser+in+ETX>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/491683842/Configure+Google+Chrome+as+the+Default+Browser+in+ETX](configure-google-c.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |

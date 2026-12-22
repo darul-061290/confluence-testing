@@ -1,6 +1,8 @@
 # Maxim Acc Termination
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109845981/Maxim+Acc+Termination>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109845981/Maxim+Acc+Termination](maxim-acc-terminat.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -36,13 +38,13 @@ Login with **Maxim credentials** on this page.
 
 Below will be the interface
 
-*[attachment not copied: image-2024-10-14\_11-22-8.png]* [open the file](https://confluence.analog.com/download/attachments/109845981/image-2024-10-14_11-22-8.png)
+*[attachment not copied: image-2024-10-14\_11-22-8.png]* [open the file](../../../../assets/109845981/image-2024-10-14_11-22-8.png)
 
 **Step-2:**
 
 Open the termination ticket and view the description for the issue. Example as below
 
-*[attachment not copied: image-2024-10-14\_11-24-18.png]* [open the file](https://confluence.analog.com/download/attachments/109845981/image-2024-10-14_11-24-18.png)
+*[attachment not copied: image-2024-10-14\_11-24-18.png]* [open the file](../../../../assets/109845981/image-2024-10-14_11-24-18.png)
 
 **Step-3:**
 
@@ -51,21 +53,21 @@ The reason is that some old employee does not match with their Unix account UID,
 
 **Note:** **Don't add any extra spaces at the beginning or end of the Employee ID or Employee Username. To avoid misinformation.**e.g. search by employee ID (Employee ID in this case "136920")
 
-*[attachment not copied: image-2024-10-14\_11-28-50.png]* [open the file](https://confluence.analog.com/download/attachments/109845981/image-2024-10-14_11-28-50.png)
+*[attachment not copied: image-2024-10-14\_11-28-50.png]* [open the file](../../../../assets/109845981/image-2024-10-14_11-28-50.png)
 
 **Search by Results:**
 
-*[attachment not copied: image-2024-10-14\_11-29-52.png]* [open the file](https://confluence.analog.com/download/attachments/109845981/image-2024-10-14_11-29-52.png)
+*[attachment not copied: image-2024-10-14\_11-29-52.png]* [open the file](../../../../assets/109845981/image-2024-10-14_11-29-52.png)
 
 e.g. Search by Gecos: (Employee Name in this case "Ivy Joy Sinsin")
 
 Note: Search under only 3rd field " ****Enter part of Gecos (or blank):"****
 
-*[attachment not copied: image-2024-10-14\_11-32-36.png]* [open the file](https://confluence.analog.com/download/attachments/109845981/image-2024-10-14_11-32-36.png)
+*[attachment not copied: image-2024-10-14\_11-32-36.png]* [open the file](../../../../assets/109845981/image-2024-10-14_11-32-36.png)
 
 **Search by Results:**
 
-*[attachment not copied: image-2024-10-14\_11-33-36.png]* [open the file](https://confluence.analog.com/download/attachments/109845981/image-2024-10-14_11-33-36.png)
+*[attachment not copied: image-2024-10-14\_11-33-36.png]* [open the file](../../../../assets/109845981/image-2024-10-14_11-33-36.png)
 
 In this case, as no user account information was found with both Employee ID and username, please add the **artifacts (screenshots)** to the ticket. Kindly close the termination ticket by adding the resolution note: " **Employee Unix account information is not available with both Employee ID and Employe Username, closing the request as completed.**'"
 
@@ -73,9 +75,9 @@ In this case, as no user account information was found with both Employee ID and
 
 e.g.: With Employee ID and Employee Username
 
-*[attachment not copied: image-2024-10-14\_11-47-34.png]* [open the file](https://confluence.analog.com/download/attachments/109845981/image-2024-10-14_11-47-34.png)
+*[attachment not copied: image-2024-10-14\_11-47-34.png]* [open the file](../../../../assets/109845981/image-2024-10-14_11-47-34.png)
 
-*[attachment not copied: image-2024-10-14\_11-48-13.png]* [open the file](https://confluence.analog.com/download/attachments/109845981/image-2024-10-14_11-48-13.png)
+*[attachment not copied: image-2024-10-14\_11-48-13.png]* [open the file](../../../../assets/109845981/image-2024-10-14_11-48-13.png)
 
 This completes the Maxim Linux account termination process.
 
@@ -87,6 +89,8 @@ We must include two more steps related to the searching of the UNIX account for 
 2. If employee has long name (more than three entries) then please try to perform additional search using employee first name entry (first name) and last name entry (last name) under **Enter part of Gecos (or blank): search box** to see if we find any UNIX account details for the employee.
 
 The other steps of Maxim UNIX account termination process remain the same and the above two steps are additional search to see if we can get any UNIX account details for the employee to take the next course of action.
+
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1356682"></span>
 
 |  |  |
 | --- | --- |

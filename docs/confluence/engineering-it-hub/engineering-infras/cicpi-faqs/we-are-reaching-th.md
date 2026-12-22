@@ -1,6 +1,8 @@
 # We are reaching the quota on our project. How do I find out what is taking up the most space?
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109847979/We+are+reaching+the+quota+on+our+project.+How+do+I+find+out+what+is+taking+up+the+most+space>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109847979/We+are+reaching+the+quota+on+our+project.+How+do+I+find+out+what+is+taking+up+the+most+space](we-are-reaching-th.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -19,6 +21,8 @@
 *This page is a read-only copy. Edits belong on the original.*
 
 There is a disk usage page available with information on dated files, large files, and other stats that will assist with determining what files to delete.  You can find this from the project webpage.
+
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1216897"></span>
 
 |  |  |
 | --- | --- |

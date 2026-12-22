@@ -2,6 +2,8 @@
 
 **Original:** <https://analogdevicesprod.service-now.com/kb_view.do?sysparm_article=KB0010994>
 
+<span id="source-system"></span><span id="servicenow"></span>
+
 |  |  |
 | --- | --- |
 | Source system | ServiceNow |
@@ -26,9 +28,9 @@
 
 This software is supported by the EE Help team described in the page,
 
-**Ansys HFSS:** [https://cad.analog.com/adi-user-guide-for-ansys-formerly-ansoft-hfss](https://analog.atlassian.net/wiki/display/EEAMS/ADI+User+Guide+for+Ansys+Electronics+Desktop)
+**Ansys HFSS:** https://cad.analog.com/adi-user-guide-for-ansys-formerly-ansoft-hfss
 
-**Ansys Electronic Desktop:** [https://cad.analog.com/adi-user-guide-for-ansys-electronics-desktop](https://analog.atlassian.net/wiki/display/EEAMS/ADI+User+Guide+for+Ansys+Electronics+Desktop)
+**Ansys Electronic Desktop:** https://cad.analog.com/adi-user-guide-for-ansys-electronics-desktop
 
 **Ansys Designer:** <https://cad.analog.com/adi-user-guide-for-ansys-designer>
 

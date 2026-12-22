@@ -1,6 +1,8 @@
 # I cannot login into my Linux VDI.
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109840444/I+cannot+login+into+my+Linux+VDI.>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109840444/I+cannot+login+into+my+Linux+VDI.](i-cannot-login-int.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -37,6 +39,8 @@ First try logging into [AutoVM](https://getcad.eng.analog.com/index) with you Li
       2. You can always reboot your system.
    2. If it does not come back clean, you can reboot your VDI.
       1. If the reboot fails open a ticket with ENG IS/Linux Support from [GET-IT portal](https://getit.corpnt.analog.com/sc/catalog.product.aspx?product_id=IT_Support_Ticket).
+
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1216744"></span>
 
 |  |  |
 | --- | --- |

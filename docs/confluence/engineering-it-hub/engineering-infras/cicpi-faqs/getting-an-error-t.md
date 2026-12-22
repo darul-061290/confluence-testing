@@ -1,6 +1,8 @@
 # Getting an error to join a project using project -p
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109849329/Getting+an+error+to+join+a+project+using+project+-p>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109849329/Getting+an+error+to+join+a+project+using+project+-p](getting-an-error-t.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -33,6 +35,8 @@ This usually happens when the UNIX permissions are different between the origina
 To resolve this issue, contact your SysAdmin group.
 
 They will ensure both people are in the same UNIX group. Once this is fixed, retry the `project -p`command.
+
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1217065"></span>
 
 |  |  |
 | --- | --- |

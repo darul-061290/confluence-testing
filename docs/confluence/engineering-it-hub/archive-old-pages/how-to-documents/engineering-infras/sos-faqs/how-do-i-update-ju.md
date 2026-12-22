@@ -1,6 +1,8 @@
 # How do I update just specific cells/views?
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109848110/How+do+I+update+just+specific+cells+views>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109848110/How+do+I+update+just+specific+cells+views](how-do-i-update-ju.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -27,6 +29,8 @@ To update just specific cells/views:
 5. The SOS message log will appear informing you of the progress and completion of the update. When finished you can dismiss this window. then OK again when prompted.
 
 By default, the *Update* command will update only the files and directories that already exist in your workarea. To bring new libraries, cells, views or files into your workarea, click on the *'Use Options'* check button and type in the option `-getnew`
+
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1216113"></span>
 
 |  |  |
 | --- | --- |

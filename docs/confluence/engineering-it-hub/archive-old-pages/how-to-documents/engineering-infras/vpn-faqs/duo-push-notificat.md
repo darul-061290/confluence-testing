@@ -1,6 +1,8 @@
 # Duo push notification not received on phone
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109840388/Duo+push+notification+not+received+on+phone>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109840388/Duo+push+notification+not+received+on+phone](duo-push-notificat.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -47,6 +49,8 @@ To resolve the cause 1,  do the following:
 To resolve the cause 1,  do the following:
 
 To reactivate Duo on your phone, see <https://cad.analog.com/2fa-guide#I_am_not_receiving_Duo_Push_notifications_on_my_phone_after_an_iOS_upgrade_or_I_am_prompted_Invalid_Certificate>
+
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1043454"></span>
 
 |  |  |
 | --- | --- |

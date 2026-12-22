@@ -1,6 +1,8 @@
 # SCCS
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109847602/SCCS>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109847602/SCCS](sccs.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -230,6 +232,8 @@ This is test file1
 This is a line I have changed since I checked the file out   
 Changed since checkout   
 /\* @(#) file1 1.3 98/04/11 15:08:28 TIPD \*/
+
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1178881"></span>
 
 |  |  |
 | --- | --- |

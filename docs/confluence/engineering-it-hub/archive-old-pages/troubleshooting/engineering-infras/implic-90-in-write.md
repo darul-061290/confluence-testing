@@ -1,6 +1,8 @@
 # IMPLIC-90 in write_db when using hierarchical def files
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109840447/IMPLIC-90+in+write_db+when+using+hierarchical+def+files>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109840447/IMPLIC-90+in+write\_db+when+using+hierarchical+def+files](implic-90-in-write.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -40,6 +42,8 @@ Add the following option in PWR\_CMD or RAIL\_CMD in PROJECT\_VARS
 [EEHELP-62548](https://jira.analog.com/browse/EEHELP-62548)
 
 [EEHELP-61456](https://jira.analog.com/browse/EEHELP-61456)
+
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1044565"></span>
 
 |  |  |
 | --- | --- |

@@ -1,6 +1,8 @@
 # How do I setup a new working directory for a project?
 
-**Original:** <https://analog-ee.atlassian.net/spaces/EEKMS/pages/109848950/How+do+I+setup+a+new+working+directory+for+a+project>
+**Original:** [https://analog-ee.atlassian.net/spaces/EEKMS/pages/109848950/How+do+I+setup+a+new+working+directory+for+a+project](how-do-i-setup-a-n.md)
+
+<span id="source-system"></span><span id="confluence"></span>
 
 |  |  |
 | --- | --- |
@@ -25,6 +27,8 @@ project [-p project] [-help]
   
 -p    : will narrow the project list  
 -help : this help`
+
+<span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1216341"></span>
 
 |  |  |
 | --- | --- |
