@@ -11,6 +11,8 @@ from scripts.migrate_confluence import (
     build_nav,
     preprocess,
     localize_attachments,
+    order_like_confluence,
+    nav_ranks,
     fix_cross_references,
     safe_attachment_filename,
     to_markdown,
@@ -952,6 +954,20 @@ class ConfluenceMigrationTests(unittest.TestCase):
             self.assertEqual(missing, ["5/t.png"])
             self.assertEqual(sources, {"5/t.png": url})
             self.assertIn('href="#my-part"', page.read_text(encoding="utf-8"))
+
+    def test_menu_order_falls_back_to_the_previous_menu(self):
+        cf = Confluence("https://example.atlassian.net/wiki", "user", "token")
+        cf.child_order = Mock(return_value=[])
+        nodes = [
+            {"id": "1", "title": "Hub", "parent": None},
+            {"id": "2", "title": "B", "parent": "1"},
+            {"id": "3", "title": "A", "parent": "1"},
+        ]
+        previous = nav_ranks([{"Hub": [{"A": "a.md"}, {"B": "b.md"}]}])
+
+        ordered = order_like_confluence(cf, nodes, previous)
+
+        self.assertEqual([n["title"] for n in ordered], ["Hub", "A", "B"])
 
     def test_children_follow_confluence_page_order(self):
         cf = Confluence("https://example.atlassian.net/wiki", "user", "token")

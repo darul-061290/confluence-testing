@@ -348,6 +348,7 @@ class Confluence:
         self.base = base.rstrip("/")
         self.gateway_bases: dict[str, str] = {}
         self.attachment_download_urls: dict[tuple[str, str], dict[str, str]] = {}
+        self.child_order_available = True
         self.s = requests.Session()
         self.s.auth = (email, token)
         self.s.headers["Accept"] = "application/json"
@@ -447,10 +448,41 @@ class Confluence:
         )
         return sorted(results, key=position)
 
+    def child_order(self, pid: str) -> list[str]:
+        """Return child page IDs in menu order, or [] if the token cannot list it."""
+        if not self.child_order_available:
+            return []
+        params: dict = {"limit": 250}
+        found: list[dict] = []
+        try:
+            while True:
+                data = self.get(f"/api/v2/pages/{int(pid)}/children", **params).json()
+                found.extend(data["results"])
+                next_link = data.get("_links", {}).get("next")
+                cursor = parse_qs(urlsplit(next_link or "").query).get("cursor")
+                if not cursor or cursor[0] == params.get("cursor"):
+                    break
+                params["cursor"] = cursor[0]
+        except requests.HTTPError as exc:
+            status = exc.response.status_code if exc.response is not None else None
+            if status not in (401, 403, 404, 410):
+                raise
+            if status != 404:
+                self.child_order_available = False
+                print(
+                    f"WARNING: Page order unavailable (HTTP {status}); "
+                    "keeping the previous menu order"
+                )
+            return []
+        found.sort(key=lambda page: page.get("childPosition") or 0)
+        return [str(page["id"]) for page in found]
+
     def space_pages(self, space: str) -> list[dict]:
-        return self.search(
+        pages = self.search(
             f'space="{space}" and type=page', expand="body.storage,ancestors"
         )
+        # A stable order keeps page addresses the same from one sync to the next.
+        return sorted(pages, key=lambda page: int(page["id"]))
 
     def attachments(self, pid: str, site_base: str | None = None) -> dict[str, str]:
         results = self.search(f"container={int(pid)} and type=attachment", site_base)
@@ -1320,12 +1352,33 @@ def assign_paths(nodes: list[dict]) -> None:
         )
 
 
-def order_like_confluence(cf: Confluence, nodes: list[dict]) -> list[dict]:
+def nav_ranks(nav: list) -> dict[str, int]:
+    """Rank page titles by where they appear in an existing MkDocs menu."""
+    ranks: dict[str, int] = {}
+
+    def visit(entries: list) -> None:
+        for entry in entries:
+            for title, value in entry.items():
+                ranks.setdefault(title, len(ranks))
+                if isinstance(value, list):
+                    visit(value)
+
+    visit(nav)
+    return ranks
+
+
+def order_like_confluence(
+    cf: Confluence, nodes: list[dict], previous: dict[str, int] | None = None
+) -> list[dict]:
+    previous = previous or {}
     by_id = {str(n["id"]): n for n in nodes}
     children: dict[str, list[dict]] = {}
     for node in nodes:
         parent = str(node["parent"]) if node["parent"] is not None else ""
         children.setdefault(parent, []).append(node)
+
+    def last_known(node: dict) -> int:
+        return previous.get(node.get("title"), len(previous))
 
     seen: set[str] = set()
     ordered: list[dict] = []
@@ -1336,10 +1389,10 @@ def order_like_confluence(cf: Confluence, nodes: list[dict]) -> list[dict]:
             return
         seen.add(pid)
         ordered.append(node)
-        siblings = children.get(pid, [])
+        siblings = sorted(children.get(pid, []), key=last_known)
         if siblings:
             try:
-                positions = {str(p["id"]): i for i, p in enumerate(cf.children(pid))}
+                positions = {child: i for i, child in enumerate(cf.child_order(pid))}
                 siblings = sorted(
                     siblings,
                     key=lambda p: positions.get(str(p["id"]), len(positions)),
@@ -1349,7 +1402,7 @@ def order_like_confluence(cf: Confluence, nodes: list[dict]) -> list[dict]:
         for child in siblings:
             visit(child)
 
-    for node in nodes:
+    for node in sorted(nodes, key=last_known):
         if not node["parent"] or str(node["parent"]) not in by_id:
             visit(node)
     for node in nodes:
@@ -1429,8 +1482,11 @@ def main():
     for n in nodes:
         if n["id"] not in seen:
             seen.add(n["id"]); uniq.append(n)
-    nodes = order_like_confluence(cf, uniq)
-    assign_paths(nodes)
+    mk = Path(a.mkdocs)
+    conf = yaml.safe_load(mk.read_text(encoding="utf-8")) if mk.exists() else {}
+    # Addresses depend only on the pages themselves, never on menu order.
+    assign_paths(uniq)
+    nodes = order_like_confluence(cf, uniq, nav_ranks(conf.get("nav", [])))
     for n in nodes:
         n["path"] = f"confluence/{n['path']}"
 
@@ -1602,8 +1658,6 @@ def main():
         f"Attachment failures: {len(failed_attachments)}; report: {report}"
     )
 
-    mk = Path(a.mkdocs)
-    conf = yaml.safe_load(mk.read_text(encoding="utf-8")) if mk.exists() else {}
     nav = [{"Home": "index.md"}, {"Confluence Docs": build_nav(nodes)}]
     conf["nav"] = nav
     mk.write_text(yaml.dump(conf, sort_keys=False, allow_unicode=True), encoding="utf-8")
