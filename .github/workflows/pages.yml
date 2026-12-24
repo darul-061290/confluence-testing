@@ -23,6 +23,9 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          # Full history lets the sync commit be rebased before it is pushed.
+          fetch-depth: 0
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
@@ -61,6 +64,8 @@ jobs:
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
             git commit -m "Sync Confluence documentation"
+            # main may have moved while syncing; keep the freshly synced files.
+            git pull --rebase -X theirs origin "$GITHUB_REF_NAME"
             git push
           fi
       - name: Report documentation commit failure
