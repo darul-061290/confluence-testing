@@ -934,6 +934,25 @@ class ConfluenceMigrationTests(unittest.TestCase):
         self.assertIn('{ width="300" }', markdown)
         self.assertNotIn("hidden hint", markdown)
 
+    def test_kept_addresses_and_self_links_are_reported_and_resolved(self):
+        url = "https://analog.atlassian.net/wiki/download/thumbnails/5/t.png"
+        with tempfile.TemporaryDirectory() as temp:
+            docs = Path(temp) / "docs"
+            (docs / "confluence").mkdir(parents=True)
+            page = docs / "confluence" / "page.md"
+            page.write_text(
+                f'<img src="{url}"/>\n\n## My Part\n\n<a href="page.md#MyPart">x</a>\n',
+                encoding="utf-8",
+            )
+            sources = {}
+
+            missing = localize_attachments(docs, Path(temp) / "none", sources)
+            fix_cross_references(docs)
+
+            self.assertEqual(missing, ["5/t.png"])
+            self.assertEqual(sources, {"5/t.png": url})
+            self.assertIn('href="#my-part"', page.read_text(encoding="utf-8"))
+
     def test_children_follow_confluence_page_order(self):
         cf = Confluence("https://example.atlassian.net/wiki", "user", "token")
         cf.search = Mock(

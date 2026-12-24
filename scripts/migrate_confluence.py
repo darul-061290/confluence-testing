@@ -151,8 +151,9 @@ def localize_attachments(
     Files that cannot be provided keep the address given in ``sources``, so
     readers with Confluence access still see them.
     Returns the "<page_id>/<filename>" entries that could not be provided.
+    ``sources`` is updated with every address that was kept.
     """
-    sources = sources or {}
+    sources = {} if sources is None else sources
     root = docs / "confluence"
     assets = root / "assets"
     missing: set[str] = set()
@@ -168,6 +169,7 @@ def localize_attachments(
             missing.add(key)
             source = sources.get(key) or (url if urlsplit(url).netloc else "")
             if source:
+                sources[key] = source
                 return source
         if not image:
             return None
@@ -260,9 +262,13 @@ def fix_cross_references(docs: Path) -> list[str]:
             folder = target.parent if target.name == "index.md" else target.with_suffix("")
             url = quote(os.path.relpath(folder, rendered).replace("\\", "/"), safe="/") + "/"
             fragment = f"#{parts.fragment}" if parts.fragment else ""
+            if fragment and target.samefile(page):
+                return f"{match.group(1)}{fragment}{match.group(3)}"
             return f"{match.group(1)}{url}{fragment}{match.group(3)}"
 
         text = re.sub(r'(<a\b[^>]*?\shref=")([^"]+)(")', page_link, text)
+        # A link to this page's own section is an in-page anchor.
+        text = text.replace('href="./#', 'href="#')
 
         anchors = page_anchors(text)
         fragments = dict.fromkeys(
@@ -1562,11 +1568,21 @@ def main():
         out.write_text(f"# {n['title']}\n\n{md}", encoding="utf-8")
         print(f"migrated: {n['title']} -> {n['path']}")
 
-    missing = set(localize_attachments(
-        docs,
-        Path(a.overrides_dir),
-        {f"{f['page_id']}/{f['filename']}": f["source_url"] for f in failed_attachments},
-    ))
+    sources = {
+        f"{f['page_id']}/{f['filename']}": f["source_url"] for f in failed_attachments
+    }
+    missing = set(localize_attachments(docs, Path(a.overrides_dir), sources))
+    known = {f"{f['page_id']}/{f['filename']}" for f in failed_attachments}
+    # Addresses found only in page content still belong in the report.
+    for key in sorted(missing - known):
+        if key in sources:
+            page_id, filename = key.split("/", 1)
+            failed_attachments.append({
+                "page_id": page_id,
+                "filename": filename,
+                "source_url": html.unescape(sources[key]),
+                "status": "not downloaded",
+            })
     for anchor in fix_cross_references(docs):
         print(f"WARNING: No target for anchor {anchor}")
     failed_attachments = list({
