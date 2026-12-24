@@ -46,7 +46,7 @@ All API keys created should have appropriate metadata added to them, eg:
 
 ![image-2026-3-11_9-37-11.png](../../../assets/163152175/image-2026-3-11_9-37-11.png)
 
-For a list of required metadata please see [Organization Guardrails](portkey-workspace.md#OrganizationGuardrails).
+For a list of required metadata please see [Organization Guardrails](#organization-guardrails).
 
 If more than one key is required in a workspace it is recommended that all keys are created with appropriate budget limits so that a single key cannot consume the entire workspace budget inadvertently.
 

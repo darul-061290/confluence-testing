@@ -269,6 +269,7 @@ def fix_cross_references(docs: Path) -> list[str]:
         text = re.sub(r'(<a\b[^>]*?\shref=")([^"]+)(")', page_link, text)
         # A link to this page's own section is an in-page anchor.
         text = text.replace('href="./#', 'href="#')
+        text = text.replace(f"]({quote(page.name)}#", "](#")
 
         anchors = page_anchors(text)
         fragments = dict.fromkeys(
