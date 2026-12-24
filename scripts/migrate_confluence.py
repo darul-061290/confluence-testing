@@ -389,50 +389,51 @@ class Confluence:
     def get(self, path: str, **params):
         return self._request(path, params=params, timeout=60)
 
+    def search(self, cql: str, site_base: str | None = None, **params) -> list[dict]:
+        """Return every content item matching a CQL query.
+
+        Atlassian returns 410 Gone for the older v1 content listing endpoints.
+        """
+        site = (site_base or "").rstrip("/")
+        path = f"{site}/rest/api/content/search"
+        params = {"cql": cql, "limit": 100, **params}
+        out: list[dict] = []
+        while True:
+            data = self.get(path, **params).json()
+            out.extend(data["results"])
+            # The server may return fewer than the limit, so follow the cursor.
+            next_link = data.get("_links", {}).get("next")
+            if not next_link:
+                return out
+            cursor = parse_qs(urlsplit(next_link).query).get("cursor")
+            if not cursor or cursor[0] == params.get("cursor"):
+                raise RuntimeError(f"Cannot follow Confluence pagination: {next_link}")
+            params["cursor"] = cursor[0]
+
     def page(self, pid: str) -> dict:
-        return self.get(
-            f"/rest/api/content/{pid}", expand="body.storage,version,ancestors"
-        ).json()
+        results = self.search(f"id={int(pid)}", expand="body.storage,version,ancestors")
+        if not results:
+            raise RuntimeError(f"Confluence page {pid} was not found")
+        return results[0]
 
     def children(self, pid: str) -> list[dict]:
-        out, start = [], 0
-        while True:
-            d = self.get(
-                f"/rest/api/content/{pid}/child/page", limit=100, start=start
-            ).json()
-            out += d["results"]
-            if len(d["results"]) < 100:
-                return out
-            start += 100
+        def position(page: dict) -> tuple[bool, int]:
+            value = page.get("extensions", {}).get("position")
+            return (not isinstance(value, int), value if isinstance(value, int) else 0)
+
+        results = self.search(
+            f"parent={int(pid)} and type=page", expand="extensions.position"
+        )
+        return sorted(results, key=position)
 
     def space_pages(self, space: str) -> list[dict]:
-        out, start = [], 0
-        while True:
-            results = self.get(
-                "/rest/api/content",
-                spaceKey=space,
-                type="page",
-                expand="body.storage,ancestors",
-                limit=100,
-                start=start,
-            ).json()["results"]
-            out.extend(results)
-            if len(results) < 100:
-                return out
-            start += len(results)
+        return self.search(
+            f'space="{space}" and type=page', expand="body.storage,ancestors"
+        )
 
     def attachments(self, pid: str, site_base: str | None = None) -> dict[str, str]:
-        out, start = {}, 0
-        while True:
-            path = f"/rest/api/content/{pid}/child/attachment"
-            if site_base:
-                path = f"{site_base.rstrip('/')}{path}"
-            d = self.get(path, limit=100, start=start).json()
-            for a in d["results"]:
-                out[a["title"]] = a["_links"]["download"]
-            if len(d["results"]) < 100:
-                return out
-            start += 100
+        results = self.search(f"container={int(pid)} and type=attachment", site_base)
+        return {a["title"]: a["_links"]["download"] for a in results}
 
     def attachment_api_download_url(
         self, pid: str, filename: str, site_base: str | None = None
@@ -440,27 +441,22 @@ class Confluence:
         site = (site_base or self.base).rstrip("/")
         cache_key = (site, pid)
         if cache_key not in self.attachment_download_urls:
-            downloads: dict[str, str] = {}
-            start = 0
-            while True:
-                path = f"{site}/rest/api/content/{pid}/child/attachment"
-                try:
-                    data = self.get(path, limit=100, start=start).json()
-                except requests.HTTPError as exc:
-                    status = exc.response.status_code if exc.response is not None else None
-                    if status in (403, 404, 410):
-                        self.attachment_download_urls[cache_key] = {}
-                        return None
+            try:
+                results = self.search(
+                    f"container={int(pid)} and type=attachment", site
+                )
+            except requests.HTTPError as exc:
+                status = exc.response.status_code if exc.response is not None else None
+                if status not in (403, 404, 410):
                     raise
-                for attachment in data["results"]:
-                    downloads[safe_attachment_filename(attachment["title"])] = (
-                        f"{site}/rest/api/content/{pid}/child/attachment/"
-                        f"{attachment['id']}/download"
-                    )
-                if len(data["results"]) < 100:
-                    self.attachment_download_urls[cache_key] = downloads
-                    break
-                start += 100
+                results = []
+            self.attachment_download_urls[cache_key] = {
+                safe_attachment_filename(attachment["title"]): (
+                    f"{site}/rest/api/content/{pid}/child/attachment/"
+                    f"{attachment['id']}/download"
+                )
+                for attachment in results
+            }
         return self.attachment_download_urls[cache_key].get(filename)
 
     def download(self, rel: str, dest: Path, site_base: str | None = None):
@@ -1289,7 +1285,11 @@ def main():
 
     nodes: list[dict] = []
     if space:
-        for p in cf.space_pages(space):
+        pages = cf.space_pages(space)
+        if not pages:
+            # An empty result would otherwise publish an empty site.
+            sys.exit(f"No pages found in space {space}; keeping existing documentation")
+        for p in pages:
             ancestors = p.get("ancestors", [])
             nodes.append({
                 "id": p["id"],

@@ -865,25 +865,42 @@ class ConfluenceMigrationTests(unittest.TestCase):
         self.assertIn("/child/attachment/988/download", second)
         self.assertEqual(cf.s.get.call_count, 1)
 
-    def test_space_pages_fetches_every_page_across_batches(self):
+    def test_space_pages_follows_search_cursor_across_batches(self):
         batches = [
-            [{"id": str(i)} for i in range(100)],
-            [{"id": "100"}],
+            {
+                "results": [{"id": "1"}],
+                "_links": {"next": "/rest/api/content/search?cql=x&cursor=abc"},
+            },
+            {"results": [{"id": "2"}], "_links": {}},
         ]
         cf = Confluence("https://example.atlassian.net/wiki", "user", "token")
-        cf.get = Mock(
-            side_effect=[
-                Mock(json=Mock(return_value={"results": batch}))
-                for batch in batches
-            ]
-        )
+        requests_made = []
+
+        def get(path, **params):
+            requests_made.append((path, dict(params)))
+            return Mock(json=Mock(return_value=batches[len(requests_made) - 1]))
+
+        cf.get = get
 
         pages = cf.space_pages("ENGITKB")
 
-        self.assertEqual(len(pages), 101)
-        starts = [call.kwargs["start"] for call in cf.get.call_args_list]
-        self.assertEqual(starts, [0, 100])
-        self.assertEqual(cf.get.call_args_list[0].kwargs["spaceKey"], "ENGITKB")
+        self.assertEqual([page["id"] for page in pages], ["1", "2"])
+        self.assertEqual(requests_made[0][0], "/rest/api/content/search")
+        self.assertEqual(requests_made[0][1]["cql"], 'space="ENGITKB" and type=page')
+        self.assertNotIn("cursor", requests_made[0][1])
+        self.assertEqual(requests_made[1][1]["cursor"], "abc")
+
+    def test_children_follow_confluence_page_order(self):
+        cf = Confluence("https://example.atlassian.net/wiki", "user", "token")
+        cf.search = Mock(
+            return_value=[
+                {"id": "3", "extensions": {"position": "none"}},
+                {"id": "2", "extensions": {"position": 20}},
+                {"id": "1", "extensions": {"position": 10}},
+            ]
+        )
+
+        self.assertEqual([page["id"] for page in cf.children("9")], ["1", "2", "3"])
 
     def test_navigation_keeps_parent_and_child_hierarchy(self):
         nodes = [
