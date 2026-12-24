@@ -33,10 +33,6 @@ placeholder and the file is listed in
 `docs/confluence/migration-attachment-report.json`. To supply a missing file,
 commit it as `attachments/<page_id>/<filename>` using the names in that report.
 
-To fix a missing file permanently, either give the sync account view access to
-the page named in the run log, or attach the file (same filename) to the
-migrated page that shows it. The next sync then stores it under `assets/`.
-
 ## Automatic sync
 
 The GitHub Actions workflow synchronizes the space every 15 minutes, on pushes
