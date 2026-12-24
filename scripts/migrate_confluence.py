@@ -433,7 +433,12 @@ class Confluence:
 
     def attachments(self, pid: str, site_base: str | None = None) -> dict[str, str]:
         results = self.search(f"container={int(pid)} and type=attachment", site_base)
-        return {a["title"]: a["_links"]["download"] for a in results}
+        # Search results can omit the download link; the ID endpoint still works.
+        return {
+            a["title"]: a.get("_links", {}).get("download")
+            or f"/rest/api/content/{pid}/child/attachment/{a['id']}/download"
+            for a in results
+        }
 
     def attachment_api_download_url(
         self, pid: str, filename: str, site_base: str | None = None

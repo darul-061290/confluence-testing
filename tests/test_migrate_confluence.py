@@ -890,6 +890,23 @@ class ConfluenceMigrationTests(unittest.TestCase):
         self.assertNotIn("cursor", requests_made[0][1])
         self.assertEqual(requests_made[1][1]["cursor"], "abc")
 
+    def test_attachments_without_download_links_use_the_attachment_id(self):
+        cf = Confluence("https://example.atlassian.net/wiki", "user", "token")
+        cf.search = Mock(
+            return_value=[
+                {"id": "att1", "title": "a.png", "_links": {"download": "/d/a.png"}},
+                {"id": "att2", "title": "b.png", "_links": {}},
+            ]
+        )
+
+        self.assertEqual(
+            cf.attachments("9"),
+            {
+                "a.png": "/d/a.png",
+                "b.png": "/rest/api/content/9/child/attachment/att2/download",
+            },
+        )
+
     def test_children_follow_confluence_page_order(self):
         cf = Confluence("https://example.atlassian.net/wiki", "user", "token")
         cf.search = Mock(
