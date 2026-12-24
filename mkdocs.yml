@@ -57,12 +57,12 @@ nav:
           - Overview: confluence/engineering-it-hub/ai-platform/knowledge-articles/ai-developer-tools/index.md
           - Claude Code:
             - Overview: confluence/engineering-it-hub/ai-platform/knowledge-articles/ai-developer-tools/claude-code/index.md
-            - Claude Code Environment Variables: confluence/engineering-it-hub/ai-platform/knowledge-articles/ai-developer-tools/claude-code/claude-code-enviro.md
             - Claude Code Metrics:
               - Overview: confluence/engineering-it-hub/ai-platform/knowledge-articles/ai-developer-tools/claude-code/claude-code-metric/index.md
               - Claude Code Metrics Environment Settings: confluence/engineering-it-hub/ai-platform/knowledge-articles/ai-developer-tools/claude-code/claude-code-metric/claude-code-metric.md
-            - Claude Code Project Memory (CLAUDE.md and /init): confluence/engineering-it-hub/ai-platform/knowledge-articles/ai-developer-tools/claude-code/claude-code-projec.md
+            - Claude Code Environment Variables: confluence/engineering-it-hub/ai-platform/knowledge-articles/ai-developer-tools/claude-code/claude-code-enviro.md
             - Integrate Portkey with Claude Code using settings.json file method in VS Code.: confluence/engineering-it-hub/ai-platform/knowledge-articles/ai-developer-tools/claude-code/integrate-portkey.md
+            - Claude Code Project Memory (CLAUDE.md and /init): confluence/engineering-it-hub/ai-platform/knowledge-articles/ai-developer-tools/claude-code/claude-code-projec.md
           - Codex CLI: confluence/engineering-it-hub/ai-platform/knowledge-articles/ai-developer-tools/codex-cli.md
       - Responsible AI: confluence/engineering-it-hub/ai-platform/responsible-ai.md
       - Claude Code Help Center:
@@ -79,35 +79,35 @@ nav:
           - 'Portkey Guardrails: Azure Content Safety + PII vs AWS Bedrock Guardrails': confluence/engineering-it-hub/ai-platform/portkey/guardrails-in-port/portkey-guardrails.md
     - Cloud Infrastructure:
       - Overview: confluence/engineering-it-hub/cloud-infrastructu/index.md
-      - Release Documents:
-        - Overview: confluence/engineering-it-hub/cloud-infrastructu/release-documents/index.md
-        - Cloud Self Service Portal - Release Doc- Version 1: confluence/engineering-it-hub/cloud-infrastructu/release-documents/cloud-self-service.md
-        - Release Document:
-          - Overview: confluence/engineering-it-hub/cloud-infrastructu/release-documents/release-document/index.md
-          - Release Document 2.0: confluence/engineering-it-hub/cloud-infrastructu/release-documents/release-document/release-337281208.md
-          - Release Document 2.1: confluence/engineering-it-hub/cloud-infrastructu/release-documents/release-document/release-337281499.md
-          - Release Document 2.2: confluence/engineering-it-hub/cloud-infrastructu/release-documents/release-document/release-document-2.md
-          - Release Document 3.0: confluence/engineering-it-hub/cloud-infrastructu/release-documents/release-document/release-document-3.md
       - User Guides:
         - Overview: confluence/engineering-it-hub/cloud-infrastructu/user-guides/index.md
-        - CSSP 2.0 - User Documentation: confluence/engineering-it-hub/cloud-infrastructu/user-guides/cssp-2-0-user-docu.md
-        - CSSP 2.1 - Project Admin User: confluence/engineering-it-hub/cloud-infrastructu/user-guides/cssp-2-1-project-a.md
-        - CSSP 2.1 - User Documentation: confluence/engineering-it-hub/cloud-infrastructu/user-guides/cssp-2-1-user-docu.md
-        - CSSP (Beta)- User Doc: confluence/engineering-it-hub/cloud-infrastructu/user-guides/cssp-beta-user-doc.md
-        - FinOps Tool User Guide: confluence/engineering-it-hub/cloud-infrastructu/user-guides/finops-tool-user-g.md
-        - FinOps Tool User Guide Support: confluence/engineering-it-hub/cloud-infrastructu/user-guides/finops-t-337281674.md
-        - Plutus Help Doc: confluence/engineering-it-hub/cloud-infrastructu/user-guides/plutus-help-doc.md
-        - Plutus Help Doc ( Account Owner & Project Admins): confluence/engineering-it-hub/cloud-infrastructu/user-guides/plutus-help-doc-ac.md
-        - Plutus Help Doc ( Cloud Admin): confluence/engineering-it-hub/cloud-infrastructu/user-guides/plutus-help-doc-cl.md
-        - Plutus User Guide: confluence/engineering-it-hub/cloud-infrastructu/user-guides/plutus-user-guide.md
         - Scope For Personas Views:
           - Overview: confluence/engineering-it-hub/cloud-infrastructu/user-guides/scope-for-personas/index.md
-          - Personas view - Account Owner: confluence/engineering-it-hub/cloud-infrastructu/user-guides/scope-for-personas/personas-337281282.md
-          - Personas view - Account Reader: confluence/engineering-it-hub/cloud-infrastructu/user-guides/scope-for-personas/personas-view-acco.md
-          - Personas View - Cloud Admin: confluence/engineering-it-hub/cloud-infrastructu/user-guides/scope-for-personas/personas-view-clou.md
           - Personas View - Executive Leader: confluence/engineering-it-hub/cloud-infrastructu/user-guides/scope-for-personas/personas-view-exec.md
+          - Personas view - Account Owner: confluence/engineering-it-hub/cloud-infrastructu/user-guides/scope-for-personas/personas-view-acco.md
+          - Personas view - Account Reader: confluence/engineering-it-hub/cloud-infrastructu/user-guides/scope-for-personas/personas-337281434.md
           - Personas view - Finance Team: confluence/engineering-it-hub/cloud-infrastructu/user-guides/scope-for-personas/personas-view-fina.md
+          - Personas View - Cloud Admin: confluence/engineering-it-hub/cloud-infrastructu/user-guides/scope-for-personas/personas-view-clou.md
           - Personas view - Project Admin: confluence/engineering-it-hub/cloud-infrastructu/user-guides/scope-for-personas/personas-view-proj.md
+        - CSSP 2.1 - Project Admin User: confluence/engineering-it-hub/cloud-infrastructu/user-guides/cssp-2-1-project-a.md
+        - CSSP 2.0 - User Documentation: confluence/engineering-it-hub/cloud-infrastructu/user-guides/cssp-2-0-user-docu.md
+        - CSSP (Beta)- User Doc: confluence/engineering-it-hub/cloud-infrastructu/user-guides/cssp-beta-user-doc.md
+        - Plutus Help Doc ( Cloud Admin): confluence/engineering-it-hub/cloud-infrastructu/user-guides/plutus-help-doc-cl.md
+        - Plutus User Guide: confluence/engineering-it-hub/cloud-infrastructu/user-guides/plutus-user-guide.md
+        - Plutus Help Doc ( Account Owner & Project Admins): confluence/engineering-it-hub/cloud-infrastructu/user-guides/plutus-help-doc-ac.md
+        - Plutus Help Doc: confluence/engineering-it-hub/cloud-infrastructu/user-guides/plutus-help-doc.md
+        - FinOps Tool User Guide Support: confluence/engineering-it-hub/cloud-infrastructu/user-guides/finops-tool-user-g.md
+        - FinOps Tool User Guide: confluence/engineering-it-hub/cloud-infrastructu/user-guides/finops-t-337281699.md
+        - CSSP 2.1 - User Documentation: confluence/engineering-it-hub/cloud-infrastructu/user-guides/cssp-2-1-user-docu.md
+      - Release Documents:
+        - Overview: confluence/engineering-it-hub/cloud-infrastructu/release-documents/index.md
+        - Release Document:
+          - Overview: confluence/engineering-it-hub/cloud-infrastructu/release-documents/release-document/index.md
+          - Release Document 2.0: confluence/engineering-it-hub/cloud-infrastructu/release-documents/release-document/release-document-2.md
+          - Release Document 3.0: confluence/engineering-it-hub/cloud-infrastructu/release-documents/release-document/release-document-3.md
+          - Release Document 2.1: confluence/engineering-it-hub/cloud-infrastructu/release-documents/release-document/release-337281499.md
+          - Release Document 2.2: confluence/engineering-it-hub/cloud-infrastructu/release-documents/release-document/release-337281614.md
+        - Cloud Self Service Portal - Release Doc- Version 1: confluence/engineering-it-hub/cloud-infrastructu/release-documents/cloud-self-service.md
     - Engineering Infrastructure:
       - Overview: confluence/engineering-it-hub/engineering-infras/index.md
       - AutoVM FAQs:
@@ -120,121 +120,121 @@ nav:
       - 2FA Enrollment: confluence/engineering-it-hub/engineering-infras/2fa-enrollment.md
       - CICPI FAQs:
         - Overview: confluence/engineering-it-hub/engineering-infras/cicpi-faqs/index.md
-        - Can I access this from any Unix system in my subnet?: confluence/engineering-it-hub/engineering-infras/cicpi-faqs/can-i-access-this.md
-        - Can I completely remove a user from the project?: confluence/engineering-it-hub/engineering-infras/cicpi-faqs/can-i-completely-r.md
-        - Getting an error to join a project using project -p: confluence/engineering-it-hub/engineering-infras/cicpi-faqs/getting-an-error-t.md
         - How can I investigate Member Management issues?: confluence/engineering-it-hub/engineering-infras/cicpi-faqs/how-can-i-investig.md
-        - How can I resolve ownership issues with SOS files when a user leaves?: confluence/engineering-it-hub/engineering-infras/cicpi-faqs/how-can-i-resolve.md
-        - How can I troubleshoot issues with the project command?: confluence/engineering-it-hub/engineering-infras/cicpi-faqs/how-can-i-troubles.md
+        - Is there a printable quick find guide for using the CICPI website?: confluence/engineering-it-hub/engineering-infras/cicpi-faqs/is-there-a-printab.md
         - How can I use this area for temporary layout verification output?: confluence/engineering-it-hub/engineering-infras/cicpi-faqs/how-can-i-use-this.md
-        - How can I view the outdated read-only sosadmin workarea?: confluence/engineering-it-hub/engineering-infras/cicpi-faqs/how-can-i-view-the.md
-        - How can our project team use /nobackup in our scripts?: confluence/engineering-it-hub/engineering-infras/cicpi-faqs/how-can-our-projec.md
-        - How do I access nobackup?: confluence/engineering-it-hub/engineering-infras/cicpi-faqs/how-do-i-access-no.md
-        - How do I add additional libraries?: confluence/engineering-it-hub/engineering-infras/cicpi-faqs/how-do-i-add-addit.md
-        - How do I add additional libraries and get process information?: confluence/engineering-it-hub/engineering-infras/cicpi-faqs/how-do-i-337281680.md
-        - How do I add members to a project?: confluence/engineering-it-hub/engineering-infras/cicpi-faqs/how-do-i-add-membe.md
-        - How do I check my project disk usage?: confluence/engineering-it-hub/engineering-infras/cicpi-faqs/how-do-i-check-my.md
-        - How do I choose the primary site for my project?: confluence/engineering-it-hub/engineering-infras/cicpi-faqs/how-do-i-choose-th.md
+        - Where should I start my Cadence session from when I have followed the Default Directory Structure?: confluence/engineering-it-hub/engineering-infras/cicpi-faqs/where-should-i-sta.md
+        - Is there any automated link to the nobackup area?: confluence/engineering-it-hub/engineering-infras/cicpi-faqs/is-there-any-autom.md
         - How do I delete a project?: confluence/engineering-it-hub/engineering-infras/cicpi-faqs/how-do-i-delete-a.md
-        - How do I edit a customised ACL sosd.cfg if required?: confluence/engineering-it-hub/engineering-infras/cicpi-faqs/how-do-i-edit-a-cu.md
-        - How do I find out information about a Project?: confluence/engineering-it-hub/engineering-infras/cicpi-faqs/how-do-i-find-out.md
-        - How do I find out information about a project? (Project Management): confluence/engineering-it-hub/engineering-infras/cicpi-faqs/how-do-i-337281666.md
-        - How do I get to a previously archived project?: confluence/engineering-it-hub/engineering-infras/cicpi-faqs/how-do-i-get-to-a.md
-        - How do I make configuration changes as a CICPI system admin?: confluence/engineering-it-hub/engineering-infras/cicpi-faqs/how-do-i-make-conf.md
+        - How can I troubleshoot issues with the project command?: confluence/engineering-it-hub/engineering-infras/cicpi-faqs/how-can-i-troubles.md
         - How do I restart an SOS server through CICPI?: confluence/engineering-it-hub/engineering-infras/cicpi-faqs/how-do-i-restart-a.md
-        - How do I run cicpid in debug mode to diagnose recent failures?: confluence/engineering-it-hub/engineering-infras/cicpi-faqs/how-do-i-run-cicpi.md
-        - How do I setup access controls on the project?: confluence/engineering-it-hub/engineering-infras/cicpi-faqs/how-do-i-setup-acc.md
-        - How do I setup a new working directory for a project?: confluence/engineering-it-hub/engineering-infras/cicpi-faqs/how-do-i-setup-a-n.md
-        - How do I start the CICPI daemon?: confluence/engineering-it-hub/engineering-infras/cicpi-faqs/how-do-i-start-the.md
-        - How do I update the SOSadmin Work Area?: confluence/engineering-it-hub/engineering-infras/cicpi-faqs/how-do-i-update-th.md
+        - How do I make configuration changes as a CICPI system admin?: confluence/engineering-it-hub/engineering-infras/cicpi-faqs/how-do-i-make-conf.md
+        - Can I access this from any Unix system in my subnet?: confluence/engineering-it-hub/engineering-infras/cicpi-faqs/can-i-access-this.md
         - How do I upgrade cicpid when there is a new version available?: confluence/engineering-it-hub/engineering-infras/cicpi-faqs/how-do-i-upgrade-c.md
-        - How do I use the /nobackup area?: confluence/engineering-it-hub/engineering-infras/cicpi-faqs/how-do-i-use-the-n.md
-        - How do I use TRAC manager?: confluence/engineering-it-hub/engineering-infras/cicpi-faqs/how-do-i-use-trac.md
-        - How do I verify the project server is running?: confluence/engineering-it-hub/engineering-infras/cicpi-faqs/how-do-i-verify-th.md
-        - How to add a site to the project?: confluence/engineering-it-hub/engineering-infras/cicpi-faqs/how-to-add-a-site.md
-        - How to enable debugging?: confluence/engineering-it-hub/engineering-infras/cicpi-faqs/how-to-enable-debu.md
-        - How to I set up and configure the CICPI daemon to run at my Site?: confluence/engineering-it-hub/engineering-infras/cicpi-faqs/how-to-i-set-up-an.md
-        - How to Manually Edit the Custom SOS Configuration?: confluence/engineering-it-hub/engineering-infras/cicpi-faqs/how-to-manually-ed.md
-        - How to rename, copy, and clone existing CICPI project?: confluence/engineering-it-hub/engineering-infras/cicpi-faqs/how-to-rename-copy.md
-        - How to setup automated quota management?: confluence/engineering-it-hub/engineering-infras/cicpi-faqs/how-to-setup-autom.md
-        - How to setup the filers: confluence/engineering-it-hub/engineering-infras/cicpi-faqs/how-to-setup-the-f.md
         - How to test quota alerts?: confluence/engineering-it-hub/engineering-infras/cicpi-faqs/how-to-test-quota.md
         - How to view a previously archived project?: confluence/engineering-it-hub/engineering-infras/cicpi-faqs/how-to-view-a-prev.md
-        - Is data in the nobackup area actually backed up?: confluence/engineering-it-hub/engineering-infras/cicpi-faqs/is-data-in-the-nob.md
-        - Is there any automated link to the nobackup area?: confluence/engineering-it-hub/engineering-infras/cicpi-faqs/is-there-any-autom.md
-        - Is there a printable quick find guide for using the CICPI website?: confluence/engineering-it-hub/engineering-infras/cicpi-faqs/is-there-a-printab.md
+        - What is DDS and Sensitive Update on Sept 25th?: confluence/engineering-it-hub/engineering-infras/cicpi-faqs/what-is-dds-and-se.md
         - Is there a way to debug a problem when it could be CICPI or SOS related?: confluence/engineering-it-hub/engineering-infras/cicpi-faqs/is-there-a-way-to.md
-        - Monitoring and ensuring stability of snmptrapd service in Nagios: confluence/engineering-it-hub/engineering-infras/cicpi-faqs/monitoring-and-ens.md
+        - How do I access nobackup?: confluence/engineering-it-hub/engineering-infras/cicpi-faqs/how-do-i-access-no.md
+        - Where should I start my Cadence session from when I have NOT followed the Default Directory Structure?: confluence/engineering-it-hub/engineering-infras/cicpi-faqs/where-sh-337281230.md
+        - What should I do if I get a quota alert?: confluence/engineering-it-hub/engineering-infras/cicpi-faqs/what-should-i-do-i.md
         - My Cadlib has not been converted for Cadence6 , what should I do?: confluence/engineering-it-hub/engineering-infras/cicpi-faqs/my-cadlib-has-not.md
         - NetApp filer not sending traps - the SNMP daemon in OnTap 8.1 can have some issues.: confluence/engineering-it-hub/engineering-infras/cicpi-faqs/netapp-filer-not-s.md
-        - Quota alerts in CICPI: confluence/engineering-it-hub/engineering-infras/cicpi-faqs/quota-alerts-in-ci.md
-        - Setting Quota Limits: confluence/engineering-it-hub/engineering-infras/cicpi-faqs/setting-quota-limi.md
-        - We are reaching the quota on our project. How do I find out what is taking up the most space?: confluence/engineering-it-hub/engineering-infras/cicpi-faqs/we-are-reaching-th.md
+        - How do I use the /nobackup area?: confluence/engineering-it-hub/engineering-infras/cicpi-faqs/how-do-i-use-the-n.md
+        - What does R0 mean at the revision level of my project?: confluence/engineering-it-hub/engineering-infras/cicpi-faqs/what-does-r0-mean.md
+        - What is the function Ping Primary button on project webpage?: confluence/engineering-it-hub/engineering-infras/cicpi-faqs/what-is-the-functi.md
+        - What do I put in nobackup?: confluence/engineering-it-hub/engineering-infras/cicpi-faqs/what-do-i-put-in-n.md
+        - Why don't I see the library or any changes after joining the project?: confluence/engineering-it-hub/engineering-infras/cicpi-faqs/why-don-t-i-see-th.md
+        - How to I set up and configure the CICPI daemon to run at my Site?: confluence/engineering-it-hub/engineering-infras/cicpi-faqs/how-to-i-set-up-an.md
+        - How to enable debugging?: confluence/engineering-it-hub/engineering-infras/cicpi-faqs/how-to-enable-debu.md
+        - How do I add members to a project?: confluence/engineering-it-hub/engineering-infras/cicpi-faqs/how-do-i-add-membe.md
+        - Is data in the nobackup area actually backed up?: confluence/engineering-it-hub/engineering-infras/cicpi-faqs/is-data-in-the-nob.md
+        - Windows users using SOS is getting a read access error when accessing a project.: confluence/engineering-it-hub/engineering-infras/cicpi-faqs/windows-users-usin.md
+        - How can I resolve ownership issues with SOS files when a user leaves?: confluence/engineering-it-hub/engineering-infras/cicpi-faqs/how-can-i-resolve.md
+        - How do I start the CICPI daemon?: confluence/engineering-it-hub/engineering-infras/cicpi-faqs/how-do-i-start-the.md
         - ? We upgraded the amount of RAM on one of our SOS/admin servers. How do
             I configure CICPI to take advantage of the additional RAM?
           : confluence/engineering-it-hub/engineering-infras/cicpi-faqs/we-upgraded-the-am.md
-        - What are the SOS Tutorial and Useful SOS commands?: confluence/engineering-it-hub/engineering-infras/cicpi-faqs/what-are-the-sos-t.md
-        - What cad.paths files are associated with my project?: confluence/engineering-it-hub/engineering-infras/cicpi-faqs/what-cad-paths-fil.md
-        - What does R0 mean at the revision level of my project?: confluence/engineering-it-hub/engineering-infras/cicpi-faqs/what-does-r0-mean.md
-        - What does the Verify Archive Data form look like?: confluence/engineering-it-hub/engineering-infras/cicpi-faqs/what-does-the-veri.md
-        - What do I put in nobackup?: confluence/engineering-it-hub/engineering-infras/cicpi-faqs/what-do-i-put-in-n.md
-        - What happens to my project area if I convert my design data to cadence6?: confluence/engineering-it-hub/engineering-infras/cicpi-faqs/what-happens-to-my.md
-        - What happens when I hit Request at my Site on the Project page?: confluence/engineering-it-hub/engineering-infras/cicpi-faqs/what-happens-when.md
-        - What is DDS and Sensitive Update on Sept 25th?: confluence/engineering-it-hub/engineering-infras/cicpi-faqs/what-is-dds-and-se.md
+        - How do I use TRAC manager?: confluence/engineering-it-hub/engineering-infras/cicpi-faqs/how-do-i-use-trac.md
+        - Getting an error to join a project using project -p: confluence/engineering-it-hub/engineering-infras/cicpi-faqs/getting-an-error-t.md
         - What is nobackup?: confluence/engineering-it-hub/engineering-infras/cicpi-faqs/what-is-nobackup.md
-        - What is the function Ping Primary button on project webpage?: confluence/engineering-it-hub/engineering-infras/cicpi-faqs/what-is-the-functi.md
         - What is the mailing list address for a particular project?: confluence/engineering-it-hub/engineering-infras/cicpi-faqs/what-is-the-mailin.md
-        - What is the plan to move legacy projects from CICPI to ADVantage?: confluence/engineering-it-hub/engineering-infras/cicpi-faqs/what-is-the-plan-t.md
-        - What is the process for setting up the admin node?: confluence/engineering-it-hub/engineering-infras/cicpi-faqs/what-is-the-proces.md
+        - Setting Quota Limits: confluence/engineering-it-hub/engineering-infras/cicpi-faqs/setting-quota-limi.md
+        - How do I setup a new working directory for a project?: confluence/engineering-it-hub/engineering-infras/cicpi-faqs/how-do-i-setup-a-n.md
+        - How to Manually Edit the Custom SOS Configuration?: confluence/engineering-it-hub/engineering-infras/cicpi-faqs/how-to-manually-ed.md
+        - What should I do if my Design Data is in Cadence 5 and the latest Cadlib version uses Cadence 6?: confluence/engineering-it-hub/engineering-infras/cicpi-faqs/what-sho-337281575.md
+        - How do I get to a previously archived project?: confluence/engineering-it-hub/engineering-infras/cicpi-faqs/how-do-i-get-to-a.md
+        - How to add a site to the project?: confluence/engineering-it-hub/engineering-infras/cicpi-faqs/how-to-add-a-site.md
+        - How do I setup access controls on the project?: confluence/engineering-it-hub/engineering-infras/cicpi-faqs/how-do-i-setup-acc.md
+        - How to setup the filers: confluence/engineering-it-hub/engineering-infras/cicpi-faqs/how-to-setup-the-f.md
+        - Which Cadence version should I use?: confluence/engineering-it-hub/engineering-infras/cicpi-faqs/which-cadence-vers.md
+        - How do I choose the primary site for my project?: confluence/engineering-it-hub/engineering-infras/cicpi-faqs/how-do-i-choose-th.md
+        - How do I verify the project server is running?: confluence/engineering-it-hub/engineering-infras/cicpi-faqs/how-do-i-verify-th.md
         - ? What is the purpose of the Add NT ID and Use alternate IDs check boxes?
             Do they need to be selected for access permissions?
           : confluence/engineering-it-hub/engineering-infras/cicpi-faqs/what-is-the-purpos.md
-        - What should I do if I get a quota alert?: confluence/engineering-it-hub/engineering-infras/cicpi-faqs/what-sho-337281293.md
-        - What should I do if my Design Data is in Cadence 5 and the latest Cadlib version uses Cadence 6?: confluence/engineering-it-hub/engineering-infras/cicpi-faqs/what-should-i-do-i.md
-        - Where are the cicpid logs located on a CICPI or admin server?: confluence/engineering-it-hub/engineering-infras/cicpi-faqs/where-are-the-cicp.md
-        - Where do I start my Cadence session?: confluence/engineering-it-hub/engineering-infras/cicpi-faqs/where-do-i-start-m.md
-        - Where is the CICPI webpage, and how do I log in?: confluence/engineering-it-hub/engineering-infras/cicpi-faqs/where-is-the-cicpi.md
-        - Where should I start my Cadence session from when I have followed the Default Directory Structure?: confluence/engineering-it-hub/engineering-infras/cicpi-faqs/where-sh-337281067.md
-        - Where should I start my Cadence session from when I have NOT followed the Default Directory Structure?: confluence/engineering-it-hub/engineering-infras/cicpi-faqs/where-should-i-sta.md
+        - What happens when I hit Request at my Site on the Project page?: confluence/engineering-it-hub/engineering-infras/cicpi-faqs/what-happens-when.md
+        - How do I find out information about a project? (Project Management): confluence/engineering-it-hub/engineering-infras/cicpi-faqs/how-do-i-find-out.md
+        - How do I find out information about a Project?: confluence/engineering-it-hub/engineering-infras/cicpi-faqs/how-do-i-337281670.md
+        - How can I view the outdated read-only sosadmin workarea?: confluence/engineering-it-hub/engineering-infras/cicpi-faqs/how-can-i-view-the.md
+        - How do I add additional libraries and get process information?: confluence/engineering-it-hub/engineering-infras/cicpi-faqs/how-do-i-add-addit.md
         - Where to find log messages?: confluence/engineering-it-hub/engineering-infras/cicpi-faqs/where-to-find-log.md
-        - Which Cadence version should I use?: confluence/engineering-it-hub/engineering-infras/cicpi-faqs/which-cadence-vers.md
-        - Why can't I cd to /nobackup/$user?: confluence/engineering-it-hub/engineering-infras/cicpi-faqs/why-can-t-i-cd-to.md
+        - Quota alerts in CICPI: confluence/engineering-it-hub/engineering-infras/cicpi-faqs/quota-alerts-in-ci.md
+        - Monitoring and ensuring stability of snmptrapd service in Nagios: confluence/engineering-it-hub/engineering-infras/cicpi-faqs/monitoring-and-ens.md
+        - What is the process for setting up the admin node?: confluence/engineering-it-hub/engineering-infras/cicpi-faqs/what-is-the-proces.md
+        - How do I run cicpid in debug mode to diagnose recent failures?: confluence/engineering-it-hub/engineering-infras/cicpi-faqs/how-do-i-run-cicpi.md
+        - How to rename, copy, and clone existing CICPI project?: confluence/engineering-it-hub/engineering-infras/cicpi-faqs/how-to-rename-copy.md
+        - How to setup automated quota management?: confluence/engineering-it-hub/engineering-infras/cicpi-faqs/how-to-setup-autom.md
+        - How can our project team use /nobackup in our scripts?: confluence/engineering-it-hub/engineering-infras/cicpi-faqs/how-can-our-projec.md
+        - How do I update the SOSadmin Work Area?: confluence/engineering-it-hub/engineering-infras/cicpi-faqs/how-do-i-update-th.md
         - Why can't I make edits or updates to the project using project -p?: confluence/engineering-it-hub/engineering-infras/cicpi-faqs/why-can-t-i-make-e.md
-        - Why don't I see the library or any changes after joining the project?: confluence/engineering-it-hub/engineering-infras/cicpi-faqs/why-don-t-i-see-th.md
-        - Windows users using SOS is getting a read access error when accessing a project.: confluence/engineering-it-hub/engineering-infras/cicpi-faqs/windows-users-usin.md
+        - What happens to my project area if I convert my design data to cadence6?: confluence/engineering-it-hub/engineering-infras/cicpi-faqs/what-happens-to-my.md
+        - How do I edit a customised ACL sosd.cfg if required?: confluence/engineering-it-hub/engineering-infras/cicpi-faqs/how-do-i-edit-a-cu.md
+        - Where do I start my Cadence session?: confluence/engineering-it-hub/engineering-infras/cicpi-faqs/where-do-i-start-m.md
+        - What does the Verify Archive Data form look like?: confluence/engineering-it-hub/engineering-infras/cicpi-faqs/what-does-the-veri.md
+        - How do I add additional libraries?: confluence/engineering-it-hub/engineering-infras/cicpi-faqs/how-do-i-337281804.md
+        - We are reaching the quota on our project. How do I find out what is taking up the most space?: confluence/engineering-it-hub/engineering-infras/cicpi-faqs/we-are-reaching-th.md
+        - Can I completely remove a user from the project?: confluence/engineering-it-hub/engineering-infras/cicpi-faqs/can-i-completely-r.md
+        - How do I check my project disk usage?: confluence/engineering-it-hub/engineering-infras/cicpi-faqs/how-do-i-check-my.md
+        - Where are the cicpid logs located on a CICPI or admin server?: confluence/engineering-it-hub/engineering-infras/cicpi-faqs/where-are-the-cicp.md
+        - Where is the CICPI webpage, and how do I log in?: confluence/engineering-it-hub/engineering-infras/cicpi-faqs/where-is-the-cicpi.md
+        - Why can't I cd to /nobackup/$user?: confluence/engineering-it-hub/engineering-infras/cicpi-faqs/why-can-t-i-cd-to.md
+        - What are the SOS Tutorial and Useful SOS commands?: confluence/engineering-it-hub/engineering-infras/cicpi-faqs/what-are-the-sos-t.md
+        - What is the plan to move legacy projects from CICPI to ADVantage?: confluence/engineering-it-hub/engineering-infras/cicpi-faqs/what-is-the-plan-t.md
+        - What cad.paths files are associated with my project?: confluence/engineering-it-hub/engineering-infras/cicpi-faqs/what-cad-paths-fil.md
       - ETX FAQs:
         - Overview: confluence/engineering-it-hub/engineering-infras/etx-faqs/index.md
-        - 'Allegro gives "X Error: BadAccess" at startup': confluence/engineering-it-hub/engineering-infras/etx-faqs/allegro-gives-x-er.md
-        - Call to lnusertemp failed (temporary directories full?): confluence/engineering-it-hub/engineering-infras/etx-faqs/call-to-lnusertemp.md
-        - Configure Google Chrome as the Default Browser in ETX: confluence/engineering-it-hub/engineering-infras/etx-faqs/configure-google-c.md
-        - Enable Windows-Style Window Snapping Shortcuts in Linux (Windows Key + Arrow Keys): confluence/engineering-it-hub/engineering-infras/etx-faqs/enable-windows-sty.md
-        - ETX-Cannot Access Shared Session: confluence/engineering-it-hub/engineering-infras/etx-faqs/etx-cannot-access.md
-        - ETXC High DPI Scaling Override Option Grayed Out: confluence/engineering-it-hub/engineering-infras/etx-faqs/etxc-high-dpi-scal.md
         - ETX Client Launch Failure – “Failed to start ETX client” (Compatibility Setting Scenario): confluence/engineering-it-hub/engineering-infras/etx-faqs/etx-client-launch.md
-        - ETX connection problems: confluence/engineering-it-hub/engineering-infras/etx-faqs/etx-connection-pro.md
+        - ETXC High DPI Scaling Override Option Grayed Out: confluence/engineering-it-hub/engineering-infras/etx-faqs/etxc-high-dpi-scal.md
         - ETX-Error This page can't be displayed: confluence/engineering-it-hub/engineering-infras/etx-faqs/etx-error-this-pag.md
-        - ETX - Failed to connect to host:5510(163): confluence/engineering-it-hub/engineering-infras/etx-faqs/etx-failed-to-conn.md
-        - ETX - Gray screen (VDI) while launching ETX: confluence/engineering-it-hub/engineering-infras/etx-faqs/etx-gray-screen-vd.md
-        - ETX Icon Not Visible on Windows Taskbar - Multimonitor Profile: confluence/engineering-it-hub/engineering-infras/etx-faqs/etx-icon-not-visib.md
-        - ETX Quick Start Guide: confluence/engineering-it-hub/engineering-infras/etx-faqs/etx-quick-start-gu.md
-        - Fix Small Fonts or Small Mouse Cursor in ETX on 4K Laptops: confluence/engineering-it-hub/engineering-infras/etx-faqs/fix-small-fonts-or.md
-        - How to Change Window focus on Mouse hover in ETX-KDE Desktop: confluence/engineering-it-hub/engineering-infras/etx-faqs/how-to-change-wind.md
-        - How to Create New Profile for Specific Node (Hostname) in ETX?: confluence/engineering-it-hub/engineering-infras/etx-faqs/how-to-create-new.md
-        - How to do ETX Suspended Session Sharing?: confluence/engineering-it-hub/engineering-infras/etx-faqs/how-to-do-etx-susp.md
-        - How to Stop the session sharing in ETX?: confluence/engineering-it-hub/engineering-infras/etx-faqs/how-to-stop-the-se.md
-        - How to Use ETX Multi Monitor and Dynamic Resize Window mode?: confluence/engineering-it-hub/engineering-infras/etx-faqs/how-to-use-etx-mul.md
-        - Keyboard language file in the ETX profile.: confluence/engineering-it-hub/engineering-infras/etx-faqs/keyboard-language.md
-        - Launch Failure - The client launcher timed out or the server did not respond: confluence/engineering-it-hub/engineering-infras/etx-faqs/launch-failure-the.md
-        - Launching a GUI Application fails with X11 connection rejected because of wrong authentication: confluence/engineering-it-hub/engineering-infras/etx-faqs/launching-a-gui-ap.md
-        - ? Node 'user-lx01.adbldesign.analog.com:5510',specified as 'Node targeting'
-            , is not available (user-id entered in lower case)'
-          : confluence/engineering-it-hub/engineering-infras/etx-faqs/node-user-lx01-adb.md
         - ? Node 'User-lx01.adbldesign.analog.com:5510',specified as 'Node targeting',
             is not available (user-id entered in varying case)
-          : confluence/engineering-it-hub/engineering-infras/etx-faqs/node-use-337281334.md
+          : confluence/engineering-it-hub/engineering-infras/etx-faqs/node-user-lx01-adb.md
         - Repositioning Tabs from Bottom to Top in a Terminal Window: confluence/engineering-it-hub/engineering-infras/etx-faqs/repositioning-tabs.md
-        - Workaround for Print Screen Key Not Working in ETX Linux VDI Sessions: confluence/engineering-it-hub/engineering-infras/etx-faqs/workaround-for-pri.md
+        - How to Use ETX Multi Monitor and Dynamic Resize Window mode?: confluence/engineering-it-hub/engineering-infras/etx-faqs/how-to-use-etx-mul.md
+        - Enable Windows-Style Window Snapping Shortcuts in Linux (Windows Key + Arrow Keys): confluence/engineering-it-hub/engineering-infras/etx-faqs/enable-windows-sty.md
+        - How to Stop the session sharing in ETX?: confluence/engineering-it-hub/engineering-infras/etx-faqs/how-to-stop-the-se.md
         - X Window Display Initialization failure WARNING DISPLAY "<not defined>": confluence/engineering-it-hub/engineering-infras/etx-faqs/x-window-display-i.md
+        - ETX - Failed to connect to host:5510(163): confluence/engineering-it-hub/engineering-infras/etx-faqs/etx-failed-to-conn.md
+        - Launch Failure - The client launcher timed out or the server did not respond: confluence/engineering-it-hub/engineering-infras/etx-faqs/launch-failure-the.md
+        - Configure Google Chrome as the Default Browser in ETX: confluence/engineering-it-hub/engineering-infras/etx-faqs/configure-google-c.md
+        - ETX Quick Start Guide: confluence/engineering-it-hub/engineering-infras/etx-faqs/etx-quick-start-gu.md
+        - How to do ETX Suspended Session Sharing?: confluence/engineering-it-hub/engineering-infras/etx-faqs/how-to-do-etx-susp.md
+        - ETX connection problems: confluence/engineering-it-hub/engineering-infras/etx-faqs/etx-connection-pro.md
+        - ETX-Cannot Access Shared Session: confluence/engineering-it-hub/engineering-infras/etx-faqs/etx-cannot-access.md
+        - ? Node 'user-lx01.adbldesign.analog.com:5510',specified as 'Node targeting'
+            , is not available (user-id entered in lower case)'
+          : confluence/engineering-it-hub/engineering-infras/etx-faqs/node-use-337281567.md
+        - Workaround for Print Screen Key Not Working in ETX Linux VDI Sessions: confluence/engineering-it-hub/engineering-infras/etx-faqs/workaround-for-pri.md
+        - Fix Small Fonts or Small Mouse Cursor in ETX on 4K Laptops: confluence/engineering-it-hub/engineering-infras/etx-faqs/fix-small-fonts-or.md
+        - How to Create New Profile for Specific Node (Hostname) in ETX?: confluence/engineering-it-hub/engineering-infras/etx-faqs/how-to-create-new.md
+        - Launching a GUI Application fails with X11 connection rejected because of wrong authentication: confluence/engineering-it-hub/engineering-infras/etx-faqs/launching-a-gui-ap.md
+        - ETX - Gray screen (VDI) while launching ETX: confluence/engineering-it-hub/engineering-infras/etx-faqs/etx-gray-screen-vd.md
+        - ETX Icon Not Visible on Windows Taskbar - Multimonitor Profile: confluence/engineering-it-hub/engineering-infras/etx-faqs/etx-icon-not-visib.md
+        - Keyboard language file in the ETX profile.: confluence/engineering-it-hub/engineering-infras/etx-faqs/keyboard-language.md
+        - Call to lnusertemp failed (temporary directories full?): confluence/engineering-it-hub/engineering-infras/etx-faqs/call-to-lnusertemp.md
+        - How to Change Window focus on Mouse hover in ETX-KDE Desktop: confluence/engineering-it-hub/engineering-infras/etx-faqs/how-to-change-wind.md
+        - 'Allegro gives "X Error: BadAccess" at startup': confluence/engineering-it-hub/engineering-infras/etx-faqs/allegro-gives-x-er.md
       - Infrastructure FAQs:
         - Overview: confluence/engineering-it-hub/engineering-infras/infrastructure-faq/index.md
         - Dashed out Host at Ashburn: confluence/engineering-it-hub/engineering-infras/infrastructure-faq/dashed-out-host-at.md
@@ -316,9 +316,11 @@ nav:
       - Overview: confluence/engineering-it-hub/archive-old-pages/index.md
       - How-To Documents:
         - Overview: confluence/engineering-it-hub/archive-old-pages/how-to-documents/index.md
-        - CICPI:
-          - Overview: confluence/engineering-it-hub/archive-old-pages/how-to-documents/cicpi/index.md
-          - '[svn] User Management Guidelines for CICPI Project(s)': confluence/engineering-it-hub/archive-old-pages/how-to-documents/cicpi/svn-user-managemen.md
+        - Engineering IS •:
+          - Overview: confluence/engineering-it-hub/archive-old-pages/how-to-documents/engineering-is/index.md
+          - '[svn] Global - Linux Password Reset': confluence/engineering-it-hub/archive-old-pages/how-to-documents/engineering-is/svn-global-linux-p.md
+          - '[svn] Reliasoft Weibull++ Installation Guide': confluence/engineering-it-hub/archive-old-pages/how-to-documents/engineering-is/svn-reliasoft-weib.md
+          - '[svn] Eng IS - How to Access CIFS Shares from Windows Machine': confluence/engineering-it-hub/archive-old-pages/how-to-documents/engineering-is/svn-eng-is-how-to.md
         - Engineering Development Environment •:
           - Overview: confluence/engineering-it-hub/archive-old-pages/how-to-documents/engineering-develo/index.md
           - '[svn] Github Runbook': confluence/engineering-it-hub/archive-old-pages/how-to-documents/engineering-develo/svn-github-runbook.md
@@ -333,6 +335,9 @@ nav:
           - '[svn] Global - Teradyne IGXL Installation': confluence/engineering-it-hub/archive-old-pages/how-to-documents/engineering-develo/svn-global-teradyn.md
           - '[svn] TAS Installation': confluence/engineering-it-hub/archive-old-pages/how-to-documents/engineering-develo/svn-tas-installati.md
           - '[svn] Global - VNC - Connection Setup and Support Guide': confluence/engineering-it-hub/archive-old-pages/how-to-documents/engineering-develo/svn-global-vnc-con.md
+        - VDI/Linux:
+          - Overview: confluence/engineering-it-hub/archive-old-pages/how-to-documents/vdi-linux/index.md
+          - '[svn] Project Tape out Information': confluence/engineering-it-hub/archive-old-pages/how-to-documents/vdi-linux/svn-project-tape-o.md
         - Engineering Infrastructure •:
           - Overview: confluence/engineering-it-hub/archive-old-pages/how-to-documents/engineering-infras/index.md
           - Comsol Install in Windows: confluence/engineering-it-hub/archive-old-pages/how-to-documents/engineering-infras/comsol-install-in.md
@@ -344,26 +349,26 @@ nav:
           - PuTTY: confluence/engineering-it-hub/archive-old-pages/how-to-documents/engineering-infras/putty.md
           - SOS FAQs:
             - Overview: confluence/engineering-it-hub/archive-old-pages/how-to-documents/engineering-infras/sos-faqs/index.md
-            - How can I see changes in my work area since my last update before updating again?: confluence/engineering-it-hub/archive-old-pages/how-to-documents/engineering-infras/sos-faqs/how-can-i-see-chan.md
+            - What is the plan for SOS license availability going forward?: confluence/engineering-it-hub/archive-old-pages/how-to-documents/engineering-infras/sos-faqs/what-is-the-plan-f.md
+            - How do I use a tag ?: confluence/engineering-it-hub/archive-old-pages/how-to-documents/engineering-infras/sos-faqs/how-do-i-use-a-tag.md
+            - How do I check what has changed, before updating my workarea?: confluence/engineering-it-hub/archive-old-pages/how-to-documents/engineering-infras/sos-faqs/how-do-i-check-wha.md
             - How can I use cron to auto-update my work area?: confluence/engineering-it-hub/archive-old-pages/how-to-documents/engineering-infras/sos-faqs/how-can-i-use-cron.md
             - How do I add an SOS library to my Cadence project?: confluence/engineering-it-hub/archive-old-pages/how-to-documents/engineering-infras/sos-faqs/how-do-i-add-an-so.md
-            - How do I change my default text tditor?: confluence/engineering-it-hub/archive-old-pages/how-to-documents/engineering-infras/sos-faqs/how-do-i-change-my.md
-            - How do I check-in all cellviews at once?: confluence/engineering-it-hub/archive-old-pages/how-to-documents/engineering-infras/sos-faqs/how-do-i-check-in.md
-            - How do I check out or check in a hierarchy of cellviews?: confluence/engineering-it-hub/archive-old-pages/how-to-documents/engineering-infras/sos-faqs/how-do-i-check-out.md
-            - How do I check what has changed, before updating my workarea?: confluence/engineering-it-hub/archive-old-pages/how-to-documents/engineering-infras/sos-faqs/how-do-i-check-wha.md
-            - How do I find information about a Project?: confluence/engineering-it-hub/archive-old-pages/how-to-documents/engineering-infras/sos-faqs/how-do-i-find-info.md
-            - How do I recover a deleted directory or file?: confluence/engineering-it-hub/archive-old-pages/how-to-documents/engineering-infras/sos-faqs/how-do-i-recover-a.md
             - How do I see the SOS status of cellviews?: confluence/engineering-it-hub/archive-old-pages/how-to-documents/engineering-infras/sos-faqs/how-do-i-see-the-s.md
-            - How do I tag files with my custom tag?: confluence/engineering-it-hub/archive-old-pages/how-to-documents/engineering-infras/sos-faqs/how-do-i-tag-files.md
-            - How do I update just specific cells/views?: confluence/engineering-it-hub/archive-old-pages/how-to-documents/engineering-infras/sos-faqs/how-do-i-update-ju.md
-            - How do I update my workarea?: confluence/engineering-it-hub/archive-old-pages/how-to-documents/engineering-infras/sos-faqs/how-do-i-update-my.md
-            - How do I use a tag ?: confluence/engineering-it-hub/archive-old-pages/how-to-documents/engineering-infras/sos-faqs/how-do-i-use-a-tag.md
-            - How to I create a tag ?: confluence/engineering-it-hub/archive-old-pages/how-to-documents/engineering-infras/sos-faqs/how-to-i-create-a.md
-            - How to put an existing library under SOS control?: confluence/engineering-it-hub/archive-old-pages/how-to-documents/engineering-infras/sos-faqs/how-to-put-an-exis.md
-            - What is the plan for SOS license availability going forward?: confluence/engineering-it-hub/archive-old-pages/how-to-documents/engineering-infras/sos-faqs/what-is-the-plan-f.md
-            - Where can I find Information on the Various SOS Icons and their Meanings?: confluence/engineering-it-hub/archive-old-pages/how-to-documents/engineering-infras/sos-faqs/where-can-i-find-i.md
-            - Why can't I see some cells in my library?: confluence/engineering-it-hub/archive-old-pages/how-to-documents/engineering-infras/sos-faqs/why-can-t-i-see-so.md
             - Why did we move from CICPI/SOS to ADVantage: confluence/engineering-it-hub/archive-old-pages/how-to-documents/engineering-infras/sos-faqs/why-did-we-move-fr.md
+            - How do I check-in all cellviews at once?: confluence/engineering-it-hub/archive-old-pages/how-to-documents/engineering-infras/sos-faqs/how-do-i-check-in.md
+            - Why can't I see some cells in my library?: confluence/engineering-it-hub/archive-old-pages/how-to-documents/engineering-infras/sos-faqs/why-can-t-i-see-so.md
+            - How to put an existing library under SOS control?: confluence/engineering-it-hub/archive-old-pages/how-to-documents/engineering-infras/sos-faqs/how-to-put-an-exis.md
+            - How do I recover a deleted directory or file?: confluence/engineering-it-hub/archive-old-pages/how-to-documents/engineering-infras/sos-faqs/how-do-i-recover-a.md
+            - How do I find information about a Project?: confluence/engineering-it-hub/archive-old-pages/how-to-documents/engineering-infras/sos-faqs/how-do-i-find-info.md
+            - How to I create a tag ?: confluence/engineering-it-hub/archive-old-pages/how-to-documents/engineering-infras/sos-faqs/how-to-i-create-a.md
+            - How do I update my workarea?: confluence/engineering-it-hub/archive-old-pages/how-to-documents/engineering-infras/sos-faqs/how-do-i-update-my.md
+            - How can I see changes in my work area since my last update before updating again?: confluence/engineering-it-hub/archive-old-pages/how-to-documents/engineering-infras/sos-faqs/how-can-i-see-chan.md
+            - How do I tag files with my custom tag?: confluence/engineering-it-hub/archive-old-pages/how-to-documents/engineering-infras/sos-faqs/how-do-i-tag-files.md
+            - How do I check out or check in a hierarchy of cellviews?: confluence/engineering-it-hub/archive-old-pages/how-to-documents/engineering-infras/sos-faqs/how-do-i-check-out.md
+            - How do I update just specific cells/views?: confluence/engineering-it-hub/archive-old-pages/how-to-documents/engineering-infras/sos-faqs/how-do-i-update-ju.md
+            - How do I change my default text tditor?: confluence/engineering-it-hub/archive-old-pages/how-to-documents/engineering-infras/sos-faqs/how-do-i-change-my.md
+            - Where can I find Information on the Various SOS Icons and their Meanings?: confluence/engineering-it-hub/archive-old-pages/how-to-documents/engineering-infras/sos-faqs/where-can-i-find-i.md
           - Unmanaged data transfer from L-Maxim to L-ADI: confluence/engineering-it-hub/archive-old-pages/how-to-documents/engineering-infras/unmanaged-data-tra.md
           - Using PuTTY and Windows PowerShell: confluence/engineering-it-hub/archive-old-pages/how-to-documents/engineering-infras/using-putty-and-wi.md
           - VPN FAQs:
@@ -387,39 +392,28 @@ nav:
           - Windows PowerShell: confluence/engineering-it-hub/archive-old-pages/how-to-documents/engineering-infras/windows-powershell.md
           - Yubikey Policy: confluence/engineering-it-hub/archive-old-pages/how-to-documents/engineering-infras/yubikey-policy.md
           - ETX User Guide: confluence/engineering-it-hub/archive-old-pages/how-to-documents/engineering-infras/etx-user-guide.md
-        - Engineering IS •:
-          - Overview: confluence/engineering-it-hub/archive-old-pages/how-to-documents/engineering-is/index.md
-          - '[svn] Global - Linux Password Reset': confluence/engineering-it-hub/archive-old-pages/how-to-documents/engineering-is/svn-global-linux-p.md
-          - '[svn] Reliasoft Weibull++ Installation Guide': confluence/engineering-it-hub/archive-old-pages/how-to-documents/engineering-is/svn-reliasoft-weib.md
-          - '[svn] Eng IS - How to Access CIFS Shares from Windows Machine': confluence/engineering-it-hub/archive-old-pages/how-to-documents/engineering-is/svn-eng-is-how-to.md
-        - ENGIS •:
-          - Overview: confluence/engineering-it-hub/archive-old-pages/how-to-documents/engis/index.md
-          - Automated VM Deployment at Milan: confluence/engineering-it-hub/archive-old-pages/how-to-documents/engis/automated-vm-deplo.md
-          - Copy of RHEL7 iscsi Multipath Setup: confluence/engineering-it-hub/archive-old-pages/how-to-documents/engis/copy-of-rhel7-iscs.md
-          - VS Code Development Environment Setup Guide: confluence/engineering-it-hub/archive-old-pages/how-to-documents/engis/vs-code-developmen.md
-          - Working with Jira Guide: confluence/engineering-it-hub/archive-old-pages/how-to-documents/engis/working-with-jira.md
+        - CICPI:
+          - Overview: confluence/engineering-it-hub/archive-old-pages/how-to-documents/cicpi/index.md
+          - '[svn] User Management Guidelines for CICPI Project(s)': confluence/engineering-it-hub/archive-old-pages/how-to-documents/cicpi/svn-user-managemen.md
         - ENG IS End User Self-Help:
           - Overview: confluence/engineering-it-hub/archive-old-pages/how-to-documents/eng-is-end-user-se/index.md
           - '[svn] Procedure to add new user to reservation for an Intercative CFL using mreserve in ADBL.': confluence/engineering-it-hub/archive-old-pages/how-to-documents/eng-is-end-user-se/svn-procedure-to-a.md
           - '[svn] Procedure to request access on jiraent portal - https://jiraent.web.analog.com': confluence/engineering-it-hub/archive-old-pages/how-to-documents/eng-is-end-user-se/svn-procedure-to-r.md
           - '[svn] xtensa tools': confluence/engineering-it-hub/archive-old-pages/how-to-documents/eng-is-end-user-se/svn-xtensa-tools.md
+        - ENGIS •:
+          - Overview: confluence/engineering-it-hub/archive-old-pages/how-to-documents/engis/index.md
+          - Automated VM Deployment at Milan: confluence/engineering-it-hub/archive-old-pages/how-to-documents/engis/automated-vm-deplo.md
+          - VS Code Development Environment Setup Guide: confluence/engineering-it-hub/archive-old-pages/how-to-documents/engis/vs-code-developmen.md
+          - Copy of RHEL7 iscsi Multipath Setup: confluence/engineering-it-hub/archive-old-pages/how-to-documents/engis/copy-of-rhel7-iscs.md
+          - Working with Jira Guide: confluence/engineering-it-hub/archive-old-pages/how-to-documents/engis/working-with-jira.md
         - ENG IS Technical KBs:
           - Overview: confluence/engineering-it-hub/archive-old-pages/how-to-documents/eng-is-technical-k/index.md
           - '[svn] Adding a New User to the Design Checklist Access List': confluence/engineering-it-hub/archive-old-pages/how-to-documents/eng-is-technical-k/svn-adding-a-new-u.md
         - Linux Terminals and command prompts:
           - Overview: confluence/engineering-it-hub/archive-old-pages/how-to-documents/linux-terminals-an/index.md
           - '[svn] Configure Linux Terminal - tcsh shell prompt  & Konsole window with current Working directory': confluence/engineering-it-hub/archive-old-pages/how-to-documents/linux-terminals-an/svn-configure-linu.md
-        - VDI/Linux:
-          - Overview: confluence/engineering-it-hub/archive-old-pages/how-to-documents/vdi-linux/index.md
-          - '[svn] Project Tape out Information': confluence/engineering-it-hub/archive-old-pages/how-to-documents/vdi-linux/svn-project-tape-o.md
       - Knowledge Articles •:
         - Overview: confluence/engineering-it-hub/archive-old-pages/knowledge-articles/index.md
-        - Compute Servers (CLLs):
-          - Overview: confluence/engineering-it-hub/archive-old-pages/knowledge-articles/compute-servers-cl/index.md
-          - '[svn] DRAC console access for new Dell Blades (cfl110* series)': confluence/engineering-it-hub/archive-old-pages/knowledge-articles/compute-servers-cl/svn-drac-console-a.md
-        - EE Collaboration Tools:
-          - Overview: confluence/engineering-it-hub/archive-old-pages/knowledge-articles/ee-collaboration-t/index.md
-          - '[svn] Global - Support Escalation for Copilot Github License': confluence/engineering-it-hub/archive-old-pages/knowledge-articles/ee-collaboration-t/svn-global-support.md
         - Engineering Development Environment:
           - Overview: confluence/engineering-it-hub/archive-old-pages/knowledge-articles/engineering-develo/index.md
           - '[svn] ADSIM Support Request': confluence/engineering-it-hub/archive-old-pages/knowledge-articles/engineering-develo/svn-adsim-support.md
@@ -430,153 +424,159 @@ nav:
           - '[svn] Global - EE/CAD Software Available for Installation': confluence/engineering-it-hub/archive-old-pages/knowledge-articles/engineering-develo/svn-global-ee-cad.md
           - '[svn] TMIS (Technical & Marketing Information Services)': confluence/engineering-it-hub/archive-old-pages/knowledge-articles/engineering-develo/svn-tmis-technical.md
           - '[svn] Global - Tortoise SVN': confluence/engineering-it-hub/archive-old-pages/knowledge-articles/engineering-develo/svn-global-tortois.md
+        - Engineering IS:
+          - Overview: confluence/engineering-it-hub/archive-old-pages/knowledge-articles/engineering-is/index.md
+          - '[svn] Global - Atlassian Tools and DevOps Tools Support': confluence/engineering-it-hub/archive-old-pages/knowledge-articles/engineering-is/svn-global-atlassi.md
+          - '[svn] Global - Ansys': confluence/engineering-it-hub/archive-old-pages/knowledge-articles/engineering-is/svn-global-ansys.md
         - Engineering Infrastructure*:
           - Overview: confluence/engineering-it-hub/archive-old-pages/knowledge-articles/engineering-infras/index.md
           - Account Types: confluence/engineering-it-hub/archive-old-pages/knowledge-articles/engineering-infras/account-types.md
           - Sudo: confluence/engineering-it-hub/archive-old-pages/knowledge-articles/engineering-infras/sudo.md
           - Overview of Autovm: confluence/engineering-it-hub/archive-old-pages/knowledge-articles/engineering-infras/overview-of-autovm.md
-        - Engineering IS:
-          - Overview: confluence/engineering-it-hub/archive-old-pages/knowledge-articles/engineering-is/index.md
-          - '[svn] Global - Ansys': confluence/engineering-it-hub/archive-old-pages/knowledge-articles/engineering-is/svn-global-ansys.md
-          - '[svn] Global - Atlassian Tools and DevOps Tools Support': confluence/engineering-it-hub/archive-old-pages/knowledge-articles/engineering-is/svn-global-atlassi.md
         - ENGIS:
           - Overview: confluence/engineering-it-hub/archive-old-pages/knowledge-articles/engis/index.md
           - DevOps + CI/CD 101 - Overview and Getting Started: confluence/engineering-it-hub/archive-old-pages/knowledge-articles/engis/devops-ci-cd-101-o.md
           - ENGIS Public Pages:
             - Overview: confluence/engineering-it-hub/archive-old-pages/knowledge-articles/engis/engis-public-pages/index.md
-            - 18/8 Limerick Mx7k VDI downtime plan: confluence/engineering-it-hub/archive-old-pages/knowledge-articles/engis/engis-public-pages/18-8-limerick-mx7k.md
-            - CentOS7 Workstation Upgrade:
-              - Overview: confluence/engineering-it-hub/archive-old-pages/knowledge-articles/engis/engis-public-pages/centos7-workstatio/index.md
-              - CentOS7 EDA Vendor Information: confluence/engineering-it-hub/archive-old-pages/knowledge-articles/engis/engis-public-pages/centos7-workstatio/centos7-eda-vendor.md
-              - CentOS7 OS Initial bugs and fixes: confluence/engineering-it-hub/archive-old-pages/knowledge-articles/engis/engis-public-pages/centos7-workstatio/centos7-os-initial.md
-              - CentOS7 post deployment issues: confluence/engineering-it-hub/archive-old-pages/knowledge-articles/engis/engis-public-pages/centos7-workstatio/centos7-post-deplo.md
-              - CentOS7 site cutover activities: confluence/engineering-it-hub/archive-old-pages/knowledge-articles/engis/engis-public-pages/centos7-workstatio/centos7-site-cutov.md
-              - CentOS7 Software Testing: confluence/engineering-it-hub/archive-old-pages/knowledge-articles/engis/engis-public-pages/centos7-workstatio/centos7-software-t.md
-              - CentOS 7 support at ADI: confluence/engineering-it-hub/archive-old-pages/knowledge-articles/engis/engis-public-pages/centos7-workstatio/centos-7-support-a.md
-              - CentOS7 Testing Information: confluence/engineering-it-hub/archive-old-pages/knowledge-articles/engis/engis-public-pages/centos7-workstatio/centos7-testing-in.md
-              - CentOS7 Top Level Test Plan: confluence/engineering-it-hub/archive-old-pages/knowledge-articles/engis/engis-public-pages/centos7-workstatio/centos7-top-level.md
-            - Compute Farm crashing by Digital Guardian: confluence/engineering-it-hub/archive-old-pages/knowledge-articles/engis/engis-public-pages/compute-farm-crash.md
-            - Cross team standards:
-              - Overview: confluence/engineering-it-hub/archive-old-pages/knowledge-articles/engis/engis-public-pages/cross-team-standar/index.md
-              - Shared Filer standards: confluence/engineering-it-hub/archive-old-pages/knowledge-articles/engis/engis-public-pages/cross-team-standar/shared-filer-stand.md
-            - Design Management, IPLM, Perforce, etc. infrastructure:
-              - Overview: confluence/engineering-it-hub/archive-old-pages/knowledge-articles/engis/engis-public-pages/design-management/index.md
-              - Perforce Infrastructure Upgrade - Nov 2024:
-                - Overview: confluence/engineering-it-hub/archive-old-pages/knowledge-articles/engis/engis-public-pages/design-management/perforce-infrastru/index.md
-                - 1 What Changed: confluence/engineering-it-hub/archive-old-pages/knowledge-articles/engis/engis-public-pages/design-management/perforce-infrastru/1-what-changed.md
-                - 2 Windows Users: confluence/engineering-it-hub/archive-old-pages/knowledge-articles/engis/engis-public-pages/design-management/perforce-infrastru/2-windows-users.md
-                - 3 Linux Users: confluence/engineering-it-hub/archive-old-pages/knowledge-articles/engis/engis-public-pages/design-management/perforce-infrastru/3-linux-users.md
-                - 4 Help and Troubleshooting: confluence/engineering-it-hub/archive-old-pages/knowledge-articles/engis/engis-public-pages/design-management/perforce-infrastru/4-help-and-trouble.md
-              - Perforce Servers by SDC Location: confluence/engineering-it-hub/archive-old-pages/knowledge-articles/engis/engis-public-pages/design-management/perforce-servers-b.md
-            - Engineering Data Lifecycle Management: confluence/engineering-it-hub/archive-old-pages/knowledge-articles/engis/engis-public-pages/engineering-data-l.md
+            - Milan Exit: confluence/engineering-it-hub/archive-old-pages/knowledge-articles/engis/engis-public-pages/milan-exit.md
+            - RHEL 8 Transition:
+              - Overview: confluence/engineering-it-hub/archive-old-pages/knowledge-articles/engis/engis-public-pages/rhel-8-transition/index.md
+              - Commonly reported K Desktop Environment (KDE) issues and solutions: confluence/engineering-it-hub/archive-old-pages/knowledge-articles/engis/engis-public-pages/rhel-8-transition/commonly-reported.md
+              - KDE/ETX Display Issues: confluence/engineering-it-hub/archive-old-pages/knowledge-articles/engis/engis-public-pages/rhel-8-transition/kde-etx-display-is.md
+              - RHEL8 Migration Schedule - IT Communication: confluence/engineering-it-hub/archive-old-pages/knowledge-articles/engis/engis-public-pages/rhel-8-transition/rhel8-migration-sc.md
+              - RHEL 8 FAQs: confluence/engineering-it-hub/archive-old-pages/knowledge-articles/engis/engis-public-pages/rhel-8-transition/rhel-8-faqs.md
+              - RHEL8 Software Testing: confluence/engineering-it-hub/archive-old-pages/knowledge-articles/engis/engis-public-pages/rhel-8-transition/rhel8-software-tes.md
+              - RHEL8 Top Level Test Plan: confluence/engineering-it-hub/archive-old-pages/knowledge-articles/engis/engis-public-pages/rhel-8-transition/rhel8-top-level-te.md
+              - CICPI/SOS Users: confluence/engineering-it-hub/archive-old-pages/knowledge-articles/engis/engis-public-pages/rhel-8-transition/cicpi-sos-users.md
+              - Access to CentOS 7: confluence/engineering-it-hub/archive-old-pages/knowledge-articles/engis/engis-public-pages/rhel-8-transition/access-to-centos-7.md
             - Export Classification and Status:
               - Overview: confluence/engineering-it-hub/archive-old-pages/knowledge-articles/engis/engis-public-pages/export-classificat/index.md
               - Change Citizenship Status in Workday: confluence/engineering-it-hub/archive-old-pages/knowledge-articles/engis/engis-public-pages/export-classificat/change-citizenship.md
               - Export Classification Explanation: confluence/engineering-it-hub/archive-old-pages/knowledge-articles/engis/engis-public-pages/export-classificat/export-classificat.md
-            - Milan Exit: confluence/engineering-it-hub/archive-old-pages/knowledge-articles/engis/engis-public-pages/milan-exit.md
-            - passreset user guide: confluence/engineering-it-hub/archive-old-pages/knowledge-articles/engis/engis-public-pages/passreset-user-gui.md
-            - 'Post dgdaemon libz segfault issues: DG audit and tidy up': confluence/engineering-it-hub/archive-old-pages/knowledge-articles/engis/engis-public-pages/post-dgdaemon-libz.md
+            - CentOS7 Workstation Upgrade:
+              - Overview: confluence/engineering-it-hub/archive-old-pages/knowledge-articles/engis/engis-public-pages/centos7-workstatio/index.md
+              - CentOS7 site cutover activities: confluence/engineering-it-hub/archive-old-pages/knowledge-articles/engis/engis-public-pages/centos7-workstatio/centos7-site-cutov.md
+              - CentOS7 EDA Vendor Information: confluence/engineering-it-hub/archive-old-pages/knowledge-articles/engis/engis-public-pages/centos7-workstatio/centos7-eda-vendor.md
+              - CentOS7 OS Initial bugs and fixes: confluence/engineering-it-hub/archive-old-pages/knowledge-articles/engis/engis-public-pages/centos7-workstatio/centos7-os-initial.md
+              - CentOS7 Top Level Test Plan: confluence/engineering-it-hub/archive-old-pages/knowledge-articles/engis/engis-public-pages/centos7-workstatio/centos7-top-level.md
+              - CentOS7 Testing Information: confluence/engineering-it-hub/archive-old-pages/knowledge-articles/engis/engis-public-pages/centos7-workstatio/centos7-testing-in.md
+              - CentOS 7 support at ADI: confluence/engineering-it-hub/archive-old-pages/knowledge-articles/engis/engis-public-pages/centos7-workstatio/centos-7-support-a.md
+              - CentOS7 post deployment issues: confluence/engineering-it-hub/archive-old-pages/knowledge-articles/engis/engis-public-pages/centos7-workstatio/centos7-post-deplo.md
+              - CentOS7 Software Testing: confluence/engineering-it-hub/archive-old-pages/knowledge-articles/engis/engis-public-pages/centos7-workstatio/centos7-software-t.md
             - RHEL 8.8 Shared TMUX Systems User Guide: confluence/engineering-it-hub/archive-old-pages/knowledge-articles/engis/engis-public-pages/rhel-8-8-shared-tm.md
-            - RHEL 8 Transition:
-              - Overview: confluence/engineering-it-hub/archive-old-pages/knowledge-articles/engis/engis-public-pages/rhel-8-transition/index.md
-              - Access to CentOS 7: confluence/engineering-it-hub/archive-old-pages/knowledge-articles/engis/engis-public-pages/rhel-8-transition/access-to-centos-7.md
-              - CICPI/SOS Users: confluence/engineering-it-hub/archive-old-pages/knowledge-articles/engis/engis-public-pages/rhel-8-transition/cicpi-sos-users.md
-              - Commonly reported K Desktop Environment (KDE) issues and solutions: confluence/engineering-it-hub/archive-old-pages/knowledge-articles/engis/engis-public-pages/rhel-8-transition/commonly-reported.md
-              - KDE/ETX Display Issues: confluence/engineering-it-hub/archive-old-pages/knowledge-articles/engis/engis-public-pages/rhel-8-transition/kde-etx-display-is.md
-              - RHEL 8 FAQs: confluence/engineering-it-hub/archive-old-pages/knowledge-articles/engis/engis-public-pages/rhel-8-transition/rhel-8-faqs.md
-              - RHEL8 Migration Schedule - IT Communication: confluence/engineering-it-hub/archive-old-pages/knowledge-articles/engis/engis-public-pages/rhel-8-transition/rhel8-migration-sc.md
-              - RHEL8 Software Testing: confluence/engineering-it-hub/archive-old-pages/knowledge-articles/engis/engis-public-pages/rhel-8-transition/rhel8-software-tes.md
-              - RHEL8 Top Level Test Plan: confluence/engineering-it-hub/archive-old-pages/knowledge-articles/engis/engis-public-pages/rhel-8-transition/rhel8-top-level-te.md
+            - Design Management, IPLM, Perforce, etc. infrastructure:
+              - Overview: confluence/engineering-it-hub/archive-old-pages/knowledge-articles/engis/engis-public-pages/design-management/index.md
+              - Perforce Infrastructure Upgrade - Nov 2024:
+                - Overview: confluence/engineering-it-hub/archive-old-pages/knowledge-articles/engis/engis-public-pages/design-management/perforce-infrastru/index.md
+                - 2 Windows Users: confluence/engineering-it-hub/archive-old-pages/knowledge-articles/engis/engis-public-pages/design-management/perforce-infrastru/2-windows-users.md
+                - 1 What Changed: confluence/engineering-it-hub/archive-old-pages/knowledge-articles/engis/engis-public-pages/design-management/perforce-infrastru/1-what-changed.md
+                - 3 Linux Users: confluence/engineering-it-hub/archive-old-pages/knowledge-articles/engis/engis-public-pages/design-management/perforce-infrastru/3-linux-users.md
+                - 4 Help and Troubleshooting: confluence/engineering-it-hub/archive-old-pages/knowledge-articles/engis/engis-public-pages/design-management/perforce-infrastru/4-help-and-trouble.md
+              - Perforce Servers by SDC Location: confluence/engineering-it-hub/archive-old-pages/knowledge-articles/engis/engis-public-pages/design-management/perforce-servers-b.md
+            - passreset user guide: confluence/engineering-it-hub/archive-old-pages/knowledge-articles/engis/engis-public-pages/passreset-user-gui.md
+            - Compute Farm crashing by Digital Guardian: confluence/engineering-it-hub/archive-old-pages/knowledge-articles/engis/engis-public-pages/compute-farm-crash.md
+            - 18/8 Limerick Mx7k VDI downtime plan: confluence/engineering-it-hub/archive-old-pages/knowledge-articles/engis/engis-public-pages/18-8-limerick-mx7k.md
+            - Engineering Data Lifecycle Management: confluence/engineering-it-hub/archive-old-pages/knowledge-articles/engis/engis-public-pages/engineering-data-l.md
+            - 'Post dgdaemon libz segfault issues: DG audit and tidy up': confluence/engineering-it-hub/archive-old-pages/knowledge-articles/engis/engis-public-pages/post-dgdaemon-libz.md
+            - Cross team standards:
+              - Overview: confluence/engineering-it-hub/archive-old-pages/knowledge-articles/engis/engis-public-pages/cross-team-standar/index.md
+              - Shared Filer standards: confluence/engineering-it-hub/archive-old-pages/knowledge-articles/engis/engis-public-pages/cross-team-standar/shared-filer-stand.md
           - 'Git, GitHub, and CI/CD: Getting Started Guide': confluence/engineering-it-hub/archive-old-pages/knowledge-articles/engis/git-github-and-ci.md
+        - EE Collaboration Tools:
+          - Overview: confluence/engineering-it-hub/archive-old-pages/knowledge-articles/ee-collaboration-t/index.md
+          - '[svn] Global - Support Escalation for Copilot Github License': confluence/engineering-it-hub/archive-old-pages/knowledge-articles/ee-collaboration-t/svn-global-support.md
         - Quota Manager:
           - Overview: confluence/engineering-it-hub/archive-old-pages/knowledge-articles/quota-manager/index.md
           - '[svn] Nobackup management at ADBL': confluence/engineering-it-hub/archive-old-pages/knowledge-articles/quota-manager/svn-nobackup-manag.md
+        - Compute Servers (CLLs):
+          - Overview: confluence/engineering-it-hub/archive-old-pages/knowledge-articles/compute-servers-cl/index.md
+          - '[svn] DRAC console access for new Dell Blades (cfl110* series)': confluence/engineering-it-hub/archive-old-pages/knowledge-articles/compute-servers-cl/svn-drac-console-a.md
       - Troubleshooting:
         - Overview: confluence/engineering-it-hub/archive-old-pages/troubleshooting/index.md
-        - Advantage:
-          - Overview: confluence/engineering-it-hub/archive-old-pages/troubleshooting/advantage/index.md
-          - '[svn] CRITICAL:Workspace Error. Please login to PiServer': confluence/engineering-it-hub/archive-old-pages/troubleshooting/advantage/svn-critical-works.md
-        - CAD/EE Tools:
-          - Overview: confluence/engineering-it-hub/archive-old-pages/troubleshooting/cad-ee-tools/index.md
-          - '[svn] Error loading  Ansysedt module "private resource access denied"': confluence/engineering-it-hub/archive-old-pages/troubleshooting/cad-ee-tools/svn-error-loading.md
+        - Legacy Design Management:
+          - Overview: confluence/engineering-it-hub/archive-old-pages/troubleshooting/legacy-design-mana/index.md
+          - '[svn] SVN Authentication issue to run as cron job': confluence/engineering-it-hub/archive-old-pages/troubleshooting/legacy-design-mana/svn-svn-authentica.md
+        - VDI/Linux •:
+          - Overview: confluence/engineering-it-hub/archive-old-pages/troubleshooting/vdi-linux/index.md
+          - '[svn] *WARNING* X Window Display Initialization failure': confluence/engineering-it-hub/archive-old-pages/troubleshooting/vdi-linux/svn-warning-x-wind.md
+          - '[svn] Left ALT''s key doesn''t work  in Linux': confluence/engineering-it-hub/archive-old-pages/troubleshooting/vdi-linux/svn-left-alt-s-key.md
+          - '[svn] Gray screen on ETX ( VDI )': confluence/engineering-it-hub/archive-old-pages/troubleshooting/vdi-linux/svn-gray-screen-on.md
+          - '[svn] Quota Manager - 500 Internal error': confluence/engineering-it-hub/archive-old-pages/troubleshooting/vdi-linux/svn-quota-manager.md
+          - '[svn] The Terminal (Konsole, xterm) in  linux doesn''t have left side edge line': confluence/engineering-it-hub/archive-old-pages/troubleshooting/vdi-linux/svn-the-terminal-k.md
+          - '[svn] Gvim - E233 : Cannot open Display': confluence/engineering-it-hub/archive-old-pages/troubleshooting/vdi-linux/svn-gvim-e233-cann.md
+          - '[svn] Call to lnusertemp failed (temporary directories full?)': confluence/engineering-it-hub/archive-old-pages/troubleshooting/vdi-linux/svn-call-to-lnuser.md
+          - '[svn] ETX- Security Warning': confluence/engineering-it-hub/archive-old-pages/troubleshooting/vdi-linux/svn-etx-security-w.md
+          - '[svn] ETX - Failed to connect to host:5510(163)': confluence/engineering-it-hub/archive-old-pages/troubleshooting/vdi-linux/svn-etx-failed-to.md
+          - '[svn] ETX-Cannot Access Shared Session': confluence/engineering-it-hub/archive-old-pages/troubleshooting/vdi-linux/svn-etx-cannot-acc.md
+        - Engineering Infrastructure ••:
+          - Overview: confluence/engineering-it-hub/archive-old-pages/troubleshooting/engineering-infras/index.md
+          - IMPLIC-90 in write_db when using hierarchical def files: confluence/engineering-it-hub/archive-old-pages/troubleshooting/engineering-infras/implic-90-in-write.md
+          - 'Percipient/ pi: 403 client error, no license': confluence/engineering-it-hub/archive-old-pages/troubleshooting/engineering-infras/percipient-pi-403.md
+          - SOS Project Area Access Issues: confluence/engineering-it-hub/archive-old-pages/troubleshooting/engineering-infras/sos-project-area-a.md
+          - Specing your part beyond process temperature range: confluence/engineering-it-hub/archive-old-pages/troubleshooting/engineering-infras/specing-your-part.md
+          - Unsubscribe from dig-cell-lib-40nm@adsdesign.analog.com: confluence/engineering-it-hub/archive-old-pages/troubleshooting/engineering-infras/unsubscribe-from-d.md
+          - Incompatible tool versions with IC20 Virtuoso version: confluence/engineering-it-hub/archive-old-pages/troubleshooting/engineering-infras/incompatible-tool.md
+          - Spyglass waivers not working correctly: confluence/engineering-it-hub/archive-old-pages/troubleshooting/engineering-infras/spyglass-waivers-n.md
+          - Maxim Acc Termination: confluence/engineering-it-hub/archive-old-pages/troubleshooting/engineering-infras/maxim-acc-terminat.md
+          - Firefox in UNIX not working: confluence/engineering-it-hub/archive-old-pages/troubleshooting/engineering-infras/firefox-in-unix-no.md
+          - '*F,NOLICN: Unable to checkout license for the simulation': confluence/engineering-it-hub/archive-old-pages/troubleshooting/engineering-infras/f-nolicn-unable-to.md
         - Compute Servers (CLLs) •:
           - Overview: confluence/engineering-it-hub/archive-old-pages/troubleshooting/compute-servers-cl/index.md
           - '[svn] Global - Accessing console of old PowerEdge R610 servers': confluence/engineering-it-hub/archive-old-pages/troubleshooting/compute-servers-cl/svn-global-accessi.md
           - '[svn] MBD Hosts on RS': confluence/engineering-it-hub/archive-old-pages/troubleshooting/compute-servers-cl/svn-mbd-hosts-on-r.md
-        - DUO 2FA:
-          - Overview: confluence/engineering-it-hub/archive-old-pages/troubleshooting/duo-2fa/index.md
-          - '[svn] getting "400 Duplicate resource" error in YubiKey': confluence/engineering-it-hub/archive-old-pages/troubleshooting/duo-2fa/svn-getting-400-du.md
-        - Engineering Development Environment ••:
-          - Overview: confluence/engineering-it-hub/archive-old-pages/troubleshooting/engineering-develo/index.md
-          - '[svn] Global - ADMAP': confluence/engineering-it-hub/archive-old-pages/troubleshooting/engineering-develo/svn-global-admap.md
-          - '[svn] Global - AZCG (Labview) Installation Issue': confluence/engineering-it-hub/archive-old-pages/troubleshooting/engineering-develo/svn-global-azcg-la.md
-          - '[svn] Global - Bondi Install or Upgrade Issues': confluence/engineering-it-hub/archive-old-pages/troubleshooting/engineering-develo/svn-global-bondi-i.md
-          - '[svn] Global - Helix SWARM Support Guide': confluence/engineering-it-hub/archive-old-pages/troubleshooting/engineering-develo/svn-global-helix-s.md
-        - Engineering Infrastructure ••:
-          - Overview: confluence/engineering-it-hub/archive-old-pages/troubleshooting/engineering-infras/index.md
-          - Firefox in UNIX not working: confluence/engineering-it-hub/archive-old-pages/troubleshooting/engineering-infras/firefox-in-unix-no.md
-          - '*F,NOLICN: Unable to checkout license for the simulation': confluence/engineering-it-hub/archive-old-pages/troubleshooting/engineering-infras/f-nolicn-unable-to.md
-          - IMPLIC-90 in write_db when using hierarchical def files: confluence/engineering-it-hub/archive-old-pages/troubleshooting/engineering-infras/implic-90-in-write.md
-          - Incompatible tool versions with IC20 Virtuoso version: confluence/engineering-it-hub/archive-old-pages/troubleshooting/engineering-infras/incompatible-tool.md
-          - Maxim Acc Termination: confluence/engineering-it-hub/archive-old-pages/troubleshooting/engineering-infras/maxim-acc-terminat.md
-          - 'Percipient/ pi: 403 client error, no license': confluence/engineering-it-hub/archive-old-pages/troubleshooting/engineering-infras/percipient-pi-403.md
-          - SOS Project Area Access Issues: confluence/engineering-it-hub/archive-old-pages/troubleshooting/engineering-infras/sos-project-area-a.md
-          - Specing your part beyond process temperature range: confluence/engineering-it-hub/archive-old-pages/troubleshooting/engineering-infras/specing-your-part.md
-          - Spyglass waivers not working correctly: confluence/engineering-it-hub/archive-old-pages/troubleshooting/engineering-infras/spyglass-waivers-n.md
-          - Unsubscribe from dig-cell-lib-40nm@adsdesign.analog.com: confluence/engineering-it-hub/archive-old-pages/troubleshooting/engineering-infras/unsubscribe-from-d.md
-        - ENGIS ••:
-          - Overview: confluence/engineering-it-hub/archive-old-pages/troubleshooting/engis/index.md
-          - To resolve the host_key issue while ssh into the machine and the Display issue.: confluence/engineering-it-hub/archive-old-pages/troubleshooting/engis/to-resolve-the-hos.md
-        - ENG IS End User Self-Help •:
-          - Overview: confluence/engineering-it-hub/archive-old-pages/troubleshooting/eng-is-end-user-se/index.md
-          - '[svn] adv –login fails with Error: Can''t create directory': confluence/engineering-it-hub/archive-old-pages/troubleshooting/eng-is-end-user-se/svn-adv-login-fail.md
-          - '[svn] adv --update command fails with error "ERROR:Workspace Error. Could not ''p4 sync'' file(s)': confluence/engineering-it-hub/archive-old-pages/troubleshooting/eng-is-end-user-se/svn-adv-update-com.md
-          - '[svn] ETX Higher Resolution (4k) - Small fonts or Small Mouse Cursor': confluence/engineering-it-hub/archive-old-pages/troubleshooting/eng-is-end-user-se/svn-etx-higher-res.md
-          - '[svn] Launch Failure - The client launcher timed out or the server did not respond with ETX': confluence/engineering-it-hub/archive-old-pages/troubleshooting/eng-is-end-user-se/svn-launch-failure.md
-          - '[svn] Launching a GUI Application fails with X11 connection rejected because of wrong authentication': confluence/engineering-it-hub/archive-old-pages/troubleshooting/eng-is-end-user-se/svn-launching-a-gu.md
-          - '[svn] Launching virtuoso fails with error "Unreadable: restricted group ''tsmctf''"': confluence/engineering-it-hub/archive-old-pages/troubleshooting/eng-is-end-user-se/svn-launching-virt.md
-          - '[svn] Node ''user-lx01.adbldesign.analog.com:5510'',specified as ''Node targeting'' , is not available': confluence/engineering-it-hub/archive-old-pages/troubleshooting/eng-is-end-user-se/svn-node-user-lx01.md
         - ENG IS Technical KBs •:
           - Overview: confluence/engineering-it-hub/archive-old-pages/troubleshooting/eng-is-technical-k/index.md
           - '[svn] "Password invalid " for p4 login on adv --login': confluence/engineering-it-hub/archive-old-pages/troubleshooting/eng-is-technical-k/svn-password-inval.md
           - '[svn] PIP issue while installing packages': confluence/engineering-it-hub/archive-old-pages/troubleshooting/eng-is-technical-k/svn-pip-issue-whil.md
           - '[svn] Wireshark error': confluence/engineering-it-hub/archive-old-pages/troubleshooting/eng-is-technical-k/svn-wireshark-erro.md
           - '[svn] Unable to MAP the Network drive': confluence/engineering-it-hub/archive-old-pages/troubleshooting/eng-is-technical-k/svn-unable-to-map.md
-        - ENG IS TOOLS:
-          - Overview: confluence/engineering-it-hub/archive-old-pages/troubleshooting/eng-is-tools/index.md
-          - '[svn] TLS / SSL Troubleshooting Guide 2021': confluence/engineering-it-hub/archive-old-pages/troubleshooting/eng-is-tools/svn-tls-ssl-troubl.md
-        - ETX:
-          - Overview: confluence/engineering-it-hub/archive-old-pages/troubleshooting/etx/index.md
-          - '[svn] Machine unable to reach all kerberized mounts -  /cad, /home, /proj, /cache, /nobackup': confluence/engineering-it-hub/archive-old-pages/troubleshooting/etx/svn-machine-unable.md
-          - '[svn] Post install  "syntax error" on newly installed VM': confluence/engineering-it-hub/archive-old-pages/troubleshooting/etx/svn-post-install-s.md
-          - '[svn] Procedure to restart the  windows manager  KDE': confluence/engineering-it-hub/archive-old-pages/troubleshooting/etx/svn-procedure-to-r.md
-        - Legacy Design Management:
-          - Overview: confluence/engineering-it-hub/archive-old-pages/troubleshooting/legacy-design-mana/index.md
-          - '[svn] SVN Authentication issue to run as cron job': confluence/engineering-it-hub/archive-old-pages/troubleshooting/legacy-design-mana/svn-svn-authentica.md
-        - Linux Digital Guardian:
-          - Overview: confluence/engineering-it-hub/archive-old-pages/troubleshooting/linux-digital-guar/index.md
-          - '[svn] Digital Guardian in Linux': confluence/engineering-it-hub/archive-old-pages/troubleshooting/linux-digital-guar/svn-digital-guardi.md
-        - Quota Manager •:
-          - Overview: confluence/engineering-it-hub/archive-old-pages/troubleshooting/quota-manager/index.md
-          - '[svn] 500 Internal Error - Quota Manager': confluence/engineering-it-hub/archive-old-pages/troubleshooting/quota-manager/svn-500-internal-e.md
+        - DUO 2FA:
+          - Overview: confluence/engineering-it-hub/archive-old-pages/troubleshooting/duo-2fa/index.md
+          - '[svn] getting "400 Duplicate resource" error in YubiKey': confluence/engineering-it-hub/archive-old-pages/troubleshooting/duo-2fa/svn-getting-400-du.md
+        - Engineering Development Environment ••:
+          - Overview: confluence/engineering-it-hub/archive-old-pages/troubleshooting/engineering-develo/index.md
+          - '[svn] Global - AZCG (Labview) Installation Issue': confluence/engineering-it-hub/archive-old-pages/troubleshooting/engineering-develo/svn-global-azcg-la.md
+          - '[svn] Global - ADMAP': confluence/engineering-it-hub/archive-old-pages/troubleshooting/engineering-develo/svn-global-admap.md
+          - '[svn] Global - Bondi Install or Upgrade Issues': confluence/engineering-it-hub/archive-old-pages/troubleshooting/engineering-develo/svn-global-bondi-i.md
+          - '[svn] Global - Helix SWARM Support Guide': confluence/engineering-it-hub/archive-old-pages/troubleshooting/engineering-develo/svn-global-helix-s.md
+        - ENG IS End User Self-Help •:
+          - Overview: confluence/engineering-it-hub/archive-old-pages/troubleshooting/eng-is-end-user-se/index.md
+          - '[svn] Launch Failure - The client launcher timed out or the server did not respond with ETX': confluence/engineering-it-hub/archive-old-pages/troubleshooting/eng-is-end-user-se/svn-launch-failure.md
+          - '[svn] ETX Higher Resolution (4k) - Small fonts or Small Mouse Cursor': confluence/engineering-it-hub/archive-old-pages/troubleshooting/eng-is-end-user-se/svn-etx-higher-res.md
+          - '[svn] adv --update command fails with error "ERROR:Workspace Error. Could not ''p4 sync'' file(s)': confluence/engineering-it-hub/archive-old-pages/troubleshooting/eng-is-end-user-se/svn-adv-update-com.md
+          - '[svn] adv –login fails with Error: Can''t create directory': confluence/engineering-it-hub/archive-old-pages/troubleshooting/eng-is-end-user-se/svn-adv-login-fail.md
+          - '[svn] Node ''user-lx01.adbldesign.analog.com:5510'',specified as ''Node targeting'' , is not available': confluence/engineering-it-hub/archive-old-pages/troubleshooting/eng-is-end-user-se/svn-node-user-lx01.md
+          - '[svn] Launching virtuoso fails with error "Unreadable: restricted group ''tsmctf''"': confluence/engineering-it-hub/archive-old-pages/troubleshooting/eng-is-end-user-se/svn-launching-virt.md
+          - '[svn] Launching a GUI Application fails with X11 connection rejected because of wrong authentication': confluence/engineering-it-hub/archive-old-pages/troubleshooting/eng-is-end-user-se/svn-launching-a-gu.md
         - RAB:
           - Overview: confluence/engineering-it-hub/archive-old-pages/troubleshooting/rab/index.md
           - '[svn] RAB4 Troubleshooting Doc': confluence/engineering-it-hub/archive-old-pages/troubleshooting/rab/svn-rab4-troublesh.md
+        - ENG IS TOOLS:
+          - Overview: confluence/engineering-it-hub/archive-old-pages/troubleshooting/eng-is-tools/index.md
+          - '[svn] TLS / SSL Troubleshooting Guide 2021': confluence/engineering-it-hub/archive-old-pages/troubleshooting/eng-is-tools/svn-tls-ssl-troubl.md
+        - Advantage:
+          - Overview: confluence/engineering-it-hub/archive-old-pages/troubleshooting/advantage/index.md
+          - '[svn] CRITICAL:Workspace Error. Please login to PiServer': confluence/engineering-it-hub/archive-old-pages/troubleshooting/advantage/svn-critical-works.md
+        - ETX:
+          - Overview: confluence/engineering-it-hub/archive-old-pages/troubleshooting/etx/index.md
+          - '[svn] Procedure to restart the  windows manager  KDE': confluence/engineering-it-hub/archive-old-pages/troubleshooting/etx/svn-procedure-to-r.md
+          - '[svn] Machine unable to reach all kerberized mounts -  /cad, /home, /proj, /cache, /nobackup': confluence/engineering-it-hub/archive-old-pages/troubleshooting/etx/svn-machine-unable.md
+          - '[svn] Post install  "syntax error" on newly installed VM': confluence/engineering-it-hub/archive-old-pages/troubleshooting/etx/svn-post-install-s.md
+        - CAD/EE Tools:
+          - Overview: confluence/engineering-it-hub/archive-old-pages/troubleshooting/cad-ee-tools/index.md
+          - '[svn] Error loading  Ansysedt module "private resource access denied"': confluence/engineering-it-hub/archive-old-pages/troubleshooting/cad-ee-tools/svn-error-loading.md
+        - Linux Digital Guardian:
+          - Overview: confluence/engineering-it-hub/archive-old-pages/troubleshooting/linux-digital-guar/index.md
+          - '[svn] Digital Guardian in Linux': confluence/engineering-it-hub/archive-old-pages/troubleshooting/linux-digital-guar/svn-digital-guardi.md
         - Syntax error in terminal:
           - Overview: confluence/engineering-it-hub/archive-old-pages/troubleshooting/syntax-error-in-te/index.md
           - '[svn] "Syntax Error" on prompt post install of new VM': confluence/engineering-it-hub/archive-old-pages/troubleshooting/syntax-error-in-te/svn-syntax-error-o.md
-        - VDI/Linux •:
-          - Overview: confluence/engineering-it-hub/archive-old-pages/troubleshooting/vdi-linux/index.md
-          - '[svn] Call to lnusertemp failed (temporary directories full?)': confluence/engineering-it-hub/archive-old-pages/troubleshooting/vdi-linux/svn-call-to-lnuser.md
-          - '[svn] ETX-Cannot Access Shared Session': confluence/engineering-it-hub/archive-old-pages/troubleshooting/vdi-linux/svn-etx-cannot-acc.md
-          - '[svn] ETX - Failed to connect to host:5510(163)': confluence/engineering-it-hub/archive-old-pages/troubleshooting/vdi-linux/svn-etx-failed-to.md
-          - '[svn] ETX- Security Warning': confluence/engineering-it-hub/archive-old-pages/troubleshooting/vdi-linux/svn-etx-security-w.md
-          - '[svn] Gray screen on ETX ( VDI )': confluence/engineering-it-hub/archive-old-pages/troubleshooting/vdi-linux/svn-gray-screen-on.md
-          - '[svn] Gvim - E233 : Cannot open Display': confluence/engineering-it-hub/archive-old-pages/troubleshooting/vdi-linux/svn-gvim-e233-cann.md
-          - '[svn] Left ALT''s key doesn''t work  in Linux': confluence/engineering-it-hub/archive-old-pages/troubleshooting/vdi-linux/svn-left-alt-s-key.md
-          - '[svn] Quota Manager - 500 Internal error': confluence/engineering-it-hub/archive-old-pages/troubleshooting/vdi-linux/svn-quota-manager.md
-          - '[svn] The Terminal (Konsole, xterm) in  linux doesn''t have left side edge line': confluence/engineering-it-hub/archive-old-pages/troubleshooting/vdi-linux/svn-the-terminal-k.md
-          - '[svn] *WARNING* X Window Display Initialization failure': confluence/engineering-it-hub/archive-old-pages/troubleshooting/vdi-linux/svn-warning-x-wind.md
+        - Quota Manager •:
+          - Overview: confluence/engineering-it-hub/archive-old-pages/troubleshooting/quota-manager/index.md
+          - '[svn] 500 Internal Error - Quota Manager': confluence/engineering-it-hub/archive-old-pages/troubleshooting/quota-manager/svn-500-internal-e.md
+        - ENGIS ••:
+          - Overview: confluence/engineering-it-hub/archive-old-pages/troubleshooting/engis/index.md
+          - To resolve the host_key issue while ssh into the machine and the Display issue.: confluence/engineering-it-hub/archive-old-pages/troubleshooting/engis/to-resolve-the-hos.md
       - Access Linux Shares via CIFS old: confluence/engineering-it-hub/archive-old-pages/access-linux-share.md
       - Xauthority Issue Resolution – GUI Application Access (X11 / Allegro): confluence/engineering-it-hub/archive-old-pages/xauthority-issue-r.md
       - VNC Screen Resolution: confluence/engineering-it-hub/archive-old-pages/vnc-screen-resolut.md
