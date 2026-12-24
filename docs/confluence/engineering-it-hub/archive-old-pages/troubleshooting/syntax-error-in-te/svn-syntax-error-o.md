@@ -20,18 +20,18 @@
 
 **1)**
 
-***![ed9b8d78-error-1.jpg](../../../../assets/337281219/ed9b8d78-error-1.jpg)***
+***![ed9b8d78-error-1.jpg](../../../../assets/337281219/ed9b8d78-error-1.jpg){ width="1223" }***
 
 **2)**
 
-***![ed9bcd78-error-2.jpg](../../../../assets/337281219/ed9bcd78-error-2.jpg)***
+***![ed9bcd78-error-2.jpg](../../../../assets/337281219/ed9bcd78-error-2.jpg){ width="1178" }***
 
 **3)**
 
-***![a19bcd78-result-1.jpg](../../../../assets/337281219/a19bcd78-result-1.jpg)***
+***![a19bcd78-result-1.jpg](../../../../assets/337281219/a19bcd78-result-1.jpg){ width="1002" }***
 
 **4)**
 
-***![259bcd78-result-2.jpg](../../../../assets/337281219/259bcd78-result-2.jpg)***
+***![259bcd78-result-2.jpg](../../../../assets/337281219/259bcd78-result-2.jpg){ width="1338" }***
 
 ***===>>> After Delete duplicate entries from /etc/hosts file. issue was fixed.***

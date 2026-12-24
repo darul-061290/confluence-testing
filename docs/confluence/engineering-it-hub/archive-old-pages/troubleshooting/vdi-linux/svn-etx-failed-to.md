@@ -4,7 +4,7 @@
 
 # **ETX - Failed to connect to host: 5510(163)**
 
-![a8d0da4f-vpn_zone.png](../../../../assets/337281609/a8d0da4f-vpn_zone.png)
+![a8d0da4f-vpn_zone.png](../../../../assets/337281609/a8d0da4f-vpn_zone.png){ width="512" }
 
 # Cause
 

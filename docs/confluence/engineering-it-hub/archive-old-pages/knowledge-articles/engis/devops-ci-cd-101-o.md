@@ -6,7 +6,7 @@
 
 <table class="wrapped"><tbody><tr><th><strong>Author</strong></th><td><div class="content-wrapper"><span class="copied-mention">Jared Rathbun</span></div></td></tr><tr><th><strong>Target audience</strong></th><td>Engineers, Sys Admins, and contributors new to Git, GitHub, or our DevOps/CI-CD workflow — from complete beginners to those who know the basics.</td></tr><tr><th><strong>Objective</strong></th><td>Give readers a clear, practical understanding of how to use DevOps/CI-CD practices and integrate into your daily development flow.</td></tr></tbody></table>
 
-## 
+## - [What is DevOps?](#what-is-devops) - [CI/CD explained](#cicd-explained) - [From commit to production: the pipeline](#from-commit-to-production-the-pipeline) - [Environments](#environments) - [Why this matters](#why-this-matters) - [Core DevOps practices](#core-devops-practices) - [Common CI/CD tools](#common-cicd-tools) - [Pipeline as code: a minimal example](#pipeline-as-code-a-minimal-example) - [Best Practices](#best-practices) - [Git & commit hygiene](#git-commit-hygiene) - [Branching strategy](#branching-strategy) - [Pull requests & code review](#pull-requests-code-review) - [CI/CD best practices](#cicd-best-practices) - [Security (DevSecOps)](#security-devsecops)
 
 ## What is DevOps?
 
@@ -55,7 +55,7 @@ Code typically flows through staged environments so problems surface before cust
 - **Staging** — a production-like rehearsal environment for final checks.
 - **Production** — the live environment real users interact with.
 
-![image-2026-8-5_10-8-24.png](../../../../assets/unavailable-image.svg)
+![image-2026-8-5_10-8-24.png](https://analog.atlassian.net/wiki/download/attachments/337022983/image-2026-8-5_10-8-24.png)
 
 ## Why this matters
 

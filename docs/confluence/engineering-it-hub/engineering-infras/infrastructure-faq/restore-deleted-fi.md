@@ -18,7 +18,7 @@ Run:
 pwd
 ```
 
-![image-20261204-062401.png](../../../assets/337281860/image-20261204-062401.png)
+![image-20261204-062401.png](../../../assets/337281860/image-20261204-062401.png){ width="585" }
 
 Go to the folder where the deleted file was located:
 
@@ -31,7 +31,7 @@ Run:
 cd /path/to/your/folder
 ```
 
-![image-20261204-062551.png](../../../assets/337281860/image-20261204-062551.png)
+![image-20261204-062551.png](../../../assets/337281860/image-20261204-062551.png){ width="586" }
 
 ## Step 2: Check Available Snapshots
 
@@ -41,7 +41,7 @@ Run:
 ls -la .snapshot
 ```
 
-![image-20261204-063208.png](../../../assets/337281860/image-20261204-063208.png)
+![image-20261204-063208.png](../../../assets/337281860/image-20261204-063208.png){ width="801" }
 
 !!! info
     You may see hourly, daily, or weekly snapshots.
@@ -58,7 +58,7 @@ pwd
 ls -lrt
 ```
 
-![image-20261204-064049.png](../../../assets/337281860/image-20261204-064049.png)
+![image-20261204-064049.png](../../../assets/337281860/image-20261204-064049.png){ width="695" }
 
 2. Choose an available snapshot
 
@@ -67,7 +67,7 @@ cd <snapshot_name>
 ls -lrt
 ```
 
-![image-20261204-072019.png](../../../assets/337281860/image-20261204-072019.png)
+![image-20261204-072019.png](../../../assets/337281860/image-20261204-072019.png){ width="382" }
 
 !!! info
     Replace `<snapshot_name>` with the actual snapshot name.
@@ -91,7 +91,7 @@ Example:
 cp result.txt /home/caquino/Downloads/result_restored.txt
 ```
 
-![image-20261204-072330.png](../../../assets/337281860/image-20261204-072330.png)
+![image-20261204-072330.png](../../../assets/337281860/image-20261204-072330.png){ width="484" }
 
 2. Verify the recovered file:
 
@@ -99,7 +99,7 @@ cp result.txt /home/caquino/Downloads/result_restored.txt
 ls -l /home/caquino3/Downloads/
 ```
 
-![image-20261204-072408.png](../../../assets/337281860/image-20261204-072408.png)
+![image-20261204-072408.png](../../../assets/337281860/image-20261204-072408.png){ width="404" }
 
 # Need help?
 
@@ -117,4 +117,4 @@ Engineering IT will check whether recovery from backup is possible.
 
 <span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1047043"></span>
 
-<table ac:local-id="f7901ca5605a" data-layout="full-width"><colgroup><col style="width: 165.0px;"/><col style="width: 453.0px;"/></colgroup><tbody><tr ac:local-id="3766f885c434"><th ac:local-id="301b8f9064f0"><p local-id="7efdd3be34ee">Audience</p></th><td ac:local-id="bf2b08d78606"><p local-id="69e3c941906f"><ac:placeholder ac:local-id="32c0256cd024">Who is this article intended for? Select from System Admin, User, or Support Agent.</ac:placeholder></p><p local-id="aca74b019dc4"></p></td></tr><tr ac:local-id="786740d77648"><th ac:local-id="75b1dab94fe5"><p local-id="7c17cf351f26">Document Type</p></th><td ac:local-id="08cfcd14635d"><p local-id="29e69716539b"><ac:placeholder ac:local-id="9fe388ba88a2">What type of document is this?  Select from How-to article, Troubleshooting article, Informational Article, or FAQ.</ac:placeholder></p><p local-id="dbe076a12591"></p></td></tr><tr ac:local-id="98d9c37a0311"><th ac:local-id="d4c1f7da3733"><p local-id="a601a895a95e">Related tool or process</p></th><td ac:local-id="c0191b87b3b3"><p local-id="8bfb37d570ef"><ac:placeholder ac:local-id="2225130106bd">Which tool or process is this article related to? Select from the list of options.</ac:placeholder></p><p local-id="486e8da9e5a3"></p></td></tr><tr ac:local-id="51529cf0fd83"><th ac:local-id="f6dfd57ca5fe"><p local-id="c0f17235f443">UDE Function</p></th><td ac:local-id="f8cf71df8254"><p local-id="80b9be5e3b27"><ac:placeholder ac:local-id="37ffd979355f">Which UDE functional area does this relate to? </ac:placeholder></p><p local-id="cba7b34221e2"></p></td></tr><tr ac:local-id="db703924f155"><th ac:local-id="e6d18a254501"><p local-id="1ff27b9cba06">Author</p></th><td ac:local-id="8769b28ca030"><p local-id="c7b1a2542b54"></p></td></tr><tr ac:local-id="4d539bb65fcb"><th ac:local-id="573b29fb9336"><p local-id="64caab281789">Contributors</p></th><td ac:local-id="2cc5e4ab0490"><p local-id="53849616ea7b"></p><p local-id="8bdff0e8844c"><em>[contributors macro removed in this copy — reports on the copy, not the original]</em></p><p local-id="f7a59dfb2f6b"></p></td></tr><tr ac:local-id="7ed8a253d8bb"><th ac:local-id="3575def4aab4"><p local-id="1cdca0a96d9d">Date updated</p></th><td ac:local-id="f712222a29d0"><p local-id="0f406c45d804"></p><p local-id="4d2f39a6eea0"><em>[lastmodifieddate macro removed in this copy — reports on the copy, not the original]</em></p><p local-id="054dc6028db6"></p></td></tr></tbody></table>
+<table ac:local-id="f7901ca5605a" data-layout="full-width"><colgroup><col style="width: 165.0px;"/><col style="width: 453.0px;"/></colgroup><tbody><tr ac:local-id="3766f885c434"><th ac:local-id="301b8f9064f0"><p local-id="7efdd3be34ee">Audience</p></th><td ac:local-id="bf2b08d78606"><p local-id="69e3c941906f"></p><p local-id="aca74b019dc4"></p></td></tr><tr ac:local-id="786740d77648"><th ac:local-id="75b1dab94fe5"><p local-id="7c17cf351f26">Document Type</p></th><td ac:local-id="08cfcd14635d"><p local-id="29e69716539b"></p><p local-id="dbe076a12591"></p></td></tr><tr ac:local-id="98d9c37a0311"><th ac:local-id="d4c1f7da3733"><p local-id="a601a895a95e">Related tool or process</p></th><td ac:local-id="c0191b87b3b3"><p local-id="8bfb37d570ef"></p><p local-id="486e8da9e5a3"></p></td></tr><tr ac:local-id="51529cf0fd83"><th ac:local-id="f6dfd57ca5fe"><p local-id="c0f17235f443">UDE Function</p></th><td ac:local-id="f8cf71df8254"><p local-id="80b9be5e3b27"></p><p local-id="cba7b34221e2"></p></td></tr><tr ac:local-id="db703924f155"><th ac:local-id="e6d18a254501"><p local-id="1ff27b9cba06">Author</p></th><td ac:local-id="8769b28ca030"><p local-id="c7b1a2542b54"></p></td></tr><tr ac:local-id="4d539bb65fcb"><th ac:local-id="573b29fb9336"><p local-id="64caab281789">Contributors</p></th><td ac:local-id="2cc5e4ab0490"><p local-id="53849616ea7b"></p><p local-id="8bdff0e8844c"><em>[contributors macro removed in this copy — reports on the copy, not the original]</em></p><p local-id="f7a59dfb2f6b"></p></td></tr><tr ac:local-id="7ed8a253d8bb"><th ac:local-id="3575def4aab4"><p local-id="1cdca0a96d9d">Date updated</p></th><td ac:local-id="f712222a29d0"><p local-id="0f406c45d804"></p><p local-id="4d2f39a6eea0"><em>[lastmodifieddate macro removed in this copy — reports on the copy, not the original]</em></p><p local-id="054dc6028db6"></p></td></tr></tbody></table>

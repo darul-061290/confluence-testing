@@ -159,3 +159,15 @@ INC1176593 | Incident | ServiceNow
 <table ac:local-id="ae13a13b7c45" data-layout="default"><tbody><tr ac:local-id="fbb6fe0707d8"><th ac:local-id="61a44fd5a4f7"><p local-id="261f17ed817d"><strong>Audience</strong></p></th><td ac:local-id="b9f3117b9475"><p local-id="c607dcc34d56">Linux Admin</p></td></tr><tr ac:local-id="afed0d77eb00"><th ac:local-id="453164fb0351"><p local-id="8fa3b02909dc"><strong>Document Type</strong></p></th><td ac:local-id="1656cd2fbdf0"><p local-id="1591b4e98a4d">Troubleshooting article</p></td></tr><tr ac:local-id="88081be9de6c"><th ac:local-id="0a36eae73a98"><p local-id="4e49fec9505d"><strong>Related tool or process</strong></p></th><td ac:local-id="658f64c13d42"><p local-id="fa227c918f57">VDI, ETX</p></td></tr><tr ac:local-id="99a609266a73"><th ac:local-id="d0141090a540"><p local-id="9347ad05d7be"><strong>UDE Function</strong></p></th><td ac:local-id="1c4b86e13864"><p local-id="0cbf69941422">Engineering Infrastructure</p></td></tr><tr ac:local-id="905df4e705c9"><th ac:local-id="9d1b8bb6fb4a"><p local-id="aeaf51ae81d0"><strong>Author</strong></p></th><td ac:local-id="fcc35439a482"><p local-id="caccf34bd6d3">Praveen Futado</p></td></tr><tr ac:local-id="3b77c3482208"><th ac:local-id="ffad92065194"><p local-id="307e1404ec55"><strong>Owner</strong></p></th><td ac:local-id="ae0f34bcea3d"><p local-id="6baca0ce2d06">Praveen Futado</p></td></tr></tbody></table>
 
 **On this page**
+
+- [Overview](#overview)
+- [Symptoms](#symptoms)
+- [Root Cause](#root-cause)
+- [Investigation](#investigation)
+- [Action Required (L2 Team)](#action-required-l2-team)
+- [Resolution](#resolution)
+- [Validation](#validation)
+- [When to Use This Article](#when-to-use-this-article)
+- [When Not to Use This Article](#when-not-to-use-this-article)
+- [Key Takeaways](#key-takeaways)
+- [Reference Ticket](#reference-ticket)

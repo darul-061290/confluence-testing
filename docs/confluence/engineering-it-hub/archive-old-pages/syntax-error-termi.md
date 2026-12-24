@@ -189,3 +189,25 @@ After removing duplicate entries:
 <table ac:local-id="dad6d5d1-11d9-3812-9c89-4bffe0d4c212" data-layout="align-start" data-table-width="4000.0"><colgroup><col style="width: 90.0px;"/><col style="width: 187.0px;"/></colgroup><tbody><tr ac:local-id="ade77900-b90f-37bc-82ad-b153218163e8"><th ac:local-id="b359657b-9b7b-3607-b781-2bd8f7261465"><p local-id="12803a89-688f-3d22-9484-014412b88cdb"><strong>Audience</strong></p></th><th ac:local-id="b60061e3-4b0e-36fa-b3ac-f81f051f16ba"><p local-id="aa85959b-6154-3a4f-b8e4-0de038e4037a"></p></th></tr><tr ac:local-id="1e74ca0a-ace8-3a24-8737-109ef7f7ccca"><td ac:local-id="36cdcbac-54bf-37fa-a581-214655ccc993"><p local-id="84c85e5f-4fdb-36a6-9333-424175907d7e"><span style="color: rgb(23,43,77);"><strong>Document Type</strong></span></p></td><td ac:local-id="d6c63fcb-5fb1-3aa9-aeb2-f65a567bf0a1"><p local-id="85e9c9f9-6f72-3960-bfc2-0bf646296460"></p></td></tr><tr ac:local-id="2e93bdb5-dc20-3dcb-9ddd-44d62f52cddd"><td ac:local-id="b2554ecc-5c1c-38e8-8baa-692af2f700f2"><p local-id="395049ca-61f8-379f-ab27-ffd9b073b2b3"><span style="color: rgb(23,43,77);"><strong>Related tool or process</strong></span></p></td><td ac:local-id="cc086d7b-7f8c-3f00-af95-a5bb144e7277"><p local-id="493d3700-f8cf-3f4f-be8e-966cd3848dbf"></p></td></tr><tr ac:local-id="a2392adc-4b2d-3ce9-8057-da7cf96ad7a7"><td ac:local-id="fbb32f0a-06a8-3104-a70c-601844f6e45d"><p local-id="c4d55564-3958-3eb9-9f88-cc2d0327737f"><span style="color: rgb(23,43,77);"><strong>UDE Function</strong></span></p></td><td ac:local-id="e70eead6-1626-330f-9d0b-87ecbb3c9635"><p local-id="0a2e89a3-8c59-352f-901c-87a35684d9b9"></p></td></tr><tr ac:local-id="99390df6-14f0-3823-9375-7f317860eef8"><td ac:local-id="40880d1c-28f7-3eab-9277-24437a98c0f3"><p local-id="9a57ad06-6b2b-32e0-b783-95d5888cd396"><span style="color: rgb(23,43,77);"><strong>Author</strong></span></p></td><td ac:local-id="d2a60604-655a-3b7b-bbd1-29d445467629"><p local-id="6d76afd0-df74-348e-870f-619834c14f33">Nandha Kannan </p></td></tr><tr ac:local-id="e56bf3f7-cb89-399e-8689-ba990dfdc493"><td ac:local-id="e763ad82-758f-303c-882e-13bf2624f374"><p local-id="c177ef3c-e490-3deb-af94-ef9ef56d1013"><span style="color: rgb(23,43,77);"><strong>Date updated</strong></span></p></td><td ac:local-id="1a1b9fde-3b96-3308-bc9d-823d5ada34d8"><p local-id="b9bea85b-86ee-3d6a-807d-560f918e845b"></p></td></tr><tr ac:local-id="3a5ec567-e2ad-31af-9fa7-73d6f2f68243"><td ac:local-id="efdad4b9-43ab-3ce2-823a-e2a7bc0b10f1"><p local-id="f16641b1-057b-33bb-9bc5-906f1af66d4d"><span style="color: rgb(23,43,77);"><strong>Date Published</strong></span></p></td><td ac:local-id="fd7aa17f-ef4b-3b63-bdc6-796914ad65e6"><p local-id="7bb6ca06-60ce-346f-8d19-c726621b0d28"></p></td></tr></tbody></table>
 
 **On this page**
+
+- [Issue Summary](#issue-summary)
+- [Scope of This Article](#scope-of-this-article)
+- [Symptoms](#symptoms)
+- [Root Cause](#root-cause)
+- [Technical Explanation](#technical-explanation)
+- [Investigation Steps](#investigation-steps)
+- [Step 1: Debug the Shell Initialization](#step-1-debug-the-shell-initialization)
+- [Step 2: Analyze Debug Output](#step-2-analyze-debug-output)
+- [Step 3: Verify /etc/hosts Entries](#step-3-verify-etchosts-entries)
+- [Action Required (L2 Team)](#action-required-l2-team)
+- [Resolution Steps Step 1: Review /etc/hosts File](#resolution-steps-step-1-review-etchosts-file)
+- [Step 2: Identify Duplicate Entries](#step-2-identify-duplicate-entries)
+- [Step 3: Remove Duplicate Entry](#step-3-remove-duplicate-entry)
+- [Step 4: Restart Terminal Session](#step-4-restart-terminal-session)
+- [Validation](#validation)
+- [When to Use This KB](#when-to-use-this-kb)
+- [When NOT to Use This KB](#when-not-to-use-this-kb)
+- [Outcome](#outcome)
+- [Key Takeaways](#key-takeaways)
+- [Image Reference](#image-reference)
+- [Reference Tickets](#reference-tickets)

@@ -56,7 +56,7 @@ Users needs IG-XL5 VDI for MicroFlex or IG-XL8 VDI for UltraFlex
 
 **Teradyne supports the following configurations of Windows OS and Excel for offline development environment:**
 
-![9847e670-Pasted-image.png](../../../../assets/337281213/9847e670-Pasted-image.png)
+![9847e670-Pasted-image.png](../../../../assets/337281213/9847e670-Pasted-image.png){ width="796" }
 
 1. User must have temporary admin rights to install the software.
 2. User must have IGXL installer. Ask for the IGXL version they need. **For IGXL 5.10** - Request in GetIT <https://getit.corpnt.analog.com/sc/catalog.product.aspx?product_id=sw_teradyne_igxl>

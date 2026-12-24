@@ -8,7 +8,7 @@
 
 When a user launches the ETX profile, the caller may see a blank, grayed screen. To fix this issue, follow the steps below.
 
-![f38f0a07-Pasted-image.png](../../../../assets/337281091/f38f0a07-Pasted-image.png)
+![f38f0a07-Pasted-image.png](../../../../assets/337281091/f38f0a07-Pasted-image.png){ width="433" }
 
 **Root Cause:**
 
@@ -41,7 +41,7 @@ Jump on the user's machine via SSH and check if we encounter any 'Permission den
 
                                                                   # ssh username-lx01.adbldesign.analog.com
 
-![bf8f0a07-Pasted-image.png](../../../../assets/337281091/bf8f0a07-Pasted-image.png)
+![bf8f0a07-Pasted-image.png](../../../../assets/337281091/bf8f0a07-Pasted-image.png){ width="322" }
 
 Give it a try with 'kdestroy; kinit'. If the issue still persists, reach out to senior support to reinstall 'Kerberos' on the machine.
 

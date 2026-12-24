@@ -40,7 +40,7 @@ Users are automatically subscribed to the mailing list for tools they download s
    2. Select a tool from the pulldown.
    3. Click "Get Tool Versions" to see a list of versions available on Windows.
 
-**![e054dd65-Pasted-image.png](../../../../assets/337281087/e054dd65-Pasted-image.png) ![f854dd65-Pasted-image.png](../../../../assets/337281087/f854dd65-Pasted-image.png) ![e454dd65-Pasted-image.png](../../../../assets/337281087/e454dd65-Pasted-image.png) ![2454dd65-Pasted-image.png](../../../../assets/337281087/2454dd65-Pasted-image.png)**
+**![e054dd65-Pasted-image.png](../../../../assets/337281087/e054dd65-Pasted-image.png){ width="148" } ![f854dd65-Pasted-image.png](../../../../assets/337281087/f854dd65-Pasted-image.png){ width="146" } ![e454dd65-Pasted-image.png](../../../../assets/337281087/e454dd65-Pasted-image.png){ width="146" } ![2454dd65-Pasted-image.png](../../../../assets/337281087/2454dd65-Pasted-image.png){ width="160" }**
 
 - - The employee may need a Linux account if they do not already have one.
   - Also, the employee can use this via VDI which has a licensing setup

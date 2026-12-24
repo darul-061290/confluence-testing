@@ -60,7 +60,7 @@ There are two major causes of the issue:
 
      3.Click on Client setting and Download and install the MSI launcher after agreeing to EULA.
 
-![image2021-1-31_16-6-33.png](../../../../assets/50727216/image2021-1-31_16-6-33.png)
+![image2021-1-31_16-6-33.png](../../../../assets/50727216/image2021-1-31_16-6-33.png){ width="400" }
 
    4.We should be all set to launch the ETX profile now.
 
@@ -68,11 +68,11 @@ There are two major causes of the issue:
 
       1.Click on three dots on top right corner of the browser window and click on "**Settings"**
 
-**![image2021-1-31_16-15-1.png](../../../../assets/50727216/image2021-1-31_16-15-1.png)**
+**![image2021-1-31_16-15-1.png](../../../../assets/50727216/image2021-1-31_16-15-1.png){ width="300" }**
 
   2.On left panel, click on "**Privacy and Security**".
 
-**![image2021-1-31_16-19-8.png](../../../../assets/50727216/image2021-1-31_16-19-8.png)**
+**![image2021-1-31_16-19-8.png](../../../../assets/50727216/image2021-1-31_16-19-8.png){ width="300" }**
 
  3.Click on "**Clear browsing data**".
 

@@ -22,7 +22,7 @@ In the terminal, enter: bload
 
 **What to look for:** Find the host name and status. If a host is shown as unavailable or dashed out, do not use it as available capacity. A listed host does not guarantee your job can run.
 
-![image-20261204-051136.png](../../../assets/337281613/image-20261204-051136.png)
+![image-20261204-051136.png](../../../assets/337281613/image-20261204-051136.png){ width="637" }
 
 ### Step 2. Check queue status
 
@@ -30,11 +30,11 @@ In the terminal, enter: bqueues
 
 <span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1082762"></span>
 
-<table ac:local-id="87613d455824" data-layout="align-start" data-table-width="3843.7439999999997"><colgroup><col style="width: 163.0px;"/><col style="width: 455.0px;"/></colgroup><tbody><tr ac:local-id="9ba8cc49a073"><th ac:local-id="6bc163a17daf"><p local-id="8416a65b4c0e"><strong>Audience</strong></p></th><td ac:local-id="8f34d701fc0d"><p local-id="eeff3644d06b"><ac:placeholder ac:local-id="d144eb9d4867">Who is this article intended for? Select from System Admin, User, or Support Agent.</ac:placeholder></p><p local-id="f54a03054862"></p></td></tr><tr ac:local-id="f36374705d8e"><th ac:local-id="b93f5c420e04"><p local-id="52fad6fe6ac0"><strong>Document Type</strong></p></th><td ac:local-id="e27a1054c316"><p local-id="f53995206437"><ac:placeholder ac:local-id="5a4903c9d839">What type of document is this?  Select from How-to article, Troubleshooting article, Informational Article, or FAQ.</ac:placeholder></p><p local-id="e978cf25d4fb"></p></td></tr><tr ac:local-id="784ba153f4dd"><th ac:local-id="db1b58bc66ae"><p local-id="b126da004ae9"><strong>Related tool or process</strong></p></th><td ac:local-id="9f89501be130"><p local-id="51643fb9a59f"><ac:placeholder ac:local-id="c970e9f48935">Which tool or process is this article related to? Select from the list of options.</ac:placeholder></p><p local-id="95aa31dd0a06"></p></td></tr><tr ac:local-id="dee9545e200a"><th ac:local-id="a5c6df5dc6b1"><p local-id="c04bee03402d"><strong>UDE Function</strong></p></th><td ac:local-id="2902a57f1775"><p local-id="f0fcd0645c29"><ac:placeholder ac:local-id="3f805f314778">Which UDE Functional area does this relate to? </ac:placeholder></p><p local-id="cf6ae8d4ca29"></p></td></tr><tr ac:local-id="7d91ad8e4a3c"><th ac:local-id="351d62ec27ec"><p local-id="aa4adcf448a9"><strong>Author</strong></p></th><td ac:local-id="9d61011d450a"><p local-id="fb3756a2b3b9"></p></td></tr><tr ac:local-id="3c8e30ac3548"><th ac:local-id="67c0f1c72c5c"><p local-id="6caa4f654760"><strong>Contributors</strong></p></th><td ac:local-id="515117dd6000"><p local-id="3fc909cc4578"></p><p local-id="d8ed44a7af70"><em>[contributors macro removed in this copy — reports on the copy, not the original]</em></p><p local-id="da6bd5d188ed"></p></td></tr><tr ac:local-id="141b13da9546"><th ac:local-id="9da42faa45d6"><p local-id="c6c2f05fc07a"><strong>Date updated</strong></p></th><td ac:local-id="084f8d0b8c20"><p local-id="380d2573d90c"></p><p local-id="00c917ff0aa3"><em>[lastmodifieddate macro removed in this copy — reports on the copy, not the original]</em></p><p local-id="043da294a049"></p></td></tr></tbody></table>
+<table ac:local-id="87613d455824" data-layout="align-start" data-table-width="3843.7439999999997"><colgroup><col style="width: 163.0px;"/><col style="width: 455.0px;"/></colgroup><tbody><tr ac:local-id="9ba8cc49a073"><th ac:local-id="6bc163a17daf"><p local-id="8416a65b4c0e"><strong>Audience</strong></p></th><td ac:local-id="8f34d701fc0d"><p local-id="eeff3644d06b"></p><p local-id="f54a03054862"></p></td></tr><tr ac:local-id="f36374705d8e"><th ac:local-id="b93f5c420e04"><p local-id="52fad6fe6ac0"><strong>Document Type</strong></p></th><td ac:local-id="e27a1054c316"><p local-id="f53995206437"></p><p local-id="e978cf25d4fb"></p></td></tr><tr ac:local-id="784ba153f4dd"><th ac:local-id="db1b58bc66ae"><p local-id="b126da004ae9"><strong>Related tool or process</strong></p></th><td ac:local-id="9f89501be130"><p local-id="51643fb9a59f"></p><p local-id="95aa31dd0a06"></p></td></tr><tr ac:local-id="dee9545e200a"><th ac:local-id="a5c6df5dc6b1"><p local-id="c04bee03402d"><strong>UDE Function</strong></p></th><td ac:local-id="2902a57f1775"><p local-id="f0fcd0645c29"></p><p local-id="cf6ae8d4ca29"></p></td></tr><tr ac:local-id="7d91ad8e4a3c"><th ac:local-id="351d62ec27ec"><p local-id="aa4adcf448a9"><strong>Author</strong></p></th><td ac:local-id="9d61011d450a"><p local-id="fb3756a2b3b9"></p></td></tr><tr ac:local-id="3c8e30ac3548"><th ac:local-id="67c0f1c72c5c"><p local-id="6caa4f654760"><strong>Contributors</strong></p></th><td ac:local-id="515117dd6000"><p local-id="3fc909cc4578"></p><p local-id="d8ed44a7af70"><em>[contributors macro removed in this copy — reports on the copy, not the original]</em></p><p local-id="da6bd5d188ed"></p></td></tr><tr ac:local-id="141b13da9546"><th ac:local-id="9da42faa45d6"><p local-id="c6c2f05fc07a"><strong>Date updated</strong></p></th><td ac:local-id="084f8d0b8c20"><p local-id="380d2573d90c"></p><p local-id="00c917ff0aa3"><em>[lastmodifieddate macro removed in this copy — reports on the copy, not the original]</em></p><p local-id="043da294a049"></p></td></tr></tbody></table>
 
 **What to look for:** Find the queue you normally use. Check whether it is open/active and whether jobs are running or pending. Even an open queue may have waiting jobs.
 
-![image-20261204-051330.png](../../../assets/337281613/image-20261204-051330.png)
+![image-20261204-051330.png](../../../assets/337281613/image-20261204-051330.png){ width="846" }
 
 ### Step 3. (Optional): Check your jobs
 
@@ -42,7 +42,7 @@ If you already submitted a job, enter: bjobs
 
 **What to look for:** RUN means your job is running; PEND means it is waiting. A pending job does not always mean the compute farm is down.
 
-![image-20261204-051515.png](../../../assets/337281613/image-20261204-051515.png)
+![image-20261204-051515.png](../../../assets/337281613/image-20261204-051515.png){ width="597" }
 
 ## How to interpret the results
 

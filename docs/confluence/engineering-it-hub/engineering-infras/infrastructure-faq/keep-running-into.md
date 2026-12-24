@@ -14,7 +14,7 @@ Open a terminal on your Linux virtual machine.
 free -h
 ```
 
-![image-20261210-051946.png](../../../assets/337281269/image-20261210-051946.png)
+![image-20261210-051946.png](../../../assets/337281269/image-20261210-051946.png){ width="721" }
 
 !!! info
     This displays:
@@ -30,7 +30,7 @@ free -h
 top
 ```
 
-![image-20261210-052147.png](../../../assets/337281269/image-20261210-052147.png)
+![image-20261210-052147.png](../../../assets/337281269/image-20261210-052147.png){ width="818" }
 
 !!! info
     This displays running processes and their memory usage.
@@ -51,7 +51,7 @@ top
 !!! note
     Do not change memory settings while important simulations are running.
 
-![image-20261210-052517.png](../../../assets/337281269/image-20261210-052517.png)
+![image-20261210-052517.png](../../../assets/337281269/image-20261210-052517.png){ width="896" }
 
 ### Step 4: Verify the Issue
 
@@ -70,4 +70,4 @@ After an approved memory adjustment, run:
 
 <span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1044702"></span>
 
-<table ac:local-id="32a3754697ce" data-layout="align-start" data-table-width="3843.7439999999997"><colgroup><col style="width: 107.0px;"/><col style="width: 298.0px;"/></colgroup><tbody><tr ac:local-id="f66cbfe19646"><th ac:local-id="97227ae2cf48"><p local-id="51234758537f"><strong>Audience</strong></p></th><td ac:local-id="d672b867c38b"><p local-id="0dc2cf692b86"><ac:placeholder ac:local-id="c593ab105153">Who is this article intended for? Select from System Admin, User, or Support Agent.</ac:placeholder></p><p local-id="921a521db6bc"></p></td></tr><tr ac:local-id="c4d493efcc20"><th ac:local-id="b252050371d8"><p local-id="8f4fead14bd0"><strong>Document Type</strong></p></th><td ac:local-id="0d9f7c5b7d9b"><p local-id="f99b62b04df9"><ac:placeholder ac:local-id="bd51170a5d06">What type of document is this?  Select from How-to article, Troubleshooting article, Informational Article, or FAQ.</ac:placeholder></p><p local-id="c5e0a4a3af9f"></p></td></tr><tr ac:local-id="316185a5ae44"><th ac:local-id="6f29a1862bda"><p local-id="d415fbd109fb"><strong>Related tool or process</strong></p></th><td ac:local-id="0c38e959e259"><p local-id="145851f85667"><ac:placeholder ac:local-id="4d41210d375b">Which tool or process is this article related to? Select from the list of options.</ac:placeholder></p><p local-id="7ebddf5da344"></p></td></tr><tr ac:local-id="652f059f9e29"><th ac:local-id="026e6ceae40c"><p local-id="7374dfc4c890"><strong>UDE Function</strong></p></th><td ac:local-id="3bd5c0484817"><p local-id="ecb1fe95ff44"><ac:placeholder ac:local-id="3cf93a164043">Which UDE Functional area does this relate to? </ac:placeholder></p><p local-id="52a518d62318"></p></td></tr><tr ac:local-id="d61ebfeae6cf"><th ac:local-id="b4e3e5c105bb"><p local-id="ddbc8245952e"><strong>Author</strong></p></th><td ac:local-id="a0f52da27382"><p local-id="61e8175616f0"></p></td></tr><tr ac:local-id="d01b13f18c18"><th ac:local-id="5da8cab48791"><p local-id="853ada52dd2a"><strong>Contributors</strong></p></th><td ac:local-id="8cf4326acff1"><p local-id="52f89f203c45"></p><p local-id="3a172f56d881"><em>[contributors macro removed in this copy — reports on the copy, not the original]</em></p><p local-id="15304551f5ea"></p></td></tr><tr ac:local-id="699b204500c1"><th ac:local-id="cc290ed5f28b"><p local-id="3677c7db2638"><strong>Date updated</strong></p></th><td ac:local-id="850c84f8bf8a"><p local-id="3efc1a4a4da3"></p><p local-id="dd8621ccbd32"><em>[lastmodifieddate macro removed in this copy — reports on the copy, not the original]</em></p><p local-id="4a57772c10d8"></p></td></tr></tbody></table>
+<table ac:local-id="32a3754697ce" data-layout="align-start" data-table-width="3843.7439999999997"><colgroup><col style="width: 107.0px;"/><col style="width: 298.0px;"/></colgroup><tbody><tr ac:local-id="f66cbfe19646"><th ac:local-id="97227ae2cf48"><p local-id="51234758537f"><strong>Audience</strong></p></th><td ac:local-id="d672b867c38b"><p local-id="0dc2cf692b86"></p><p local-id="921a521db6bc"></p></td></tr><tr ac:local-id="c4d493efcc20"><th ac:local-id="b252050371d8"><p local-id="8f4fead14bd0"><strong>Document Type</strong></p></th><td ac:local-id="0d9f7c5b7d9b"><p local-id="f99b62b04df9"></p><p local-id="c5e0a4a3af9f"></p></td></tr><tr ac:local-id="316185a5ae44"><th ac:local-id="6f29a1862bda"><p local-id="d415fbd109fb"><strong>Related tool or process</strong></p></th><td ac:local-id="0c38e959e259"><p local-id="145851f85667"></p><p local-id="7ebddf5da344"></p></td></tr><tr ac:local-id="652f059f9e29"><th ac:local-id="026e6ceae40c"><p local-id="7374dfc4c890"><strong>UDE Function</strong></p></th><td ac:local-id="3bd5c0484817"><p local-id="ecb1fe95ff44"></p><p local-id="52a518d62318"></p></td></tr><tr ac:local-id="d61ebfeae6cf"><th ac:local-id="b4e3e5c105bb"><p local-id="ddbc8245952e"><strong>Author</strong></p></th><td ac:local-id="a0f52da27382"><p local-id="61e8175616f0"></p></td></tr><tr ac:local-id="d01b13f18c18"><th ac:local-id="5da8cab48791"><p local-id="853ada52dd2a"><strong>Contributors</strong></p></th><td ac:local-id="8cf4326acff1"><p local-id="52f89f203c45"></p><p local-id="3a172f56d881"><em>[contributors macro removed in this copy — reports on the copy, not the original]</em></p><p local-id="15304551f5ea"></p></td></tr><tr ac:local-id="699b204500c1"><th ac:local-id="cc290ed5f28b"><p local-id="3677c7db2638"><strong>Date updated</strong></p></th><td ac:local-id="850c84f8bf8a"><p local-id="3efc1a4a4da3"></p><p local-id="dd8621ccbd32"><em>[lastmodifieddate macro removed in this copy — reports on the copy, not the original]</em></p><p local-id="4a57772c10d8"></p></td></tr></tbody></table>

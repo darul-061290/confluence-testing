@@ -48,7 +48,7 @@ When a user is getting the following error when installing AZCG:
 
 ![a86f2ac1-Pasted-image.png](../../../../assets/337281136/a86f2ac1-Pasted-image.png)
 
-![ec6f2ac1-Pasted-image.png](../../../../assets/337281136/ec6f2ac1-Pasted-image.png)
+![ec6f2ac1-Pasted-image.png](../../../../assets/337281136/ec6f2ac1-Pasted-image.png){ width="558" }
 
 # **Process**
 

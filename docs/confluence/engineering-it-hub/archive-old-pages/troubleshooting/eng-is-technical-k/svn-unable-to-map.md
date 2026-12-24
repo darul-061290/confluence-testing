@@ -10,7 +10,7 @@
 
 **I****ssue: Unable to MAP Network drive using CIFS path.**
 
-**![555ce0b1-Network-drive.png](../../../../assets/337281221/555ce0b1-Network-drive.png)**
+**![555ce0b1-Network-drive.png](../../../../assets/337281221/555ce0b1-Network-drive.png){ width="666" }**
 
 **Reason**: Sometimes issue due to user member of too many **Linux** groups more than **1024** then user not able to access CIFS shares. 
 
@@ -36,6 +36,6 @@ If user click on a project group, all associated components will be selected.
 
 Users could remove themself from all ADDM groups and then submit a member management job to restore access to the project that you want access to.
 
-![dd5ce0b1-Profile.png](../../../../assets/337281221/dd5ce0b1-Profile.png)
+![dd5ce0b1-Profile.png](../../../../assets/337281221/dd5ce0b1-Profile.png){ width="568" }
 
 After removed unwanted groups then user able to access CIFS paths and able to Map the network drive.

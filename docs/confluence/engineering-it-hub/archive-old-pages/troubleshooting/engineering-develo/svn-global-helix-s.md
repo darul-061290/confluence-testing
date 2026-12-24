@@ -53,7 +53,7 @@ URL to login to Swarm Helix: <https://swarm.adsdesign.analog.com/>
 
 Username and Password is the **Linux Account**
 
-![a92e0682-Pasted-image.png](../../../../assets/337281691/a92e0682-Pasted-image.png)
+![a92e0682-Pasted-image.png](../../../../assets/337281691/a92e0682-Pasted-image.png){ width="590" }
 
 # **Process**
 

@@ -51,7 +51,7 @@
 
 Get CAD Portal is a self-service portal for the engineering community. ([https://getcad.eng.analog.com/index)](https://getcad.eng.analog.com/index%29)  
   
-![image](../../../../assets/unavailable-image.svg)
+![image](../../../../assets/unavailable-image.svg){ width="603" }
 
 ## **QuotaManager**
 
@@ -118,7 +118,7 @@ Virtual desktop interface. It's basically a virtual machine that's a workstation
 
 On [https://autovm.eng.analog.com](https://autovm.eng.analog.com/) , after your machine is built, there will be a button you can click to check that. Here's what it looks like:
 
-![](https://cad.analog.com/sites/default/files/resize/screen_shot_2016-03-15_at_9.31.22_am-800x325.png)
+![](https://cad.analog.com/sites/default/files/resize/screen_shot_2016-03-15_at_9.31.22_am-800x325.png){ width="601" }
 
 Here it is in action (Just plug the value returned into VNC viewer like shown):
 

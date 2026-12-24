@@ -47,3 +47,9 @@ To reboot or reconfigure your VDI, use [AutoVM](https://autovm.eng.analog.com) o
 <table ac:local-id="e053649c42e8" data-layout="default"><tbody><tr ac:local-id="6fa23d27a5f7"><th ac:local-id="594335fb531c"><p local-id="11d7531f48be"><strong>Audience</strong></p></th><td ac:local-id="55f433041b5e"><p local-id="53b4709c6e23">User</p></td></tr><tr ac:local-id="0f7c7ed7dced"><th ac:local-id="5b5b7cd46a0c"><p local-id="ad035b84fd8a"><strong>Document Type</strong></p></th><td ac:local-id="ba34ca1a9049"><p local-id="c75b59dcac38">Informational article</p></td></tr><tr ac:local-id="48c1d14350af"><th ac:local-id="3a0e67180021"><p local-id="bfc7b90542a3"><strong>Related tool or process</strong></p></th><td ac:local-id="f04b008a3659"><p local-id="b143896ae65a">VDI, ETX, VNC</p></td></tr><tr ac:local-id="f2822bc4b611"><th ac:local-id="b3ee72bd99e7"><p local-id="04b31d3c6b16"><strong>Author</strong></p></th><td ac:local-id="288bafcee27f"><p local-id="bf83523ab2c5">Praveen Futado</p></td></tr><tr ac:local-id="68bd70aef024"><th ac:local-id="7ef090a7639d"><p local-id="eb754b292ee3"><strong>Owner</strong></p></th><td ac:local-id="245f5651f3b0"><p local-id="4050ab2bcd30">Praveen Futado</p></td></tr></tbody></table>
 
 **On this page**
+
+- [Overview](#overview)
+- [VDI Details](#vdi-details)
+- [Connecting to Your VDI](#connecting-to-your-vdi)
+- [Managing Your VDI](#managing-your-vdi)
+- [FAQ](#faq)

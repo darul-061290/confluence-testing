@@ -12,7 +12,7 @@ To understand what CentOS is you must first understand that RedHat Enterprise Li
 
 CentOS takes all the open-source components that makeup RHEL, removes all RedHat branding and then build them in the same way that RHEL is built.  What this does is make an OS that is binary compatible with RHEL. What you do not get with CentOS is the enterprise-level support one gets, and pays for, with RHEL.
 
-From the [CentOS Wiki](https://wiki.centos.org/) () :
+From the [CentOS Wiki](https://wiki.centos.org/) (2020-02-05) :
 
 *"CentOS Linux is a community-supported distribution derived from sources freely provided to the public on Red Hat or CentOS git for Red Hat Enterprise Linux (RHEL). As such, CentOS Linux aims to be functionally compatible with RHEL. The CentOS Project mainly changes packages to remove upstream vendor branding and artwork. CentOS Linux is no-cost and free to redistribute. Each CentOS version is maintained until the equivalent RHEL version goes out of general support. A new CentOS version is made available once a new RHEL version is rebuilt - approximately every 6-12 months for minor point releases and several years for major version bumps. The length of time the rebuild takes varies from weeks for point releases to months for major version bumps. This results in a secure, low-maintenance, reliable, predictable and reproducible Linux environment."*
 

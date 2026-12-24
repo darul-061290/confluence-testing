@@ -80,11 +80,11 @@ Following are the steps to connect to iDRAC on SSH and reset the machine.
 **/admin1/system1-> exit**  
 **CLP Session terminated**
 
-![fd04e10f-Pasted-image.png](../../../../assets/337281384/fd04e10f-Pasted-image.png)
+![fd04e10f-Pasted-image.png](../../../../assets/337281384/fd04e10f-Pasted-image.png){ width="720" }
 
 Alternatively, Dionis has set up an RHEL6 despaill6-lx01.engus1.analog.com with older version firefox installed ( though it may vulnerable and slow) we can access on etx at engus1 and then use it to access older idrac consoles.
 
-![7904e10f-Pasted-image.png](../../../../assets/337281384/7904e10f-Pasted-image.png)
+![7904e10f-Pasted-image.png](../../../../assets/337281384/7904e10f-Pasted-image.png){ width="720" }
 
 ---
 

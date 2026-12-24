@@ -38,7 +38,7 @@ See the Screenshot below, 
 First terminal is the result when we removed " ${HOST}: " and showing only current working directory  
 And the second terminal is showing **Host : Curent path**  
   
-![2299c192-MATE-Terminal-with-Current-working-Directory-title.jpg](../../../../assets/337281113/2299c192-MATE-Terminal-with-Current-working-Directory-title.jpg)
+![2299c192-MATE-Terminal-with-Current-working-Directory-title.jpg](../../../../assets/337281113/2299c192-MATE-Terminal-with-Current-working-Directory-title.jpg){ width="797" }
 
 # MATE Terminal window (GNOME) with tittle of CWDirectory only end path as title.
 
@@ -71,7 +71,7 @@ Using set prompt,  instead of using directory's full path we can insert the st
 
 Important option is %{\033]0;[%c]\007%}  
 In this  if it is home we will get ~/path.   
-![e699c192-gnome-terminal-title-PWD-final-path.jpg](../../../../assets/337281113/e699c192-gnome-terminal-title-PWD-final-path.jpg)
+![e699c192-gnome-terminal-title-PWD-final-path.jpg](../../../../assets/337281113/e699c192-gnome-terminal-title-PWD-final-path.jpg){ width="974" }
 
 And we can make it simple with out predefined variables. adding it for making understand more  
  
@@ -89,7 +89,7 @@ endsw
 
 In this I have remove time with seconds.   
   
-![ea998192-GNome-terminal-title-PWD-final-path-simple-method.jpg](../../../../assets/337281113/ea998192-GNome-terminal-title-PWD-final-path-simple-method.jpg)
+![ea998192-GNome-terminal-title-PWD-final-path-simple-method.jpg](../../../../assets/337281113/ea998192-GNome-terminal-title-PWD-final-path-simple-method.jpg){ width="978" }
 
 Color codes and other info:
 
@@ -111,7 +111,7 @@ Important option of set prompt
 Some times Title "Mate Terminal " may exist in the title even with the given parameters.  
 Then Go to Edit > Profile Preferences   
   
-![6e99c192-Mate-Inittial-Termina-Preferences.jpg](../../../../assets/337281113/6e99c192-Mate-Inittial-Termina-Preferences.jpg)  
+![6e99c192-Mate-Inittial-Termina-Preferences.jpg](../../../../assets/337281113/6e99c192-Mate-Inittial-Termina-Preferences.jpg){ width="462" }  
   
 in this Initial Title can be edited as per our wish, that will be displayed.   
 And we can decide if we don't want initial title after running any command or if the path is changed.   
@@ -121,36 +121,36 @@ This will replace the title after running any command in terminal, and **hostnam
 If we are using Append inital title, Initial Title (Mate Terminal) will be displayed in the last,   
 Prepend will add it in the first part o terminal window and Keep will only show the Initial Title Mate Terminal   
   
-![aa99c192-MATE-initial-title.jpg](../../../../assets/337281113/aa99c192-MATE-initial-title.jpg)
+![aa99c192-MATE-initial-title.jpg](../../../../assets/337281113/aa99c192-MATE-initial-title.jpg){ width="818" }
 
 # How to configure Konsole (KDE) window with tittle of current working directory.
 
 Please take a new terminal and Go to it's Settings.   
 And then Manage profiles.   
   
-![e299c192-Konsole-Manage-profile..jpg](../../../../assets/337281113/e299c192-Konsole-Manage-profile..jpg)  
+![e299c192-Konsole-Manage-profile..jpg](../../../../assets/337281113/e299c192-Konsole-Manage-profile..jpg){ width="601" }  
   
 Create a new profile and give a name. 
 
-![2699c192-Konsole-New-profile.jpg](../../../../assets/337281113/2699c192-Konsole-New-profile.jpg)
+![2699c192-Konsole-New-profile.jpg](../../../../assets/337281113/2699c192-Konsole-New-profile.jpg){ width="475" }
 
 Then Set it as the default profile.
 
-![aa99c192-Konsole-Default-profile.jpg](../../../../assets/337281113/aa99c192-Konsole-Default-profile.jpg)
+![aa99c192-Konsole-Default-profile.jpg](../../../../assets/337281113/aa99c192-Konsole-Default-profile.jpg){ width="456" }
 
 And then we need to Edit the current profile 
 
-![6e99c192-Konsole-Edit-Current-profile.jpg](../../../../assets/337281113/6e99c192-Konsole-Edit-Current-profile.jpg)
+![6e99c192-Konsole-Edit-Current-profile.jpg](../../../../assets/337281113/6e99c192-Konsole-Edit-Current-profile.jpg){ width="471" }
 
 Then we can go to the TAB > Tabs   
 In the section of Tab Titles, we can edit th Tab title format and Remote tab title format.   
 if we are clicking on the Insert combo > we can see the available variables and their descriptions in it.   
   
-![2299c192-Konsole-Edit-profile-Tab.jpg](../../../../assets/337281113/2299c192-Konsole-Edit-profile-Tab.jpg)
+![2299c192-Konsole-Edit-profile-Tab.jpg](../../../../assets/337281113/2299c192-Konsole-Edit-profile-Tab.jpg){ width="806" }
 
 I had tested with %D : %n  ( Curret Directoy (Long) : Program name ) 
 
-![e699c192-Konsole-With-Current-path-as-title.jpg](../../../../assets/337281113/e699c192-Konsole-With-Current-path-as-title.jpg)
+![e699c192-Konsole-With-Current-path-as-title.jpg](../../../../assets/337281113/e699c192-Konsole-With-Current-path-as-title.jpg){ width="686" }
 
 # Auto color in ls command (tcsh)
 

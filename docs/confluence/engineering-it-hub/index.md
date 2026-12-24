@@ -1,6 +1,6 @@
 # Engineering IT Hub
 
-![adi-logo-white.png](../assets/337281032/adi-logo-white.png)
+![adi-logo-white.png](../assets/337281032/adi-logo-white.png){ width="200" }
 
 **ENGINEERS COMMUNITY**
 

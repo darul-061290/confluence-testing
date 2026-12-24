@@ -71,36 +71,36 @@ sx81-x64.exe
 
 3) A message will pop up asking if you want to proceed with the setup.  Click on the Next button.
 
-![1b28ce71-image1.png](../../../../assets/337281172/1b28ce71-image1.png)
+![1b28ce71-image1.png](../../../../assets/337281172/1b28ce71-image1.png){ width="244" }
 
 4) You should then see the following screen on your PC;
 
-![9728ce71-image2.png](../../../../assets/337281172/9728ce71-image2.png)
+![9728ce71-image2.png](../../../../assets/337281172/9728ce71-image2.png){ width="416" }
 
 5) Read the license agreement and then select the ‘I accept the terms...” option.  Then click the Next button.
 
 6) The following screen will then appear.  Accept the default folder for the app’s files by clicking on the Next button.
 
-![5728ce71-image3.png](../../../../assets/337281172/5728ce71-image3.png)
+![5728ce71-image3.png](../../../../assets/337281172/5728ce71-image3.png){ width="427" }
 
 7) The following confirmation screen should then appear.  Click on the Install button to proceed.
 
-![1728ce71-image4.png](../../../../assets/337281172/1728ce71-image4.png)
+![1728ce71-image4.png](../../../../assets/337281172/1728ce71-image4.png){ width="425" }
 
 8) Once the files have been installed to your PC you will see the following confirmation screen.  Select the Finish button.  
   
-![d328ce71-image5.png](../../../../assets/337281172/d328ce71-image5.png)
+![d328ce71-image5.png](../../../../assets/337281172/d328ce71-image5.png){ width="439" }
 
 # **B. Initial Startup of SIMPLIS**
 
 1) From the Windows Start / All Programs menu you will now see SIMPLIS listed. Double click on it to start the program.  
 The example below is for version 8.0
 
-![9328ce71-image6.png](../../../../assets/337281172/9328ce71-image6.png)
+![9328ce71-image6.png](../../../../assets/337281172/9328ce71-image6.png){ width="344" }
 
 2) On the first run of the program you will need to set a few options.  Select the Network option and then click the OK button when you see the prompt below on your PC.
 
-![5328ce71-image7.png](../../../../assets/337281172/5328ce71-image7.png)
+![5328ce71-image7.png](../../../../assets/337281172/5328ce71-image7.png){ width="292" }
 
 3) Enter the name of the license server provided to you in the box in the screen below.  Then click the OK button. Note: **users need to be connected to VPN in order to see the servers**
 
@@ -111,17 +111,17 @@ The example below is for version 8.0
 
 **[5656@sjlicsrv.adsiv.analog.com](mailto:5656@sjlicsrv.adsiv.analog.com)**
 
-![1328ce71-image8.png](../../../../assets/337281172/1328ce71-image8.png)
+![1328ce71-image8.png](../../../../assets/337281172/1328ce71-image8.png){ width="468" }
 
 4) Click the OK button in the screen below.
 
-![ef28ce71-image9.png](../../../../assets/337281172/ef28ce71-image9.png)
+![ef28ce71-image9.png](../../../../assets/337281172/ef28ce71-image9.png){ width="440" }
 
 You should then see the SIMPLIS program running on your PC
 
                (Version 8.0 is shown below)
 
-![1b28ce71-image10.png](../../../../assets/337281172/1b28ce71-image10.png)
+![1b28ce71-image10.png](../../../../assets/337281172/1b28ce71-image10.png){ width="468" }
 
 # **Reference:**
 

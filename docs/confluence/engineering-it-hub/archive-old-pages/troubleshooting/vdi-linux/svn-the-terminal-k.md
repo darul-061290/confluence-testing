@@ -6,20 +6,20 @@
 
 The user is unable to differentiate between two terminals, but by following these steps, it can be fixed.   
   
-![c36a218d-Pasted-image.png](../../../../assets/337281326/c36a218d-Pasted-image.png)
+![c36a218d-Pasted-image.png](../../../../assets/337281326/c36a218d-Pasted-image.png){ width="359" }
 
 **Steps to be followed:**  
   
 1.click on "kickoff application launcher" on your VDI terminal and select "system settings" as shown in below snip.  
   
   
-![4b6a218d-Pasted-image.png](../../../../assets/337281326/4b6a218d-Pasted-image.png)  
+![4b6a218d-Pasted-image.png](../../../../assets/337281326/4b6a218d-Pasted-image.png){ width="314" }  
   
 2. click on "workspace appearance" and then click on "windows decorations" and now select "laptop" option and Apply as shown in below snip.  
   
-![876a218d-Pasted-image.png](../../../../assets/337281326/876a218d-Pasted-image.png)  
+![876a218d-Pasted-image.png](../../../../assets/337281326/876a218d-Pasted-image.png){ width="656" }  
   
   
 3.Now launch a new session, where we can get left side edge line of terminal as shown in below snip.  
   
-![cb6aed4d-Pasted-image.png](../../../../assets/337281326/cb6aed4d-Pasted-image.png)
+![cb6aed4d-Pasted-image.png](../../../../assets/337281326/cb6aed4d-Pasted-image.png){ width="569" }

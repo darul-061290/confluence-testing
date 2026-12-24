@@ -85,3 +85,9 @@ Default_keyring.keyring
 <table ac:local-id="8c0528a1-9950-3125-af52-775146e8a311" data-layout="default"><tbody><tr ac:local-id="417917c3-206e-35d7-84fd-ad942f398415"><th ac:local-id="52a14bb1-4128-35af-b0ee-5957a425db77"><p local-id="7f5f4f58-1e3a-3cca-bec8-9afc142a9089"><strong>Audience</strong></p></th><td ac:local-id="0203fb39-e9ae-3803-ab1f-a20b138ead2c"><p local-id="472e8b7e-1e7f-3728-afc4-358f63d6fe25">User</p></td></tr><tr ac:local-id="c229c3d9-c335-327d-9159-daedcd768b3c"><th ac:local-id="4438cc53-dcdf-380c-8930-d28caf7775d3"><p local-id="65587163-72a4-330a-8544-88d9ab05f21c"><strong>Document Type</strong></p></th><td ac:local-id="d796dc5f-9252-36d6-8019-ca706f11d7c7"><p local-id="8ab7c9bb-d31e-3261-ab82-d332d1de3aa0">Troubleshooting article</p></td></tr><tr ac:local-id="4f399700-9b6d-3c57-b759-3478eae22def"><th ac:local-id="c4c7d8aa-2413-3227-85cd-7418257a9542"><p local-id="098a6cef-9619-3c4a-9faf-a42090318c7e"><strong>Related tool or process</strong></p></th><td ac:local-id="e36b8873-1204-3702-95c7-d2a0ebd84a7b"><p local-id="550bdf6c-c15b-35d1-b728-acc4418fe17d">GNOME Keyring, VDI, Linux/LDAP password</p></td></tr></tbody></table>
 
 **On this page**
+
+- [Overview](#overview)
+- [Symptoms](#symptoms)
+- [When to Use This Article](#when-to-use-this-article)
+- [Resolution Steps](#resolution-steps)
+- [Validation](#validation)

@@ -95,7 +95,7 @@ For bedrock and Azure you hook it to your subscription so they could probably be
 
 When a guardrail evaluates a request or response, it returns a result and executes actions based on whether the check **passes (On Success)** or **fails (On Failure)**.
 
-![image-2025-9-25_14-29-29.png](../../../../assets/unavailable-image.svg)
+![image-2025-9-25_14-29-29.png](https://analog.atlassian.net/wiki/download/attachments/163152995/image-2025-9-25_14-29-29.png)
 
 ### **On Success / On Failure Options**
 
@@ -127,24 +127,24 @@ But one or two have more detailed options which will be listed here.
 
 ## Moderate Content
 
-![image-2025-9-25_14-26-41.png](../../../../assets/unavailable-image.svg)
+![image-2025-9-25_14-26-41.png](https://analog.atlassian.net/wiki/download/attachments/163152995/image-2025-9-25_14-26-41.png)
 
 This one has a selection of which type of content to block.
 
 ## No PII
 
-![image-2025-9-25_14-27-28.png](../../../../assets/unavailable-image.svg)
+![image-2025-9-25_14-27-28.png](https://analog.atlassian.net/wiki/download/attachments/163152995/image-2025-9-25_14-27-28.png)
 
 This one allows the selection of the types of PII to be filtered
 
 ## Check Language
 
-![image-2025-9-25_14-28-33.png](../../../../assets/unavailable-image.svg)
+![image-2025-9-25_14-28-33.png](https://analog.atlassian.net/wiki/download/attachments/163152995/image-2025-9-25_14-28-33.png)
 
 This one has an extensive list of languages much more than in the screen shot.
 
 ## Basic Checks
 
-![image-2025-9-25_14-30-46.png](../../../../assets/unavailable-image.svg)
+![image-2025-9-25_14-30-46.png](https://analog.atlassian.net/wiki/download/attachments/163152995/image-2025-9-25_14-30-46.png)
 
 This is a selection of some of the basic checks

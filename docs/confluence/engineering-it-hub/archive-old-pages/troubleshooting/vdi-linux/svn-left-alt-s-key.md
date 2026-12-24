@@ -20,27 +20,27 @@
 
 **Click on copy symbol and save it as shown in the prompt.**
 
-![e212a278-Picture1.png](../../../../assets/337281076/e212a278-Picture1.png)
+![e212a278-Picture1.png](../../../../assets/337281076/e212a278-Picture1.png){ width="435" }
 
-![3582e2b8-Picture2.png](../../../../assets/337281076/3582e2b8-Picture2.png)
+![3582e2b8-Picture2.png](../../../../assets/337281076/3582e2b8-Picture2.png){ width="357" }
 
 **Step 2:**
 
 **We need to move the cursor on copy profile to see the “Gear” symbol.**
 
-![34e2a6b8-Picture3.png](../../../../assets/337281076/34e2a6b8-Picture3.png)
+![34e2a6b8-Picture3.png](../../../../assets/337281076/34e2a6b8-Picture3.png){ width="480" }
 
 **Step 3:**
 
 **Click on the "Advance option" as shown on the snip.**
 
-![b943aeb8-Picture4.png](../../../../assets/337281076/b943aeb8-Picture4.png)
+![b943aeb8-Picture4.png](../../../../assets/337281076/b943aeb8-Picture4.png){ width="450" }
 
 **Step 4:**
 
 **Click on “input” and under “modifier keys” click on the " ALT Key " drop-down, then select “ Both Local” and scroll down " save " it.**
 
-![99a4e63c-Picture5.png](../../../../assets/337281076/99a4e63c-Picture5.png)
+![99a4e63c-Picture5.png](../../../../assets/337281076/99a4e63c-Picture5.png){ width="552" }
 
 **Step 5:**
 

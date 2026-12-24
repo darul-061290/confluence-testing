@@ -181,3 +181,23 @@ After removing the compatibility flag:
 <span id="audience"></span><span id="green-user-red-linux-admin"></span>
 
 <table data-layout="default"><tbody><tr><th><p><strong>Audience</strong></p></th><th><p></p></th></tr><tr><td data-highlight-colour="#f4f5f7"><p><strong>Document Type</strong></p></td><td data-highlight-colour="#f4f5f7"><p></p></td></tr><tr><td data-highlight-colour="#f4f5f7"><p><strong>Related Tools</strong></p></td><td data-highlight-colour="#f4f5f7"><p></p></td></tr><tr><td data-highlight-colour="#f4f5f7"><p><strong>UDE-Function</strong></p></td><td data-highlight-colour="#f4f5f7"><p></p></td></tr><tr><td data-highlight-colour="#f4f5f7"><p><strong>Author</strong></p></td><td data-highlight-colour="#f4f5f7"><p><span class="copied-mention">Nandha Kannan</span></p></td></tr><tr><td data-highlight-colour="#f4f5f7"><p><strong>Date Published</strong></p></td><td data-highlight-colour="#f4f5f7"><p></p></td></tr><tr><td data-highlight-colour="#f4f5f7"><p><strong>Date updated</strong></p></td><td data-highlight-colour="#f4f5f7"><p></p></td></tr></tbody></table>
+
+- [Issue Summary](#issue-summary)
+- [Scope of This Article](#scope-of-this-article)
+- [Symptoms](#symptoms)
+- [Root Cause](#root-cause)
+- [Technical Explanation](#technical-explanation)
+- [Impact of This Setting](#impact-of-this-setting)
+- [Resolution Steps](#resolution-steps)
+- [Step 1: Open Command Prompt](#step-1-open-command-prompt)
+- [Step 2: Check Compatibility Entries](#step-2-check-compatibility-entries)
+- [Step 3: Remove the ETX Compatibility Entry](#step-3-remove-the-etx-compatibility-entry)
+- [Step 4: Relaunch ETX Client](#step-4-relaunch-etx-client)
+- [Validation](#validation)
+- [When to Use This KB](#when-to-use-this-kb)
+- [When NOT to Use This KB](#when-not-to-use-this-kb)
+- [Outcome](#outcome)
+- [Key Takeaways](#key-takeaways)
+- [Image Reference](#image-reference)
+- [Reference](#reference)
+- [Related articles](#related-articles)

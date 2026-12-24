@@ -6,7 +6,7 @@
 
 Please connect to DRAC console of new blades in cfl110\* series using IPs mentioned below with "OME Modular (Lead)" and default DRAC creds.
 
-![35dac3f6-drac-dell.png](../../../../assets/337281303/35dac3f6-drac-dell.png)
+![35dac3f6-drac-dell.png](../../../../assets/337281303/35dac3f6-drac-dell.png){ width="1025" }
 
 <span id="adblmx7k02-backup"></span><span id="gwqswm3"></span><span id="10-121-192-30"></span>
 

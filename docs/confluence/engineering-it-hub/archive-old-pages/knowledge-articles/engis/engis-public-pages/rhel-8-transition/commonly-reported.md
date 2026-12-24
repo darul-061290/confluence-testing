@@ -10,6 +10,19 @@ IT is developing an automated solution for these issues. Details will be communi
 
 This page will be updated with the latest information relating to the issues and their solutions.
 
+- [Incorrect taskbar icons, or icons showing as exclamation marks.](#incorrect-taskbar-icons-or-icons-showing-as-exclamation-marks)
+- [Cause](#cause)
+- [Solution](#solution)
+- [Missing menu bar.](#missing-menu-bar)
+- [Cause](#cause)
+- [Solution](#solution)
+- [Sluggish GUI performance](#sluggish-gui-performance)
+- [Cause](#cause)
+- [Solution](#solution)
+- [Opening the Dolphin file browser locks up you system](#opening-the-dolphin-file-browser-locks-up-you-system)
+- [Cause](#cause)
+- [Solution](#solution)
+
 # Incorrect taskbar icons, or icons showing as exclamation marks.
 
 For example:  
@@ -29,13 +42,13 @@ Removing the `~/.cache` folder forces the applications to rebuild their cached f
 
 For example:
 
-![CIW_missing_menu.png](../../../../../../assets/unavailable-image.svg)
+![CIW_missing_menu.png](https://analog.atlassian.net/wiki/download/attachments/337022805/CIW_missing_menu.png)
 
   
   
 In general, the menu bar options are controlled, and can be customized, through the Window Decorations settings page:  
 
-![image-2025-3-5_13-13-7.png](../../../../../../assets/unavailable-image.svg)
+![image-2025-3-5_13-13-7.png](https://analog.atlassian.net/wiki/download/attachments/337022805/image-2025-3-5_13-13-7.png)
 
 ## Cause
 
@@ -49,7 +62,7 @@ The best way to consistently remove conflicts from CentOS7 is to remove the ~/.c
 
 Please note, that there are many causes of sluggish GUI performance. Each case should be logged with IT for investigation.
 
-![image-2025-3-5_16-40-25.png](../../../../../../assets/unavailable-image.svg)
+![image-2025-3-5_16-40-25.png](https://analog.atlassian.net/wiki/download/attachments/337022805/image-2025-3-5_16-40-25.png)
 
 ## Cause
 
@@ -65,7 +78,7 @@ Removing the `~/.cache` folder forces the applications to rebuild their cached f
 
 Opening the Dolphin file browser locks up your system and floods your screen with endless "Filesystem is not responding" error messages. For example:
 
-![image-2025-3-5_16-43-45.png](../../../../../../assets/unavailable-image.svg)
+![image-2025-3-5_16-43-45.png](https://analog.atlassian.net/wiki/download/attachments/337022805/image-2025-3-5_16-43-45.png)
 
 ## Cause
 

@@ -32,7 +32,7 @@ Note that if the alert condition exists but you mark it as 'Resolved' in PagerDu
 
 - Look into the alert body in PagerDuty, example below
 
-![3bda324e-trouble_helpdesk.png](../../../../assets/337281375/3bda324e-trouble_helpdesk.png)
+![3bda324e-trouble_helpdesk.png](../../../../assets/337281375/3bda324e-trouble_helpdesk.png){ width="500" }
 
 - Pay attention to the box, site, status, and owner (you should know who the VIPs are).
 - Find out if the box-in-question is accessible (in the example above, the box refers to cfl10005 in site Colorado Springs)
@@ -72,7 +72,7 @@ Note that if the alert condition exists but you mark it as 'Resolved' in PagerDu
 
 - Look into the alert body in PagerDuty, example below
 
-![f7da324e-trouble_helpdesk2.png](../../../../assets/337281375/f7da324e-trouble_helpdesk2.png)
+![f7da324e-trouble_helpdesk2.png](../../../../assets/337281375/f7da324e-trouble_helpdesk2.png){ width="500" }
 
 - Pay attention to the box, site, status. No need to look at the owner because this is less urgent than 'stuck at starting' (unless it is preventing the next reservation from starting)
 - If the status says "Started"  
@@ -97,7 +97,7 @@ Note that if the alert condition exists but you mark it as 'Resolved' in PagerDu
 
 - Look into the alert body in PagerDuty, example below:
 
-![7bda324e-daily_scheduler.png](../../../../assets/337281375/7bda324e-daily_scheduler.png)
+![7bda324e-daily_scheduler.png](../../../../assets/337281375/7bda324e-daily_scheduler.png){ width="500" }
 
 - Pay attention to the 'task\_name' value  
   - If task\_name is "create\_or\_update\_sites\_against\_yaml", verify there's no recent change on "/cad/adi/etc/yaml/site\_variables.yaml"
@@ -128,7 +128,7 @@ If you do, please
 
 - Look into the alert body in PagerDuty, example below:
 
-![7bda324e-reservation_scheduler.png](../../../../assets/337281375/7bda324e-reservation_scheduler.png)
+![7bda324e-reservation_scheduler.png](../../../../assets/337281375/7bda324e-reservation_scheduler.png){ width="400" }
 
 - Pay attention to the site\_name (in the example above, the site does not exist in /cad/adi/etc/yaml/site\_variables.yaml, which is the reason why it is stuck)
 - Escalate to the Development team

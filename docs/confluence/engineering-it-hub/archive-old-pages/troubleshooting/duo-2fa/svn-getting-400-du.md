@@ -8,7 +8,7 @@ Indication:
 
 When user trying to authenticate with Yubikey receiving following error "400 Duplicate resource"
 
-![8899832b-Pasted-image.png](../../../../assets/337281272/8899832b-Pasted-image.png)
+![8899832b-Pasted-image.png](../../../../assets/337281272/8899832b-Pasted-image.png){ width="614" }
 
 Solution:
 
@@ -17,6 +17,6 @@ Solution:
 3.Search for user-id or Yubikey serial number on the page  
 4.Delete the hardware token as shown below
 
-![c899832b-Pasted-image.png](../../../../assets/337281272/c899832b-Pasted-image.png)
+![c899832b-Pasted-image.png](../../../../assets/337281272/c899832b-Pasted-image.png){ width="604" }
 
 5.Once the hardware token is deleted then the user needs the new device then he should be able to authenticate.

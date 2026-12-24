@@ -19,7 +19,7 @@
 
 **\*WARNING\* (DISPLAY "<not defined>")**
 
-**![e60e0b2f-Error-Message.png](../../../../assets/337281075/e60e0b2f-Error-Message.png)**
+**![e60e0b2f-Error-Message.png](../../../../assets/337281075/e60e0b2f-Error-Message.png){ width="463" }**
 
 **2. Purpose**
 
@@ -40,7 +40,7 @@
 
 - - **In my example, the output of the first command was :3 but yours might be :1.0 or :2, etc., and use the exact output of the first command. Now suggest the user give a try with " cds20 & "**
 
-**![a20e0b2f-setenv.png](../../../../assets/337281075/a20e0b2f-setenv.png)**
+**![a20e0b2f-setenv.png](../../../../assets/337281075/a20e0b2f-setenv.png){ width="471" }**
 
 **4. Categorization**
 

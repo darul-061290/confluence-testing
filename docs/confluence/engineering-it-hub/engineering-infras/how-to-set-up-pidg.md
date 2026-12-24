@@ -66,3 +66,12 @@ If you still cannot connect, submit a ticket to [Engineering IT](https://getit.c
 <table ac:local-id="44f29fa4-6d0c-3058-9a76-3ec3cfe75ab0" data-layout="default"><tbody><tr ac:local-id="88bf608a-364b-3902-a90e-9d934b3ee0c4"><th ac:local-id="d845fee1-8679-3eac-ab59-b317f38c99ae"><p local-id="fe634bc8-20b6-3863-a7f7-02a380ad7c1b"><strong>Audience</strong></p></th><td ac:local-id="24b3f451-c6d3-3da6-b0bc-c91750b464ff"><p local-id="2e1b118e-4af8-32ec-a53a-c9c58fa7cc71">User</p></td></tr><tr ac:local-id="49b507c0-a53f-3773-a36e-5d2628090019"><th ac:local-id="99e7a39c-31e6-3103-9e15-137caec80b64"><p local-id="1c77f515-6c00-341f-9da0-e934f8cbf113"><strong>Document Type</strong></p></th><td ac:local-id="9114cfba-8e49-3130-8fd0-df7343ae263d"><p local-id="689261cb-a07e-392c-b96a-9affd6ddc8ea">How-to article</p></td></tr><tr ac:local-id="82cc7c6d-2af7-3908-8dc1-e0cf2dd85a35"><th ac:local-id="eecb3e04-894e-3587-b217-e8e9ebc33f50"><p local-id="88e53ac9-0886-3009-9f54-fb252728164a"><strong>Related tool or process</strong></p></th><td ac:local-id="c769a4f2-ef2b-37df-aa14-4f070abc3899"><p local-id="7643dc8a-6d9f-341b-8fc8-7b5e5ccd8949">Pidgin, Linux, RHEL 8</p></td></tr><tr ac:local-id="d379ab47-8096-3779-88c8-6b66d88b96cd"><th ac:local-id="bc5d8605-0f4e-34da-ad58-5636d0b7f7fa"><p local-id="c0356481-2bf6-3d38-824b-caccbaae096e"><strong>Author</strong></p></th><td ac:local-id="4a1b084b-32cd-3b10-9404-24aa7e514ba6"><p local-id="98efa710-7ed7-37de-9a8e-6dfc09c97cf8">Praveen Futado</p></td></tr><tr ac:local-id="cdcfd711-3159-35a1-8133-c7b67addccc9"><th ac:local-id="de3e25ca-07a3-3f11-bde0-f2966599789f"><p local-id="9e189403-0e6d-3cd8-9ebb-b3259c478505"><strong>Owner</strong></p></th><td ac:local-id="5d3648f5-70b7-3b5f-93d5-01f0afacce09"><p local-id="9d55bbe6-3c5b-33cb-91d8-97562c0b4660">Praveen Futado</p></td></tr></tbody></table>
 
 **On this page**
+
+- [Overview](#overview)
+- [What You Need](#what-you-need)
+- [Set Up Pidgin](#set-up-pidgin)
+- [Use Pidgin](#use-pidgin)
+- [Change or Remove an Account](#change-or-remove-an-account)
+- [Troubleshooting](#troubleshooting)
+- [Office Communicator (Older Setup)](#office-communicator-older-setup)
+- [Support](#support)

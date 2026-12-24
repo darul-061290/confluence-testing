@@ -105,21 +105,21 @@ For Atlassian & DevOps tool support, please submit a ticket with EE at: eehelp.w
   - Add ServiceNow originating Ticket URL
   - Add Affected user - Set to ServiceNow Caller
 
-![cb8d91d2-Pasted-image.png](../../../../assets/337281100/cb8d91d2-Pasted-image.png)
+![cb8d91d2-Pasted-image.png](../../../../assets/337281100/cb8d91d2-Pasted-image.png){ width="330" }
 
 - Copy Existing ServiceNow ticket description, identify which Atlassian tool issue is with and fill in as much information known as able.
 
 For **Incident** Tickets: There is a new "Transfer to EE help" button in ServiceNow which will help transfer the ServiceNow ticket to Jira Service Desk. This will create a Jira ticket, transfer the history, any attachments, and close the ticket in ServiceNow. Additionally, it will put the Jira ticket link in the close resolution. This should greatly streamline the process and improve efficiency and eliminate manual process.  
 
-![db8d91d2-Pasted-image.png](../../../../assets/337281100/db8d91d2-Pasted-image.png)
+![db8d91d2-Pasted-image.png](../../../../assets/337281100/db8d91d2-Pasted-image.png){ width="1217" }
 
 At each stage user will get a notification email. Ticket is created, it takes 30 to 60 seconds to transfer the ticket to Jira once you press ”Transfer to EE Help”.  User will get following email
 
-![9f8d91d2-Pasted-image.png](../../../../assets/337281100/9f8d91d2-Pasted-image.png)
+![9f8d91d2-Pasted-image.png](../../../../assets/337281100/9f8d91d2-Pasted-image.png){ width="793" }
 
 Jira will send ticket.
 
-![178d91d2-Pasted-image.png](../../../../assets/337281100/178d91d2-Pasted-image.png)
+![178d91d2-Pasted-image.png](../../../../assets/337281100/178d91d2-Pasted-image.png){ width="687" }
 
 **Standard version for Outlook emails:**
 

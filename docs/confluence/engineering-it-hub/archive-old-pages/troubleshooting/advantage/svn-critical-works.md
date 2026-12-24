@@ -6,7 +6,7 @@
 
 CRITICAL: Workspace Error. Please login to PiServer
 
-![9b94a1e0-piserver_issue.png](../../../../assets/337281258/9b94a1e0-piserver_issue.png)
+![9b94a1e0-piserver_issue.png](../../../../assets/337281258/9b94a1e0-piserver_issue.png){ width="665" }
 
 **Solution:**
 

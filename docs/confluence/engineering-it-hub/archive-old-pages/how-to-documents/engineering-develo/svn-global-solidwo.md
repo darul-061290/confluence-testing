@@ -31,6 +31,6 @@ Solidworks is a mechanical CAD solid modeler from Dassault Systemes SolidWorks C
 
 **To download the Solidworks installer**, Go to [http://www.adieng.analog.com/cad/pc\_software\_registration/registration.php](http://www.adieng.analog.com/cad/pc_software_registration/registration.php "http://www.adieng.analog.com/cad/pc_software_registration/registration.php") Then select SolidworksUser would need admin rights to install the software
 
-![ff27f0fe-Pasted-image.png](../../../../assets/337281620/ff27f0fe-Pasted-image.png)
+![ff27f0fe-Pasted-image.png](../../../../assets/337281620/ff27f0fe-Pasted-image.png){ width="898" }
 
 **For License:** SolidWorks is licensed individually by group. For license access, you'll likely need to procure your own licenses; otherwise, please contact the person in your group who maintains your group's licenses, if any.

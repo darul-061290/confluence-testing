@@ -141,3 +141,16 @@ xauth list
 <table ac:local-id="00af91050525" data-layout="default"><tbody><tr ac:local-id="86a02fb17616"><th ac:local-id="4b6f1845fb00"><p local-id="6c1104397bf2"><strong>Category</strong></p></th><td ac:local-id="cc1207fba411"><p local-id="626357cae1e6">Linux | GUI | X11 Authentication</p></td></tr><tr ac:local-id="429a54d6d836"><th ac:local-id="3e43e1a04f66"><p local-id="3bf31b8763d6"><strong>Severity</strong></p></th><td ac:local-id="feb1e65815c7"><p local-id="fa5fc70b6b90">Medium (GUI applications unavailable)</p></td></tr><tr ac:local-id="ec75cb4c93e3"><th ac:local-id="c60c616e682f"><p local-id="2e553c8357db"><strong>Author</strong></p></th><td ac:local-id="5e36f2f8bc76"><p local-id="164ebd6d2173">Praveen Futado</p></td></tr><tr ac:local-id="791dae051a62"><th ac:local-id="607c21f5bf77"><p local-id="e2a659564d75"><strong>Owner</strong></p></th><td ac:local-id="44eafa30f4b4"><p local-id="003db91b6f40">Praveen Futado</p></td></tr></tbody></table>
 
 **On this page**
+
+- [Overview](#overview)
+- [Symptoms](#symptoms)
+- [Root Cause](#root-cause)
+- [Prerequisites](#prerequisites)
+- [Resolution](#resolution)
+- [Validation](#validation)
+- [Troubleshooting](#troubleshooting)
+- [Impact Analysis](#impact-analysis)
+- [Applicability](#applicability)
+- [FAQ](#faq)
+- [Escalation](#escalation)
+- [Notes](#notes)

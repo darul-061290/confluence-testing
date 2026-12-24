@@ -8,7 +8,7 @@
 
  When one user attempts to share their ETX session with a co-worker, the co-worker (who they have shared the session with) encounters an error message that states, 'Cannot Access Shared Session' while trying to launch it.
 
-![etx cannot access shared session.PNG](../../../../assets/50730037/etx%20cannot%20access%20shared%20session.PNG)
+![etx cannot access shared session.PNG](../../../../assets/50730037/etx%20cannot%20access%20shared%20session.PNG){ width="404" }
 
 **Resolution:**
 
@@ -19,10 +19,10 @@ The following below steps will helps us to fix the issue.
    2. We can observe that the 'Available status' is currently displayed as 'Departed'.
    3. We need to delete the profile and terminate the shared session as follows:
 
- ![image-2023-9-7_15-18-2.png](../../../../assets/50730037/image-2023-9-7_15-18-2.png) 
+ ![image-2023-9-7_15-18-2.png](../../../../assets/50730037/image-2023-9-7_15-18-2.png){ width="419" } 
 
 2. Then, 'clear client cache' on the ETX page and save, as shown below. (This should be done on both the sender and receiver ETX pages)
 
-![image-2023-9-7_15-21-12.png](../../../../assets/50730037/image-2023-9-7_15-21-12.png)
+![image-2023-9-7_15-21-12.png](../../../../assets/50730037/image-2023-9-7_15-21-12.png){ width="560" }
 
 3. Now, resharing the session will help resolve the issue.

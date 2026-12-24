@@ -14,7 +14,7 @@ The script execution fails ( as illustrated below ) with " [failed ]: Entry for 
 
 In such cases we need to engage "Engineering Development Environment Support" to set up an entry for the site in question.  
   
-![146e3615-Pasted-image.png](../../../../assets/337281146/146e3615-Pasted-image.png)
+![146e3615-Pasted-image.png](../../../../assets/337281146/146e3615-Pasted-image.png){ width="811" }
 
 **Case 2:**
 
@@ -24,4 +24,4 @@ Still user sees as "500 Internal Error"
 
 In such cases we engage "Automation team" to troubleshoot further.  
   
-![088e3e15-Pasted-image.png](../../../../assets/337281146/088e3e15-Pasted-image.png)
+![088e3e15-Pasted-image.png](../../../../assets/337281146/088e3e15-Pasted-image.png){ width="819" }

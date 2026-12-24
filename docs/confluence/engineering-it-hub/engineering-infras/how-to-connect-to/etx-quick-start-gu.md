@@ -31,7 +31,7 @@ Netskope is pre-installed on the laptop. Check its status from the system tray i
 ## Step 2: Access the ETX Linux Environment
 
 1. Open the ETX broker for your site (see [ETX Brokers](etx-brokers.md), on-prem and AWS) using **Microsoft Edge**.
-2. Sign in with your Linux credentials. The user ID must be **all lowercase**. If you need to reset your Linux password, see .
+2. Sign in with your Linux credentials. The user ID must be **all lowercase**. If you need to reset your Linux password, see [Reset your Linux password](#reset-your-linux-password).
 3. To configure ETX, open **User Settings > Client Settings**.
 4. Run **Test Launcher**.
 5. Complete the setup using the wizard. The Client Compatibility Wizard checks your system for the Native Client Launcher and, if necessary, lets you download and install it.
@@ -80,3 +80,12 @@ For any issues, contact the IT Service Desk (ITSD) using one of the channels bel
 <table ac:local-id="4531f16b9d19" data-layout="default"><tbody><tr ac:local-id="98645e9805cd"><th ac:local-id="996efdff8b77"><p local-id="2c2c65e4a7e0"><strong>Audience</strong></p></th><td ac:local-id="07bbff7ef3c3"><p local-id="5d2a95b162ae">User</p></td></tr><tr ac:local-id="b6ace6dc99f2"><th ac:local-id="40b9701cb57b"><p local-id="a1f724ccf6fc"><strong>Document Type</strong></p></th><td ac:local-id="e4b78f05a80b"><p local-id="03d33288abed">How-to article</p></td></tr><tr ac:local-id="153665053dee"><th ac:local-id="e02bfad391c4"><p local-id="461fdf757432"><strong>Related tool or process</strong></p></th><td ac:local-id="487def762642"><p local-id="d0df97cf8485">ETX, VDI</p></td></tr><tr ac:local-id="63c67ddcc261"><th ac:local-id="b47963049752"><p local-id="b50ce4edcfda"><strong>Author</strong></p></th><td ac:local-id="3962e45d8195"><p local-id="b757a4e324bb">Praveen Futado</p></td></tr><tr ac:local-id="246d56a21086"><th ac:local-id="0ea494ae8b7b"><p local-id="c3ba036c1e8b"><strong>Owner</strong></p></th><td ac:local-id="dfc01c0710af"><p local-id="8ee5866ab4a7">Praveen Futado</p></td></tr></tbody></table>
 
 **On this page**
+
+- [Overview](#overview)
+- [Step 1: Verify Netskope](#step-1-verify-netskope)
+- [Step 2: Access the ETX Linux Environment](#step-2-access-the-etx-linux-environment)
+- [Reset your Linux password](#reset-your-linux-password)
+- [What to Expect](#what-to-expect)
+- [AWS Cloud Access](#aws-cloud-access)
+- [Support](#support)
+- [Important URLs](#important-urls)

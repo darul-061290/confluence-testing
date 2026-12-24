@@ -1,6 +1,6 @@
 # Get IT Support
 
-## Overview
+## 📋 Overview
 
 Use the descriptions below when submitting GetIT requests for Claude Code Enterprise access or a higher usage limit.
 

@@ -4,7 +4,7 @@
 
 ## What was the upgrade
 
-On  the entire Perforce infrastructure was upgraded:
+On 2024-11-02 the entire Perforce infrastructure was upgraded:
 
 **Commit Server:**
 

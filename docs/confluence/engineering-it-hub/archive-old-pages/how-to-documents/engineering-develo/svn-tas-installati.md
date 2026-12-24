@@ -14,7 +14,7 @@ This should only be installed for users at Chelmsford 2 Elizabeth Drive or 20 Al
 
 1. Navigate to \\chlm2efs01\Public\_Share\ENG\_Software\TAS\11.0.0 
 
-2. Right click ![4c290d6d-image1.png](../../../../assets/337281426/4c290d6d-image1.png)and select Run as Administrator. 
+2. Right click ![4c290d6d-image1.png](../../../../assets/337281426/4c290d6d-image1.png){ width="58" }and select Run as Administrator. 
 
 3. Do you want to allow AP to make changes to your device - select YES 
 
@@ -36,7 +36,7 @@ This should only be installed for users at Chelmsford 2 Elizabeth Drive or 20 Al
 
 12. Click Next.   
   
-![44290d6d-image2.png](../../../../assets/337281426/44290d6d-image2.png)
+![44290d6d-image2.png](../../../../assets/337281426/44290d6d-image2.png){ width="468" }
 
 13. Type “adslicsrv.ads.analog.com” as Hostname and click Next. 
 

@@ -100,7 +100,7 @@ This version is for employees that do not need the full version of Cadence Alleg
 <p><span style="font-size: 12.0pt;font-family: verdana , geneva;">The correct folder to be deleted would be <strong>C:\pcblib\apps\allegro\SPB_&lt;version to be reinstalled&gt;</strong> <em>(e.g. C:\pcblib\apps\allegro\SPB_17.4)</em></span><br/><br/><br/></p>
 <p><span style="font-size: 12.0pt;font-family: verdana , geneva;">To summarize, here is the troubleshooting steps we are using when it comes to Cadence reinstallation and cleanup:</span><br/><span style="font-size: 12.0pt;font-family: verdana , geneva;">1. Uninstall from panel</span><br/><span style="font-size: 12.0pt;font-family: verdana , geneva;">2. Delete C:\pcblib\apps\allegro\SPB_&lt;version to be reinstalled&gt;</span><br/><span style="font-size: 12.0pt;font-family: verdana , geneva;">3. Restart PC</span><br/><span style="font-size: 12.0pt;font-family: verdana , geneva;">4. Reinstall</span></p>
 <p><span style="font-size: 12.0pt;font-family: verdana , geneva;">If the issue still persists, you could delete the registries SpeedXP Suite on HKEY_LOCAL_MACHINE:</span></p>
-<p><span style="font-size: 12.0pt;font-family: verdana , geneva;"><img alt="1a33ae38-Pasted-image.jpg" src="../../../../../assets/337281249/1a33ae38-Pasted-image.jpg"/> </span></p>
+<p><span style="font-size: 12.0pt;font-family: verdana , geneva;"><img alt="1a33ae38-Pasted-image.jpg" src="../../../../../assets/337281249/1a33ae38-Pasted-image.jpg" width="495"/> </span></p>
 <div align="center"> </div>
 </td></tr><tr><td style="width: 100.0%;">
 <h2 style="margin-top: 5.0pt;margin-bottom: 5.0pt;"><span style="font-size: 12.0pt;font-family: verdana , geneva;">L2 Steps:</span></h2>

@@ -9,33 +9,33 @@
 
 Use this page to set up Claude Enterprise with Claude Code in the terminal, VS Code, Claude Desktop, or Claude on the web.
 
-# Before you start
+# :warning: Before you start
 
 <span id="step"></span><span id="action"></span>
 
 <table ac:local-id="a7f75230cfcf" data-layout="align-start" data-table-display-mode="default" data-table-width="550"><colgroup><col style="width: 80.0px;"/><col style="width: 469.0px;"/></colgroup><tbody><tr ac:local-id="b369f70d33a2"><th ac:local-id="f54cbb53316f" valign="top"><p local-id="a7491dd6d9b8">Step</p></th><th ac:local-id="97fb3aa99dab" valign="top"><p local-id="5aa74cdc0f0a">Action</p></th></tr><tr ac:local-id="c825307861f5"><td ac:local-id="b7e2a21c4c15" valign="top"><p local-id="72a4670507b2">1</p></td><td ac:local-id="872e0dcfe88f" valign="top"><p local-id="fc015fd5e7ea">Confirm your account is ready by going to <a href="https://claude.ai">claude.ai</a>.</p></td></tr><tr ac:local-id="c8a107016400"><td ac:local-id="6cf6907a8bd7" valign="top"><p local-id="bf2c057da456">2</p></td><td ac:local-id="f95de4eb9445" valign="top"><p local-id="b17e57a73164">Enter your full <strong>analog.com</strong> email address and select <strong>Continue with SSO</strong>.</p></td></tr></tbody></table>
 
-![adi_claude_1.png](../../../assets/390342719/adi_claude_1.png)
+![adi_claude_1.png](../../../assets/390342719/adi_claude_1.png){ width="521" }
 
 1. Do **not** select **Continue with email**.
 
    Using email sign-in can create a personal account that may conflict with SSO later.
 2. After sign-in, verify that **ADI Main** appears next to your name in the bottom-left corner.
 
-![adi_claude_2.png](../../../assets/390342719/adi_claude_2.png)
+![adi_claude_2.png](../../../assets/390342719/adi_claude_2.png){ width="290" }
 
 1. If you cannot sign in or do not see **ADI Main**, wait for your welcome email.
 2. If you previously used Portkey with Claude Code, remove it first and then return to this guide.
 
    - If you requested a Portkey API key but never configured Claude Code with it, there is nothing to remove.
 
-# Choose how to use Claude
+# 🧭 Choose how to use Claude
 
 <span id="option"></span><span id="use-this-when"></span><span id="what-to-do"></span><span id="typical-time"></span>
 
 <table ac:local-id="b3304a30e163" data-layout="align-start" data-table-display-mode="default" data-table-width="946"><colgroup><col style="width: 238.0px;"/><col style="width: 247.0px;"/><col style="width: 225.0px;"/><col style="width: 236.0px;"/></colgroup><tbody><tr ac:local-id="260f1875bc24"><th ac:local-id="d899f199790f" valign="top"><p local-id="7c741abdaa68">Option</p></th><th ac:local-id="4ab10484655c" valign="top"><p local-id="438f0d7c3525">Use this when</p></th><th ac:local-id="bf55a230d12a" valign="top"><p local-id="d014b1c9faf6">What to do</p></th><th ac:local-id="b44fd0b1dc2a" valign="top"><p local-id="240a99b6df60">Typical time</p></th></tr><tr ac:local-id="d583ccba259e"><td ac:local-id="518493220350" valign="top"><p local-id="befa3876b733">Claude Code in terminal</p></td><td ac:local-id="88bca75b5877" valign="top"><p local-id="d764ad94734f">You want command-line access</p></td><td ac:local-id="499f77b109fe" valign="top"><p local-id="756551ee3d64">Install Claude Code, then complete Steps 1–3 below</p></td><td ac:local-id="7997cb93a13c" valign="top"><p local-id="38f82455c1a0">About 5 minutes</p></td></tr><tr ac:local-id="98261b48165e"><td ac:local-id="72f3ccfce60c" valign="top"><p local-id="8b45e0f56b2a">Claude Code in VS Code</p></td><td ac:local-id="9d84d791ca87" valign="top"><p local-id="9441a3d614bc">You want Claude inside your editor</p></td><td ac:local-id="20941153544c" valign="top"><p local-id="87d8e1e3bd93">Follow the VS Code section</p></td><td ac:local-id="6e8508eacd52" valign="top"><p local-id="ee2f5aec8fae">Few minutes</p></td></tr><tr ac:local-id="303b01d78fa8"><td ac:local-id="c6a90227cf45" valign="top"><p local-id="dbdf166926b6">Claude Desktop or web</p></td><td ac:local-id="bbac7733b86a" valign="top"><p local-id="181fa3a434e7">You want chat and Code tab access without terminal setup</p></td><td ac:local-id="8c60c353332d" valign="top"><p local-id="fa6bee2b189b">Follow the Desktop / web section</p></td><td ac:local-id="297bcc46059f" valign="top"><p local-id="698c0d8f810a">Few minutes</p></td></tr></tbody></table>
 
-# Install Claude Code
+# ⚙️ Install Claude Code
 
 First, check whether Claude Code is already installed by running `claude --version`. If a version number appears, skip ahead to Step 1.
 
@@ -63,7 +63,7 @@ Verify the installation:
 claude --version
 ```
 
-# Step 1: Log in with single sign-on (SSO)
+# 🔑 Step 1: Log in with single sign-on (SSO)
 
 !!! info
     If you used Claude Code before, including through Portkey, log out first: run `claude`, then run `/logout`, then close the terminal.
@@ -88,7 +88,7 @@ claude --version
 7. If the terminal does not receive the authorization automatically, select **Copy code** in your browser and paste it into the terminal.
 8. When the terminal displays **Login successful**, press Enter.
 
-# Step 2: Complete the first-run prompts
+# 🚀 Step 2: Complete the first-run prompts
 
 1. Acknowledge the security notes.
 2. Accept the prompts that appear:
@@ -102,12 +102,12 @@ claude --version
 
 <details class="confluence-expand"><summary>Which prompts will appear again?</summary><ul local-id="cd96952171d4"><li local-id="2db581ffa1d7"><p local-id="1e49bc2b4ebd">Theme selection, security notes, and managed settings approval are one-time prompts.</p></li><li local-id="195ca2d61c77"><p local-id="f75ee4b84b70">Directory access approval appears the first time you launch <code>claude</code> in each new directory.</p></li></ul></details>
 
-# Step 3: Verify
+# ✅ Step 3: Verify
 
 1. Open a new terminal.
 2. Run `claude`. You should see the **Welcome to the ADI Main organization** message at the top.
 
-![adi_claude_4.png](../../../assets/390342719/adi_claude_4.png)
+![adi_claude_4.png](../../../assets/390342719/adi_claude_4.png){ width="379" }
 
 1. Run `/status` and confirm it shows:
 
@@ -124,9 +124,9 @@ claude --version
 
     <table ac:local-id="789e2317e08c" data-layout="default" data-table-display-mode="default"><colgroup><col style="width: 314.0px;"/><col style="width: 445.0px;"/></colgroup><tbody><tr ac:local-id="9d7a932b00f9"><th ac:local-id="3f1f62c301a9" valign="top"><p local-id="c2ace4487f3d">Criterion</p></th><th ac:local-id="a9b4413bd3de" valign="top"><p local-id="fee94801198a">Confirmation</p></th></tr><tr ac:local-id="eda18e928beb"><td ac:local-id="ec00b4f19d37" valign="top"><p local-id="c62eaf49a398">Launch</p></td><td ac:local-id="40314c3c4083" valign="top"><p local-id="41853af4619c">You can launch <code>claude</code> successfully.</p></td></tr><tr ac:local-id="221e88eddb41"><td ac:local-id="5a267e820ea2" valign="top"><p local-id="2cb00c5b403a">Organization shown</p></td><td ac:local-id="92bafbb39f7c" valign="top"><p local-id="af279b3dc6ab">Your account shows <strong>ADI Main</strong>.</p></td></tr><tr ac:local-id="cb35ab01f193"><td ac:local-id="8931b838e1b9" valign="top"><p local-id="14f4676d17ff">Status</p></td><td ac:local-id="c6f4ad9947f0" valign="top"><p local-id="a09f019edb8e"><code>/status</code> confirms <strong>Claude Enterprise account</strong>.</p></td></tr><tr ac:local-id="7b32356fcbc7"><td ac:local-id="47d8f115860f" valign="top"><p local-id="5b9b0a2ba047">Models</p></td><td ac:local-id="fded54f15d70" valign="top"><p local-id="0d790ff4136d"><code>/model</code> shows standard Anthropic model names.</p></td></tr></tbody></table>
 
-# Other ways to use Claude
+# 🖼️ Other ways to use Claude
 
-## Claude Code in VS Code
+## 📁 Claude Code in VS Code
 
 1. Open VS Code.
 2. Open Extensions:
@@ -136,7 +136,7 @@ claude --version
 
 <table ac:local-id="5dc407186d6d" data-layout="align-start" data-table-display-mode="default" data-table-width="760"><tbody><tr ac:local-id="3278ab9e2278"><th ac:local-id="eda8d77b76bd" valign="top"><p local-id="5b6cc4a75573">Platform</p></th><th ac:local-id="7b1e9f50f52b" valign="top"><p local-id="80b13c5f24b3">Shortcut</p></th></tr><tr ac:local-id="64ed0fb30743"><td ac:local-id="11f894e08a1a" valign="top"><p local-id="c3e787ccbf58">Windows / Linux</p></td><td ac:local-id="b8922c23d276" valign="top"><p local-id="8ded4dd86ee0"><code>Ctrl+Shift+X</code></p></td></tr><tr ac:local-id="320fc2a8af14"><td ac:local-id="10c57a51919c" valign="top"><p local-id="9a0a94ea8f28">macOS</p></td><td ac:local-id="087267955f0d" valign="top"><p local-id="dada5ec7c440"><code>Cmd+Shift+X</code></p></td></tr></tbody></table>
 
-![adi_claude_5.png](../../../assets/390342719/adi_claude_5.png)
+![adi_claude_5.png](../../../assets/390342719/adi_claude_5.png){ width="547" }
 
 1. Select **Claude Code for VS Code**.
 
@@ -159,39 +159,24 @@ note11e95857panel\_c1
 3. Select **Authorize**. If prompted to choose an organization, select **ADI Main**.
 4. Return to VS Code and begin using Claude Code.
 
-## Claude Desktop and Claude on the web
+## 🖥️ Claude Desktop and Claude on the web
 
 Download and install Claude Desktop, or go to [claude.ai](https://claude.ai). Sign in with your full **analog.com** email address using **Continue with SSO**, then verify that **ADI Main** appears next to your name in the bottom-left corner.
 
 To use Claude Code in Claude Desktop, select **Code** next to **Home** at the top left of the window.
 
-![adi_claude_8.png](../../../assets/390342719/adi_claude_8.png)notea159e2fb89e0panel\_c1
+![adi_claude_8.png](../../../assets/390342719/adi_claude_8.png){ width="279" }notea159e2fb89e0panel\_c1
 
 You do not need to install Claude Code separately to use the **Code** tab in Claude Desktop. If you also want terminal access, complete the installation steps above.
 
 You do not need to install Claude Code separately to use the **Code** tab in Claude Desktop. If you also want terminal access, complete the installation steps above.
 
-# Next steps
+# ▶️ Next steps
 
-97
-26898f961166
-incomplete
-Read the Best practices guide for model usage and token optimization.
-
-98
-87473dae4efc
-incomplete
-Explore the ADI Global Marketplace to install enterprise plugins and SDLC tools.
-
-99
-b795ca586e7c
-incomplete
-Review your usage at <https://claude.ai/settings/usage>.
-
-100
-01b0e06983de
-incomplete
-Read the FAQ to understand what can be shared with Claude Code Enterprise and which features are not enabled yet.
+- ☐ Read the Best practices guide for model usage and token optimization.
+- ☐ Explore the ADI Global Marketplace to install enterprise plugins and SDLC tools.
+- ☐ Review your usage at <https://claude.ai/settings/usage>.
+- ☐ Read the FAQ to understand what can be shared with Claude Code Enterprise and which features are not enabled yet.
 
 If something is not working, see the Troubleshooting page on ADI Hub.
 

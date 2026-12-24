@@ -15,13 +15,13 @@
 3. Select properties and click on it  
    ![image2019-5-21_18-20-2.png](../../../../assets/50726517/image2019-5-21_18-20-2.png)
 4. In the **Properties** window select the **Compatibility**tab.   
-   ![image2019-5-21_18-21-55.png](../../../../assets/unavailable-image.svg)
+   ![image2019-5-21_18-21-55.png](https://analog.atlassian.net/wiki/download/attachments/50726517/image2019-5-21_18-21-55.png?version=1&modificationDate=1558443115807&api=v2)
 
  5. And Tick on the **Override High DPI scaling behavior** check box.
 
  6. and change the combo from **Application to System**and press**apply**
 
-**![image2019-5-21_18-27-21.png](../../../../assets/unavailable-image.svg)**
+**![image2019-5-21_18-27-21.png](https://analog.atlassian.net/wiki/download/attachments/50726517/image2019-5-21_18-27-21.png?version=1&modificationDate=1558443442511&api=v2)**
 
 **7.** Click OK and **Suspend the active session and relaunch it. The issue will be resolved.**
 

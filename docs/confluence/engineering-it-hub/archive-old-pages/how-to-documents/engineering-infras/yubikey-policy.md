@@ -17,7 +17,7 @@ If you don't already possess a company (or personal) YubiKey, proceed as follows
 - File an expense report.
 - The Yubikey ordered from the company will become the property of Analog Devices, Inc.
 
-Before placing an order, ensure you have gone through the [Duo 2FA video trainings](http://aditube.analog.com/collection/duo), Duo Push documentation (not available).
+Before placing an order, ensure you have gone through the [Duo 2FA video trainings](http://aditube.analog.com/collection/duo), [Duo Push documentation](https://analog-ee.atlassian.net/wiki/download/attachments/109844686/duo_push.pdf).
 
 Should the token be lost or missing, you will need to place a replacement order at your own cost. Contact your local sysadmin to remove the previous token from Duo. In the meantime (before your new order arrives), you may either request a temporary passcode from your local sysadmin or make use of the phone call option (but be aware of the  annual telephony credit limit).
 
@@ -137,7 +137,7 @@ It is advisable to add your desk landline as a backup device.
 After importing, you can start using the token straightaway.
 
 For example, when prompted "Passcode or options", simply touch the Yubikey to trigger the code entry. You'll see a long string being entered into the field in the form below. This is the one-time passcode being entered.   
-![yubikeyusage1.png](../../../../assets/109844686/yubikeyusage1.png)
+![yubikeyusage1.png](../../../../assets/109844686/yubikeyusage1.png){ width="439" }
 
 You can also use your Yubikey on the self-service management portal by selecting the "Enter a Passcode" option:
 
@@ -173,10 +173,8 @@ Attachments:
 
 ### On this page
 
-### 
+### - [Background](#background) - [Company Yubikey policies](#company-yubikey-policies) - [Personal Yubikey policies](#personal-yubikey-policies) - [Supported models](#supported-models) - [Importing a Yubikey](#importing-a-yubikey) - [Add a backup device](#add-a-backup-device) - [Using your Yubikey](#using-your-yubikey) - [Deleting a Yubikey](#deleting-a-yubikey) - [Received 400 Duplicate resource](#received-400-duplicate-resource)
 
 ### Related articles
-
-OPTIONAL: Use this section to list articles that are related to the current article based on the labels you select. Click on the Content by Label macro below to edit it. Update the Label field by typing in the label of your interest. To refine the search results, select Add a filter > Label to add additional labels.
 
 *[contentbylabel macro removed in this copy — resolves against the new space]*

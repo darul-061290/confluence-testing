@@ -6,7 +6,7 @@
 
 When a user tries to launch the Linux VDI in either Window Mode or Multi-Monitor Mode, we generally encounter an error message as "**Call to lnusertemp failed (temporary directories full?) "**
 
-**![736192c3-Error_1.png](../../../../assets/337281344/736192c3-Error_1.png)**
+**![736192c3-Error_1.png](../../../../assets/337281344/736192c3-Error_1.png){ width="553" }**
 
 # Cause
 

@@ -38,9 +38,9 @@ Chrome should trust OS' trust store without additional settings. If users are se
 
 For any domain joined ADI laptops in the network, this should not happen. If it does, open up a command prompt (cmd) window, run '**certutil -dump**'. Make sure you see "**Analog SHA2 Enterprise Certificate Authority**" in the results. If not, contact the Analog CA Team/Desktop Team, and report "user's laptop is not loading Analog CA to the Windows trust store".
 
-![174fec03-Pasted-image.png](../../../../assets/337281246/174fec03-Pasted-image.png)
+![174fec03-Pasted-image.png](../../../../assets/337281246/174fec03-Pasted-image.png){ width="517" }
 
-![174fec03-Pasted-image.png](../../../../assets/337281246/174fec03-Pasted-image.png)
+![174fec03-Pasted-image.png](../../../../assets/337281246/174fec03-Pasted-image.png){ width="519" }
 
 ### Linux
 

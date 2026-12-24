@@ -13,21 +13,21 @@ Open a terminal and enter the following command:
 
 du -h --max-depth=1 "$HOME" --exclude=.snapshot | sort -h
 
-![image-20261204-034200.png](../../../assets/337281776/image-20261204-034200.png)
+![image-20261204-034200.png](../../../assets/337281776/image-20261204-034200.png){ width="558" }
 
 ## 2. Check Nobackup quota in Quota Manager
 
 1. Open <https://qm.eng.analog.com/login>
 2. Sign in using your Linux username and password.
 
-   ![image-20261204-034924.png](../../../assets/337281776/image-20261204-034924.png)
+   ![image-20261204-034924.png](../../../assets/337281776/image-20261204-034924.png){ width="1298" }
 3. After signing in, review your Nobackup quota details:  
    Location: the selected site or location.  
    Size: the quota size assigned to your Nobackup folder.  
    Time Remaining: the remaining duration of a special quota, if shown.  
    *Note: Size does not necessarily mean available free space.*
 
-![image-20261204-045302.png](../../../assets/337281776/image-20261204-045302.png)
+![image-20261204-045302.png](../../../assets/337281776/image-20261204-045302.png){ width="1322" }
 
 ## 3. Need help?
 
@@ -38,4 +38,4 @@ when submitting a support ticket.
 
 <span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1043997"></span>
 
-<table ac:local-id="91a4b30a3ff6" data-layout="align-start" data-table-width="3843.7439999999997"><colgroup><col style="width: 163.0px;"/><col style="width: 455.0px;"/></colgroup><tbody><tr ac:local-id="a19f34e94da6"><th ac:local-id="9d51ad85e01b"><p local-id="5202cf49b85f"></p><p local-id="7fb0842011bf"><strong>Audience</strong></p></th><td ac:local-id="36219162ad39"><p local-id="f59f5e45a2cc"><ac:placeholder ac:local-id="d8de4ab050ee">Who is this article intended for? Select from System Admin, User, or Support Agent.</ac:placeholder></p><p local-id="7979c40227bf"></p></td></tr><tr ac:local-id="b1e336abf3da"><th ac:local-id="8c7df0b033a2"><p local-id="3db958dca65a"><strong>Document Type</strong></p></th><td ac:local-id="1c4949ca67ff"><p local-id="a43e65ab0acd"><ac:placeholder ac:local-id="8005a145441c">What type of document is this?  Select from How-to article, Troubleshooting article, Informational Article, or FAQ.</ac:placeholder></p><p local-id="d043285f62fa"></p></td></tr><tr ac:local-id="9a1af53abeee"><th ac:local-id="500d845db32c"><p local-id="8832fe19b541"><strong>Related tool or process</strong></p></th><td ac:local-id="92d875757abc"><p local-id="578782e92416"><ac:placeholder ac:local-id="f5258dd9ee96">Which tool or process is this article related to? Select from the list of options.</ac:placeholder></p><p local-id="84972526414f"></p></td></tr><tr ac:local-id="783f67b1a031"><th ac:local-id="49e0128adbb3"><p local-id="e311b8f55a6d"><strong>UDE Function</strong></p></th><td ac:local-id="1c033303db59"><p local-id="114e71cb0d30"><ac:placeholder ac:local-id="900f9d242c87">Which UDE functional area does this relate to? </ac:placeholder></p><p local-id="e5e9f06163b7"></p></td></tr><tr ac:local-id="d65ce95445d9"><th ac:local-id="50bdd4045448"><p local-id="ac280bd3da31"><strong>Author</strong></p></th><td ac:local-id="cd28b31e496b"><p local-id="d24256895204"></p></td></tr><tr ac:local-id="45f43f6c26cd"><th ac:local-id="b1ace2118c5b"><p local-id="bed5dbafbd09"><strong>Contributors</strong></p></th><td ac:local-id="fb3f2b45f1ea"><p local-id="0050a44356b4"></p><p local-id="171bf511aa2b"><em>[contributors macro removed in this copy — reports on the copy, not the original]</em></p><p local-id="f664b9c8fe5f"></p></td></tr><tr ac:local-id="10f1545aa865"><th ac:local-id="4236b20c5ba7"><p local-id="bc568f0474e5"><strong>Date updated</strong></p></th><td ac:local-id="f7eb65f9fc74"><p local-id="a6911d458b15"></p><p local-id="fe176e333521"><em>[lastmodifieddate macro removed in this copy — reports on the copy, not the original]</em></p><p local-id="277b96be1494"></p></td></tr></tbody></table>
+<table ac:local-id="91a4b30a3ff6" data-layout="align-start" data-table-width="3843.7439999999997"><colgroup><col style="width: 163.0px;"/><col style="width: 455.0px;"/></colgroup><tbody><tr ac:local-id="a19f34e94da6"><th ac:local-id="9d51ad85e01b"><p local-id="5202cf49b85f"></p><p local-id="7fb0842011bf"><strong>Audience</strong></p></th><td ac:local-id="36219162ad39"><p local-id="f59f5e45a2cc"></p><p local-id="7979c40227bf"></p></td></tr><tr ac:local-id="b1e336abf3da"><th ac:local-id="8c7df0b033a2"><p local-id="3db958dca65a"><strong>Document Type</strong></p></th><td ac:local-id="1c4949ca67ff"><p local-id="a43e65ab0acd"></p><p local-id="d043285f62fa"></p></td></tr><tr ac:local-id="9a1af53abeee"><th ac:local-id="500d845db32c"><p local-id="8832fe19b541"><strong>Related tool or process</strong></p></th><td ac:local-id="92d875757abc"><p local-id="578782e92416"></p><p local-id="84972526414f"></p></td></tr><tr ac:local-id="783f67b1a031"><th ac:local-id="49e0128adbb3"><p local-id="e311b8f55a6d"><strong>UDE Function</strong></p></th><td ac:local-id="1c033303db59"><p local-id="114e71cb0d30"></p><p local-id="e5e9f06163b7"></p></td></tr><tr ac:local-id="d65ce95445d9"><th ac:local-id="50bdd4045448"><p local-id="ac280bd3da31"><strong>Author</strong></p></th><td ac:local-id="cd28b31e496b"><p local-id="d24256895204"></p></td></tr><tr ac:local-id="45f43f6c26cd"><th ac:local-id="b1ace2118c5b"><p local-id="bed5dbafbd09"><strong>Contributors</strong></p></th><td ac:local-id="fb3f2b45f1ea"><p local-id="0050a44356b4"></p><p local-id="171bf511aa2b"><em>[contributors macro removed in this copy — reports on the copy, not the original]</em></p><p local-id="f664b9c8fe5f"></p></td></tr><tr ac:local-id="10f1545aa865"><th ac:local-id="4236b20c5ba7"><p local-id="bc568f0474e5"><strong>Date updated</strong></p></th><td ac:local-id="f7eb65f9fc74"><p local-id="a6911d458b15"></p><p local-id="fe176e333521"><em>[lastmodifieddate macro removed in this copy — reports on the copy, not the original]</em></p><p local-id="277b96be1494"></p></td></tr></tbody></table>

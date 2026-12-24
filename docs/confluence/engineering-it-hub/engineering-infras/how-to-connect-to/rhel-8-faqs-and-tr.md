@@ -327,3 +327,16 @@ At some locations the primary keyboard mapping is the regional language, and an 
 <table ac:local-id="e7765d86da30" data-layout="default"><tbody><tr ac:local-id="48f83fbf5602"><th ac:local-id="e6c97b215792"><p local-id="27cd80801ca6"><strong>Audience</strong></p></th><td ac:local-id="9e95042e3094"><p local-id="a13480ba8e5c">User</p></td></tr><tr ac:local-id="596e00b6ef09"><th ac:local-id="b363d2e0cf45"><p local-id="83df7bef6388"><strong>Document Type</strong></p></th><td ac:local-id="20e658e724f6"><p local-id="eddb1590c593">FAQ and troubleshooting guide</p></td></tr><tr ac:local-id="005df48b60ae"><th ac:local-id="6813ebcc12e5"><p local-id="80bd78e387c7"><strong>Related tool or process</strong></p></th><td ac:local-id="01d674ec3af2"><p local-id="2c11ec34a63b">ETX, VDI, RHEL 8</p></td></tr><tr ac:local-id="811e8149e2b8"><th ac:local-id="d3e8a5324c8b"><p local-id="4e7a8961da3c"><strong>Author</strong></p></th><td ac:local-id="0cbcd8b4a625"><p local-id="fd901f1b52e1">Praveen Futado</p></td></tr><tr ac:local-id="d083c7b383b9"><th ac:local-id="9be3bfdd9f9e"><p local-id="6d661ef3fe43"><strong>Owner</strong></p></th><td ac:local-id="f67df544514c"><p local-id="ab28dbcbdb30">Praveen Futado</p></td></tr></tbody></table>
 
 **On this page**
+
+- [Overview](#overview)
+- [RHEL 8 at a Glance](#rhel-8-at-a-glance)
+- [Reset Your Linux Password](#reset-your-linux-password)
+- [Window Managers](#window-managers)
+- [Known Issues and Workarounds](#known-issues-and-workarounds)
+- [Troubleshooting Guide: ETX Sessions](#troubleshooting-guide-etx-sessions)
+- [Tool Versions and Qualification](#tool-versions-and-qualification)
+- [Legacy Environments](#legacy-environments)
+- [Using and Configuring the ETX Dashboard](#using-and-configuring-the-etx-dashboard)
+- [ETX Client Troubleshooting](#etx-client-troubleshooting)
+- [ETX FAQs](#etx-faqs)
+- [Support](#support)

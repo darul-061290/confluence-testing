@@ -8,7 +8,7 @@ In some very rare scenario user may encounter a Password invalid error when atte
 
 This scenarios is usually seen after user attempts to access ADV after changing his unix password.
 
-![acbc0fb2-p4-invalid-login.png](../../../../assets/337281106/acbc0fb2-p4-invalid-login.png)
+![acbc0fb2-p4-invalid-login.png](../../../../assets/337281106/acbc0fb2-p4-invalid-login.png){ width="723" }
 
 Cause :- The issue seems to be caused by expiry of password key for p4
 

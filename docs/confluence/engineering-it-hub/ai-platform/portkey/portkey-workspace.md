@@ -23,7 +23,7 @@ Once you have a workspace created and are added to it you can login to [Portkey 
 
 ![image-2026-3-11_9-30-36.png](../../../assets/163152175/image-2026-3-11_9-30-36.png)
 
-![image-2026-3-11_9-30-36.png](../../../assets/337281083/image-2026-3-11_9-30-36.png)
+![image-2026-3-11_9-30-36.png](../../../assets/337281083/image-2026-3-11_9-30-36.png){ width="212" }
 
 ## Adding new users to Portkey
 
@@ -31,7 +31,7 @@ To add a new user to Portkey you can select the "Members" tab and "Add Member":
 
 ![image-2026-3-11_9-34-7.png](../../../assets/163152175/image-2026-3-11_9-34-7.png)
 
-![image-2026-3-11_9-34-7.png](../../../assets/337281083/image-2026-3-11_9-34-7.png)
+![image-2026-3-11_9-34-7.png](../../../assets/337281083/image-2026-3-11_9-34-7.png){ width="324" }
 
 Users can be added as a "Member" or a "Manager". Managers can add new members and view and create API keys. Members can only view analytics and logs for their workspace.
 
@@ -42,11 +42,11 @@ Note: Users must login at least once to [Portkey using the SSO option](https://a
 API Keys can be created using the "API Keys" tab.  
 All API keys created should have appropriate metadata added to them, eg:
 
-![image-2026-3-11_9-37-11.png](../../../assets/337281083/image-2026-3-11_9-37-11.png)
+![image-2026-3-11_9-37-11.png](../../../assets/337281083/image-2026-3-11_9-37-11.png){ width="433" }
 
 ![image-2026-3-11_9-37-11.png](../../../assets/163152175/image-2026-3-11_9-37-11.png)
 
-For a list of required metadata please see [Organization Guardrails](portkey-workspace.md).
+For a list of required metadata please see [Organization Guardrails](portkey-workspace.md#OrganizationGuardrails).
 
 If more than one key is required in a workspace it is recommended that all keys are created with appropriate budget limits so that a single key cannot consume the entire workspace budget inadvertently.
 
@@ -56,7 +56,7 @@ The list of available models for your workspace can be viewed from the "Model Ca
 
 ![image-2026-3-11_9-40-41.png](../../../assets/163152175/image-2026-3-11_9-40-41.png)
 
-![image-2026-3-11_9-40-41.png](../../../assets/337281083/image-2026-3-11_9-40-41.png)
+![image-2026-3-11_9-40-41.png](../../../assets/337281083/image-2026-3-11_9-40-41.png){ width="221" }
 
 From here you can view the providers and the specific models.
 
@@ -90,7 +90,7 @@ This metadata can be attached to the API keys by updating the API keys metadata,
 
 ![image-2026-3-11_9-50-51.png](../../../assets/163152175/image-2026-3-11_9-50-51.png)
 
-![image-2026-3-11_9-50-51.png](../../../assets/337281083/image-2026-3-11_9-50-51.png)
+![image-2026-3-11_9-50-51.png](../../../assets/337281083/image-2026-3-11_9-50-51.png){ width="437" }
 
 Alternatively, you can send the metadata as part of your requests, eg:
 

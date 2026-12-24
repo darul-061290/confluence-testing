@@ -20,14 +20,14 @@ The below methods will help us in getting the details of the tape out data
 
 Steps on how to search for tape out details of a project on "Ext foundry".
 
-![145d46dc-extfoundary_tapeout.png](../../../../assets/337281392/145d46dc-extfoundary_tapeout.png)
+![145d46dc-extfoundary_tapeout.png](../../../../assets/337281392/145d46dc-extfoundary_tapeout.png){ width="737" }
 
 In the same way, we can search the 'Adlib Library' to retrieve (obtain) information about the project.
 
 URL : [adlib library system :: adlib Document Index :: AA (analog.com](http://www.tipd.analog.com/ADLIB/adlib/ "http://www.tipd.analog.com/adlib/adlib/")
 
-![27df82d8-adlib_project_search.png](../../../../assets/337281392/27df82d8-adlib_project_search.png)
+![27df82d8-adlib_project_search.png](../../../../assets/337281392/27df82d8-adlib_project_search.png){ width="739" }
 
 From the results, we can examine the information and history of the project, as depicted below.
 
-![99c05a9c-adlib_project_output.png](../../../../assets/337281392/99c05a9c-adlib_project_output.png)
+![99c05a9c-adlib_project_output.png](../../../../assets/337281392/99c05a9c-adlib_project_output.png){ width="746" }

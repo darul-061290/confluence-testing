@@ -21,11 +21,11 @@ Note - CICPI admin can check the project page in cicpi portal and can tell where
 
 1. Shutdown + Locked project
 
-![77029170-Pasted-image.png](../../../../assets/337281368/77029170-Pasted-image.png)
+![77029170-Pasted-image.png](../../../../assets/337281368/77029170-Pasted-image.png){ width="408" }
 
          2. Up and running project
 
-![37029170-Pasted-image.png](../../../../assets/337281368/37029170-Pasted-image.png)
+![37029170-Pasted-image.png](../../../../assets/337281368/37029170-Pasted-image.png){ width="429" }
 
 **Case 1 :- Project is in locked and shutdown state**
 

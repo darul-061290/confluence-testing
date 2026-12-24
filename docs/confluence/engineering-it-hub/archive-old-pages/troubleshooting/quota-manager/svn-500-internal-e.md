@@ -6,7 +6,7 @@
 
 This outlines the procedure to deal with 500 Internal Error with Quota Manager, we generally see the 500 internal error when an user with LDAP location (l)  set to a non SDC location and site\_variables.yaml  file which QM refers ( "/cad/adi/etc/yaml/site\_variables.yaml") doesn't have pointer which maps non SDC lcoation of the LDAP attribute to a SDC location
 
-![37e493af-Pasted-image.png](../../../../assets/337281352/37e493af-Pasted-image.png)
+![37e493af-Pasted-image.png](../../../../assets/337281352/37e493af-Pasted-image.png){ width="539" }
 
 Procedure - In case user encounters "500 Inetrenal error while trying to access the QM manager.
 

@@ -46,7 +46,7 @@ MATLAB (matrix laboratory) is a multi-paradigm numerical computing environment a
 
    **See updated license server on this EEhelp link: Windows Installation on license section:**
 
-   **![503c0d2f-Pasted-image.png](../../../../assets/337281281/503c0d2f-Pasted-image.png)**
+   **![503c0d2f-Pasted-image.png](../../../../assets/337281281/503c0d2f-Pasted-image.png){ width="861" }**
 
 **Note: Check the Windows Installation time to time to see if the MATLAB licensing server updates.**
 

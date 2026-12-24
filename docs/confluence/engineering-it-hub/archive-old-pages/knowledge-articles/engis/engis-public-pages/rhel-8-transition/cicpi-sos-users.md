@@ -34,7 +34,7 @@ $self->{$type} ||= DBI->connect("DBI:mysql:database=$db;host=$host","$user","$pa
 
 The SOS CentOS7 guest machines also have an ETX session profile titled **SOS Guests,** available to SOS users. Example from the Ashburn ETX dashboard:
 
-![engus1_etx2.PNG](../../../../../../assets/unavailable-image.svg)
+![engus1_etx2.PNG](https://analog.atlassian.net/wiki/download/attachments/337018903/engus1_etx2.PNG)
 
 If you do not see the ETX SOS guest profile, please submit a [ServiceNow](https://getit.corpnt.analog.com/sc/catalog.product.aspx?product%5Fid=new_service_request) ticket. The existing CentOS7 and RHEL6 guest machines can also be used to run SOS6.
 

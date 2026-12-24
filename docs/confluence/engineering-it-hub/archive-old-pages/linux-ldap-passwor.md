@@ -38,7 +38,7 @@ Password Rules:
 
 ### On this page
 
-### 
+### - [R&D Linux password policy](#rd-linux-password-policy) - [Corporate policy](#corporate-policy)
 
 ### Related articles
 

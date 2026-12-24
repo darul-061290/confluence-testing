@@ -9,7 +9,7 @@ To resolve this issue we have created a certain steps:
   
  
 
-![Screenshot 2025-01-27 114555.png](../../../../assets/unavailable-image.svg)
+![Screenshot 2025-01-27 114555.png](https://analog.atlassian.net/wiki/download/attachments/337020483/Screenshot%202025-01-27%20114555.png)
 
   
   
@@ -22,7 +22,7 @@ Step 1 :
 2. Copy the ssh-rsa key line fully.   
   
 
-![Screenshot 2025-01-27 114711.png](../../../../assets/unavailable-image.svg)
+![Screenshot 2025-01-27 114711.png](https://analog.atlassian.net/wiki/download/attachments/337020483/Screenshot%202025-01-27%20114711.png)
 
   
   
@@ -38,7 +38,7 @@ Step 2 :
   
 Command : cat $USER/.ssh/known\_hosts |grep <FQDN(hostname of the target machine)>
 
-![image-2025-7-14_18-31-1.png](../../../../assets/unavailable-image.svg)
+![image-2025-7-14_18-31-1.png](https://analog.atlassian.net/wiki/download/attachments/337020483/image-2025-7-14_18-31-1.png)
 
 Step 3: if you are able to complete this far.  
   

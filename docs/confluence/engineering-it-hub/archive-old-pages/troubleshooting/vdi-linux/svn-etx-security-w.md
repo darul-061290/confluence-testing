@@ -8,7 +8,7 @@
 
 In a recent VDI migration from Valencia to Milan, users encountered a security warning when launching the Milan VDI, as below:
 
-![321af376-ETX-Warning-Message.png](../../../../assets/337281398/321af376-ETX-Warning-Message.png)
+![321af376-ETX-Warning-Message.png](../../../../assets/337281398/321af376-ETX-Warning-Message.png){ width="505" }
 
 **Resolution from Support Team:**
 

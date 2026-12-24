@@ -107,7 +107,7 @@ It premised on the fact that access to data marked as export control by a foreig
 
 Identification - The DG block popup will present a leading g\_ on the rule name and there will be an exptctl component on the path of the file which is being blocked from being accessed
 
-![3bd87406-Pasted-image.png](../../../../assets/337281359/3bd87406-Pasted-image.png)
+![3bd87406-Pasted-image.png](../../../../assets/337281359/3bd87406-Pasted-image.png){ width="511" }
 
 EAR classification - There is an EAR value LDAP attribute which distinctly identifies an US citizen , non US citizen and  citizen from US embargoed country , It can be enumerated by looking at LDAP attributes from ldapsearch command output and looking for adiEAR value.
 
@@ -139,7 +139,7 @@ Access to tsmc28nm technology library is controlled by global DG policy hence wh
 
 presented with popup message similar to one shown below -
 
-![bfd87406-Pasted-image.png](../../../../assets/337281359/bfd87406-Pasted-image.png)
+![bfd87406-Pasted-image.png](../../../../assets/337281359/bfd87406-Pasted-image.png){ width="390" }
 
 Action :
 
@@ -218,7 +218,7 @@ Identification - The DG block popup with have word 'contractor' with username on
 
         
 
-![37d87406-Pasted-image.png](../../../../assets/337281359/37d87406-Pasted-image.png)
+![37d87406-Pasted-image.png](../../../../assets/337281359/37d87406-Pasted-image.png){ width="427" }
 
 Action:
 
@@ -245,7 +245,7 @@ uid=59389(pwang8) gid=5000(bdc) groups=5000(bdc),2566(c\_1222),8704(c\_11209),96
 - - Avoid assigning to incorrect L2 team.
   - For L1 to identify the DG block type in Linux Environment
 
-**![b3d87406-Pasted-image.png](../../../../assets/337281359/b3d87406-Pasted-image.png)**
+**![b3d87406-Pasted-image.png](../../../../assets/337281359/b3d87406-Pasted-image.png){ width="540" }**
 
 Suggested Reading -
 

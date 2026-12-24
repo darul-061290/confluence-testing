@@ -11,6 +11,12 @@ This home page has a basic EE-Note skeleton structure that you can use to start 
 
 The following table of contents macro is useful for navigating the Confluence page and for viewing your heading and subheading hierarchy. A table of contents does not typically appear in an EE-Note.
 
+- [Introduction](#introduction)
+- [Body](#body)
+- [Conclusion](#conclusion)
+- [Related Reading](#related-reading)
+- [Document History](#document-history)
+
 # Introduction
 
 EE-Notes require an introduction section that clearly states the document’s scope and purpose. Try to use fewer than 100 words.

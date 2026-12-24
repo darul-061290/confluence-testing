@@ -97,16 +97,16 @@ The installation instructions and installer can be downloaded from: <http://www.
 
 ### **B. DataTool Not able to Launch with error: "Dt2-win-20080819 Error":**
 
-![e81875ef-Pasted-image.png](../../../../assets/337281126/e81875ef-Pasted-image.png)
+![e81875ef-Pasted-image.png](../../../../assets/337281126/e81875ef-Pasted-image.png){ width="981" }
 
 From the error message, the user's Static Key has expired. The license is valid for 3 years, refer to the screenshot above. 
 
 1. Download and install the latest version of DataTool from the site: <http://www.adsdesign.analog.com/~adice/datatool_for_windows/index.shtml>  
 2. Have user request for license from the DataTool page as seen below:
 
-![e81835ef-Pasted-image.png](../../../../assets/337281126/e81835ef-Pasted-image.png)
+![e81835ef-Pasted-image.png](../../../../assets/337281126/e81835ef-Pasted-image.png){ width="721" }
 
-![a01875ef-Pasted-image.png](../../../../assets/337281126/a01875ef-Pasted-image.png)
+![a01875ef-Pasted-image.png](../../../../assets/337281126/a01875ef-Pasted-image.png){ width="864" }
 
 3. Once the license keys have been provided by the software admin.
 

@@ -39,3 +39,8 @@ Add or extend the desktops from the KDE settings:
 <table data-layout="default"><tbody><tr><th><p><strong>Audience</strong></p></th><td><p>User</p></td></tr><tr><th><p><strong>Document Type</strong></p></th><td><p>Troubleshooting article</p></td></tr><tr><th><p><strong>Related tool or process</strong></p></th><td><p>VDI, KDE</p></td></tr><tr><th><p><strong>Author</strong></p></th><td><p>Praveen Futado</p></td></tr><tr><th><p><strong>Owner</strong></p></th><td><p>Praveen Futado</p></td></tr></tbody></table>
 
 **On this page**
+
+- [Overview](#overview)
+- [Issue](#issue)
+- [Cause](#cause)
+- [Solution](#solution)

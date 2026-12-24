@@ -2,17 +2,20 @@
 
 <details class="confluence-expand"><summary>Source metadata</summary><p><strong>Original:</strong> <a href="./">https://analog.atlassian.net/wiki/spaces/ENGIS/pages/337021812/CentOS7+EDA+Vendor+Information</a></p><span id="source-system"></span><span id="confluence"></span><table><tbody><tr><th>Source system</th><td>Confluence</td></tr><tr><th>Source page ID</th><td>119326849</td></tr><tr><th>Space</th><td>ENGIS</td></tr><tr><th>Created</th><td>2019-12-13T14:35:33.970-05:00</td></tr><tr><th>Created by</th><td>Jerry Hershkowitz</td></tr><tr><th>Last updated</th><td>2020-05-07T11:51:23.435-04:00</td></tr><tr><th>Last updated by</th><td>Alan Whooley</td></tr><tr><th>Version</th><td>20</td></tr><tr><th>Placed under</th><td>Engineering</td></tr><tr><th>Copied at</th><td>2026-10-07T11:43:02</td></tr></tbody></table><p><em>This page is a read-only copy. Edits belong on the original.</em></p></details>
 
+- [Major Vendors](#major-vendors)
+- [Minor Vendors](#minor-vendors)
+
 # Major Vendors
 
 ## Cadence
 
 Cadence's [Compute Platform Roadmap](https://www.cadence.com/content/dam/cadence-www/global/en_US/documents/support/cadence-platform-support-plan.pdf) for 2018-2020 shows RHEL 6.5+ and RHEL7 as "Supported", and CentOS 7 (and CentOS 6.5+) as supported for "Selected Products".  Alan Refalo got a clarification from Cadence (from Alberto Yap in Cadence "Platform Services" department, via Jeremy Gelbwachs), in July, 2019, that explained that "Selected" means only those products that are used by Cadence customers on CentOS.  Alan also received further clarifications and assurances from Cadence.
 
-From Adam Sherer via email to Alan Whooley on :
+From Adam Sherer via email to Alan Whooley on 2020-01-09:
 
 *"Red Hat is generally supported by Cadence, but CentOS is only supported on a reactive product-by-product basis. Since Red Hat and CentOS track the same version numbers, the products that do support CentOS often provide support similar to the corresponding Red Hat version as cited on [Cadence.com](http://Cadence.com). It is important to note that while Red Hat is staffed to respond to bugs, CentOS is not because it is an open-source development. This fact also affects the Cadence ability to provide reactive support for CentOS."*
 
-From Craig Kemp via email to Aidan Hennessy on , specifically in relation to Virtuoso.
+From Craig Kemp via email to Aidan Hennessy on 2020-01-24, specifically in relation to Virtuoso.
 
 *"Since CentOS is an “unofficial OS” (community-driven, with no commercial support or backing), we are challenged to provide full support because we have no way to know each and every local version of CentOS is actually the same and 100% compatible with the RHEL source from which it is derived. What this means is for a product like Virtuoso where we do not have official support, we will make our best efforts to recreate any issues, but if we can’t reproduce the issue, we will ask you to recreate it on a supported OS.*  
 *All that said, Virtuoso runs on CentOS and we’ve had no issues from customers who are “unofficially” using it.  So we have no concerns with ADI using it – in the very unlikely event you run into CentOS specific issues, we will work with you to figure out how to report/resolve."*
@@ -25,11 +28,11 @@ Synopsys's [Compute Platforms Roadmap](https://www.synopsys.com/support/licensi
 
 ## Mentor
 
-As of  Calibre supports the CentOS operating system An excerpt from Mentor's Calibre Platform Support Overview and Roadmap:
+As of 2020-05-07 Calibre supports the CentOS operating system An excerpt from Mentor's Calibre Platform Support Overview and Roadmap:
 
 *"The Calibre toolset is supported for use with the Linux® operating system systems supplied by Red Hat, CentOS, and SUSE. <snip>**CentOS Linux is a community-driven free software effort that is derived from the sources of Red Hat Enterprise Linux (RHEL). The Calibre product line is tested and qualified with both RHEL and CentOS, and any references to a specific RHEL version in the Roadmap applies equally to CentOS."*
 
-Prior to  their Calibre roadmap stated:
+Prior to 2020-05-07 their Calibre roadmap stated:
 
 *"If customers encounter problems using Mentor Graphics tools on an unsupported Linux distribution, and the problem can be duplicated on a supported production Linux distribution, it will be addressed through normal Mentor Graphics support policies. If a problem only exists on the unsupported Linux distribution, the fix lies in a change to the Linux environment, not the Mentor Graphics product. In this case, customers should contact their Linux supplier.*Calibre Customer Support can assist a customer by attempting to reproduce an issue on one of the fully qualified production Linux versions."
 

@@ -28,14 +28,14 @@ Follow these steps to install and configure Microsoft Authenticator:
 2. Go to: <https://mysignins.microsoft.com/security-info> and sign in with your ADI work account.
 3. Select **Add sign-in method** and choose **Microsoft** **Authenticator.**
 
-   ![image-2026-8-4_11-21-57.png](../../assets/unavailable-image.svg)
+   ![image-2026-8-4_11-21-57.png](https://analog-ee.atlassian.net/wiki/download/attachments/50738695/image-2026-8-4_11-21-57.png){ width="250" }
 4. Follow the prompts until a QR code is displayed.
 5. Open **Microsoft Authenticator** on your phone.
 6. Tap **+** > **Work or school account** > **Scan QR code.**
 7. Scan the QR code shown on your computer.
 8. Approve the test notification or enter the code shown in the app. Finish the wizard.
 
-   ![image-2026-8-4_11-29-17.png](../../assets/unavailable-image.svg)
+   ![image-2026-8-4_11-29-17.png](https://analog-ee.atlassian.net/wiki/download/attachments/50738695/image-2026-8-4_11-29-17.png){ width="250" }
 9. Sign out and back into a Microsoft 365 service (Outlook, Teams, etc.). Confirm that a notification is sent to the Microsoft Authenticator app.
 
 ## Set-up DUO Authenticator (Contractors / Elevated Access Only)
@@ -59,16 +59,16 @@ For quick instructions, please watch these video tutorials:
 2. Select **Start** setup on the Welcome screen.
 3. Choose your device type (**Mobile phone** recommended) and select **Continue**.
 
-   ![image-2026-8-4_11-38-46.png](../../assets/unavailable-image.svg)
+   ![image-2026-8-4_11-38-46.png](https://analog-ee.atlassian.net/wiki/download/attachments/50738695/image-2026-8-4_11-38-46.png){ width="250" }
 4. Select the country, enter your phone number, verify it is correct, check the confirmation box, and click Continue.
 
-   ![image-2026-8-4_11-52-24.png](../../assets/unavailable-image.svg)
+   ![image-2026-8-4_11-52-24.png](https://analog-ee.atlassian.net/wiki/download/attachments/50738695/image-2026-8-4_11-52-24.png){ width="250" }
 5. Choose your device's operating system and select Continue.
 
-   ![image-2026-8-4_11-53-5.png](../../assets/unavailable-image.svg)
+   ![image-2026-8-4_11-53-5.png](https://analog-ee.atlassian.net/wiki/download/attachments/50738695/image-2026-8-4_11-53-5.png){ width="250" }
 6. Install Duo Mobile from the App Store (iOS) or Google Play (Android). Return to the enrollment window and select I have Duo Mobile installed.
 
-   ![image-2026-8-4_12-2-4.png](../../assets/unavailable-image.svg)
+   ![image-2026-8-4_12-2-4.png](https://analog-ee.atlassian.net/wiki/download/attachments/50738695/image-2026-8-4_12-2-4.png){ width="250" }
 7. Scan the barcode displayed on screen using Duo Mobile's built-in scanner. The Continue button activates after a successful scan.
 8. Select **Send me a Push** to test. Tap Approve on the notification received on your phone.
 
@@ -86,4 +86,4 @@ Detailed instructions for configuring your Yubikey and enrolling with it are ava
 
 <span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1421122"></span>
 
-<table data-layout="align-start" data-table-width="3843.7439999999997"><colgroup><col style="width: 160.0px;"/><col style="width: 418.0px;"/></colgroup><tbody><tr><th><p><strong>Audience</strong></p></th><td><p><ac:placeholder>Who is this article intended for? Select from System Admin, User, or Support Agent.</ac:placeholder></p><p></p></td></tr><tr><th><p><strong>Document Type</strong></p></th><td><p><ac:placeholder>What type of document is this?  Select from How-to article, Troubleshooting article, Informational Article, or FAQ.</ac:placeholder></p><p></p></td></tr><tr><th><p><strong>Related tool or process</strong></p></th><td><p><ac:placeholder>Which tool or process is this article related to? Select from the list of options. </ac:placeholder></p><p></p></td></tr><tr><th><p><strong>UDE Function</strong></p></th><td><p><ac:placeholder>Which UDE functional area does this relate to? </ac:placeholder></p><p></p></td></tr><tr><th><p><strong>Author</strong></p></th><td><p></p></td></tr><tr><th><p><strong>Contributors</strong></p></th><td><p><em>[contributors macro removed in this copy — reports on the copy, not the original]</em></p></td></tr><tr><th><p><strong>Date updated</strong></p></th><td><p></p><p><em>[lastmodifieddate macro removed in this copy — reports on the copy, not the original]</em></p><h3>On this page</h3><h3>Related articles</h3><p><ac:placeholder>OPTIONAL: Use this section to list articles that are related to the current article based on the labels you select. Click on the Content by Label macro below to edit it. Update the Label field by typing in the label of your interest. To refine the search results, select Add a filter &gt; Label to add additional labels.</ac:placeholder></p><p><em>[contentbylabel macro removed in this copy — resolves against the new space]</em></p><p><br/></p><p></p></td></tr></tbody></table>
+<table data-layout="align-start" data-table-width="3843.7439999999997"><colgroup><col style="width: 160.0px;"/><col style="width: 418.0px;"/></colgroup><tbody><tr><th><p><strong>Audience</strong></p></th><td><p></p><p></p></td></tr><tr><th><p><strong>Document Type</strong></p></th><td><p></p><p></p></td></tr><tr><th><p><strong>Related tool or process</strong></p></th><td><p></p><p></p></td></tr><tr><th><p><strong>UDE Function</strong></p></th><td><p></p><p></p></td></tr><tr><th><p><strong>Author</strong></p></th><td><p></p></td></tr><tr><th><p><strong>Contributors</strong></p></th><td><p><em>[contributors macro removed in this copy — reports on the copy, not the original]</em></p></td></tr><tr><th><p><strong>Date updated</strong></p></th><td><p></p><p><em>[lastmodifieddate macro removed in this copy — reports on the copy, not the original]</em></p><h3>On this page</h3><ul><li><a href="#introduction">Introduction</a></li><li><a href="#how-to-enroll-a-smartphone">How to Enroll a Smartphone?</a></li><li><a href="#set-up-microsoft-authenticator">Set Up Microsoft Authenticator</a></li><li><a href="#set-up-duo-authenticator-contractors-elevated-access-only">Set-up DUO Authenticator (Contractors / Elevated Access Only)</a></li><li><a href="#how-to-enroll-a-yubikey">How to enroll a Yubikey?</a></li></ul><h3>Related articles</h3><p></p><p><em>[contentbylabel macro removed in this copy — resolves against the new space]</em></p><p><br/></p><p></p></td></tr></tbody></table>

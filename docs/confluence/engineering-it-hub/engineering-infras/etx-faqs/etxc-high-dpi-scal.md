@@ -50,6 +50,26 @@ When DPI settings are configured at the **All Users** level, Windows stores the 
 
 <table data-layout="default" data-table-display-mode="fixed" data-table-width="520"><colgroup><col style="width: 144.0px;"/><col style="width: 204.0px;"/></colgroup><tbody><tr><td data-highlight-colour="#f0f1f2" valign="top"><p><strong>Audience</strong></p></td><td data-highlight-colour="#ffffff" valign="top"><p> </p></td></tr><tr><td data-highlight-colour="#f0f1f2" valign="top"><p><strong>Document Type</strong></p></td><td data-highlight-colour="#ffffff" valign="top"><p></p></td></tr><tr><td data-highlight-colour="#f0f1f2" valign="top"><p><strong>Related tool or process</strong></p></td><td data-highlight-colour="#ffffff" valign="top"><p> </p></td></tr><tr><td data-highlight-colour="#f0f1f2" valign="top"><p><strong>UDE Function</strong></p></td><td data-highlight-colour="#ffffff" valign="top"><p></p></td></tr><tr><td data-highlight-colour="#f0f1f2" valign="top"><p><strong>Author</strong></p></td><td data-highlight-colour="#ffffff" valign="top"><p><span class="copied-mention">Nandha Kannan</span></p></td></tr><tr><td data-highlight-colour="#f0f1f2" valign="top"><p><strong>Date updated</strong></p></td><td data-highlight-colour="#ffffff" valign="top"><p>77d58a55-29d9-4a5b-ae34-e0dcd3a651b5/fd0291d6-3ad7-4323-8f13-318aa97391c8/static/timestampcom.atlassian.ecosystem67c000d2-256b-43eb-bea0-c72c76d54f90ari:cloud:ecosystem::extension/77d58a55-29d9-4a5b-ae34-e0dcd3a651b5/fd0291d6-3ad7-4323-8f13-318aa97391c8/static/timestampHandy TimestampinlineExtensionPRODUCTIONnativemacro215842895page1EEKMS109838336ari:cloud:confluence:f13c12e8-ffd3-4914-a413-4c0b4b467b98:workspace/6f04497b-2c51-4f60-b830-ef8605337fe1712020:0e6b4db6-c35a-4e50-965c-47b6be29d56bf13c12e8-ffd3-4914-a413-4c0b4b467b98The last page updateMM/dd/yyyy hh:mm a1782572008885Handy Timestamp67c000d2-256b-43eb-bea0-c72c76d54f9077d58a55-29d9-4a5b-ae34-e0dcd3a651b5/fd0291d6-3ad7-4323-8f13-318aa97391c8/static/timestampcom.atlassian.ecosystem67c000d2-256b-43eb-bea0-c72c76d54f90ari:cloud:ecosystem::extension/77d58a55-29d9-4a5b-ae34-e0dcd3a651b5/fd0291d6-3ad7-4323-8f13-318aa97391c8/static/timestampHandy TimestampinlineExtensionPRODUCTIONnativemacro215842895page1EEKMS109838336ari:cloud:confluence:f13c12e8-ffd3-4914-a413-4c0b4b467b98:workspace/6f04497b-2c51-4f60-b830-ef8605337fe1712020:0e6b4db6-c35a-4e50-965c-47b6be29d56bf13c12e8-ffd3-4914-a413-4c0b4b467b98The last page updateMM/dd/yyyy hh:mm a1782572008885Handy Timestamp67c000d2-256b-43eb-bea0-c72c76d54f90</p></td></tr><tr><td data-highlight-colour="#f0f1f2" valign="top"><p><strong>Date published</strong></p></td><td data-highlight-colour="#ffffff" valign="top"><p>77d58a55-29d9-4a5b-ae34-e0dcd3a651b5/fd0291d6-3ad7-4323-8f13-318aa97391c8/static/timestampcom.atlassian.ecosystemHandy TimestampinlineExtensionmacro215842895page1EEKMS109838336ari:cloud:confluence:f13c12e8-ffd3-4914-a413-4c0b4b467b98:workspace/6f04497b-2c51-4f60-b830-ef8605337fe1712020:0e6b4db6-c35a-4e50-965c-47b6be29d56bf13c12e8-ffd3-4914-a413-4c0b4b467b98ari:cloud:ecosystem::extension/77d58a55-29d9-4a5b-ae34-e0dcd3a651b5/fd0291d6-3ad7-4323-8f13-318aa97391c8/static/timestamp9568725a-1b77-49e0-8fac-b227d983c23enativePRODUCTION19.200000762939453Publishing the pageMM/dd/yyyy hh:mm a1782572030548Handy Timestamp9568725a-1b77-49e0-8fac-b227d983c23e77d58a55-29d9-4a5b-ae34-e0dcd3a651b5/fd0291d6-3ad7-4323-8f13-318aa97391c8/static/timestampcom.atlassian.ecosystemHandy TimestampinlineExtensionmacro215842895page1EEKMS109838336ari:cloud:confluence:f13c12e8-ffd3-4914-a413-4c0b4b467b98:workspace/6f04497b-2c51-4f60-b830-ef8605337fe1712020:0e6b4db6-c35a-4e50-965c-47b6be29d56bf13c12e8-ffd3-4914-a413-4c0b4b467b98ari:cloud:ecosystem::extension/77d58a55-29d9-4a5b-ae34-e0dcd3a651b5/fd0291d6-3ad7-4323-8f13-318aa97391c8/static/timestamp9568725a-1b77-49e0-8fac-b227d983c23enativePRODUCTION19.200000762939453Publishing the pageMM/dd/yyyy hh:mm a1782572030548Handy Timestamp9568725a-1b77-49e0-8fac-b227d983c23e</p></td></tr></tbody></table>
 
+- [Issue Summary](#issue-summary)
+- [Scope of This Article](#scope-of-this-article)
+- [Symptoms](#symptoms)
+- [Root Cause](#root-cause)
+- [Technical Explanation](#technical-explanation)
+- [Resolution Steps](#resolution-steps)
+- [Step 1: Locate the ETXC Executable](#step-1-locate-the-etxc-executable)
+- [Step 2: Open Compatibility Settings](#step-2-open-compatibility-settings)
+- [Step 3: Open All Users Compatibility Settings](#step-3-open-all-users-compatibility-settings)
+- [Step 4: Remove Existing DPI Overrides](#step-4-remove-existing-dpi-overrides)
+- [Step 5: Verify](#step-5-verify)
+- [Validation](#validation)
+- [When to Use This KB](#when-to-use-this-kb)
+- [When NOT to Use This KB](#when-not-to-use-this-kb)
+- [Outcome](#outcome)
+- [Key Takeaways](#key-takeaways)
+- [Image Reference](#image-reference)
+- [Reference](#reference)
+- [Related Articles](#related-articles)
+
 ## Technical Explanation
 
 Windows maintains compatibility settings at both the user and system ("All Users") levels.
@@ -209,7 +229,7 @@ After clearing the All Users compatibility settings:
 
 ## Image Reference
 
-![image](../../../assets/unavailable-image.svg)![image](../../../assets/unavailable-image.svg)![image](../../../assets/unavailable-image.svg)
+![image](../../../assets/unavailable-image.svg){ width="610" }![image](../../../assets/unavailable-image.svg){ width="610" }![image](../../../assets/unavailable-image.svg){ width="352" }
 
 ---
 

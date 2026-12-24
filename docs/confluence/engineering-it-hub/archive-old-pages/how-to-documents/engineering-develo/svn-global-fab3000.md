@@ -20,7 +20,7 @@
 
 1. Download PC Software Tools supported by CAD on Microsoft Windows from this link: [PC software registration & download web page (analog.com)](http://www.adieng.analog.com/cad/pc_software_registration/registration.php)
 
-![1c820981-Pasted-image.png](../../../../assets/337281130/1c820981-Pasted-image.png)
+![1c820981-Pasted-image.png](../../../../assets/337281130/1c820981-Pasted-image.png){ width="643" }
 
 4. Scroll down and select this tool:  /numerical/fab3000/win64 
 
@@ -28,7 +28,7 @@
 
 6. Enter your firstname.lastname:   example:   joe.smith 
 
-![d4820981-Pasted-image.png](../../../../assets/337281130/d4820981-Pasted-image.png)
+![d4820981-Pasted-image.png](../../../../assets/337281130/d4820981-Pasted-image.png){ width="638" }
 
 7. Choose Submit 
 
@@ -40,7 +40,7 @@
 
 The license is re-hosted from Wilmington to Ashburn. Please edit the license variable in your system properties as shown below in the screen shot.Please login the jira ticket if there are any questions on this link.[PCB Tool Issues - Engineering Enablement Helpdesk - Service project (analog.com)](https://jira.analog.com/servicedesk/customer/portal/15/create/149)
 
-![65e285c1-a83e1829-a1cc-4668-80d7-c79ecc8d4123.jpg](../../../../assets/337281130/65e285c1-a83e1829-a1cc-4668-80d7-c79ecc8d4123.jpg)
+![65e285c1-a83e1829-a1cc-4668-80d7-c79ecc8d4123.jpg](../../../../assets/337281130/65e285c1-a83e1829-a1cc-4668-80d7-c79ecc8d4123.jpg){ width="778" }
 
 **License** = `6767@ashsvcrh6licsrv.engsvc.analog.com`
 

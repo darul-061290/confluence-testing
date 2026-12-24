@@ -20,7 +20,7 @@ Change Keyboard layout in ETX settings from uk102 to uk101
 
  Sample Error:
 
-![5a2618cb-Pasted-image.jpg](../../../../assets/337281102/5a2618cb-Pasted-image.jpg)
+![5a2618cb-Pasted-image.jpg](../../../../assets/337281102/5a2618cb-Pasted-image.jpg){ width="624" }
 
  
 
@@ -28,6 +28,6 @@ Fix:
 
 Go to ETX Keyboard settings and change Keyboard setting from uk102 to uk101
 
-![5e2618cb-Pasted-image.png](../../../../assets/337281102/5e2618cb-Pasted-image.png)
+![5e2618cb-Pasted-image.png](../../../../assets/337281102/5e2618cb-Pasted-image.png){ width="437" }
 
-![9a2618cb-Pasted-image.jpg](../../../../assets/337281102/9a2618cb-Pasted-image.jpg)
+![9a2618cb-Pasted-image.jpg](../../../../assets/337281102/9a2618cb-Pasted-image.jpg){ width="624" }

@@ -44,7 +44,7 @@ DISPLAY: Undefined variable
 
 =========================
 
-![ec1fc28a-Pasted-image.png](../../../../assets/337281339/ec1fc28a-Pasted-image.png)
+![ec1fc28a-Pasted-image.png](../../../../assets/337281339/ec1fc28a-Pasted-image.png){ width="724" }
 
 In this case we need to setup DISPLAY environmental variable manually using below method.
 

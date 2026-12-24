@@ -37,3 +37,9 @@ If you need help with a RAB reservation, submit a ticket to [Engineering IT](htt
 <table data-layout="default"><tbody><tr><th><p><strong>Audience</strong></p></th><td><p>User</p></td></tr><tr><th><p><strong>Document Type</strong></p></th><td><p>FAQ</p></td></tr><tr><th><p><strong>Related tool or process</strong></p></th><td><p>RAB, RS</p></td></tr></tbody></table>
 
 **On this page**
+
+- [Question](#question)
+- [Answer](#answer)
+- [Why RS keeps a box open](#why-rs-keeps-a-box-open)
+- [What you can do](#what-you-can-do)
+- [Need help?](#need-help)

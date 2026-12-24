@@ -52,7 +52,7 @@ TMIS from a non-ADI machine: User must access through VDI/Citrix. 
 
 Note: VDI/Citrix access, **Managers or Supervisors only** can request via GetIt Service Catalog.  
 
-![15219e0d-Pasted-image.png](../../../../assets/337281366/15219e0d-Pasted-image.png)
+![15219e0d-Pasted-image.png](../../../../assets/337281366/15219e0d-Pasted-image.png){ width="709" }
 
 TMIS Standards Provider.
 
@@ -60,7 +60,7 @@ TMIS Standards Provider.
 
 [https://arl.web.analog.com/](https://arl.web.analog.com/ "https://arl.web.analog.com/")
 
-![d1215e0d-Pasted-image.png](../../../../assets/337281366/d1215e0d-Pasted-image.png)
+![d1215e0d-Pasted-image.png](../../../../assets/337281366/d1215e0d-Pasted-image.png){ width="861" }
 
 **Support Escalation:**
 
@@ -70,4 +70,4 @@ contact point is <https://arl.web.analog.com/help>
 
 TMIS Help Desk login - the user's NT username is used to login.
 
-![59219e0d-Pasted-image.png](../../../../assets/337281366/59219e0d-Pasted-image.png)
+![59219e0d-Pasted-image.png](../../../../assets/337281366/59219e0d-Pasted-image.png){ width="599" }
