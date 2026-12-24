@@ -52,7 +52,7 @@ If a version number prints, VS Code is installed and on your PATH.
 
 # UI Breakdown
 
-![VS Code UI Breakdown.png](../../../../assets/unavailable-image.svg)
+![VS Code UI Breakdown.png](https://analog.atlassian.net/wiki/download/attachments/337019340/VS%20Code%20UI%20Breakdown.png)
 
 <span id="ui-element"></span><span id="use-case"></span>
 
@@ -64,29 +64,29 @@ The below grid of components are the components which you will frequently intera
 
 <span id="explorer-attachment-not-copied-image-2026-7-9-17-3-34-png-open-the-file-file-browser-that-lists-files-in-a-tree-structure"></span><span id="search-attachment-not-copied-image-2026-7-9-17-4-39-png-open-the-file-searches-any-files-content-that-is-visible-in-the-explorer-allows-for-find-replace-functions"></span><span id="source-control-attachment-not-copied-image-2026-7-9-17-5-41-png-open-the-file-ui-utility-for-working-with-git-in-favor-of-the-command-line"></span><span id="debugger-attachment-not-copied-image-2026-7-9-17-6-45-png-open-the-file-debugger-assistive-tool-that-can-debug-scripts-applications"></span>
 
-<table class="wrapped"><colgroup> <col style="width: 25.0%;"/> <col style="width: 25.0%;"/> <col style="width: 25.0%;"/> <col style="width: 25.0%;"/> </colgroup><tbody><tr><td><div class="content-wrapper"><p style="text-align: center;"><strong>Explorer</strong></p><p style="text-align: center;"><strong> </strong></p><p><em>[attachment not copied: image-2026-7-9_17-3-34.png]</em> <a href="../../../../../assets/unavailable-image.svg">open the file</a></p> <p></p><p style="text-align: center;"><strong> </strong>File browser that lists files in a tree structure</p></div></td><td><div class="content-wrapper"><p style="text-align: center;"><strong>Search</strong></p><p style="text-align: center;"><strong> </strong></p><p><em>[attachment not copied: image-2026-7-9_17-4-39.png]</em> <a href="../../../../../assets/unavailable-image.svg">open the file</a></p> <p></p><p style="text-align: center;">Searches any file's content that is visible in the explorer. Allows for <span style="letter-spacing: 0.0px;">find/replace functions</span></p></div></td><td><div class="content-wrapper"><p style="text-align: center;"><strong>Source Control</strong></p><p style="text-align: center;"><strong> </strong></p><p><em>[attachment not copied: image-2026-7-9_17-5-41.png]</em> <a href="../../../../../assets/unavailable-image.svg">open the file</a></p> <p></p><p style="text-align: center;">UI Utility for working with Git in favor of the command line</p></div></td><td><div class="content-wrapper"><p style="text-align: center;"><strong>Debugger</strong></p><p style="text-align: center;"><strong> </strong></p><p><em>[attachment not copied: image-2026-7-9_17-6-45.png]</em> <a href="../../../../../assets/unavailable-image.svg">open the file</a></p> <p></p><p style="text-align: center;">Debugger assistive tool that can debug scripts/applications</p></div></td></tr><tr><td><div class="content-wrapper"><p style="text-align: center;"><strong>Extensions</strong></p><p style="text-align: center;"><strong> </strong></p><p><em>[attachment not copied: image-2026-7-9_17-7-30.png]</em> <a href="../../../../../assets/unavailable-image.svg">open the file</a></p> <p></p><p style="text-align: center;">The marketplace for installing extensions (syntax formatting/highlighting, AI tools, etc.)</p></div></td><td><div class="content-wrapper"><p style="text-align: center;"><strong>Remote Explorer</strong></p><p style="text-align: center;"></p><p><em>[attachment not copied: image-2026-7-9_17-8-36.png]</em> <a href="../../../../../assets/unavailable-image.svg">open the file</a></p><p></p><p style="text-align: center;">Supports opening VS Code sessions in SSH Tunnels, inside of Docker containers, etc.</p><p style="text-align: center;">Dropdown for selecting SSH vs. Docker is <span style="color:var(--ds-background-accent-red-bolder,#c9372c);">highlighted in Red</span></p></div></td><td><div class="content-wrapper"><p style="text-align: center;"><strong>Copilot Chat/Claude Code</strong></p><p style="text-align: center;"><strong> </strong></p><p><em>[attachment not copied: image-2026-7-9_17-10-34.png]</em> <a href="../../../../../assets/unavailable-image.svg">open the file</a></p> <p></p><p style="text-align: center;">Two extensions installed in the <strong>extensions </strong>component. Allows for AI prompting, agent orchestration, and live code suggestions</p><p style="text-align: center;"><strong><span style="color:var(--ds-background-accent-red-bolder,#c9372c);">Claude Code</span> - </strong>Requires enterprise ADI account or Portkey configurations</p><p style="text-align: center;"><strong><span style="color:var(--ds-icon-accent-blue,#1d7afc);">Copilot Chat </span>- </strong> Requires login to GitHub Copilot</p></div></td><td><div class="content-wrapper"><p style="text-align: center;"><strong>Extensions</strong></p><p style="text-align: center;"><strong> </strong></p><p><em>[attachment not copied: image-2026-7-9_17-13-8.png]</em> <a href="../../../../../assets/unavailable-image.svg">open the file</a></p> <p></p><p style="text-align: center;">Any extensions installed by the user via the Extension marketplace will show a logo below the default components. Can be shown/hidden by right clicking on the Activity Bar's background</p></div></td></tr></tbody></table>
+<table class="wrapped"><colgroup> <col style="width: 25.0%;"/> <col style="width: 25.0%;"/> <col style="width: 25.0%;"/> <col style="width: 25.0%;"/> </colgroup><tbody><tr><td><div class="content-wrapper"><p style="text-align: center;"><strong>Explorer</strong></p><p style="text-align: center;"><strong> </strong></p><p><em>[attachment not copied: image-2026-7-9_17-3-34.png]</em> <a href="https://analog.atlassian.net/wiki/download/attachments/337019340/image-2026-7-9_17-3-34.png">open the file</a></p> <p></p><p style="text-align: center;"><strong> </strong>File browser that lists files in a tree structure</p></div></td><td><div class="content-wrapper"><p style="text-align: center;"><strong>Search</strong></p><p style="text-align: center;"><strong> </strong></p><p><em>[attachment not copied: image-2026-7-9_17-4-39.png]</em> <a href="https://analog.atlassian.net/wiki/download/attachments/337019340/image-2026-7-9_17-4-39.png">open the file</a></p> <p></p><p style="text-align: center;">Searches any file's content that is visible in the explorer. Allows for <span style="letter-spacing: 0.0px;">find/replace functions</span></p></div></td><td><div class="content-wrapper"><p style="text-align: center;"><strong>Source Control</strong></p><p style="text-align: center;"><strong> </strong></p><p><em>[attachment not copied: image-2026-7-9_17-5-41.png]</em> <a href="https://analog.atlassian.net/wiki/download/attachments/337019340/image-2026-7-9_17-5-41.png">open the file</a></p> <p></p><p style="text-align: center;">UI Utility for working with Git in favor of the command line</p></div></td><td><div class="content-wrapper"><p style="text-align: center;"><strong>Debugger</strong></p><p style="text-align: center;"><strong> </strong></p><p><em>[attachment not copied: image-2026-7-9_17-6-45.png]</em> <a href="https://analog.atlassian.net/wiki/download/attachments/337019340/image-2026-7-9_17-6-45.png">open the file</a></p> <p></p><p style="text-align: center;">Debugger assistive tool that can debug scripts/applications</p></div></td></tr><tr><td><div class="content-wrapper"><p style="text-align: center;"><strong>Extensions</strong></p><p style="text-align: center;"><strong> </strong></p><p><em>[attachment not copied: image-2026-7-9_17-7-30.png]</em> <a href="https://analog.atlassian.net/wiki/download/attachments/337019340/image-2026-7-9_17-7-30.png">open the file</a></p> <p></p><p style="text-align: center;">The marketplace for installing extensions (syntax formatting/highlighting, AI tools, etc.)</p></div></td><td><div class="content-wrapper"><p style="text-align: center;"><strong>Remote Explorer</strong></p><p style="text-align: center;"></p><p><em>[attachment not copied: image-2026-7-9_17-8-36.png]</em> <a href="https://analog.atlassian.net/wiki/download/attachments/337019340/image-2026-7-9_17-8-36.png">open the file</a></p><p></p><p style="text-align: center;">Supports opening VS Code sessions in SSH Tunnels, inside of Docker containers, etc.</p><p style="text-align: center;">Dropdown for selecting SSH vs. Docker is <span style="color:var(--ds-background-accent-red-bolder,#c9372c);">highlighted in Red</span></p></div></td><td><div class="content-wrapper"><p style="text-align: center;"><strong>Copilot Chat/Claude Code</strong></p><p style="text-align: center;"><strong> </strong></p><p><em>[attachment not copied: image-2026-7-9_17-10-34.png]</em> <a href="https://analog.atlassian.net/wiki/download/attachments/337019340/image-2026-7-9_17-10-34.png">open the file</a></p> <p></p><p style="text-align: center;">Two extensions installed in the <strong>extensions </strong>component. Allows for AI prompting, agent orchestration, and live code suggestions</p><p style="text-align: center;"><strong><span style="color:var(--ds-background-accent-red-bolder,#c9372c);">Claude Code</span> - </strong>Requires enterprise ADI account or Portkey configurations</p><p style="text-align: center;"><strong><span style="color:var(--ds-icon-accent-blue,#1d7afc);">Copilot Chat </span>- </strong> Requires login to GitHub Copilot</p></div></td><td><div class="content-wrapper"><p style="text-align: center;"><strong>Extensions</strong></p><p style="text-align: center;"><strong> </strong></p><p><em>[attachment not copied: image-2026-7-9_17-13-8.png]</em> <a href="https://analog.atlassian.net/wiki/download/attachments/337019340/image-2026-7-9_17-13-8.png">open the file</a></p> <p></p><p style="text-align: center;">Any extensions installed by the user via the Extension marketplace will show a logo below the default components. Can be shown/hidden by right clicking on the Activity Bar's background</p></div></td></tr></tbody></table>
 
 # Common VS Code Operations
 
 - Many extensions/settings/operations can be performed by using the command palette. To open it, type `CTRL + SHIFT + P` . A window like this will appear in the middle of the screen:
 
-![image-2026-7-9_17-35-17.png](../../../../assets/unavailable-image.svg)
+![image-2026-7-9_17-35-17.png](https://analog.atlassian.net/wiki/download/attachments/337019340/image-2026-7-9_17-35-17.png)
 
 You can now type for the setting you are looking for. Claude Code: Logout for example.
 
 - VS Code manages it's settings using a settings.json file. To edit the settings, you can search `settings` in the command palette. This will display 4 options, 2 that open a JSON file, and two that open a searchable UI. You can use either.
 
-![image-2026-7-9_17-37-36.png](../../../../assets/unavailable-image.svg)
+![image-2026-7-9_17-37-36.png](https://analog.atlassian.net/wiki/download/attachments/337019340/image-2026-7-9_17-37-36.png)
 
 - In some cases, you may find that VS Code "froze" or that it takes a while to load. If this happens, reload the window using `CTRL + SHIFT + P` for the Command Palette. Type `reload` .This will open a window like the following:
 
-![image-2026-7-9_17-31-21.png](../../../../assets/unavailable-image.svg)
+![image-2026-7-9_17-31-21.png](https://analog.atlassian.net/wiki/download/attachments/337019340/image-2026-7-9_17-31-21.png)
 
 You will see "Developer: Reload Window" appear. Click that.
 
 - You may want to change your color theme. You can install different themes in the Extensions marketplace. To change to a specific theme, search for `theme` in the Command Palette. You will see the following:
 
-![image-2026-7-9_17-40-15.png](../../../../assets/unavailable-image.svg)
+![image-2026-7-9_17-40-15.png](https://analog.atlassian.net/wiki/download/attachments/337019340/image-2026-7-9_17-40-15.png)
 
 Click this and you will be able to select between your installed themes.
 
@@ -105,34 +105,34 @@ To log into GitHub Copilot Chat that uses ADI approved AI models, perform the fo
 
 1. 1. Go to the download page and select your platform.
 
-      ![VS Code admin.png](../../../../assets/unavailable-image.svg)
+      ![VS Code admin.png](https://analog.atlassian.net/wiki/download/attachments/337019340/VS%20Code%20admin.png)
    2. VS Code will automatically sync your personalization settings to your ADI GitHub account, making migrating to new machines/reinstalls easier. A window will appear in the middle of the screen allowing you to select the items to sync. You can keep all of them toggled. Then, click the "Sign In" button.
 
-      ![image-2026-7-10_11-40-56.png](../../../../assets/unavailable-image.svg)
+      ![image-2026-7-10_11-40-56.png](https://analog.atlassian.net/wiki/download/attachments/337019340/image-2026-7-10_11-40-56.png)
    3. Select "Sign in with GitHub".
 
-      ![image-2026-7-10_11-42-28.png](../../../../assets/unavailable-image.svg)
+      ![image-2026-7-10_11-42-28.png](https://analog.atlassian.net/wiki/download/attachments/337019340/image-2026-7-10_11-42-28.png)
    4. A browser will open with a callback URL to GitHub. Log in with your ADI GitHub account - not a personal account if you have one.
 
-      ![image-2026-7-10_11-43-4.png](../../../../assets/unavailable-image.svg)
+      ![image-2026-7-10_11-43-4.png](https://analog.atlassian.net/wiki/download/attachments/337019340/image-2026-7-10_11-43-4.png)
    5. Authorize access to the adi-innersource GitHub organization. Click "Authorize" - not "Continue".
 
-      ![image-2026-7-10_11-45-3.png](../../../../assets/unavailable-image.svg)
+      ![image-2026-7-10_11-45-3.png](https://analog.atlassian.net/wiki/download/attachments/337019340/image-2026-7-10_11-45-3.png)
    6. Back in VS Code, you will see a prompt for allowing Copilot to sign in using the GitHub account you just configured. Allow this.
 
-      ![image-2026-7-10_11-45-44.png](../../../../assets/unavailable-image.svg)
+      ![image-2026-7-10_11-45-44.png](https://analog.atlassian.net/wiki/download/attachments/337019340/image-2026-7-10_11-45-44.png)
    7. Navigate back to the Admin/Settings Panel. You should see your ADI GitHub username listed
 
-      ![copilot-logged-in.png](../../../../assets/unavailable-image.svg)
+      ![copilot-logged-in.png](https://analog.atlassian.net/wiki/download/attachments/337019340/copilot-logged-in.png)
    8. Now, in the Activity Bar, click on the Chat component. You will see a window open in the Primary Side Bar. This is the prompting window. Test out a prompt but saying "Hello" to Copilot.   
 
-      ![image-2026-7-10_11-55-14.png](../../../../assets/unavailable-image.svg)
+      ![image-2026-7-10_11-55-14.png](https://analog.atlassian.net/wiki/download/attachments/337019340/image-2026-7-10_11-55-14.png)
 
 ### Understanding how to use GitHub Copilot Chat
 
 The main components you interact with in the Chat window are the prompting window, the model selection, and the agent selection.
 
-![Copilot Chat Fixed.png](../../../../assets/unavailable-image.svg)
+![Copilot Chat Fixed.png](https://analog.atlassian.net/wiki/download/attachments/337019340/Copilot%20Chat%20Fixed.png)
 
 - - **Prompt Window**
     - This is where your prompt is entered
@@ -159,9 +159,9 @@ In order to integrate Claude Code into VS Code, you should first install the CLI
 ### Install the Claude Code Extension
 
 1. 1. Navigate to the Extensions component of the Activity Bar. Search for "Claude Code" and install "Claude Code for VS Code". **IMPORTANT: Make sure you install the Anthropic-provided extension.**
-      1. ![image-2026-7-10_13-16-58.png](../../../../assets/unavailable-image.svg)
+      1. ![image-2026-7-10_13-16-58.png](https://analog.atlassian.net/wiki/download/attachments/337019340/image-2026-7-10_13-16-58.png)
    2. Once installed, you should see a new icon for Claude Code. It is a star-shaped icon. Click on this. You will be prompted to log in on your first time opening the extension. View the configuration instructions below for your relative account access.
-      1. ![image-2026-7-10_13-21-13.png](../../../../assets/unavailable-image.svg)
+      1. ![image-2026-7-10_13-21-13.png](https://analog.atlassian.net/wiki/download/attachments/337019340/image-2026-7-10_13-21-13.png)
 
 ### Using Portkey
 
@@ -186,7 +186,7 @@ If you do not have a Claude Code Enterprise account, you must use Portkey to sup
 
 ADI is in the process of rolling out Claude Code enterprise company-wide. This means that configurations, settings, and options which users previously had to configure are now managed for them. To use Claude Code enterprise, you must log into your ADI Enterprise account. Upon installing the Claude Code extension you will see a log in prompt:
 
-![image-2026-7-13_16-47-36.png](../../../../assets/unavailable-image.svg)
+![image-2026-7-13_16-47-36.png](https://analog.atlassian.net/wiki/download/attachments/337019340/image-2026-7-13_16-47-36.png)
 
 You should click the "Claude.ai Subscription" button. A web browser will open to log you in.
 
@@ -194,19 +194,19 @@ You should click the "Claude.ai Subscription" button. A web browser will open to
 
 VS Code offers the ability to open multiple terminals inside of the application while editing files at the same time. This is useful in situations where you need to edit files on a remote server and debug/view logs at the same time. This is located in the "Panel" section.
 
-![image-2026-7-10_13-25-2.png](../../../../assets/unavailable-image.svg)
+![image-2026-7-10_13-25-2.png](https://analog.atlassian.net/wiki/download/attachments/337019340/image-2026-7-10_13-25-2.png)
 
 To navigate to the terminal, click on the "Terminal" button at the top of the panel **(red box).** By default, one shell is opened. To open more than one shell at a time, click on the "+" button on the right hand panel **(green box)**. This will reveal a dropdown to select the shell.
 
-![image-2026-7-10_13-27-8.png](../../../../assets/unavailable-image.svg)
+![image-2026-7-10_13-27-8.png](https://analog.atlassian.net/wiki/download/attachments/337019340/image-2026-7-10_13-27-8.png)
 
 If 2 or more terminals are opened, a sub-panel appears on the right hand side of the Panel.
 
-![image-2026-7-10_13-28-25.png](../../../../assets/unavailable-image.svg)
+![image-2026-7-10_13-28-25.png](https://analog.atlassian.net/wiki/download/attachments/337019340/image-2026-7-10_13-28-25.png)
 
 From this panel, you can drag multiple shells out of side panel and split them. For example, here are 3 terminals split:
 
-![image-2026-7-10_13-29-44.png](../../../../assets/unavailable-image.svg)
+![image-2026-7-10_13-29-44.png](https://analog.atlassian.net/wiki/download/attachments/337019340/image-2026-7-10_13-29-44.png)
 
 # Using Remote Tunnels (SSH in VS Code)
 
@@ -214,11 +214,11 @@ From this panel, you can drag multiple shells out of side panel and split them. 
 
 In order to SSH to other machines from VS Code, an additional extension is required. This is the "Remote - SSH" extension. To install it, navigate to the extension marketplace and search for "Remote". You will see the extension. Install it.
 
-![image-2026-7-10_13-32-10.png](../../../../assets/unavailable-image.svg)
+![image-2026-7-10_13-32-10.png](https://analog.atlassian.net/wiki/download/attachments/337019340/image-2026-7-10_13-32-10.png)
 
 Then, navigate to the **Remote Explorer** component in the Activity Bar. This is how you will interact with the machines you are SSH'ing to.
 
-![image-2026-7-10_13-33-19.png](../../../../assets/unavailable-image.svg)
+![image-2026-7-10_13-33-19.png](https://analog.atlassian.net/wiki/download/attachments/337019340/image-2026-7-10_13-33-19.png)
 
 ### Connecting to Systems
 
@@ -230,16 +230,16 @@ There are multiple ways to interact with the servers you would like to SSH to. I
 
 1. 1. Hover over the "SSH" dropdown. You will see a "+" sign on the right hand side. Click the "+" sign.
 
-      ![image-2026-7-10_13-40-31.png](../../../../assets/unavailable-image.svg)
+      ![image-2026-7-10_13-40-31.png](https://analog.atlassian.net/wiki/download/attachments/337019340/image-2026-7-10_13-40-31.png)
    2. Enter the host's information. For example, **jrathbun@jrathbun-lx01.engus1.analog.com**.  
 
-      ![image-2026-7-10_13-41-21.png](../../../../assets/unavailable-image.svg)
+      ![image-2026-7-10_13-41-21.png](https://analog.atlassian.net/wiki/download/attachments/337019340/image-2026-7-10_13-41-21.png)
    3. Select the SSH config file to update. This is typically the first entry.
 
-      ![image-2026-7-10_13-42-39.png](../../../../assets/unavailable-image.svg)
+      ![image-2026-7-10_13-42-39.png](https://analog.atlassian.net/wiki/download/attachments/337019340/image-2026-7-10_13-42-39.png)
    4. You should now see the host in the Remote Explorer. Click the arrow to connect in the current window. To open a new VS Code session in this host, click the box with a plus.
 
-      ![image-2026-7-10_13-43-35.png](../../../../assets/unavailable-image.svg)
+      ![image-2026-7-10_13-43-35.png](https://analog.atlassian.net/wiki/download/attachments/337019340/image-2026-7-10_13-43-35.png)
    5. The window will update. You will be prompted for your password (unless you have a pre-configured SSH key).
    6. You will then be prompted for a 2FA authentication code. This can either be a Yubikey entry, or a Duo TOTP digit.
    7. You will now be connected to the host (it may take a second or two to load)
@@ -248,12 +248,12 @@ There are multiple ways to interact with the servers you would like to SSH to. I
 
 - - In situations where you frequently connect to a host, for example your VDI, it is easier to add an SSH key configuration to your SSH config file (located at ~/.ssh/config). Once you add hosts here, you will be presented with a list of the entries in the config file.  
 
-    ![image-2026-7-10_13-48-21.png](../../../../assets/unavailable-image.svg)
+    ![image-2026-7-10_13-48-21.png](https://analog.atlassian.net/wiki/download/attachments/337019340/image-2026-7-10_13-48-21.png)
   - You can now hover over each host and connect using either the arrow or box with a plus sign, similar to the manual connection method.
 
 # Configuration and Use Walkthrough Recording
 
-VS Code Install Doc Test-20260710_150530-Meeting Recording.mp4 (not available)
+[VS Code Install Doc Test-20260710_150530-Meeting Recording.mp4](https://analog.atlassian.net/wiki/download/attachments/337019340/VS%20Code%20Install%20Doc%20Test-20260710_150530-Meeting%20Recording.mp4)
 
 is a walkthrough of Jared Rathbun walking Dionis Espaillat through configuring and using VS Code. It may be helpful to others to follow as you set up your environment. The recording features the following:
 
@@ -264,7 +264,7 @@ is a walkthrough of Jared Rathbun walking Dionis Espaillat through configuring a
 5. AI Usage
    1. AI Model context, token usage and cost management (not necessarily related to this guide)
 
-![VS Code UI Breakdown.png](../../../../assets/unavailable-image.svg)
+![VS Code UI Breakdown.png](https://analog.atlassian.net/wiki/download/attachments/337019340/VS%20Code%20UI%20Breakdown.png)
 
 # Extensions Library
 

@@ -6,7 +6,7 @@
 
 In recent days we are seeing an error message " **ERR\_SSL\_PROTOCOL\_ERROR** " while login to the iDrac page.
 
-![image-2023-12-26_8-59-57-1.png](../../../assets/109839882/image-2023-12-26_8-59-57-1.png)
+![](../../../assets/109839882/image-2023-12-26_8-59-57-1.png)
 
 # Cause
 
@@ -21,9 +21,9 @@ To resolve this issue, do the following:
 2. Load the default the Firefox module and launch the Firefox.  
    **# module avail firefox  ( To check Firefox available****versions)****# module load firefox/adi/45.0****# firefox &**
 3. We may see messages on the browser, please follow below setup.
-   1. Click on **Advanced** Option **![image-2023-12-26_9-10-1-1.png](../../../assets/109839882/image-2023-12-26_9-10-1-1.png)**
-   2. Select ****Add Exception****![image-2023-12-26_9-11-46-1.png](../../../assets/109839882/image-2023-12-26_9-11-46-1.png)
-   3. Select **"Confirm Security Exception",** now the Firefox will be opened**.**![image-2023-12-26_9-12-7-1.png](../../../assets/109839882/image-2023-12-26_9-12-7-1.png)
+   1. Click on **Advanced** Option **![](../../../assets/109839882/image-2023-12-26_9-10-1-1.png)**
+   2. Select ****Add Exception****![](../../../assets/109839882/image-2023-12-26_9-11-46-1.png)
+   3. Select **"Confirm Security Exception",** now the Firefox will be opened**.**![](../../../assets/109839882/image-2023-12-26_9-12-7-1.png)
 4. Enter the Drac username and password manually on the page.
 
 **Note**: Sometimes launching Firefox is slow on the VDI. Please wait until it opens.

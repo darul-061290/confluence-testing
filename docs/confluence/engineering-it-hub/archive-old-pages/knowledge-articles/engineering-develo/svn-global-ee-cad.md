@@ -16,7 +16,7 @@
 - [Background](#background)
 - [Process](#process)
   - [L1 Support](#l1-support)
-    - [Windows EE/CAD Software List](#windows-eecad-software-list)
+    - [Windows EE/CAD Software List](#windows-ee-cad-software-list)
     - [Escalation](#escalation)
     - [Reminders and Notes](#reminders-and-notes)
 - [Relevant KBs](#mcetoc_1gim81jvgq)

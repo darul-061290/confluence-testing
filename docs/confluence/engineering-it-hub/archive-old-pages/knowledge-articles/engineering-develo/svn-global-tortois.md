@@ -23,7 +23,7 @@
 - [Purpose](#purpose)
 - [Scope](#scope)
 - [Troubleshooting Pathway / Process](#troubleshooting-pathway-process)
-  - [Maxim Specific Access/issue related](#maxim-specific-accessissue-related)
+  - [Maxim Specific Access/issue related](#maxim-specific-access-issue-related)
   - [ADI Specific Access](#adi-specific-access)
   - [Obtain server Name and Repo](#obtain-server-name-and-repo)
   - [Set-up Instructions](#set-up-instructions)
@@ -32,7 +32,7 @@
 - [FAQs](#faqs)
 - [Escalation](#escalation)
   - - [L1](#l1)
-    - [L1.5](#l15)
+    - [L1.5](#l1-5)
     - [L2](#l2)
 
 # **Purpose**

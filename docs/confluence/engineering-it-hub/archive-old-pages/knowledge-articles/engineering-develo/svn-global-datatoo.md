@@ -11,9 +11,9 @@
   - [A. Installation Problems:](#a-installation-problems)
   - [B. DataTool Not able to Launch with error: "Dt2-win-20080819 Error":](#b-datatool-not-able-to-launch-with-error-dt2-win-20080819-error)
 - [Datatool reference sites:](#datatool-reference-sites)
-  - [Datatool Home Page (analog.com)](#datatool-home-page-analogcom)
-  - [Datatool | TE Portal (analog.com)](#datatool-te-portal-analogcom)
-  - [Datatool for Windows Key Request (analog.com)](#datatool-for-windows-key-request-analogcom)
+  - [Datatool Home Page (analog.com)](#datatool-home-page-analog-com)
+  - [Datatool | TE Portal (analog.com)](#datatool-te-portal-analog-com)
+  - [Datatool for Windows Key Request (analog.com)](#datatool-for-windows-key-request-analog-com)
 - [Categorization](#mcetoc_1gs1p1g78dj)
 - [Escalation Support](#mcetoc_1gs1p1g78dk)
 <span id="escalation"></span><span id="categorization"></span>

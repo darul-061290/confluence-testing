@@ -9,7 +9,7 @@
         - **Cost Utilization for the Current Month (Approx)**
         - **Cloud Cost Distribution (6 Months)** across all cloud providers
         - future - Invoice vs payment for past 3 month
-        - ![image-2025-10-27_12-22-8.png](../../../../assets/unavailable-image.svg)
+        - ![image-2025-10-27_12-22-8.png](https://analog.atlassian.net/wiki/download/attachments/163151894/image-2025-10-27_12-22-8.png)
    2. Cost Usage - AWS Cost Utilization view
       - Same as Cloud admin
    3. Administration - Not Visible

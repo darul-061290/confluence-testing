@@ -21,8 +21,8 @@ MATLAB (matrix laboratory) is a multi-paradigm numerical computing environment a
 - [Matlab Licensing Issues](#matlab-licensing-issues)
 - [Matlab Installation Issues](#matlab-installation-issues)
 - [Reference:](#reference)
-  - [MathWorks Enterprise Level Agreement Introduction | ADI CAD Portal (analog.com)](#mathworks-enterprise-level-agreement-introduction-adi-cad-portal-analogcom)
-  - [Enterprise Matlab Online Training Suite | ADI CAD Portal (analog.com)](#enterprise-matlab-online-training-suite-adi-cad-portal-analogcom)
+  - [MathWorks Enterprise Level Agreement Introduction | ADI CAD Portal (analog.com)](#mathworks-enterprise-level-agreement-introduction-adi-cad-portal-analog-com)
+  - [Enterprise Matlab Online Training Suite | ADI CAD Portal (analog.com)](#enterprise-matlab-online-training-suite-adi-cad-portal-analog-com)
 - [Categorization](#mcetoc_1gsh36ar04i)
 - [Escalation Support](#escalation-support)
 

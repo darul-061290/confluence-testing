@@ -22,17 +22,17 @@ Once the installer is downloaded from the URL, please extract it and double clic
 
 You will see a prompt UAC (as shown below) to input username and password then ask you to install the SDC VPN Profile, click “yes” to proceed.
 
-![install_vpn.png](../../../../../assets/109853551/install_vpn.png)
+![](../../../../../assets/109853551/install_vpn.png)
 
 Wait for a couple of minutes to complete the installation, then press any key to continue
 
-![cmd_prompt.png](../../../../../assets/109853551/cmd_prompt.png) .
+![](../../../../../assets/109853551/cmd_prompt.png) .
 
 Navigate the desktop or search for the "connect tunnel”
 
 From the icon click on the drop-down and choose which network access you’ll be connecting based on the use case as mentioned below.
 
-![vpn_options.png](../../../../../assets/109853551/vpn_options.png)
+![](../../../../../assets/109853551/vpn_options.png)
 
 **Windows 10 Users, note:**  You will need elevated permissions to install the VPN client.  If you don't have that access, please contact ITSD to get help installing the client on your PC.  EIS helpdesk (Engg IS L1.5) personnel do not have the ability to help you with this.
 
@@ -82,7 +82,7 @@ The VPN Client we are using is called "  **Connect Tunnel**  " VPN client.  Onc
 
 Note: - please make sure that the profile gets copied successfully, you should see following message on successful copy, else you may have to retry the procedure.
 
-![package_cpy_error.png](../../../../../assets/109853551/package_cpy_error.png)
+![](../../../../../assets/109853551/package_cpy_error.png)
 
 # VPN Changes in Jul/Aug 2020
 
@@ -106,13 +106,13 @@ Ashburn - 9-15-2020; 7AM EST
 
 Windows 10 should look similar to this:
 
-![connect_tunnel_app.png](../../../../../assets/109853551/connect_tunnel_app.png)
+![](../../../../../assets/109853551/connect_tunnel_app.png)
 
 # For Duo Push Users
 
 ### Enter your Windows Username/Password and click 'Connect" .
 
-![duo_push.png](../../../../../assets/109853551/duo_push.png)
+![](../../../../../assets/109853551/duo_push.png)
 
 #### After clicking on Connect, you will get a push notification on your phone. Accepting the push notification on your phone will log you in to VPN.
 
@@ -124,7 +124,7 @@ If you are not receiving a push notification on your phone, refer to this:
 
 ### Enter your Windows Username/Password, add a comma, then tap on your Yubikey
 
-![yubikey_snap.png](../../../../../assets/109853551/yubikey_snap.png)
+![](../../../../../assets/109853551/yubikey_snap.png)
 
 Yubikey users need to log in to SDC VPN using Duo Append mode: <https://guide.duo.com/append-mode>
 
@@ -153,7 +153,7 @@ In the password field, enter your Windows password, follow by a comma, then ente
       - Click on the start menu, type 'cmd', and click on the 'Command Prompt' Application that show up.
       - *Type the following command* 
         - netsh int ip show config "Connect Tunnel"
-    - Find the line with "IP Address"![connect_tunnel_ip.png](../../../../../assets/109853551/connect_tunnel_ip.png)
+    - Find the line with "IP Address"![](../../../../../assets/109853551/connect_tunnel_ip.png)
     - The following table defines which addresses correlate to which site
       - <span id="ip-address"></span><span id="site"></span>
 
@@ -162,11 +162,11 @@ In the password field, enter your Windows password, follow by a comma, then ente
 
       <table class="wrapped"><tbody><tr><td><strong> Site </strong></td><td><strong> Local VPN Server </strong></td></tr><tr><td>WIlmington</td><td><a href="http://wilm.sdcr.analog.com">wilm.sdcr.analog.com</a></td></tr><tr><td>Ashburn VA</td><td><a href="http://ashb.sdcr.analog.com">ashb.sdcr.analog.com</a></td></tr><tr><td>Colorado Springs</td><td><a href="http://colo.sdcr.analog.com">colo.sdcr.analog.com</a></td></tr><tr><td>Santa Clara Square</td><td><a href="http://scsq.sdcr.analog.com">scsq.sdcr.analog.com</a></td></tr><tr><td>Beijing</td><td><a href="http://beij.sdcr.analog.com">beij.sdcr.analog.com</a></td></tr><tr><td>Cavite</td><td><a href="http://adgt.sdcr.analog.com">adgt.sdcr.analog.com</a></td></tr><tr><td>Bangalore</td><td><a href="http://bang.sdcr.analog.com">bang.sdcr.analog.com</a></td></tr><tr><td>Limerick</td><td><a href="http://limk.sdcr.analog.com">limk.sdcr.analog.com</a></td></tr><tr><td>Valencia</td><td><a href="http://val.sdcr.analog.com">val.sdcr.analog.com</a></td></tr><tr><td>Milan</td><td><a href="http://mln.sdcr.analog.com">mln.sdcr.analog.com</a></td></tr><tr><td>Cairo</td><td><a href="http://cai.sdcr.analog.com">cai.sdcr.analog.com</a></td></tr></tbody></table>
     - If you are connected to the VPN, disconnect first.
-    - Open your SDC Remote Access VPN client and choose Properties![edit_config.png](../../../../../assets/109853551/edit_config.png)
-    - In the next window, enter the Local VPN Server for the site you want to connect to![sdc_vpn_config.png](../../../../../assets/109853551/sdc_vpn_config.png)
-    - Change the server to one for the data center where you want to connect like "[bang.sdcr.analog.com](http://bang.sdcr.analog.com)"![change_sdc.png](../../../../../assets/109853551/change_sdc.png)
+    - Open your SDC Remote Access VPN client and choose Properties![](../../../../../assets/109853551/edit_config.png)
+    - In the next window, enter the Local VPN Server for the site you want to connect to![](../../../../../assets/109853551/sdc_vpn_config.png)
+    - Change the server to one for the data center where you want to connect like "[bang.sdcr.analog.com](http://bang.sdcr.analog.com)"![](../../../../../assets/109853551/change_sdc.png)
       - Select "Other" for Login into dropdown and type "SDCR Access" on the text field box and click OK.  
-        ![scdr_access.png](../../../../../assets/109853551/scdr_access.png)
+        ![](../../../../../assets/109853551/scdr_access.png)
       - Enter your AD userid and Password and try to connect.
 
 # Attachments [vpnlogin-yubikey.png](../../../../../assets/109853551/vpnlogin-yubikey.png) [vpnlogin-push.png](../../../../../assets/109853551/vpnlogin-push.png)

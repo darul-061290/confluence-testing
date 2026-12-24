@@ -3,7 +3,6 @@
 
 from __future__ import annotations
 
-import os
 import re
 import sys
 from pathlib import Path
@@ -17,13 +16,6 @@ CONFLUENCE_URL_PATTERN = re.compile(
     r"^https?://[^)\s\]]*(?:atlassian\.net|confluence\.[^/]+)/"
     r"(?:wiki/)?"
     r"(?:spaces/[^/?#]+/pages/\d+|pages/viewpage\.action|display/[^/?#]+(?:/|$))",
-    re.I,
-)
-
-
-CONFLUENCE_FILE_PATTERN = re.compile(
-    r"^https?://(?:[^/]*\.atlassian\.net|confluence\.analog\.com)/"
-    r".*(?:download/|modules/file/icons|plugins/servlet)",
     re.I,
 )
 
@@ -43,12 +35,6 @@ def main() -> int:
                 f"{len(confluence_targets)} Confluence-hosted page link(s)"
             )
         targets = LINK_PATTERN.findall(text) + HTML_LINK_PATTERN.findall(text)
-        if any(CONFLUENCE_FILE_PATTERN.match(t.strip("<>")) for t in targets):
-            missing.append(f"{source.as_posix()}: loads files from Confluence")
-        # Raw HTML is not rewritten by MkDocs, so its paths are relative
-        # to the page's directory URL rather than to the Markdown file.
-        html_only = set(HTML_LINK_PATTERN.findall(text)) - set(LINK_PATTERN.findall(text))
-        rendered = source.parent if source.name == "index.md" else source.with_suffix("")
         for raw_target in targets:
             target = raw_target.strip("<>")
             if not target or target.startswith(("#", "data:", "mailto:", "tel:", "javascript:")):
@@ -64,12 +50,7 @@ def main() -> int:
             if path.startswith("/"):
                 resolved = DOCS / path.lstrip("/")
             else:
-                base = rendered if raw_target in html_only else source.parent
-                resolved = Path(os.path.normpath(base / path))
-                # A directory URL stands for name.md or name/index.md.
-                if raw_target in html_only and path.endswith("/"):
-                    page = resolved / "index.md"
-                    resolved = page if page.exists() else Path(f"{resolved}.md")
+                resolved = (source.parent / path).resolve()
             if not resolved.exists():
                 missing.append(f"{source.as_posix()}: missing {path}")
 

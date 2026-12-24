@@ -1,165 +1,87 @@
 # Batch job queuing system
 
-<details class="confluence-expand"><summary>Source metadata</summary><p local-id="2a7ad7f28372"><strong>Original:</strong> <a href="./">https://analog-ee.atlassian.net/spaces/EEKMS/pages/109846043/Batch+job+queuing+system</a></p><span id="source-system"></span><span id="confluence"></span><table ac:local-id="ec0eb3774ce3" data-layout="align-start"><tbody><tr ac:local-id="8bceaa0dc98d"><th ac:local-id="31c6755ce7ed"><p local-id="7a20f108b6a7"><strong>Source system</strong></p></th><td ac:local-id="196cf7db67db"><p local-id="70198d77e4d0">Confluence</p></td></tr><tr ac:local-id="24fe8b1b4372"><th ac:local-id="850b31ebe70f"><p local-id="ad2fb3d3642d"><strong>Source page ID</strong></p></th><td ac:local-id="bb0ac185ffa0"><p local-id="5a02f4acf184">109846043</p></td></tr><tr ac:local-id="52f139cb0add"><th ac:local-id="184feff6a939"><p local-id="f8e712468366"><strong>Space</strong></p></th><td ac:local-id="69acf33a52db"><p local-id="a78120a9c2ce">EEKMS</p></td></tr><tr ac:local-id="02e26596a006"><th ac:local-id="fd80f52e2bae"><p local-id="90804bc28577"><strong>Created</strong></p></th><td ac:local-id="99e6a927e7a5"><p local-id="a8e3deb7a145">2024-05-08T12:25:11.768Z</p></td></tr><tr ac:local-id="23ab77b2d7c6"><th ac:local-id="88955a64fecb"><p local-id="20f413535776"><strong>Created by</strong></p></th><td ac:local-id="bdad623fed17"><p local-id="8a0f86444b37">Poornauday Gurijala</p></td></tr><tr ac:local-id="f75efb8fe1b4"><th ac:local-id="39d5d78d80f6"><p local-id="919837fa45ef"><strong>Last updated</strong></p></th><td ac:local-id="28a5f871c9eb"><p local-id="95553b9935d5">2026-05-30T13:08:11.384Z</p></td></tr><tr ac:local-id="16c18c828616"><th ac:local-id="995e0ef2aa57"><p local-id="38d844525b26"><strong>Last updated by</strong></p></th><td ac:local-id="d915f5e71e84"><p local-id="ba773726368d">Nivaldo Junior</p></td></tr><tr ac:local-id="e651585b058f"><th ac:local-id="fb8bef5e59f2"><p local-id="09e592998e2d"><strong>Version</strong></p></th><td ac:local-id="619d933857e9"><p local-id="58c49a951c3e">5</p></td></tr><tr ac:local-id="8315c4d53bea"><th ac:local-id="f325cc1c7f09"><p local-id="097332a207cf"><strong>Placed under</strong></p></th><td ac:local-id="efca0f75bd56"><p local-id="cc5788f82c3e">Engineering</p></td></tr><tr ac:local-id="6c0426709bbc"><th ac:local-id="de5b02c8394d"><p local-id="65c0912f800d"><strong>Copied at</strong></p></th><td ac:local-id="43fd130f06ca"><p local-id="a925972af33e">2026-10-07T11:43:02</p></td></tr><tr ac:local-id="528c145d3699"><th ac:local-id="067cf10b7e10"><p local-id="9856905d23a1"><strong>Labels</strong></p></th><td ac:local-id="91541fd8a431"><p local-id="aaaf7e872f99">user, faq-article, none, eekms-kb-article</p></td></tr></tbody></table><p local-id="7e0f1abe5018"><em>This page is a read-only copy. Edits belong on the original.</em></p></details>
+<details class="confluence-expand"><summary>Source metadata</summary><p><strong>Original:</strong> <a href="./">https://analog-ee.atlassian.net/spaces/EEKMS/pages/109846043/Batch+job+queuing+system</a></p><span id="source-system"></span><span id="confluence"></span><table><tbody><tr><th>Source system</th><td>Confluence</td></tr><tr><th>Source page ID</th><td>109846043</td></tr><tr><th>Space</th><td>EEKMS</td></tr><tr><th>Created</th><td>2024-05-08T12:25:11.768Z</td></tr><tr><th>Created by</th><td>Poornauday Gurijala</td></tr><tr><th>Last updated</th><td>2026-05-30T13:08:11.384Z</td></tr><tr><th>Last updated by</th><td>Nivaldo Junior</td></tr><tr><th>Version</th><td>5</td></tr><tr><th>Placed under</th><td>Engineering</td></tr><tr><th>Copied at</th><td>2026-10-07T11:43:02</td></tr><tr><th>Labels</th><td>user, faq-article, none, eekms-kb-article</td></tr></tbody></table><p><em>This page is a read-only copy. Edits belong on the original.</em></p></details>
 
-**Purpose:** Explain how to submit batch jobs, select compute-farm resources, and use configured CAD queues in RS.
+# Where can I get further information on RS? Online documentation for RS is available in two formats.
 
-**Prerequisite:** Access to an ADI Linux/Unix environment with RS commands available.
+Online documentation for RS is available in two formats:
 
-# Where can I find RS documentation?
+1. In a unix window just type man rs\_intro
+2. On the WWW at the following URL [Click Here](http://www.wilmeng.analog.com/adice/rs/docs/rs_intro.html)
 
-Open a terminal and run:
+You can also view Bill Crocker's RS FAQ [here](http://www.wilmeng.analog.com/adice/rs/docs/rs_faq.html)
 
-```
-man rs_intro
-```
+# How can I submit jobs to the Compute Farm only?
 
-![image-20261223-065129.png](../../../assets/337281338/image-20261223-065129.png)
+All compute farm machines are named cfXXX (Where XXX is a number) Submit batch jobs to the compute farm with the following command:
 
-This displays the RS introductory manual if it is installed.
+bsub -m cf\* <normal batch script here>
 
-If the manual is unavailable, contact your CAD support team for the current documentation.
+# What happens if many jobs are queued, and I need to get a job processed in RS?
 
-# How do I submit a job to the Compute Farm?
+The way RS works is that it is NOT a first come, first serve queuing system. If someone submits a 1000 jobs and has them queued and waiting for an open CPU and you submit a job to RS after them, RS will attempt to process your job in the first open queue, even though the other person with 1000 jobs still has many jobs queued and waiting for an open CPU. The RS queuing system is designed to give everyone an equal opportunity at getting jobs processed even though some might submit many jobs and others only submit one.
 
-The original KB documents the following command:
+# How can I make my RS job OS Aware?
 
-```
-bsub -m 'cf*' <batch_command>
-```
+There are a few ways to make your job OS aware. One of them is to enclose your job in a wrapper script, which determines the OS you are on, and then calls the appropriate binary. For example, if you are using csh you could use the command  uname -s to determine the OS you are on and based on that information take appropriate action. In fact, this is essentially what the ADICE load script does. You should do something similar if you are running, for example, complied C code.
 
-Replace `<batch_command>` with the command or script you want to execute.
+If you are running many of the standard CAD tools which are loaded using the module command, there exists a simple mechanism to make your job OS aware. Simply do a module load as you would normally do, and then submit your job.A new feature in RS will automatically check which modules were loaded in the shell you submitted your job from, and will reload those modules on the target machine, and then execute your job. This works because module loads are OS aware, and hence they set your path to the correct binary executable.
 
-**Note:** Confirm that `cf*` remains a valid host-selection pattern in the current RS environment before using this example.
+Note that you can also include the module load and execution command inside a script and submit the script as your RS job. Very simply, your script might look like this:
 
-# What happens when many jobs are queued?
-
-RS manages submitted jobs according to its configured scheduling policies.
-
-Jobs may not execute strictly in submission order.
-
-The original KB describes a fairness mechanism intended to prevent users submitting large numbers of jobs from monopolizing resources.
-
-Actual scheduling behavior depends on the current RS configuration.
-
-# How do I make my batch job OS-aware?
-
-If your application requires a specific operating system, check the operating system using:
-
-```
-uname -s
-```
-
-![image-20261223-065148.png](../../../assets/337281338/image-20261223-065148.png)
-
-For CAD applications configured through Environment Modules, load the required module before submitting the job.
-
-Example from the original KB:
-
-```
-#!/bin/csh
-module load hercules/new
+#!/bin/csh   
+module load hercules/new   
 hercules runset.ev
-```
 
-**Note:** The module name and application command must be validated against the current CAD environment.
+If you have any trouble getting your jobs to work on the combined Solaris/Linuxfarm, please feel free to contact CAD for help.
 
-The original KB states that RS can propagate loaded modules to execution hosts. This behavior also requires verification.
+# How do I get RS to include Linux Machines?
 
-# How do I submit jobs to Linux machines?
+By default, RS excludes Linux machines from its available pool. To tellRS to include Linux machines you must use the -lintel switch. Note that the -lintel switch on its own will result in your job being sent to either Linux or Solaris machine. If this is the mode of operation you want, make sure your job works transparently between the two operating systems. (See next section)
 
-The original KB documents:
+If you want to specifically target the Linux compute farm machines for your job, you need to use the -m switch along with the -lintel switch, i.e.-lintel -m cfl\*.
 
-```
-bsub -lintel <batch_command>
-```
+Be aware that it is possible to give RS illogical instructions. For example, using the -m cfl\* switch without the -lintel switch will cause your job to sit in pending mode indefinitely because RS will not find any Solaris machines amongst the list of machines you have restricted it to.
 
-For Linux compute-farm machines:
+See the [RS manpages](http://www.wilmeng.analog.com/adice/rs/docs/rs_intro.html) for further information on how to use RS.
 
-```
-bsub -lintel -m 'cfl*' <batch_command>
-```
+# How do I compile Adice behavioral models for both Linux and Solaris and have the RS system pick up the appropriate object file (\*.o file) during Adice simulations?
 
-**Important:** These are legacy RS examples, not confirmed current commands.
+In your working directory create two subdirectories lintel and sun5.
 
-The original documentation states that:
+mkdir lintel   
+mkdir sun5
 
-- `-lintel` enables Linux host selection.
-- `-m 'cfl*'` restricts host selection to Linux compute-farm machines.
-- Using `-m 'cfl*'` without `-lintel` can leave a job pending.
+Then compile the behavioral model using xamc, the object file goes directly into the appropriate directory. For example, on a sun machine
 
-These behaviors must be checked with CAD support before publication.
-
-# How do I compile ADICE behavioral models?
-
-The original procedure uses separate directories for Linux and Solaris object files.
-
-Create the directories:
-
-```
-mkdir -p lintel sun5
-```
-
-Compile the model using the documented ADICE command:
-
-```
 xamc myModel.amc
-```
 
-The original KB states that the object file is placed in the appropriate OS-specific directory.
+will place the object file into sun5.  The same command run on a linux machine will place the object file into lintel.
 
-It also provides the following Linux batch-submission example:
+If you don't know of any linux machine that you can remote log-in to, to do model compilation, then you can use bsub command to achieve this.
 
-```
 bsub -lintel xamc mymodel.am
-```
 
-And this ADICE simulation example:
+When you run the Adice simulation through RS, and if you use -q adice option with bsub command, then Adice will be run on Solaris or Linux machines, whichever is available. Also, Adice will pick up appropriate object file depending on the OS that it is running on.
 
-```
 bsub -q adice xadice5 run.use
-```
 
-**Validation required:** Confirm the supported operating systems, `xamc` filename extension, `xadice5` availability, and `adice` queue before publishing these instructions.
+# How do I use RS with software that requires a license?
 
-# How do I use RS with licensed software?
+Many CAD groups within ADI, including Wilmington CAD, have set up specific RS queues to use when submitting jobs to RS that use software that requires a license. Use the command queues to see the list of RS queues that your CAD group has configured at your site. Once you figure out which queue you want to use, include the -q <queue\_name> option in the bsub command that you issue to submit your jobs to RS. For example, to run a Synopsys Design Compiler job for which the command line without RS might normally bedc\_shell -f my\_synth.scr, usebqueues to find the queue named design\_compiler, and specifyRS to use that queue for your job:
 
-**Step 1. Check available queues.**
+% bqueues NAME STATUS NICE PRIO CPU SWAP SUB PEND RUN physical\_compiler Active +10 10 - - 286 0 0 design\_compiler Active +10 10 - - 4347 0 0 hercules\_drc Active +10 10 - - 2957 0 0 % bsub -q design\_compiler dc\_shell -f my\_synth.scr
 
-Open a terminal and run:
+Below is more detailed information on RS queues, if you want the details.
 
-```
-bqueues
-```
+When you are using RS, RS will determine when to start your job, and on what machine. If your job uses commercial software that requires a license, it would be unfortunate if RS were to start your job when no licenses were available. Most commercial software immediately terminates when it tries to start but no licenses are available.
 
-![image-20261223-065206.png](../../../assets/337281338/image-20261223-065206.png)
+With RS, what you would probably prefer is for your job to remain in the RS system in a pending state, until the necessary license(s) is available, and only then attempt to start your job.
 
-Review the available queue names.
+RS does have a capability of running a specified program immediately before starting your job. This is called a pre-exec script. RS also has the capability of having a pre-defined set of rules to use with a job, and to have multiple such pre-defined sets. RS queues are the mechanism to associate the pre-defined rules with your RS job.
 
-**Step 2. Select the appropriate queue.**
-
-The original KB uses `design_compiler` as an example.
-
-**Step 3. Submit your job.**
-
-Example:
-
-```
-bsub -q design_compiler dc_shell -f my_synth.scr
-```
-
-Replace the queue name, application, and script with the appropriate values for your job.
-
-**Expected result:** If the submission is accepted, the scheduler returns a job identifier.
-
-**Step 4. Understand license-related waiting.**
-
-Some CAD queues use license checks before starting jobs.
-
-If the required license is unavailable, the job may remain pending until the scheduler can start it.
-
-Contact CAD support if a job remains pending unexpectedly.
+Your CAD group has probably created a number of RS queues intended to be used with different software packages. Use the bqueues command to see what RS queues are available at your site. Most of these queues are intended to be used with a particular commercial software tool, which is probably obvious by the name of the queue. Such queues have a pre-exec script associated with them, that will test for the availability of the licenses necessary to run the tool they were designed for. When RS determines that a CPU in the RS clusteris available for running your job, RS will first run the pre-exec script to check that a license is available. If so, it will start your job. If not, your job will remain in the queue, in a pending state, until RS determines that another CPU is free for your job. Once again it will try the pre-exec script; eventually, hopefully, a license will be available, and your job should run.
 
 <span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1178293"></span>
 
-<table ac:local-id="7270129842ba" data-layout="align-start" data-table-width="3843.7439999999997"><colgroup><col style="width: 87.0px;"/><col style="width: 242.0px;"/></colgroup><tbody><tr ac:local-id="72ef203101dd"><th ac:local-id="f488ce4a795d"><p local-id="e062f04c0042"><strong>Audience</strong></p></th><td ac:local-id="cdecbbb27701"><p local-id="0daed7899693"><ac:placeholder ac:local-id="49b3b0d59774">Who is this article intended for? Select from System Admin, User, or Support Agent.</ac:placeholder></p><p local-id="614b150843f9"></p></td></tr><tr ac:local-id="6988022e8822"><th ac:local-id="88d7cd4466d4"><p local-id="43ceb0560957"><strong>Document Type</strong></p></th><td ac:local-id="a532a51e2e40"><p local-id="c21bd3a5c954"><ac:placeholder ac:local-id="4884c13d9d96">What type of document is this?  Select from How-to article, Troubleshooting article, Informational Article, or FAQ.</ac:placeholder></p><p local-id="d1ca6ee17f31"></p></td></tr><tr ac:local-id="69eaecaeb9d5"><th ac:local-id="31f77ed46df5"><p local-id="27149527b60d"><strong>Related tool or process</strong></p></th><td ac:local-id="f048c3f6d0b3"><p local-id="c50b7d6151d5"><ac:placeholder ac:local-id="d823b7413378">Which tool or process is this article related to? Select from the list of options.</ac:placeholder></p><p local-id="5e6f1ef9ff5b"></p></td></tr><tr ac:local-id="0fe4b89d53ee"><th ac:local-id="e7e5b61241a7"><p local-id="035d18658833"><strong>UDE Function</strong></p></th><td ac:local-id="30d981f85809"><p local-id="7c1361bc4624"><ac:placeholder ac:local-id="3ca7c921a74d">Which UDE Functional area does this relate to?</ac:placeholder></p><p local-id="d0af65cee71d"></p></td></tr><tr ac:local-id="2b94bd38449b"><th ac:local-id="703df0efcdbc"><p local-id="da0af00fdd94"><strong>Author</strong></p></th><td ac:local-id="99936045c89e"><p local-id="f27fddae476a"></p></td></tr><tr ac:local-id="a3160dc85967"><th ac:local-id="db4877697100"><p local-id="8269b491b2b6"><strong>Contributors</strong></p></th><td ac:local-id="47c127ed156c"><p local-id="5397f048b581"></p><p local-id="6ada60293f95"><em>[contributors macro removed in this copy — reports on the copy, not the original]</em></p><p local-id="02f2930b4af3"></p></td></tr><tr ac:local-id="dbc9bdcf3bb7"><th ac:local-id="47e64670b8f3"><p local-id="7216915efc79"><strong>Date updated</strong></p></th><td ac:local-id="5b2859d6829b"><p local-id="bb8d01690db0"></p><p local-id="9b932b752dc9"><em>[lastmodifieddate macro removed in this copy — reports on the copy, not the original]</em></p><h3 local-id="a0b083357400">On this page</h3><h3 local-id="54ddf9db6134">Related articles</h3><p local-id="a124310bed97"><ac:placeholder ac:local-id="0e3858cb9ee8">OPTIONAL: Use this section to list articles that are related to the current article based on the labels you select. Click on the Content by Label macro below to edit it. Update the Label field by typing in the label of your interest. To refine the search results, select Add a filter &gt; Label to add additional labels.</ac:placeholder></p><p local-id="1551587c7d11"></p><p local-id="56c3fbfde1ba"><em>[contentbylabel macro removed in this copy — resolves against the new space]</em></p><p local-id="95b0b99e4284"></p><p local-id="01edd56d0927"></p></td></tr></tbody></table>
+<table class="relative-table wrapped" style="width: 96.0936%;"><colgroup><col style="width: 26.3459%;"/><col style="width: 73.7038%;"/></colgroup><tbody><tr><th>Audience</th><td><div class="content-wrapper"><p><ac:placeholder>Who is this article intended for? Select from System Admin, User, or Support Agent.</ac:placeholder></p><p></p></div></td></tr><tr><th>Document Type</th><td><div class="content-wrapper"><p><ac:placeholder>What type of document is this?  Select from How-to article, Troubleshooting article, Informational Article, or FAQ.</ac:placeholder></p><p></p></div></td></tr><tr><th colspan="1">Related tool or process</th><td colspan="1"><div class="content-wrapper"><p><ac:placeholder>Which tool or process is this article related to? Select from the list of options.</ac:placeholder></p><p></p></div></td></tr><tr><th colspan="1">UDE Function</th><td colspan="1"><div class="content-wrapper"><p><ac:placeholder>Which UDE Functional area does this relate to?</ac:placeholder></p></div></td></tr><tr><th><div class="content-wrapper"><p>Author</p></div></th><td><div class="content-wrapper"><p></p></div></td></tr><tr><th colspan="1">Contributors</th><td colspan="1"><div class="content-wrapper"><p></p><p><em>[contributors macro removed in this copy — reports on the copy, not the original]</em></p><p></p></div></td></tr><tr><th>Date updated</th><td><div class="content-wrapper"><p></p><p><em>[lastmodifieddate macro removed in this copy — reports on the copy, not the original]</em></p><p class="auto-cursor-target"><br/></p><h3>On this page</h3><h3></h3><p class="auto-cursor-target"><br/></p><h3>Related articles</h3><p><ac:placeholder>OPTIONAL: Use this section to list articles that are related to the current article based on the labels you select. Click on the Content by Label macro below to edit it. Update the Label field by typing in the label of your interest. To refine the search results, select Add a filter &gt; Label to add additional labels.</ac:placeholder></p><p></p><p><em>[contentbylabel macro removed in this copy — resolves against the new space]</em></p><p></p><p class="auto-cursor-target"><br/></p><p></p></div></td></tr></tbody></table>

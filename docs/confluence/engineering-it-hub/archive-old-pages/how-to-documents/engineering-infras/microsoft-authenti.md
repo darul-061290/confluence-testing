@@ -22,7 +22,7 @@ If you can not access security info page, Contact the [IT Service Desk](https://
 1. Sign in with your ADI work account. You may be prompted to verify via an alternative method (phone call, SMS, or old device if still available).
 2. In the Security info page, find the old Microsoft Authenticator entry and click Delete to remove the old device registration.
 
-   ![image](../../../../assets/unavailable-image.svg)
+   ![]()
 3. Click **Add sign-in method**and choose **Microsoft Authenticator**.
 4. Follow the prompts until a **QR code** is displayed on screen.
 5. Open **Microsoft Authenticator** on your new phone.

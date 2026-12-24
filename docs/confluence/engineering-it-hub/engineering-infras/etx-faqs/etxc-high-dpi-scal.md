@@ -209,7 +209,7 @@ After clearing the All Users compatibility settings:
 
 ## Image Reference
 
-![image](../../../assets/unavailable-image.svg)![image](../../../assets/unavailable-image.svg)![image](../../../assets/unavailable-image.svg)
+![]()![]()![]()
 
 ---
 

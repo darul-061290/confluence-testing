@@ -34,7 +34,7 @@
 
 ## Table of Contents
 
-- [Bondi Install/Upgrade Issues](#bondi-installupgrade-issues)
+- [Bondi Install/Upgrade Issues](#bondi-install-upgrade-issues)
 - [Process](#process)
 - [Troubleshooting Pathway:](#troubleshooting-pathway)
 

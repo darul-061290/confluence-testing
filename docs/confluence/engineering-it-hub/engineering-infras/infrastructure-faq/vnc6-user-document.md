@@ -62,7 +62,7 @@ The installation requires elevated permission (Run Elevated or Run as Administra
 
 During installation, please uncheck "VNC Server" as shown in the picture below.
 
-![vnc-viewer-install.png](../../../assets/109853193/vnc-viewer-install.png)
+![](../../../assets/109853193/vnc-viewer-install.png)
 
 At the end of installation, it is recommended to reboot your computer.
 
@@ -72,7 +72,7 @@ At the end of installation, it is recommended to reboot your computer.
 
 When VNC6 viewer is first launched, you will see a window like the following:
 
-![vnc6-welcome.png](../../../assets/109853193/vnc6-welcome.png)
+![](../../../assets/109853193/vnc6-welcome.png)
 
 Please uncheck 'Send anonymous usage data' and click on 'GOT IT'.
 
@@ -84,7 +84,7 @@ Just as the older versions of VNC, you can start a VNC session by logging into a
 
 When you run the command vncserver , it will display the X server that you have just created (:1, :2, etc). Start your vncviewer application and connect to the fully qualified hostname and the display number.For example:
 
-![vnc6-2.png](../../../assets/109853193/vnc6-2.png)
+![](../../../assets/109853193/vnc6-2.png)
 
 ## Dynamic VNC sessions
 
@@ -98,7 +98,7 @@ If you don't have a VNC session created already, one will be created for you. If
 
 When your session gets created, please take note of the actual VNC session number that will be on the top left of your VNC Viewer window. For example, it might say [solar.adsdesign.analog.com](http://solar.adsdesign.analog.com):1, which means that your actual session number is 1.
 
-![vnc_session_number_arrow.png](../../../assets/109853193/vnc_session_number_arrow.png)
+![](../../../assets/109853193/vnc_session_number_arrow.png)
 
 This is important to know, because there are rare cases were connecting to VNC using the 5999 ports may fail, i.e [solar.adsdesign.analog.com](http://solar.adsdesign.analog.com):5999. It that happens, you will have to connect to e.g. [solaris.adsdesign.analog.com](http://solaris.adsdesign.analog.com):1 to get back to your session.
 
@@ -108,7 +108,7 @@ This is important to know, because there are rare cases were connecting to VNC u
 
 - Move your mouse to the middle of the top of the window, and a graphical menu should drop down from a hidden location. Select the vncviewer options by clicking the gear icon as shown below:
 
-![vnc6-3.png](../../../assets/109853193/vnc6-3.png)
+![](../../../assets/109853193/vnc6-3.png)
 
 #### VNC Address Book
 
@@ -143,11 +143,11 @@ If you cannot find the VNC icon, please follow the steps for GNOME or KDE deskto
 
 Please right click on the panel bar, select "Add to Panel", it will open up a window of "Add to Panel".
 
-![gnome1.png](../../../assets/109853193/gnome1.png)
+![](../../../assets/109853193/gnome1.png)
 
 Type "notification" in the search bar, you will see "Notification Area".
 
-![gnome2.png](../../../assets/109853193/gnome2.png)
+![](../../../assets/109853193/gnome2.png)
 
 Click "Add" to add it to the panel. You will see the VNC icon in the panel.
 
@@ -155,11 +155,11 @@ Click "Add" to add it to the panel. You will see the VNC icon in the panel.
 
 Please right click on the panel, select "Add Widget".
 
-![kde1.png](../../../assets/109853193/kde1.png)
+![](../../../assets/109853193/kde1.png)
 
 You will see a window called "Add Widgets". Locate "System Tray" and click on the "Add Widget" button.
 
-![kde2.png](../../../assets/109853193/kde2.png)
+![](../../../assets/109853193/kde2.png)
 
 You will then see the VNC icon in the system tray.
 
@@ -194,14 +194,14 @@ Refer to this: <https://cad.analog.com/how-to-share-your-vdi-session-with-other-
 - To get rid of the 'dot' that's displayed in place of the cursor when you're typing: In the VNC viewer options, go to the Expert tab (available when you click the Advanced button in the Basic tab), then select DotWhenNoCursor and change the setting to *False.*
 
 Attachments:  
- ![image](../../../assets/unavailable-image.svg) [vnc6 viewer](../../../assets/109853193/vnc6-2.png "vnc6-2.png")   
- ![image](../../../assets/unavailable-image.svg) [vnc6-3.png](../../../assets/109853193/vnc6-3.png)   
- ![image](../../../assets/unavailable-image.svg) [vnc6-welcome.png](../../../assets/109853193/vnc6-welcome.png)   
- ![image](../../../assets/unavailable-image.svg) [vnc-viewer-install.png](../../../assets/109853193/vnc-viewer-install.png)   
- ![image](../../../assets/unavailable-image.svg) [gnome1.png](../../../assets/109853193/gnome1.png)   
- ![image](../../../assets/unavailable-image.svg) [gnome2.png](../../../assets/109853193/gnome2.png)   
- ![image](../../../assets/unavailable-image.svg) [kde1.png](../../../assets/109853193/kde1.png)   
- ![image](../../../assets/unavailable-image.svg) [kde2.png](../../../assets/109853193/kde2.png)
+ ![](https://confluence.analog.com/modules/file/icons/image-x-generic.png) [vnc6 viewer](../../../assets/109853193/vnc6-2.png "vnc6-2.png")   
+ ![](https://confluence.analog.com/modules/file/icons/image-x-generic.png) [vnc6-3.png](../../../assets/109853193/vnc6-3.png)   
+ ![](https://confluence.analog.com/modules/file/icons/image-x-generic.png) [vnc6-welcome.png](../../../assets/109853193/vnc6-welcome.png)   
+ ![](https://confluence.analog.com/modules/file/icons/image-x-generic.png) [vnc-viewer-install.png](../../../assets/109853193/vnc-viewer-install.png)   
+ ![](https://confluence.analog.com/modules/file/icons/image-x-generic.png) [gnome1.png](../../../assets/109853193/gnome1.png)   
+ ![](https://confluence.analog.com/modules/file/icons/image-x-generic.png) [gnome2.png](../../../assets/109853193/gnome2.png)   
+ ![](https://confluence.analog.com/modules/file/icons/image-x-generic.png) [kde1.png](../../../assets/109853193/kde1.png)   
+ ![](https://confluence.analog.com/modules/file/icons/image-x-generic.png) [kde2.png](../../../assets/109853193/kde2.png)
 
 <span id="audience"></span><span id="who-is-this-article-intended-for-select-from-system-admin-user-or-support-agent-user-1403981"></span>
 

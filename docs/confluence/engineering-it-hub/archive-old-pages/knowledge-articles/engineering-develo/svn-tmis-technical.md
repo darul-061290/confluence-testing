@@ -7,7 +7,7 @@
 ## Table of Contents
 
 - [Purpose:](#mcetoc_1hmm0uvqs29)
-- [To provide guidance/contact information for TMIS.](#to-provide-guidancecontact-information-for-tmis)
+- [To provide guidance/contact information for TMIS.](#to-provide-guidance-contact-information-for-tmis)
 - [Process:](#mcetoc_1hmm0uvqs2b)
 - [TMIS has been rebranded to the ADI Research Library (ARL)](#tmis-has-been-rebranded-to-the-adi-research-library-arl)
 <span id="escalation"></span><span id="categorization"></span>
