@@ -223,6 +223,22 @@ def localize_attachments(
     return sorted(missing)
 
 
+def summarize_unavailable(failures: list[dict[str, str]]) -> list[str]:
+    """One line per Confluence page holding files the sync could not download."""
+    pages: dict[str, list[dict[str, str]]] = {}
+    for failure in failures:
+        pages.setdefault(failure["page_id"], []).append(failure)
+    lines = []
+    for page_id, files in sorted(pages.items(), key=lambda item: -len(item[1])):
+        site = files[0]["source_url"].split("/download/")[0]
+        statuses = "/".join(sorted({f["status"] for f in files}))
+        lines.append(
+            f"WARNING: {len(files)} file(s) unavailable (HTTP {statuses}): "
+            f"{site}/pages/viewpageattachments.action?pageId={page_id}"
+        )
+    return lines
+
+
 def anchor_key(text: str) -> str:
     return re.sub(r"[^a-z0-9]+", "", unquote(text).casefold())
 
@@ -244,7 +260,9 @@ def page_anchors(markdown: str) -> list[str]:
     return anchors
 
 
-def fix_cross_references(docs: Path) -> list[str]:
+def fix_cross_references(
+    docs: Path, aliases: dict[str, str] | None = None
+) -> list[str]:
     """Repair in-page anchors and raw HTML page links.
 
     Returns the "<page>#<fragment>" entries that have no identifiable target.
@@ -270,6 +288,11 @@ def fix_cross_references(docs: Path) -> list[str]:
         # A link to this page's own section is an in-page anchor.
         text = text.replace('href="./#', 'href="#')
         text = text.replace(f"]({quote(page.name)}#", "](#")
+
+        for broken, target in (aliases or {}).items():
+            if broken not in page_anchors(text):
+                text = text.replace(f"](#{broken})", f"](#{target})")
+                text = text.replace(f'href="#{broken}"', f'href="#{target}"')
 
         anchors = page_anchors(text)
         fragments = dict.fromkeys(
@@ -721,7 +744,9 @@ def preprocess(
             attachment_filename = unquote(
                 attachment_match.group(2).rstrip("/").rsplit("/", 1)[-1]
             )
-            if attachment_page_id == pid:
+            # A copy attached to this page also covers files that live on
+            # another (possibly restricted) page.
+            if attachment_page_id == pid or is_trusted_confluence_host(parts.hostname):
                 title = matching_attachment(attachment_filename)
                 if title:
                     files[title] = atts[title]
@@ -832,13 +857,11 @@ def preprocess(
             page_ref.get("ri:content-id") if page_ref else None
         ) or pid
         safe_name = safe_attachment_filename(filename)
-        title = (
-            matching_attachment(filename)
-            if attachment_page_id == pid
-            else None
-        )
+        title = matching_attachment(filename)
         if title:
             files[title] = atts[title]
+            attachment_page_id = pid
+            safe_name = safe_attachment_filename(title)
         else:
             site_base = source_site_base or (confluence_base or "")
             source_url = (
@@ -1545,10 +1568,6 @@ def main():
                     )
                     if status not in (403, 404, 410):
                         raise
-            print(
-                f"WARNING: Skipped unavailable attachment {dest.name} "
-                f"on {page_id}: HTTP {status}"
-            )
             failed_attachments.append({
                 "page_id": page_id,
                 "filename": dest.name,
@@ -1640,7 +1659,9 @@ def main():
                 "source_url": html.unescape(sources[key]),
                 "status": "not downloaded",
             })
-    for anchor in fix_cross_references(docs):
+    for line in summarize_unavailable(failed_attachments):
+        print(line)
+    for anchor in fix_cross_references(docs, cfg.get("anchor_aliases")):
         print(f"WARNING: No target for anchor {anchor}")
     failed_attachments = list({
         (f["page_id"], f["filename"]): f

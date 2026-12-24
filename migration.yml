@@ -2,3 +2,7 @@
 # root_pages: each page id is migrated together with all its descendants.
 root_pages: []        # e.g. [123456789]
 space: ENGITKB
+# Links whose target anchor does not exist in Confluence: broken -> replacement.
+anchor_aliases:
+  # MATLAB page, "L2/L3: See Here" points to its escalation steps.
+  mcetoc_1gsh36ar04h: escalation-support

@@ -11,6 +11,7 @@ from scripts.migrate_confluence import (
     build_nav,
     preprocess,
     localize_attachments,
+    summarize_unavailable,
     order_like_confluence,
     nav_ranks,
     fix_cross_references,
@@ -968,6 +969,46 @@ class ConfluenceMigrationTests(unittest.TestCase):
         ordered = order_like_confluence(cf, nodes, previous)
 
         self.assertEqual([n["title"] for n in ordered], ["Hub", "A", "B"])
+
+    def test_copy_on_the_page_replaces_a_restricted_attachment(self):
+        storage = (
+            '<img src="https://analog.atlassian.net/wiki/download/attachments/9/a.png"/>'
+            '<ac:image><ri:attachment ri:filename="b.png">'
+            '<ri:page ri:content-id="9"/></ri:attachment></ac:image>'
+        )
+        refs = {}
+
+        soup, _ = preprocess(
+            storage, "1", {"a.png": "/d/a", "b.png": "/d/b"}, {}, attachment_refs=refs
+        )
+
+        self.assertEqual(
+            [img["src"] for img in soup.find_all("img")],
+            ["../assets/1/a.png", "../assets/1/b.png"],
+        )
+        self.assertEqual(refs, {})
+
+    def test_anchor_aliases_repair_links_and_summary_groups_pages(self):
+        with tempfile.TemporaryDirectory() as temp:
+            docs = Path(temp)
+            (docs / "confluence").mkdir()
+            page = docs / "confluence" / "p.md"
+            page.write_text("[x](#gone)\n\n## Escalation\n", encoding="utf-8")
+
+            self.assertEqual(fix_cross_references(docs, {"gone": "escalation"}), [])
+            self.assertIn("[x](#escalation)", page.read_text(encoding="utf-8"))
+        failure = {
+            "page_id": "9",
+            "status": "404",
+            "source_url": "https://a.atlassian.net/wiki/download/attachments/9/a.png",
+        }
+        self.assertEqual(
+            summarize_unavailable([failure, failure]),
+            [
+                "WARNING: 2 file(s) unavailable (HTTP 404): "
+                "https://a.atlassian.net/wiki/pages/viewpageattachments.action?pageId=9"
+            ],
+        )
 
     def test_children_follow_confluence_page_order(self):
         cf = Confluence("https://example.atlassian.net/wiki", "user", "token")
