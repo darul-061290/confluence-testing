@@ -30,7 +30,7 @@
   - Top 5 accounts, project consuming the highest cost.
   - Spend across Account and  Project
   - Actual v/s budget - Planned
-- [Personas view - Account Owner](personas-view-acco.md)
+- [Personas view - Account Owner](personas-337281282.md)
 
 ## 3. Project Admin ( Technical Owner)
 
@@ -75,7 +75,7 @@
 - AD group name : plutus-account-reader
 - Scope :
   - Search functionality to retrieve detailed account information such as account ownership, project associations, and project administrators.
-- [Personas view - Account Reader](personas-337281434.md)
+- [Personas view - Account Reader](personas-view-acco.md)
 
 **Comparison**
 
