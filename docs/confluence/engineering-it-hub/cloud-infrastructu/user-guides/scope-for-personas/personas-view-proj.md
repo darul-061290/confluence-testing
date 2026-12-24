@@ -11,24 +11,24 @@
       - **Cost Spend (Current Month Approx.)**: For accounts where the user is a Project Admin
       - **Cloud Cost Distribution (6 Months):** Across all cloud providers for accounts where the user is a Project Admin.
       - **Account Ownership validation Summary**: Provides account ownership validation overview for all cloud providers where the user is a Project Admin.
-      - ![image-2025-11-14_15-36-0.png](https://analog.atlassian.net/wiki/download/attachments/163151982/image-2025-11-14_15-36-0.png)
+      - ![image-2025-11-14_15-36-0.png](../../../../assets/unavailable-image.svg)
 2. ### Cost Usage by Cloud provider
 
    1. Cost Usage - AWS Cost Utilization view  
       - The **top section** of the screen provides options to choose a **time period**— **7 days, 1 month (last month), 3 months, 6 months, or 1 year.**
-      - ![image-2025-11-14_15-37-2.png](https://analog.atlassian.net/wiki/download/attachments/163151982/image-2025-11-14_15-37-2.png)
+      - ![image-2025-11-14_15-37-2.png](../../../../assets/unavailable-image.svg)
       - The top section of the screen highlights the project and account that incurred the highest cost during the selected time period
       - The page displays the top 5 projects and accounts with the highest cost utilization.
       - **Filters and Analysis:** Based on the selected time frame, the page provides filter options to analyze cost distribution in detail.
       - The available filters at the top of the screen include: **Project**, **Account**, and **Region**.
-      - ![image-2025-11-14_15-37-52.png](https://analog.atlassian.net/wiki/download/attachments/163151982/image-2025-11-14_15-37-52.png)
-      - ![image-2025-11-14_15-38-58.png](https://analog.atlassian.net/wiki/download/attachments/163151982/image-2025-11-14_15-38-58.png)
+      - ![image-2025-11-14_15-37-52.png](../../../../assets/unavailable-image.svg)
+      - ![image-2025-11-14_15-38-58.png](../../../../assets/unavailable-image.svg)
       - Search for a project/account
         - A "Search" is available to explore specific account, or project
         - For example, if you want to view the cost distribution for the basil project, search for the keyword 'basil' and it will list the matching entities
-        - ![image-2025-11-14_15-47-27.png](https://analog.atlassian.net/wiki/download/attachments/163151982/image-2025-11-14_15-47-27.png)
+        - ![image-2025-11-14_15-47-27.png](../../../../assets/unavailable-image.svg)
         - After selecting a project (for example, Basil), the page displays the cost distribution across its associated accounts.
-        - ![image-2025-11-14_15-47-53.png](https://analog.atlassian.net/wiki/download/attachments/163151982/image-2025-11-14_15-47-53.png)
+        - ![image-2025-11-14_15-47-53.png](../../../../assets/unavailable-image.svg)
    2. Cost Usage - Azure Cost Utilization View
       - Azure Cost Utilization also provides similar features as mentioned above for AWS.
       - Note: Users can access the Azure Cost Utilization graph only if they are Project Admins for at least one Azure resource group.
@@ -37,7 +37,7 @@
    1. Account Management
       1. Account Validation
          - The Account validation Summary is available under Administration → Account Management → Account Validation, or it can be directly opened by selecting on 'Account Ownership Validation' on the landing page.
-         - ![image-2025-11-14_15-48-42.png](https://analog.atlassian.net/wiki/download/attachments/163151982/image-2025-11-14_15-48-42.png)
+         - ![image-2025-11-14_15-48-42.png](../../../../assets/unavailable-image.svg)
          - Selecting a cloud service provider displays the account validation summary for accounts under that provider where the user is a Project Admin.
          - The account validation status is displayed as a percentage, with validated accounts shown in green and non-validated accounts in red. Additionally, the section shows the last five account validation activities.
          - Below, a table lists the accounts that are not validated and where the user is a Project Admin.
@@ -51,22 +51,22 @@
       2. Account Modification
          - This feature allows updating account information. Fields such as project name, project admins, and cost center can be modified.
          - Note: Project admins do not have access to change the account owner.
-         - ![image-2025-10-24_15-40-14.png](https://analog.atlassian.net/wiki/download/attachments/163151982/image-2025-10-24_15-40-14.png)
-         - ![image-2025-11-14_15-50-43.png](https://analog.atlassian.net/wiki/download/attachments/163151982/image-2025-11-14_15-50-43.png)
-         - ![image-2025-10-24_15-48-52.png](https://analog.atlassian.net/wiki/download/attachments/163151982/image-2025-10-24_15-48-52.png)
+         - ![image-2025-10-24_15-40-14.png](../../../../assets/unavailable-image.svg)
+         - ![image-2025-11-14_15-50-43.png](../../../../assets/unavailable-image.svg)
+         - ![image-2025-10-24_15-48-52.png](../../../../assets/unavailable-image.svg)
          - To deactivate an account, use the highlighted icon below
-         - ![image-2025-10-24_15-50-23.png](https://analog.atlassian.net/wiki/download/attachments/163151982/image-2025-10-24_15-50-23.png)
-         - ![image-2025-10-24_15-50-56.png](https://analog.atlassian.net/wiki/download/attachments/163151982/image-2025-10-24_15-50-56.png)
-         - ![image-2025-10-24_15-51-42.png](https://analog.atlassian.net/wiki/download/attachments/163151982/image-2025-10-24_15-51-42.png)
+         - ![image-2025-10-24_15-50-23.png](../../../../assets/unavailable-image.svg)
+         - ![image-2025-10-24_15-50-56.png](../../../../assets/unavailable-image.svg)
+         - ![image-2025-10-24_15-51-42.png](../../../../assets/unavailable-image.svg)
 4. ### Report
 
    1. Account Search/Report generation
       - **Purpose:** Allows users to retrieve information for accounts where they are designated as Project Admins.
       - **Functionality:** Users can search for any account (AWS account, Azure resource group, or GCP project) by entering a keyword.
 
-![image-2025-11-14_15-53-52.png](https://analog.atlassian.net/wiki/download/attachments/163151982/image-2025-11-14_15-53-52.png)
+![image-2025-11-14_15-53-52.png](../../../../assets/unavailable-image.svg)
 
-![image-2025-11-14_15-55-26.png](https://analog.atlassian.net/wiki/download/attachments/163151982/image-2025-11-14_15-55-26.png)
+![image-2025-11-14_15-55-26.png](../../../../assets/unavailable-image.svg)
 
 - - - - The info (i) icon displays complete account information.
       - The report can be downloaded using the export option located at the top-right above the table.

@@ -51,7 +51,7 @@
 
 Get CAD Portal is a self-service portal for the engineering community. ([https://getcad.eng.analog.com/index)](https://getcad.eng.analog.com/index%29)  
   
-![](/sys_attachment.do?sys_id=f421d8a88371525402cb9ff16daad38b)
+![image](../../../../assets/unavailable-image.svg)
 
 ## **QuotaManager**
 

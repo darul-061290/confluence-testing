@@ -4,7 +4,7 @@
 
 CentOS 7 ETX Guest profiles are available at each site. Here is an example from Ashburn:
 
-![image-2024-11-26_20-22-9.png](https://analog.atlassian.net/wiki/download/attachments/337024877/image-2024-11-26_20-22-9.png)
+![image-2024-11-26_20-22-9.png](../../../../../../assets/unavailable-image.svg)
 
 You can also ssh to specific CentOS 7 guest machines which are available at each site. Example ssh -X ashc7guest.engus1.analog.com
 

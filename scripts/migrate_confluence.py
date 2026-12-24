@@ -28,6 +28,7 @@ from urllib.parse import parse_qs, quote, unquote, urljoin, urlsplit
 import requests
 import yaml
 from bs4 import BeautifulSoup
+from markdown.extensions.toc import slugify as toc_slugify
 from markdownify import MarkdownConverter
 
 ADMONITIONS = {"info": "info", "note": "note", "warning": "warning", "tip": "tip"}
@@ -81,21 +82,219 @@ def absolute_attachment_url(url: str, site_base: str) -> str:
     return f"{site_base.rstrip('/')}/{relative}"
 
 
-def rewrite_failed_attachment_links(
-    markdown: str, failures: list[dict[str, str]]
-) -> str:
-    for failure in failures:
-        source_url = failure.get("source_url", "")
-        if not source_url:
-            continue
-        local_path = re.compile(
-            r"(?:\.\./)*assets/"
-            + re.escape(failure["page_id"])
-            + "/"
-            + re.escape(quote(failure["filename"], safe=""))
+UNAVAILABLE_IMAGE = "unavailable-image.svg"
+UNAVAILABLE_IMAGE_SVG = (
+    '<svg xmlns="http://www.w3.org/2000/svg" width="360" height="80">'
+    '<rect width="359" height="79" x=".5" y=".5" fill="#f4f5f7" stroke="#999"/>'
+    '<text x="180" y="45" text-anchor="middle" font-family="sans-serif" '
+    'font-size="16" fill="#555">Image not available</text></svg>\n'
+)
+IMAGE_SUFFIXES = {".avif", ".bmp", ".gif", ".jpeg", ".jpg", ".png", ".svg", ".webp"}
+# Names specific enough that an identically named file on another page is a copy.
+COPY_SAFE_NAME = re.compile(
+    r"\d{4}-\d{1,2}-\d{1,2}[ _]\d{1,2}-\d{1,2}-\d{1,2}|^screenshot \d{4}-|^etx[_ -]",
+    re.I,
+)
+MARKDOWN_TARGET = re.compile(
+    r"(?P<bang>!?)\[(?P<label>(?:\\.|[^\]\\])*)\]\((?P<url>[^)\s]*)(?P<title>\s+\"[^\"]*\")?\)"
+)
+HTML_TARGET = re.compile(r"""<(?P<tag>img|a)\b[^>]*?\s(?:src|href)="(?P<url>[^"]*)"[^>]*>""", re.I)
+
+
+def attachment_target(url: str) -> tuple[str | None, str] | None:
+    """Return (page_id, filename) for a URL that must be served from assets."""
+    parts = urlsplit(html.unescape(url))
+    # Empty sources and site-relative ServiceNow files can never load.
+    if not url.strip() or (not parts.netloc and parts.path.startswith("/sys_attachment.do")):
+        return None, "image"
+    remote = bool(parts.scheme or parts.netloc)
+    if remote and not is_trusted_confluence_host(parts.hostname):
+        return None
+    pattern = (
+        r"/download/(?:attachments|thumbnails)/(\d+)/([^/]+)$"
+        if remote
+        else r"(?:^|/)assets/(\d+)/([^/]+)$"
+    )
+    match = re.search(pattern, parts.path)
+    if match:
+        return match.group(1), safe_attachment_filename(match.group(2))
+    if remote and re.search(r"/(?:modules/file/icons|plugins/servlet)/", parts.path):
+        return None, "image"
+    return None
+
+
+def recover_attachment(
+    assets: Path, page_id: str, filename: str, overrides: Path
+) -> bool:
+    """Ensure assets/<page_id>/<filename> exists, using a local source if needed."""
+    destination = assets / page_id / filename
+    if destination.is_file():
+        return True
+    source = overrides / page_id / filename
+    if not source.is_file():
+        if not COPY_SAFE_NAME.search(filename):
+            return False
+        copies = sorted(p for p in assets.glob("*/*") if p.name == filename)
+        if not copies or len({p.read_bytes() for p in copies}) != 1:
+            return False
+        source = copies[0]
+    destination.parent.mkdir(parents=True, exist_ok=True)
+    shutil.copyfile(source, destination)
+    return True
+
+
+def localize_attachments(
+    docs: Path, overrides: Path, sources: dict[str, str] | None = None
+) -> list[str]:
+    """Point every Confluence attachment reference at a file under assets/.
+
+    Files that cannot be provided keep the address given in ``sources``, so
+    readers with Confluence access still see them.
+    Returns the "<page_id>/<filename>" entries that could not be provided.
+    """
+    sources = sources or {}
+    root = docs / "confluence"
+    assets = root / "assets"
+    missing: set[str] = set()
+
+    def resolve(
+        target: tuple[str | None, str], image: bool, url: str
+    ) -> Path | str | None:
+        page_id, filename = target
+        if page_id:
+            if recover_attachment(assets, page_id, filename, overrides):
+                return assets / page_id / filename
+            key = f"{page_id}/{filename}"
+            missing.add(key)
+            source = sources.get(key) or (url if urlsplit(url).netloc else "")
+            if source:
+                return source
+        if not image:
+            return None
+        assets.mkdir(parents=True, exist_ok=True)
+        placeholder = assets / UNAVAILABLE_IMAGE
+        placeholder.write_text(UNAVAILABLE_IMAGE_SVG, encoding="utf-8")
+        return placeholder
+
+    def link(path: Path | str, base: Path) -> str:
+        if isinstance(path, str):
+            return path
+        return quote(os.path.relpath(path, base).replace("\\", "/"), safe="/")
+
+    for page in sorted(root.rglob("*.md")):
+        # MkDocs rewrites Markdown links but not raw HTML, which is resolved
+        # against the page's directory URL (page.md is served from page/).
+        rendered = page.parent if page.name == "index.md" else page.with_suffix("")
+
+        def markdown_target(match: re.Match[str]) -> str:
+            target = attachment_target(match.group("url"))
+            if not target or not (match.group("url") or match.group("bang")):
+                return match.group(0)
+            label = match.group("label")
+            image = bool(match.group("bang"))
+            path = resolve(target, image, match.group("url"))
+            if path is None:
+                return f"{label or target[1]} (not available)"
+            if image and not label:
+                label = target[1]
+            title = match.group("title") or ""
+            return f"{match.group('bang')}[{label}]({link(path, page.parent)}{title})"
+
+        def html_target(match: re.Match[str]) -> str:
+            target = attachment_target(match.group("url"))
+            if not target:
+                return match.group(0)
+            image = match.group("tag").lower() == "img"
+            image = image or Path(target[1]).suffix.lower() in IMAGE_SUFFIXES
+            path = resolve(target, image, match.group("url"))
+            tag = match.group(0)
+            start = match.start("url") - match.start()
+            end = match.end("url") - match.start()
+            if path is None:
+                return f'{tag[:start - 6]}title="Attachment not available"{tag[end + 1:]}'
+            return f"{tag[:start]}{link(path, rendered)}{tag[end:]}"
+
+        text = page.read_text(encoding="utf-8")
+        updated = HTML_TARGET.sub(html_target, MARKDOWN_TARGET.sub(markdown_target, text))
+        if updated != text:
+            page.write_text(updated, encoding="utf-8")
+    return sorted(missing)
+
+
+def anchor_key(text: str) -> str:
+    return re.sub(r"[^a-z0-9]+", "", unquote(text).casefold())
+
+
+def page_anchors(markdown: str) -> list[str]:
+    """Return the anchor IDs MkDocs will generate or preserve for a page."""
+    anchors = re.findall(r'<(?:span|a)\s+(?:id|name)="([^"]+)"', markdown)
+    seen: set[str] = set()
+    for title in re.findall(r"^\s*#{1,6}\s+(.+?)\s*#*\s*$", markdown, re.M):
+        title = re.sub(r"!?\[([^\]]*)\]\([^)]*\)", r"\1", title)
+        title = html.unescape(re.sub(r"<[^>]*>|[*`~]|\\", "", title))
+        slug = base = toc_slugify(title.strip(), "-")
+        count = 0
+        while slug in seen:
+            count += 1
+            slug = f"{base}_{count}"
+        seen.add(slug)
+        anchors.append(slug)
+    return anchors
+
+
+def fix_cross_references(docs: Path) -> list[str]:
+    """Repair in-page anchors and raw HTML page links.
+
+    Returns the "<page>#<fragment>" entries that have no identifiable target.
+    """
+    unresolved: list[str] = []
+    for page in sorted((docs / "confluence").rglob("*.md")):
+        original = text = page.read_text(encoding="utf-8")
+        rendered = page.parent if page.name == "index.md" else page.with_suffix("")
+
+        def page_link(match: re.Match[str]) -> str:
+            parts = urlsplit(match.group(2))
+            target = page.parent / unquote(parts.path)
+            if parts.scheme or parts.netloc or target.suffix != ".md" or not target.is_file():
+                return match.group(0)
+            folder = target.parent if target.name == "index.md" else target.with_suffix("")
+            url = quote(os.path.relpath(folder, rendered).replace("\\", "/"), safe="/") + "/"
+            fragment = f"#{parts.fragment}" if parts.fragment else ""
+            return f"{match.group(1)}{url}{fragment}{match.group(3)}"
+
+        text = re.sub(r'(<a\b[^>]*?\shref=")([^"]+)(")', page_link, text)
+
+        anchors = page_anchors(text)
+        fragments = dict.fromkeys(
+            a or b for a, b in re.findall(r'\]\(#([^)\s]+)\)|href="#([^"]+)"', text)
         )
-        markdown = local_path.sub(source_url, markdown)
-    return markdown
+        for fragment in fragments:
+            if unquote(fragment) in anchors:
+                continue
+            key = anchor_key(fragment)
+            match = next((a for a in anchors if key and anchor_key(a) == key), None)
+            if match:
+                new = quote(match, safe="-_")
+                text = text.replace(f"](#{fragment})", f"](#{new})")
+                text = text.replace(f'href="#{fragment}"', f'href="#{new}"')
+                continue
+            # No heading: anchor the first line that begins with the same words.
+            lines = text.split("\n")
+            for index, line in enumerate(lines):
+                if f"#{fragment}" in line:
+                    continue
+                visible = anchor_key(html.unescape(re.sub(r"<[^>]*>", "", line)))
+                if key and visible.startswith(key):
+                    lines[index:index] = [f'<span id="{html.escape(unquote(fragment))}"></span>', ""]
+                    text = "\n".join(lines)
+                    break
+            else:
+                unresolved.append(f"{page.relative_to(docs).as_posix()}#{fragment}")
+
+        if text != original:
+            page.write_text(text, encoding="utf-8")
+    return unresolved
+
 
 def confluence_page_id(parts) -> str | None:
     page_id = parse_qs(parts.query).get("pageId", [None])[0]
@@ -204,50 +403,56 @@ class Confluence:
     def get(self, path: str, **params):
         return self._request(path, params=params, timeout=60)
 
+    def search(self, cql: str, site_base: str | None = None, **params) -> list[dict]:
+        """Return every content item matching a CQL query.
+
+        Atlassian returns 410 Gone for the older v1 content listing endpoints.
+        """
+        site = (site_base or "").rstrip("/")
+        path = f"{site}/rest/api/content/search"
+        params = {"cql": cql, "limit": 100, **params}
+        out: list[dict] = []
+        while True:
+            data = self.get(path, **params).json()
+            out.extend(data["results"])
+            # The server may return fewer than the limit, so follow the cursor.
+            next_link = data.get("_links", {}).get("next")
+            if not next_link:
+                return out
+            cursor = parse_qs(urlsplit(next_link).query).get("cursor")
+            if not cursor or cursor[0] == params.get("cursor"):
+                raise RuntimeError(f"Cannot follow Confluence pagination: {next_link}")
+            params["cursor"] = cursor[0]
+
     def page(self, pid: str) -> dict:
-        return self.get(
-            f"/rest/api/content/{pid}", expand="body.storage,version,ancestors"
-        ).json()
+        results = self.search(f"id={int(pid)}", expand="body.storage,version,ancestors")
+        if not results:
+            raise RuntimeError(f"Confluence page {pid} was not found")
+        return results[0]
 
     def children(self, pid: str) -> list[dict]:
-        out, start = [], 0
-        while True:
-            d = self.get(
-                f"/rest/api/content/{pid}/child/page", limit=100, start=start
-            ).json()
-            out += d["results"]
-            if len(d["results"]) < 100:
-                return out
-            start += 100
+        def position(page: dict) -> tuple[bool, int]:
+            value = page.get("extensions", {}).get("position")
+            return (not isinstance(value, int), value if isinstance(value, int) else 0)
+
+        results = self.search(
+            f"parent={int(pid)} and type=page", expand="extensions.position"
+        )
+        return sorted(results, key=position)
 
     def space_pages(self, space: str) -> list[dict]:
-        out, start = [], 0
-        while True:
-            results = self.get(
-                "/rest/api/content",
-                spaceKey=space,
-                type="page",
-                expand="body.storage,ancestors",
-                limit=100,
-                start=start,
-            ).json()["results"]
-            out.extend(results)
-            if len(results) < 100:
-                return out
-            start += len(results)
+        return self.search(
+            f'space="{space}" and type=page', expand="body.storage,ancestors"
+        )
 
     def attachments(self, pid: str, site_base: str | None = None) -> dict[str, str]:
-        out, start = {}, 0
-        while True:
-            path = f"/rest/api/content/{pid}/child/attachment"
-            if site_base:
-                path = f"{site_base.rstrip('/')}{path}"
-            d = self.get(path, limit=100, start=start).json()
-            for a in d["results"]:
-                out[a["title"]] = a["_links"]["download"]
-            if len(d["results"]) < 100:
-                return out
-            start += 100
+        results = self.search(f"container={int(pid)} and type=attachment", site_base)
+        # Search results can omit the download link; the ID endpoint still works.
+        return {
+            a["title"]: a.get("_links", {}).get("download")
+            or f"/rest/api/content/{pid}/child/attachment/{a['id']}/download"
+            for a in results
+        }
 
     def attachment_api_download_url(
         self, pid: str, filename: str, site_base: str | None = None
@@ -255,27 +460,22 @@ class Confluence:
         site = (site_base or self.base).rstrip("/")
         cache_key = (site, pid)
         if cache_key not in self.attachment_download_urls:
-            downloads: dict[str, str] = {}
-            start = 0
-            while True:
-                path = f"{site}/rest/api/content/{pid}/child/attachment"
-                try:
-                    data = self.get(path, limit=100, start=start).json()
-                except requests.HTTPError as exc:
-                    status = exc.response.status_code if exc.response is not None else None
-                    if status in (403, 404, 410):
-                        self.attachment_download_urls[cache_key] = {}
-                        return None
+            try:
+                results = self.search(
+                    f"container={int(pid)} and type=attachment", site
+                )
+            except requests.HTTPError as exc:
+                status = exc.response.status_code if exc.response is not None else None
+                if status not in (403, 404, 410):
                     raise
-                for attachment in data["results"]:
-                    downloads[safe_attachment_filename(attachment["title"])] = (
-                        f"{site}/rest/api/content/{pid}/child/attachment/"
-                        f"{attachment['id']}/download"
-                    )
-                if len(data["results"]) < 100:
-                    self.attachment_download_urls[cache_key] = downloads
-                    break
-                start += 100
+                results = []
+            self.attachment_download_urls[cache_key] = {
+                safe_attachment_filename(attachment["title"]): (
+                    f"{site}/rest/api/content/{pid}/child/attachment/"
+                    f"{attachment['id']}/download"
+                )
+                for attachment in results
+            }
         return self.attachment_download_urls[cache_key].get(filename)
 
     def download(self, rel: str, dest: Path, site_base: str | None = None):
@@ -287,6 +487,72 @@ class Confluence:
             shutil.copyfileobj(r.raw, f)
 
 
+EMOTICONS = {
+    "smile": "\U0001F642", "sad": "\U0001F641", "cheeky": "\U0001F61B",
+    "laugh": "\U0001F603", "wink": "\U0001F609", "thumbs-up": "\U0001F44D",
+    "thumbs-down": "\U0001F44E", "information": "\u2139\ufe0f", "tick": "\u2705",
+    "cross": "\u274c", "warning": "\u26a0\ufe0f", "plus": "\u2795",
+    "minus": "\u2796", "question": "\u2753", "light-on": "\U0001F4A1",
+    "yellow-star": "\u2b50",
+}
+
+
+def render_confluence_elements(soup, child_links: list[tuple[str, str]]) -> None:
+    """Render elements Confluence generates at view time."""
+    for placeholder in soup.find_all("ac:placeholder"):
+        placeholder.decompose()
+    for time in soup.find_all("time", attrs={"datetime": True}):
+        if not time.get_text(strip=True):
+            time.string = time["datetime"]
+    for emoticon in soup.find_all("ac:emoticon"):
+        symbol = emoticon.get("ac:emoji-fallback") or EMOTICONS.get(
+            emoticon.get("ac:name", ""), ""
+        )
+        # html.parser can nest following content inside a self-closing tag.
+        emoticon.insert_before(symbol)
+        emoticon.unwrap()
+    for tasks in soup.find_all("ac:task-list"):
+        items = soup.new_tag("ul")
+        for task in tasks.find_all("ac:task", recursive=False):
+            status = task.find("ac:task-status")
+            done = status and status.get_text(strip=True) == "complete"
+            item = soup.new_tag("li")
+            item.append("\u2611 " if done else "\u2610 ")
+            body = task.find("ac:task-body")
+            if body:
+                item.extend(list(body.contents))
+            items.append(item)
+        tasks.replace_with(items)
+
+    headings = soup.find_all(re.compile(r"^h[1-6]$"))
+    for macro in soup.find_all("ac:structured-macro", attrs={"ac:name": "toc"}):
+        limit = macro.find("ac:parameter", attrs={"ac:name": "maxLevel"})
+        limit = limit.get_text(strip=True) if limit else ""
+        wanted = [
+            h for h in headings
+            if int(h.name[1]) <= (int(limit) if limit.isdigit() else 6)
+            and h.get_text(strip=True)
+        ]
+        contents = soup.new_tag("ul")
+        for heading in wanted:
+            text = heading.get_text(" ", strip=True)
+            item = soup.new_tag("li")
+            link = soup.new_tag("a", href=f"#{toc_slugify(text, '-')}")
+            link.string = text
+            item.append(link)
+            contents.append(item)
+        macro.replace_with(contents) if wanted else macro.decompose()
+    for macro in soup.find_all("ac:structured-macro", attrs={"ac:name": "children"}):
+        contents = soup.new_tag("ul")
+        for title, path in child_links:
+            item = soup.new_tag("li")
+            link = soup.new_tag("a", href=path)
+            link.string = title
+            item.append(link)
+            contents.append(item)
+        macro.replace_with(contents) if child_links else macro.decompose()
+
+
 def preprocess(
     html: str,
     pid: str,
@@ -296,6 +562,7 @@ def preprocess(
     attachment_refs: dict[tuple[str, str, str], str] | None = None,
     confluence_base: str | None = None,
     attachment_fallbacks: dict[tuple[str, str, str], str] | None = None,
+    child_links: list[tuple[str, str]] | None = None,
 ):
     """Rewrite Confluence storage-format XML into plain HTML. Returns (soup, files)."""
     soup = BeautifulSoup(html, "html.parser")
@@ -568,6 +835,8 @@ def preprocess(
                 return path
         return None
 
+    render_confluence_elements(soup, child_links or [])
+
     # Code blocks
     for m in soup.find_all("ac:structured-macro", attrs={"ac:name": "code"}):
         lang = m.find("ac:parameter", attrs={"ac:name": "language"})
@@ -603,7 +872,14 @@ def preprocess(
             m.replace_with(details)
         elif name in ADMONITIONS:
             body = m.find("ac:rich-text-body")
-            div = soup.new_tag("div", attrs={"data-admonition": ADMONITIONS[name]})
+            # The class styles panels that stay as raw HTML inside tables.
+            div = soup.new_tag(
+                "div",
+                attrs={
+                    "data-admonition": ADMONITIONS[name],
+                    "class": f"admonition {ADMONITIONS[name]}",
+                },
+            )
             title_param = next(
                 (
                     p.get_text(" ", strip=True)
@@ -617,7 +893,9 @@ def preprocess(
             if body:
                 div.extend(list(body.contents))
             m.replace_with(div)
-        elif name in ("toc", "children", "excerpt"):
+        elif name == "excerpt" and m.find("ac:rich-text-body"):
+            m.replace_with(*list(m.find("ac:rich-text-body").contents))
+        elif name == "excerpt":
             m.decompose()
         elif name == "anchor":
             params = m.find_all("ac:parameter")
@@ -661,6 +939,10 @@ def preprocess(
                 local_attachment_url(image_url)
                 or resolve_service_now_url(image_url)
             )
+        for attribute in ("width", "height"):
+            value = im.get(f"ac:{attribute}", "")
+            if value.isdigit() and attribute == "width":
+                img[attribute] = value
         im.replace_with(img)
 
     # Internal page links
@@ -690,9 +972,17 @@ def preprocess(
             safe_fn = safe_attachment_filename(fn or "attachment")
             a["href"] = local_ri_attachment(att)
             a.string = label or fn or safe_fn
+        elif link.get("ac:anchor"):
+            a["href"] = f"#{quote(link['ac:anchor'])}"
+            a.string = label or link["ac:anchor"]
         else:
-            link.decompose()
+            if label:
+                link.replace_with(label)
+            else:
+                link.decompose()
             continue
+        if ref and link.get("ac:anchor"):
+            a["href"] = f"{a['href']}#{quote(link['ac:anchor'])}"
         link.replace_with(a)
 
     # Plain HTML images used by some Confluence exports are not ac:image elements.
@@ -756,6 +1046,11 @@ def preprocess(
 
 
 class MD(MarkdownConverter):
+    def convert_img(self, el, text, *args, **kw):
+        markdown = super().convert_img(el, text, *args, **kw)
+        width = el.get("width", "")
+        return f'{markdown}{{ width="{width}" }}' if width.isdigit() and markdown.startswith("!") else markdown
+
     def convert_details(self, el, text, **kw):
         return "\n\n" + str(el) + "\n\n"
 
@@ -1081,6 +1376,11 @@ def main():
     ap.add_argument("--space", help="migrate every page of this space")
     ap.add_argument("--docs-dir", default="docs")
     ap.add_argument("--mkdocs", default="mkdocs.yml")
+    ap.add_argument(
+        "--overrides-dir",
+        default="attachments",
+        help="hand-supplied files, as <page_id>/<filename>, for unavailable attachments",
+    )
     ap.add_argument("--clean", action="store_true", help="remove previously migrated pages first")
     a = ap.parse_args()
 
@@ -1099,7 +1399,11 @@ def main():
 
     nodes: list[dict] = []
     if space:
-        for p in cf.space_pages(space):
+        pages = cf.space_pages(space)
+        if not pages:
+            # An empty result would otherwise publish an empty site.
+            sys.exit(f"No pages found in space {space}; keeping existing documentation")
+        for p in pages:
             ancestors = p.get("ancestors", [])
             nodes.append({
                 "id": p["id"],
@@ -1208,6 +1512,11 @@ def main():
             attachment_refs,
             cf.base,
             attachment_fallbacks,
+            [
+                (child["title"], page_links[child["id"]])
+                for child in nodes
+                if child["parent"] == n["id"]
+            ],
         )
         # Download every attachment for the page, not only files explicitly
         # referenced in rendered storage HTML.
@@ -1248,11 +1557,23 @@ def main():
         md = to_markdown(soup)
         depth = n["path"].count("/") - 1
         md = md.replace("../assets/", "../" * depth + "assets/") if depth else md.replace("../assets/", "assets/")
-        md = rewrite_failed_attachment_links(md, failed_attachments)
         out = docs / n["path"]
         out.parent.mkdir(parents=True, exist_ok=True)
         out.write_text(f"# {n['title']}\n\n{md}", encoding="utf-8")
         print(f"migrated: {n['title']} -> {n['path']}")
+
+    missing = set(localize_attachments(
+        docs,
+        Path(a.overrides_dir),
+        {f"{f['page_id']}/{f['filename']}": f["source_url"] for f in failed_attachments},
+    ))
+    for anchor in fix_cross_references(docs):
+        print(f"WARNING: No target for anchor {anchor}")
+    failed_attachments = list({
+        (f["page_id"], f["filename"]): f
+        for f in failed_attachments
+        if f"{f['page_id']}/{f['filename']}" in missing
+    }.values())
 
     report = docs / "confluence" / "migration-attachment-report.json"
     report.parent.mkdir(parents=True, exist_ok=True)

@@ -30,6 +30,25 @@ jobs:
       - run: pip install -r requirements.txt
       - name: Run migration tests
         run: python -m unittest discover -s tests -v
+      - name: Sync Confluence documentation
+        id: confluence_sync
+        run: |
+          stage="$(mktemp -d)"
+          trap 'rm -rf "$stage"' EXIT
+          mkdir -p "$stage/docs"
+          cp mkdocs.yml "$stage/mkdocs.yml"
+          python scripts/migrate_confluence.py \
+            --config migration.yml \
+            --clean \
+            --docs-dir "$stage/docs" \
+            --mkdocs "$stage/mkdocs.yml"
+          rm -rf docs/confluence
+          mv "$stage/docs/confluence" docs/confluence
+          cp "$stage/mkdocs.yml" mkdocs.yml
+        env:
+          CONFLUENCE_BASE_URL: ${{ secrets.CONFLUENCE_BASE_URL }}
+          CONFLUENCE_EMAIL: ${{ secrets.CONFLUENCE_EMAIL }}
+          CONFLUENCE_API_TOKEN: ${{ secrets.CONFLUENCE_API_TOKEN }}
       - name: Commit synchronized documentation
         if: steps.confluence_sync.outcome == 'success'
         id: commit_sync

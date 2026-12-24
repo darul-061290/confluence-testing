@@ -10,7 +10,8 @@ from scripts.migrate_confluence import (
     assign_paths,
     build_nav,
     preprocess,
-    rewrite_failed_attachment_links,
+    localize_attachments,
+    fix_cross_references,
     safe_attachment_filename,
     to_markdown,
 )
@@ -620,27 +621,59 @@ class ConfluenceMigrationTests(unittest.TestCase):
         self.assertLessEqual(len(unicode_name.encode("utf-8")), 180)
         self.assertTrue(unicode_name.endswith(".png"))
 
-    def test_unavailable_images_keep_the_confluence_image_url(self):
-        markdown = "![screenshot](../../assets/123/screenshot%20one.png)"
-        failures = [
-            {
-                "page_id": "123",
-                "filename": "screenshot one.png",
-                "source_url": (
-                    "https://analog.atlassian.net/wiki/download/attachments/"
-                    "123/screenshot%20one.png"
-                ),
-                "status": "404",
-            }
-        ]
+    def test_attachment_references_are_served_from_assets(self):
+        url = "https://analog.atlassian.net/wiki/download/attachments"
+        name = "image-2025-10-24_15-48-52.png"
+        with tempfile.TemporaryDirectory() as temp:
+            docs = Path(temp) / "docs"
+            overrides = Path(temp) / "attachments"
+            assets = docs / "confluence" / "assets"
+            for path in (assets / "1" / name, overrides / "3" / "manual.png"):
+                path.parent.mkdir(parents=True)
+                path.write_bytes(b"png")
+            page = docs / "confluence" / "page.md"
+            page.write_text(
+                f"![a]({url}/2/{name})\n![b]({url}/3/manual.png)\n"
+                f"![c]({url}/4/gone.png)\n[d]({url}/4/gone.pdf)\n"
+                f'<img src="{url}/2/{name}"/>\n',
+                encoding="utf-8",
+            )
 
-        rewritten = rewrite_failed_attachment_links(markdown, failures)
+            missing = localize_attachments(docs, overrides)
+            first = page.read_text(encoding="utf-8")
+            localize_attachments(docs, overrides)
 
-        self.assertEqual(
-            rewritten,
-            "![screenshot](https://analog.atlassian.net/wiki/download/attachments/"
-            "123/screenshot%20one.png)",
-        )
+            self.assertEqual(missing, ["4/gone.pdf", "4/gone.png"])
+            self.assertEqual(
+                first,
+                f"![a](assets/2/{name})\n![b](assets/3/manual.png)\n"
+                f"![c]({url}/4/gone.png)\n[d]({url}/4/gone.pdf)\n"
+                f'<img src="../assets/2/{name}"/>\n',
+            )
+            self.assertEqual(page.read_text(encoding="utf-8"), first)
+            self.assertTrue((assets / "2" / name).is_file())
+
+    def test_cross_references_resolve_in_the_built_site(self):
+        with tempfile.TemporaryDirectory() as temp:
+            docs = Path(temp) / "docs"
+            root = docs / "confluence"
+            root.mkdir(parents=True)
+            (root / "other.md").write_text("# Other\n", encoding="utf-8")
+            page = root / "page.md"
+            page.write_text(
+                "[a](#portal-analog-com) [b](#l1-5) [c](#nowhere)\n\n"
+                "## Portal (analog.com)\n\n**L1.5: Support**\n\n"
+                '<p><a href="other.md">other</a></p>\n',
+                encoding="utf-8",
+            )
+
+            unresolved = fix_cross_references(docs)
+            text = page.read_text(encoding="utf-8")
+
+            self.assertEqual(unresolved, ["confluence/page.md#nowhere"])
+            self.assertIn("[a](#portal-analogcom)", text)
+            self.assertIn('<span id="l1-5"></span>\n\n**L1.5', text)
+            self.assertIn('href="../other/"', text)
 
     def test_missing_local_fragments_get_targets(self):
         markdown = to_markdown(
@@ -832,25 +865,86 @@ class ConfluenceMigrationTests(unittest.TestCase):
         self.assertIn("/child/attachment/988/download", second)
         self.assertEqual(cf.s.get.call_count, 1)
 
-    def test_space_pages_fetches_every_page_across_batches(self):
+    def test_space_pages_follows_search_cursor_across_batches(self):
         batches = [
-            [{"id": str(i)} for i in range(100)],
-            [{"id": "100"}],
+            {
+                "results": [{"id": "1"}],
+                "_links": {"next": "/rest/api/content/search?cql=x&cursor=abc"},
+            },
+            {"results": [{"id": "2"}], "_links": {}},
         ]
         cf = Confluence("https://example.atlassian.net/wiki", "user", "token")
-        cf.get = Mock(
-            side_effect=[
-                Mock(json=Mock(return_value={"results": batch}))
-                for batch in batches
-            ]
-        )
+        requests_made = []
+
+        def get(path, **params):
+            requests_made.append((path, dict(params)))
+            return Mock(json=Mock(return_value=batches[len(requests_made) - 1]))
+
+        cf.get = get
 
         pages = cf.space_pages("ENGITKB")
 
-        self.assertEqual(len(pages), 101)
-        starts = [call.kwargs["start"] for call in cf.get.call_args_list]
-        self.assertEqual(starts, [0, 100])
-        self.assertEqual(cf.get.call_args_list[0].kwargs["spaceKey"], "ENGITKB")
+        self.assertEqual([page["id"] for page in pages], ["1", "2"])
+        self.assertEqual(requests_made[0][0], "/rest/api/content/search")
+        self.assertEqual(requests_made[0][1]["cql"], 'space="ENGITKB" and type=page')
+        self.assertNotIn("cursor", requests_made[0][1])
+        self.assertEqual(requests_made[1][1]["cursor"], "abc")
+
+    def test_attachments_without_download_links_use_the_attachment_id(self):
+        cf = Confluence("https://example.atlassian.net/wiki", "user", "token")
+        cf.search = Mock(
+            return_value=[
+                {"id": "att1", "title": "a.png", "_links": {"download": "/d/a.png"}},
+                {"id": "att2", "title": "b.png", "_links": {}},
+            ]
+        )
+
+        self.assertEqual(
+            cf.attachments("9"),
+            {
+                "a.png": "/d/a.png",
+                "b.png": "/rest/api/content/9/child/attachment/att2/download",
+            },
+        )
+
+    def test_view_time_elements_match_confluence(self):
+        storage = (
+            '<ac:structured-macro ac:name="toc"></ac:structured-macro>'
+            '<p>See <ac:link ac:anchor="Set-Up"><ac:plain-text-link-body>'
+            "<![CDATA[the setup]]></ac:plain-text-link-body></ac:link>"
+            ' on <time datetime="2026-01-02" />.</p>'
+            "<ac:task-list><ac:task><ac:task-status>complete</ac:task-status>"
+            "<ac:task-body>Done</ac:task-body></ac:task></ac:task-list>"
+            "<p><ac:placeholder>hidden hint</ac:placeholder></p>"
+            '<ac:structured-macro ac:name="children"></ac:structured-macro>'
+            '<p><ac:image ac:width="300"><ri:attachment ri:filename="a.png" />'
+            "</ac:image></p><h2>Set Up</h2>"
+        )
+
+        soup, _ = preprocess(
+            storage, "1", {"a.png": "/d/a.png"}, {}, child_links=[("Kid", "kid.md")]
+        )
+        markdown = to_markdown(soup)
+
+        self.assertIn("[the setup](#set-up)", markdown)
+        self.assertIn("- [Set Up](#set-up)", markdown)
+        self.assertIn("2026-01-02", markdown)
+        self.assertIn("\u2611 Done", markdown)
+        self.assertIn("[Kid](kid.md)", markdown)
+        self.assertIn('{ width="300" }', markdown)
+        self.assertNotIn("hidden hint", markdown)
+
+    def test_children_follow_confluence_page_order(self):
+        cf = Confluence("https://example.atlassian.net/wiki", "user", "token")
+        cf.search = Mock(
+            return_value=[
+                {"id": "3", "extensions": {"position": "none"}},
+                {"id": "2", "extensions": {"position": 20}},
+                {"id": "1", "extensions": {"position": 10}},
+            ]
+        )
+
+        self.assertEqual([page["id"] for page in cf.children("9")], ["1", "2", "3"])
 
     def test_navigation_keeps_parent_and_child_hierarchy(self):
         nodes = [

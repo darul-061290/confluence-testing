@@ -23,4 +23,4 @@ If you have any .p4config files on your computer or in your Perforce workspaces,
 
 Update the hostname and port, as shown in the image below, from the old server to the  corresponding new server in the table above.
 
-![image-2023-4-28_9-23-17.png](https://analog.atlassian.net/wiki/download/attachments/337019088/image-2023-4-28_9-23-17.png)
+![image-2023-4-28_9-23-17.png](../../../../../../../assets/unavailable-image.svg)
