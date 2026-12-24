@@ -25,7 +25,7 @@ The Landing Page provides a consolidated dashboard view of account ownership val
 - Helps identify validation gaps across CSPs instantly.
 - Provides visibility into account health across the cloud service provider.
 
-### ![image-2026-5-13_19-31-8.png](https://analog.atlassian.net/wiki/download/attachments/163152068/image-2026-5-13_19-31-8.png)
+### ![image-2026-5-13_19-31-8.png](../../../assets/163152068/image-2026-5-13_19-31-8.png)
 
 > **Figure 1: Landing Page – Account Ownership Overview**
 
@@ -75,7 +75,7 @@ The **Tenant Management** page enables cloud admins to manage and maintain tenan
 
 ---
 
-![image-2026-6-7_21-54-4.png](https://analog.atlassian.net/wiki/download/attachments/163152068/image-2026-6-7_21-54-4.png)
+![image-2026-6-7_21-54-4.png](../../../assets/unavailable-image.svg)
 
 **Figure 2: Administration – Tenant Management Page**
 
@@ -158,7 +158,7 @@ The **Account Addition** page enables users to add new cloud accounts into the p
 
 ---
 
-![image-2026-6-8_12-13-24.png](https://analog.atlassian.net/wiki/download/attachments/163152068/image-2026-6-8_12-13-24.png)
+![image-2026-6-8_12-13-24.png](../../../assets/unavailable-image.svg)
 
 **Figure 4: Account Management – Account Addition Page**
 
@@ -189,7 +189,7 @@ This page provides detailed account validation status across all CSPs, including
   - Opens a form to resolve data issues
   - Enables correction of incomplete or invalid account data
 
-### ![image-2026-5-13_19-32-6.png](https://analog.atlassian.net/wiki/download/attachments/163152068/image-2026-5-13_19-32-6.png)
+### ![image-2026-5-13_19-32-6.png](../../../assets/unavailable-image.svg)
 
 > **Figure 5: Account Management – Account Validation Page**
 
@@ -216,7 +216,7 @@ This page allows users to search, filter, and modify account details using advan
   - Allows modification of selected account details
   - Updates are saved based on validation rules and permissions
 
-![image-2026-5-13_19-32-41.png](https://analog.atlassian.net/wiki/download/attachments/163152068/image-2026-5-13_19-32-41.png)
+![image-2026-5-13_19-32-41.png](../../../assets/163152068/image-2026-5-13_19-32-41.png)
 
 > **Figure 6: Account Modification Page – Filter & Edit View**
 
@@ -250,7 +250,7 @@ This page provides a consolidated view of accounts that have data issues or inco
 
 ---
 
-### ![image-2026-5-13_19-35-5.png](https://analog.atlassian.net/wiki/download/attachments/163152068/image-2026-5-13_19-35-5.png)
+### ![image-2026-5-13_19-35-5.png](../../../assets/163152068/image-2026-5-13_19-35-5.png)
 
 > **Figure 7: Account Anomalies Overview Page**
 
@@ -297,7 +297,7 @@ The **Account Status** page provides a consolidated view of all onboarded cloud 
 
 ---
 
-![image-2026-6-8_12-59-57.png](https://analog.atlassian.net/wiki/download/attachments/163152068/image-2026-6-8_12-59-57.png)
+![image-2026-6-8_12-59-57.png](../../../assets/163152068/image-2026-6-8_12-59-57.png)
 
 **Figure 6: Account Management – Account Status Page**
 

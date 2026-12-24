@@ -24,6 +24,15 @@ mkdocs serve
 The `--clean` option only replaces generated files under `docs/confluence/`;
 the hand-maintained landing page and other documentation are left untouched.
 
+## Attachments
+
+Pages load Confluence files only from `docs/confluence/assets/`. When the sync
+account cannot download an attachment, the sync reuses an identical copy from
+another page if one exists; otherwise images show an "Image not available"
+placeholder and the file is listed in
+`docs/confluence/migration-attachment-report.json`. To supply a missing file,
+commit it as `attachments/<page_id>/<filename>` using the names in that report.
+
 ## Automatic sync
 
 The GitHub Actions workflow synchronizes the space every 15 minutes, on pushes

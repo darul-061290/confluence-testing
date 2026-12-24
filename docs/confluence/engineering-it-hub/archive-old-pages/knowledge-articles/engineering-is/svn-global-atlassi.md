@@ -24,7 +24,7 @@
 - [Atlassian Tool (Bitbucket, Jira, Confluence)](#atlassian-tool-bitbucket-jira-confluence)
   - [How to login to any Atlassian Tool (Bitbucket OR Confluence OR Jira)](#how-to-login-to-any-atlassian-tool-bitbucket-or-confluence-or-jira)
   - [Browser Related Issue troubleshooting:](#browser-related-issue-troubleshooting)
-  - [If IoT/Engineering JIRA/Confluence Page is down](#if-iot-engineering-jira-confluence-page-is-down)
+  - [If IoT/Engineering JIRA/Confluence Page is down](#if-iotengineering-jiraconfluence-page-is-down)
 - [Jama and Bitbucket Access Request](#jama-and-bitbucket-access-request)
   - [IT Service Desk to grant access to Jama and Bitbucket FLR.](#it-service-desk-to-grant-access-to-jama-and-bitbucket-flr)
 - [DevOps Tools](#devops-tools)

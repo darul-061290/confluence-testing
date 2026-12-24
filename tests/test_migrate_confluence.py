@@ -10,7 +10,8 @@ from scripts.migrate_confluence import (
     assign_paths,
     build_nav,
     preprocess,
-    rewrite_failed_attachment_links,
+    localize_attachments,
+    fix_cross_references,
     safe_attachment_filename,
     to_markdown,
 )
@@ -620,27 +621,59 @@ class ConfluenceMigrationTests(unittest.TestCase):
         self.assertLessEqual(len(unicode_name.encode("utf-8")), 180)
         self.assertTrue(unicode_name.endswith(".png"))
 
-    def test_unavailable_images_keep_the_confluence_image_url(self):
-        markdown = "![screenshot](../../assets/123/screenshot%20one.png)"
-        failures = [
-            {
-                "page_id": "123",
-                "filename": "screenshot one.png",
-                "source_url": (
-                    "https://analog.atlassian.net/wiki/download/attachments/"
-                    "123/screenshot%20one.png"
-                ),
-                "status": "404",
-            }
-        ]
+    def test_attachment_references_are_served_from_assets(self):
+        url = "https://analog.atlassian.net/wiki/download/attachments"
+        name = "image-2025-10-24_15-48-52.png"
+        with tempfile.TemporaryDirectory() as temp:
+            docs = Path(temp) / "docs"
+            overrides = Path(temp) / "attachments"
+            assets = docs / "confluence" / "assets"
+            for path in (assets / "1" / name, overrides / "3" / "manual.png"):
+                path.parent.mkdir(parents=True)
+                path.write_bytes(b"png")
+            page = docs / "confluence" / "page.md"
+            page.write_text(
+                f"![a]({url}/2/{name})\n![b]({url}/3/manual.png)\n"
+                f"![c]({url}/4/gone.png)\n[d]({url}/4/gone.pdf)\n"
+                f'<img src="{url}/2/{name}"/>\n',
+                encoding="utf-8",
+            )
 
-        rewritten = rewrite_failed_attachment_links(markdown, failures)
+            missing = localize_attachments(docs, overrides)
+            first = page.read_text(encoding="utf-8")
+            localize_attachments(docs, overrides)
 
-        self.assertEqual(
-            rewritten,
-            "![screenshot](https://analog.atlassian.net/wiki/download/attachments/"
-            "123/screenshot%20one.png)",
-        )
+            self.assertEqual(missing, ["4/gone.pdf", "4/gone.png"])
+            self.assertEqual(
+                first,
+                f"![a](assets/2/{name})\n![b](assets/3/manual.png)\n"
+                "![c](assets/unavailable-image.svg)\nd (not available)\n"
+                f'<img src="../assets/2/{name}"/>\n',
+            )
+            self.assertEqual(page.read_text(encoding="utf-8"), first)
+            self.assertTrue((assets / "2" / name).is_file())
+
+    def test_cross_references_resolve_in_the_built_site(self):
+        with tempfile.TemporaryDirectory() as temp:
+            docs = Path(temp) / "docs"
+            root = docs / "confluence"
+            root.mkdir(parents=True)
+            (root / "other.md").write_text("# Other\n", encoding="utf-8")
+            page = root / "page.md"
+            page.write_text(
+                "[a](#portal-analog-com) [b](#l1-5) [c](#nowhere)\n\n"
+                "## Portal (analog.com)\n\n**L1.5: Support**\n\n"
+                '<p><a href="other.md">other</a></p>\n',
+                encoding="utf-8",
+            )
+
+            unresolved = fix_cross_references(docs)
+            text = page.read_text(encoding="utf-8")
+
+            self.assertEqual(unresolved, ["confluence/page.md#nowhere"])
+            self.assertIn("[a](#portal-analogcom)", text)
+            self.assertIn('<span id="l1-5"></span>\n\n**L1.5', text)
+            self.assertIn('href="../other/"', text)
 
     def test_missing_local_fragments_get_targets(self):
         markdown = to_markdown(

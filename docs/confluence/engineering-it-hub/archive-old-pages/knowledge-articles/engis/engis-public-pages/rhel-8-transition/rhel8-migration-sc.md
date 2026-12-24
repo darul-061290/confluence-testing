@@ -2,7 +2,7 @@
 
 <details class="confluence-expand"><summary>Source metadata</summary><p><strong>Original:</strong> <a href="./">https://analog.atlassian.net/wiki/spaces/ENGIS/pages/337020250/RHEL8+Migration+Schedule+-+IT+Communication</a></p><span id="source-system"></span><span id="confluence"></span><table><tbody><tr><th>Source system</th><td>Confluence</td></tr><tr><th>Source page ID</th><td>1242019213</td></tr><tr><th>Space</th><td>ENGIS</td></tr><tr><th>Created</th><td>2024-10-28T00:31:43.122-04:00</td></tr><tr><th>Created by</th><td>Sajan Varier</td></tr><tr><th>Last updated</th><td>2024-10-30T21:26:38.554-04:00</td></tr><tr><th>Last updated by</th><td>Sajan Varier</td></tr><tr><th>Version</th><td>2</td></tr><tr><th>Placed under</th><td>Engineering</td></tr><tr><th>Copied at</th><td>2026-10-07T11:43:02</td></tr></tbody></table><p><em>This page is a read-only copy. Edits belong on the original.</em></p></details>
 
-![image-2024-10-28_10-7-45-1.png](https://analog.atlassian.net/wiki/download/attachments/337020250/image-2024-10-28_10-7-45-1.png)
+![image-2024-10-28_10-7-45-1.png](../../../../../../assets/unavailable-image.svg)
 
 **OVERVIEW**
 

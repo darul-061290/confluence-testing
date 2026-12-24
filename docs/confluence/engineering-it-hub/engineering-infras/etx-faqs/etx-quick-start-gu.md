@@ -26,7 +26,7 @@ Exceed TurboX Provides remote access to applications running on Linux servers in
 
    To view the ETX broker for your site please see ETX Brokers *(source page: ETX Brokers)* or simply go to [***etx.domain.analog.com***](http://etx.domain.analog.com) (domain stands for the domain name of your site, e.g. [etx.adgtdesign.analog.com](http://etx.adgtdesign.analog.com) for Philippines).
 6. Log-in Using your Linux Credentials  
-   ![](../../../assets/109849737/etx_login.png-514x394.png)
+   ![etx_login.png-514x394.png](../../../assets/109849737/etx_login.png-514x394.png)
 
    **When using ETX for the first time you must download/install the MSI file first before launching a profile.**
 

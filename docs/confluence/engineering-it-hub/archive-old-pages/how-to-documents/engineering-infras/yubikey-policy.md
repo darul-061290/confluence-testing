@@ -17,7 +17,7 @@ If you don't already possess a company (or personal) YubiKey, proceed as follows
 - File an expense report.
 - The Yubikey ordered from the company will become the property of Analog Devices, Inc.
 
-Before placing an order, ensure you have gone through the [Duo 2FA video trainings](http://aditube.analog.com/collection/duo), [Duo Push documentation](https://analog-ee.atlassian.net/wiki/download/attachments/109844686/duo_push.pdf).
+Before placing an order, ensure you have gone through the [Duo 2FA video trainings](http://aditube.analog.com/collection/duo), Duo Push documentation (not available).
 
 Should the token be lost or missing, you will need to place a replacement order at your own cost. Contact your local sysadmin to remove the previous token from Duo. In the meantime (before your new order arrives), you may either request a temporary passcode from your local sysadmin or make use of the phone call option (but be aware of the  annual telephony credit limit).
 
@@ -65,17 +65,17 @@ Video Tutorial:
 - With the Yubikey still in the USB port, start the Yubikey Personalization Tool.
 
 - On certain laptop models, the YubiKey may not be recognized.  
-  ![](../../../../assets/109844686/yubikeyerror1.png)
+  ![yubikeyerror1.png](../../../../assets/109844686/yubikeyerror1.png)
 
 - If the Yubikey Personalization Tool is unable to detect the Yubikey quit the tool and restart with elevated privileges.
 
 - From the Start menu right click over the tool and select **Run elevated** from the pull-down menu.  
-  ![](../../../../assets/109844686/yubikeyerror2.png)
+  ![yubikeyerror2.png](../../../../assets/109844686/yubikeyerror2.png)
 
 - When the tool is running and can see the Yubikey click **Yubico OTP Mode**.  
-  ![](../../../../assets/109844686/yubikeyconfig1.png)
+  ![yubikeyconfig1.png](../../../../assets/109844686/yubikeyconfig1.png)
 - Click **Quick**.  
-  ![](../../../../assets/109844686/yubikeyconfig2.png)
+  ![yubikeyconfig2.png](../../../../assets/109844686/yubikeyconfig2.png)
 - Select  Configuration Slot 1.
 
 - Slot 1 has a faster response time.
@@ -83,14 +83,14 @@ Video Tutorial:
 - Click Regenerate then Write Configuration.
 
 - This process generates a key that is unique to you and replaces any pre-installed factory defaults.  
-  ![](../../../../assets/109844686/yubikeyconfig3.png)
+  ![yubikeyconfig3.png](../../../../assets/109844686/yubikeyconfig3.png)
 
 - You should overwrite the Symantec VIP installation in Slot 1, we are not using it.  
-  ![](../../../../assets/109844686/yubikeyconfig4.png)
+  ![yubikeyconfig4.png](../../../../assets/109844686/yubikeyconfig4.png)
 - It is not necessary to save the key details to a file. Click '**Cancel**' in the prompt below.  
-  ![](../../../../assets/109844686/yubikeyconfig5.png)
+  ![yubikeyconfig5.png](../../../../assets/109844686/yubikeyconfig5.png)
 - You should now see the green letters indicating that the write operation was successful.  
-  ![](../../../../assets/109844686/yubikeyconfig3-2.png)
+  ![yubikeyconfig3-2.png](../../../../assets/109844686/yubikeyconfig3-2.png)
 - Un-check Hide Values.
 - To register this as your second factor device you will need to copy 3 pieces of information from the tool that you will paste into the self-service management portal.
 
@@ -98,17 +98,17 @@ Video Tutorial:
 2. The Private Identity. Use your preferred method of copy/paste.
 3. The Secret Key. Use your preferred method of copy/paste.  
    **Note: This information should only be saved using the self-serve portal at the subsequent step.**  
-   ![](../../../../assets/109844686/yubikeyconfig6.png)
+   ![yubikeyconfig6.png](../../../../assets/109844686/yubikeyconfig6.png)
 
 - Log on to the [self service portal](https://duo2fa.eng.analog.com/) using your Linux credentials.  
-  ![](../../../../assets/109844686/yubikeyenrol1.png)
+  ![yubikeyenrol1.png](../../../../assets/109844686/yubikeyenrol1.png)
 - Click on "Hardware token (Yubikey) Management".   
-  ![](../../../../assets/109844686/yubikeyenrol2.png)
+  ![yubikeyenrol2.png](../../../../assets/109844686/yubikeyenrol2.png)
 - Insert the three values into the respective fields within the "Add a Yubikey" section and authenticate using your Windows credentials to finalize the setup.  
-  ![](../../../../assets/109844686/yubikeyenrol3.png)
+  ![yubikeyenrol3.png](../../../../assets/109844686/yubikeyenrol3.png)
 - Upon completion, a green "success" banner will appear, and you will receive an email confirmation that the YubiKey has been added to your account.  
-  ![](../../../../assets/109844686/yubikeyenrol13.png)  
-  ![](../../../../assets/109844686/yubikeyenrol4.png)
+  ![yubikeyenrol13.png](../../../../assets/109844686/yubikeyenrol13.png)  
+  ![yubikeyenrol4.png](../../../../assets/109844686/yubikeyenrol4.png)
 
 # Add a backup device
 
@@ -117,16 +117,16 @@ We recommend you add at least your desk landline phone as a backup device.
 Go to the home area of the [self serve portal](https://duo2fa.eng.analog.com) (highlighted in red in the "success" graphic above).
 
 Access the 2FA Device Management page.  
-![](../../../../assets/109844686/yubikeyenrol14.png)
+![yubikeyenrol14.png](../../../../assets/109844686/yubikeyenrol14.png)
 
 Select the "Enter a Passcode" option:  
-![](../../../../assets/109844686/yubikeyenrol5.png)
+![yubikeyenrol5.png](../../../../assets/109844686/yubikeyenrol5.png)
 
 Now press your Yubikey. The one-time passcode will be entered and will log you in automatically.  
-![](../../../../assets/109844686/yubikeyenrol6.png)
+![yubikeyenrol6.png](../../../../assets/109844686/yubikeyenrol6.png)
 
 You are now logged in to the management portal. From here you can add additional devices.  
-![](../../../../assets/109844686/yubikeyenrol7.png)
+![yubikeyenrol7.png](../../../../assets/109844686/yubikeyenrol7.png)
 
 Follow the on-screen instructions to add other devices.
 
@@ -137,7 +137,7 @@ It is advisable to add your desk landline as a backup device.
 After importing, you can start using the token straightaway.
 
 For example, when prompted "Passcode or options", simply touch the Yubikey to trigger the code entry. You'll see a long string being entered into the field in the form below. This is the one-time passcode being entered.   
-![](../../../../assets/109844686/yubikeyusage1.png)
+![yubikeyusage1.png](../../../../assets/109844686/yubikeyusage1.png)
 
 You can also use your Yubikey on the self-service management portal by selecting the "Enter a Passcode" option:
 
@@ -166,10 +166,10 @@ It can only be deleted by logging on to [duo.com](http://duo.com) as admin, go t
 Once deleted, the user has the option to re-import it via the self-service portal.
 
 Attachments:  
- ![](https://confluence.analog.com/modules/file/icons/image-x-generic.png) [yubikey-import.png](../../../../assets/109844686/yubikey-import.png)   
- ![](https://confluence.analog.com/modules/file/icons/image-x-generic.png) [delete-yubikey.png](../../../../assets/109844686/delete-yubikey.png)   
- ![](https://confluence.analog.com/modules/file/icons/image-x-generic.png) [do-not-delete-yubikey-here.png](../../../../assets/109844686/do-not-delete-yubikey-here.png)   
- ![](https://confluence.analog.com/modules/file/icons/image-x-generic.png) [yubikeyconfig3-2.png](../../../../assets/109844686/yubikeyconfig3-2.png)
+ ![image](../../../../assets/unavailable-image.svg) [yubikey-import.png](../../../../assets/109844686/yubikey-import.png)   
+ ![image](../../../../assets/unavailable-image.svg) [delete-yubikey.png](../../../../assets/109844686/delete-yubikey.png)   
+ ![image](../../../../assets/unavailable-image.svg) [do-not-delete-yubikey-here.png](../../../../assets/109844686/do-not-delete-yubikey-here.png)   
+ ![image](../../../../assets/unavailable-image.svg) [yubikeyconfig3-2.png](../../../../assets/109844686/yubikeyconfig3-2.png)
 
 ### On this page
 

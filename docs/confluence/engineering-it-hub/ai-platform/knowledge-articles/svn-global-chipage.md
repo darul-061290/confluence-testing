@@ -85,7 +85,7 @@ ChipAgents are AI-powered agents designed to assist with semiconductor- and engi
 </div>
 </td></tr><tr><th style="border-color: rgb(0,0,0);"><span style="font-size: 14.0pt;"><strong>ChipAgents Help</strong></span></th><td style="border-color: rgb(0,0,0);">
 <div>
-<p><span style="font-size: 14.0pt;"><strong><a href="https://analog.enterprise.slack.com/archives/C090VVBBAV8" rel="nofollow"><img alt="" src="https://analog.atlassian.net/wiki/download/thumbnails/188744749/image-2025-10-29_7-51-0.png?version=1&amp;modificationDate=1761738660685&amp;api=v2" width="20"/> #help-chipagents</a></strong></span></p>
+<p><span style="font-size: 14.0pt;"><strong><a href="https://analog.enterprise.slack.com/archives/C090VVBBAV8" rel="nofollow"><img alt="" src="../../../../assets/unavailable-image.svg" width="20"/> #help-chipagents</a></strong></span></p>
 <p><span style="font-size: 14.0pt;"><strong><img alt="logo" src="https://app.golinks.io/d/images/logos/golinks-logo-2025.svg" width="80"/>  go/chipagents-help</strong></span></p>
 </div>
 </td></tr><tr><th style="border-color: rgb(0,0,0);"><span style="font-size: 14.0pt;"><strong>ChipAgents Tutorial</strong></span></th><td style="border-color: rgb(0,0,0);">

@@ -604,5 +604,3 @@ nav:
       - How to Setup/Configure Pidgin: confluence/engineering-it-hub/archive-old-pages/how-to-setup-confi.md
   - Making a template: confluence/making-a-template.md
   - .EE-Note Space - Enter Document Title Here v0.0: confluence/ee-note-space-ente.md
-extra_css:
-- stylesheets/confluence.css

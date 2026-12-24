@@ -10,18 +10,18 @@
 
 1. Right click on the active ETX in the Windows Task bar   
      
-   ![](https://analog.atlassian.net/wiki/download/attachments/50726517/image2019-5-21_18-18-20.png?version=1&modificationDate=1558442900542&api=v2)
-2. Again right click on the bar ![](https://analog.atlassian.net/wiki/download/thumbnails/50726517/image2019-5-21_18-19-17.png?version=1&modificationDate=1558442958156&api=v2)
+   ![image2019-5-21_18-18-20.png](../../../../assets/50726517/image2019-5-21_18-18-20.png)
+2. Again right click on the bar ![image2019-5-21_18-19-17.png](../../../../assets/50726517/image2019-5-21_18-19-17.png)
 3. Select properties and click on it  
-   ![](https://analog.atlassian.net/wiki/download/attachments/50726517/image2019-5-21_18-20-2.png?version=1&modificationDate=1558443002748&api=v2)
+   ![image2019-5-21_18-20-2.png](../../../../assets/50726517/image2019-5-21_18-20-2.png)
 4. In the **Properties** window select the **Compatibility**tab.   
-   ![](https://analog.atlassian.net/wiki/download/attachments/50726517/image2019-5-21_18-21-55.png?version=1&modificationDate=1558443115807&api=v2)
+   ![image2019-5-21_18-21-55.png](../../../../assets/unavailable-image.svg)
 
  5. And Tick on the **Override High DPI scaling behavior** check box.
 
  6. and change the combo from **Application to System**and press**apply**
 
-**![](https://analog.atlassian.net/wiki/download/attachments/50726517/image2019-5-21_18-27-21.png?version=1&modificationDate=1558443442511&api=v2)**
+**![image2019-5-21_18-27-21.png](../../../../assets/unavailable-image.svg)**
 
 **7.** Click OK and **Suspend the active session and relaunch it. The issue will be resolved.**
 
@@ -33,16 +33,16 @@
 
 1. Click on Application Launcher and search for Cursor theme  
      
-   ![](https://analog.atlassian.net/wiki/download/attachments/50726517/image2021-12-6_16-5-25.png?version=1&modificationDate=1638786927184&api=v2)
+   ![image2021-12-6_16-5-25.png](../../../../assets/50726517/image2021-12-6_16-5-25.png)
 2. Then Cursor theme settings window will be appeared.  
    It will be having Cursor themes and Size.   
    You can see the Size will be mentioned as resolution dependent. There we can change.  
      
-   ![](https://analog.atlassian.net/wiki/download/attachments/50726517/image2021-12-6_16-9-5.png?version=1&modificationDate=1638787145811&api=v2)
+   ![image2021-12-6_16-9-5.png](../../../../assets/50726517/image2021-12-6_16-9-5.png)
 3. Changing Size to a bigger size.   
    We can change the size to a comfortable big size and mose cursor will be good.  
      
-   ![](https://analog.atlassian.net/wiki/download/attachments/50726517/image2021-12-6_16-10-34.png?version=1&modificationDate=1638787235270&api=v2)
+   ![image2021-12-6_16-10-34.png](../../../../assets/50726517/image2021-12-6_16-10-34.png)
 
 ## Reference/Resource Link:
 
