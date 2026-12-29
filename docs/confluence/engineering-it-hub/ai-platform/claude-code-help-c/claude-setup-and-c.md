@@ -173,7 +173,7 @@ You do not need to install Claude Code separately to use the **Code** tab in Cla
 
 # ▶️ Next steps
 
-- ☐ Read the Best practices guide for model usage and token optimization.
+- ☑ Read the Best practices guide for model usage and token optimization.
 - ☐ Explore the ADI Global Marketplace to install enterprise plugins and SDLC tools.
 - ☐ Review your usage at <https://claude.ai/settings/usage>.
 - ☐ Read the FAQ to understand what can be shared with Claude Code Enterprise and which features are not enabled yet.
